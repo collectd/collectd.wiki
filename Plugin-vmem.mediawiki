@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.4}}
+  | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2008–2010'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_vmem}}

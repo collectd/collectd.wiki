@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.1}}
+  | FirstVersion=[[Version 4.1|4.1]]
   | Copyright=''2007'' Florian octo Forster
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_netlink}}
@@ -47,7 +47,7 @@ If ''CollectVFStats'' is set to true plugin collects VF's statistics for Virtual
 
 == History ==
 
-* ''CollectVFStats'' option is available since release {{Version|5.12}}.
+* ''CollectVFStats'' option is available since release [[Version 5.12|5.12]].
 
 == Example graphs ==
 

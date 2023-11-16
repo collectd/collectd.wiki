@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.1}}
+  | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2010-2011'' Michael Hanselmann
   | License={{GPLv2}}
   | Manpage=

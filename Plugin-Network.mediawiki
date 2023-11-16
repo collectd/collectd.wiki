@@ -2,7 +2,7 @@
   | Name=Network
   | Type=read, write
   | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|init}}, {{Callback|notification}}, {{Callback|shutdown}}, {{Callback|write}}  | Status={{supported}}
-  | FirstVersion={{Version|3.0}}
+  | FirstVersion=[[Version 3.0|3.0]]
   | Copyright=''2005–2009'' Florian Forster<br />''2009'' Aman Gupta
   | License={{LGPLv21}}
   | Manpage={{Manpage|collectd.conf|5|plugin_network}}

@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|init}}, {{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.10}}
+  | FirstVersion=[[Version 5.10|5.10]]
   | Copyright=Red Hat<br />Andrew Bays<br />Aneesh Puttur<br />
   | License={{MIT License}}
   | Manpage=
@@ -34,7 +34,7 @@ interface(s) to monitor connect to.
 * libyajl
 
 == History ==
-* {{Version|5.10}}: Plugin added
+* [[Version 5.10|5.10]]: Plugin added
 
 == See also ==
 

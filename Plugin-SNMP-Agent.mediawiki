@@ -3,7 +3,7 @@
   | Type=write
   | Callbacks={{Callback|init}}, {{Callback|config}}, {{Callback|write}}, {{Callback|missing}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.8}}
+  | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2017'' Intel Corporation<br />Roman Korynkevych<br/>Serhiy Pshyk<br/>
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_snmp_agent}}
@@ -52,8 +52,8 @@ For more information on the configuration parameters, see {{Manpage|collectd.con
 == Caveats ==
 == History ==
 
-* {{Version|5.8}}: This new plugin implements an SNMP AgentX subagent that receives and handles queries from SNMP master agent and returns configured metrics.
-* {{Version|5.9}}: Multiple key indexes to snmp table and other new features have been added, refactoring, coverity scan issues have been fixed. 
+* [[Version 5.8|5.8]]: This new plugin implements an SNMP AgentX subagent that receives and handles queries from SNMP master agent and returns configured metrics.
+* [[Version 5.9|5.9]]: Multiple key indexes to snmp table and other new features have been added, refactoring, coverity scan issues have been fixed. 
 
 == See also ==
 * [https://wiki.opnfv.org/display/fastpath/SNMP+Agent+HLD SNMP Agent plugin high level description document]

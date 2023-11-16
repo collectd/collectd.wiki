@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.4}}
+  | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2011'' Michael Stapelberg <br />''2013'' Florian octo Forster
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_cgroups}}

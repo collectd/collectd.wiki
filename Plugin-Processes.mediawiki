@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|3.2}}
+  | FirstVersion=[[Version 3.2|3.2]]
   | Copyright=''2005'' Lyonel Vincent<br />''2006–2008'' Florian octo Forster<br />''2008'' Oleg King<br />''2009'' Sebastian Harl<br />''2009'' Andrés&nbsp;J. Díaz<br />''2009'' Manuel Sanmartin<br />''2010'' Clément Stenac
   | License={{GPLv2+}}
   | Manpage={{Manpage|collectd.conf|5|plugin_processes}}

@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.6}}
+  | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2008–2015'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_dbi}}

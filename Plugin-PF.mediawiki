@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.2}}
+  | FirstVersion=[[Version 5.2|5.2]]
   | Copyright=''2010'' Pierre-Yves Ritschard<br />''2011'' Stefan Rinkes
   | License={{ISC license}}
   | Manpage=''n/a''

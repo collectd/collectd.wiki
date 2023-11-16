@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|1.0}}
+  | FirstVersion=[[Version 1.0|1.0]]
   | Copyright=''2005–2012'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_ping}}

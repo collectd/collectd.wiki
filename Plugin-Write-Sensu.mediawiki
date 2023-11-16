@@ -3,7 +3,7 @@
   | Type=write
   | Callbacks={{Callback|config}}, {{Callback|notification}}, {{Callback|write}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.5}}
+  | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2015'' Fabrice A. Marie
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_write_sensu}}

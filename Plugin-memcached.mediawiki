@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.2}}
+  | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''2007'' Antony Dovgal<br />''2007–2009'' Florian octo Forster<br />''2009'' Doug MacEachern
   | License={{GPLv2+}}
   | Manpage={{Manpage|collectd.conf|5|plugin_memcached}}

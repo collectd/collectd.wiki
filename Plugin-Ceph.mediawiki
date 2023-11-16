@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.5}}
+  | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2011'' New Dream Network <br />''2015'' Florian octo Forster
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_ceph}}

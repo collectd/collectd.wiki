@@ -3,7 +3,7 @@
   | Type=log
   | Callbacks={{Callback|config}}, {{Callback|log}}, {{Callback|notification}}
   | Status={{supported}}
-  | FirstVersion={{Version|3.9}}
+  | FirstVersion=[[Version 3.9|3.9]]
   | Copyright=''2007'' Sebastian Harl<br />''2007–2008'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_logfile}}

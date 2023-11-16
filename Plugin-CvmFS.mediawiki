@@ -2,7 +2,7 @@
   | Name=CvmFS
   | Type=read
   | Callbacks=''n/a''
-  | FirstVersion={{Version|5.8}}
+  | FirstVersion=[[Version 5.8|5.8]]
   | Status=external
   | Copyright=''2018'' CERN
   | License={{Apache 2.0 License}}

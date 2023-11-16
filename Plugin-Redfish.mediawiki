@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|init}}, {{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.11}}
+  | FirstVersion=[[Version 5.11|5.11]]
   | Copyright=2018 Intel Corporation<br /> Marcin Mozejko <br /> Martin Kennelly <br /> Adrian Boczkowski<br/>
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_redfish}}
@@ -197,7 +197,7 @@ To support the Redfish based sensor monitoring, the standard Redfish interfaces 
 
 == History ==
 
-* {{Version|5.11}} The Redfish plugin was added to collect out-of-band sensor data from Redfish endpoints.
+* [[Version 5.11|5.11]] The Redfish plugin was added to collect out-of-band sensor data from Redfish endpoints.
 
 == See also ==
 

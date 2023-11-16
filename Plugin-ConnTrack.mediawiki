@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.7}}
+  | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Tomasz Pala
   | License={{GPLv2}}
   | Manpage=''n/a''

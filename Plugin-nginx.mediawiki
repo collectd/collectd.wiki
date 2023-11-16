@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.2}}
+  | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''2006–2010'' [[User:Octo|Florian Forster]]<br />''2008'' Sebastian Harl
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_nginx}}

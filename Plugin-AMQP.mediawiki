@@ -3,7 +3,7 @@
   | Type=write
   | Callbacks={{Callback|config}}, {{Callback|shutdown}}, {{Callback|write}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.0}}
+  | FirstVersion=[[Version 5.0|5.0]]
   | Copyright=''2009'' Sebastien Pahl<br />''2010'' Florian Forster
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_amqp}}

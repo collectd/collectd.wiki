@@ -3,7 +3,7 @@
   | Type=write
   | Callbacks={{Callback|init}}, {{Callback|config}}, {{Callback|write}}
   | Status=
-  | FirstVersion={{Version|4.9}}
+  | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2014'' David Schmitt
   | License={{GPLv3}}
   | Manpage=

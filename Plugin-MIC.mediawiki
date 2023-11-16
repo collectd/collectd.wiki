@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.4}}
+  | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2013'' Battelle Memorial Institute
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_mic}}

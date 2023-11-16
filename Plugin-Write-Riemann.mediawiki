@@ -3,7 +3,7 @@
   | Type=write
   | Callbacks={{Callback|config}}, {{Callback|notification}}, {{Callback|write}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.3}}
+  | FirstVersion=[[Version 5.3|5.3]]
   | Copyright=''2012,2013'' Pierre-Yves Ritschard<br />''2013'' Florian Forster
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_write_riemann}}

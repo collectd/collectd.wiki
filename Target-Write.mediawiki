@@ -1,7 +1,7 @@
 {{Infobox Target
   | Name=Write
   | Status= {{supported}}
-  | FirstVersion={{Version|4.6}}
+  | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2008–2010'' Florian octo Forster
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|available_targets}}

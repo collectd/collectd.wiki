@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|init}}, {{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.10}}
+  | FirstVersion=[[Version 5.10|5.10]]
   | Copyright=''2017 Andrew Bays''
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_procevent}}
@@ -55,7 +55,7 @@ In the case of either a matching process start or exit (in the listening thread)
 
 == History ==
 
-* Plugin that monitors process starts/stops via netlink library added in {{Version|5.10}}
+* Plugin that monitors process starts/stops via netlink library added in [[Version 5.10|5.10]]
 
 == See also ==
 

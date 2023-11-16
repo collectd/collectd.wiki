@@ -1,7 +1,7 @@
 {{Infobox Target
   | Name=Scale
   | Status= {{supported}}
-  | FirstVersion={{Version|4.9}}
+  | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2008–2009'' Florian octo Forster
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|available_targets}}

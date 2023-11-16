@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|3.11}}
+  | FirstVersion=[[Version 3.11|3.11]]
   | Copyright=''2006–2007'' Florian octo Forster<br />''2009'' Mirko Buffoni
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_dns}}

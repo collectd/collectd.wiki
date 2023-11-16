@@ -3,7 +3,7 @@
   | Type=binding
   | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|init}}, {{Callback|log}}, {{Callback|notification}}, {{Callback|read}}, {{Callback|shutdown}}, {{Callback|write}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.9}}
+  | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2009'' Sven Trenkel
   | License={{MIT License}}
   | Manpage={{Manpage|collectd-python|5}}

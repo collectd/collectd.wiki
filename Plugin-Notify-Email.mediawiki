@@ -3,7 +3,7 @@
   | Type=notification
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|notification}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.5}}
+  | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008'' Oleg King<br />''2008'' Florian octo Forster
   | License={{GPLv2+}}
   | Manpage={{Manpage|collectd.conf|5|plugin_notify_email}}

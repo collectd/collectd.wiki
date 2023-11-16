@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.8}}
+  | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd-java|5|genericjmx_plugin}}

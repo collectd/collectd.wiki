@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.0}}
+  | FirstVersion=[[Version 5.0|5.0]]
   | Copyright=''2010'' [[User:Jerome|Jérôme Renard]]<br />''2010'' [[User:Mfournier|Marc Fournier]]<br />''2010'' [[User:Octo|Florian Forster]]
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_varnish}}

@@ -3,7 +3,7 @@
   | Type=write
   | Callbacks={{Callback|config}}, {{Callback|shutdown}}, {{Callback|write}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.9}}
+  | FirstVersion=[[Version 5.9|5.9]]
   | Copyright=''2017'' Andy Smith
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_amqp1}}

@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.2}}
+  | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''2007–2008'' Florian octo Forster<br />''2008'' Michael Stapelberg
   | License={{GPLv2}}<br />{{BSD License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_tcpconns}}

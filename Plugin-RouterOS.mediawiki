@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.9}}
+  | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2009–2010'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_routeros}}

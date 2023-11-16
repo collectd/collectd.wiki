@@ -3,7 +3,7 @@
   | Type=other
   | Callbacks={{Callback|config}}, {{Callback|init}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.3}}
+  | FirstVersion=[[Version 4.3|4.3]]
   | Copyright=''2007'' Red Hat Inc.
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_uuid}}

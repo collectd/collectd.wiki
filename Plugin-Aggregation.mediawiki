@@ -3,7 +3,7 @@
   | Type=read / write
   | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|write}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.2}}
+  | FirstVersion=[[Version 5.2|5.2]]
   | Copyright=''2012'' [[User:Octo|Florian octo Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_aggregation}}

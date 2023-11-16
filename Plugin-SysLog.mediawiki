@@ -3,7 +3,7 @@
   | Type=log
   | Callbacks={{Callback|config}}, {{Callback|log}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|1.2}}
+  | FirstVersion=[[Version 1.2|1.2]]
   | Copyright=''2007'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_syslog}}

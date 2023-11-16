@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|init}}, {{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.11}}
+  | FirstVersion=[[Version 5.11|5.11]]
   | Copyright=''2019'' Intel Corporation<br /> Hari TG
   | License={{MIT_License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_dcpmm}}
@@ -147,7 +147,7 @@ The Health information metrics are the following:
 * Health metrics and performance metrics cannot be collected simultaneously.
 
 == History ==
-* {{Version|5.11}} New plugin for Intel Optane DC Presistent Memory (DCPMM) added.
+* [[Version 5.11|5.11]] New plugin for Intel Optane DC Presistent Memory (DCPMM) added.
 
 == See also ==
 

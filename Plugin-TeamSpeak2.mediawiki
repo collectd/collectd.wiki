@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.4}}
+  | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2008'' Stefan Hacker<br />''2008'' Florian octo Forster
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_teamspeak2}}

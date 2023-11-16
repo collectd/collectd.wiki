@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.5}}
+  | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2013'' Len Brown
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_turbostat}}

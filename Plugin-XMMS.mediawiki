@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.1}}
+  | FirstVersion=[[Version 4.1|4.1]]
   | Copyright=''2007'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage=''n/a''

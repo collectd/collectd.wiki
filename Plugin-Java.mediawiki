@@ -3,7 +3,7 @@
   | Type=binding
   | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|init}}, {{Callback|log}}, {{Callback|notification}}, {{Callback|read}}, {{Callback|shutdown}}, {{Callback|write}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.7}}
+  | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Florian Forster
   | License={{GPLv2}}
   | Manpage=''collectd.conf(5)''<br />{{Manpage|collectd-java|5}}

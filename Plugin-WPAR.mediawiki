@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|init}}, {{Callback|read}}
   | Status={{in development}}
-  | FirstVersion={{Version|5.1}}
+  | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2010'' Manuel Luis Sanmartín Rozada
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_wpar}}

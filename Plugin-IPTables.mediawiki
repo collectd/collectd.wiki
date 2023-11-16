@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.0}}
+  | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007'' Sjoerd van der Berg<br />''2007'' Florian octo Forster<br />''2009'' Marco Chiappero
   | License={{GPLv2+}}
   | Manpage={{Manpage|collectd.conf|5|plugin_iptables}}

@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.8}}
+  | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2017–2018'' Intel Corporation
   | License={{MIT_License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_intel_pmu}}
@@ -540,7 +540,7 @@ Instructions (counter) corresponding to perf metric PERF_COUNT_HW_INSTRUCTIONS.
 == History ==
 
 * ''Cores'' option is available since [https://collectd.org/wiki/index.php?title=Version_5.8 release 5.8.1].
-* Support for uncore multi pmu was added in {{Version|5.11}}
+* Support for uncore multi pmu was added in [[Version 5.11|5.11]]
 
 == Dependencies ==
 

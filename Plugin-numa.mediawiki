@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.1}}
+  | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2012'' Florian octo Forster
   | License={{MIT License}}
   | Manpage=

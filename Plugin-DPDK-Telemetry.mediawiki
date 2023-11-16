@@ -4,7 +4,7 @@
   | Type=read
   | Callbacks={{Callback|init}}, {{Callback|read}}, {{Callback|config}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.11}}
+  | FirstVersion=[[Version 5.11|5.11]]
   | Copyright=''2019'' Intel Corporation
   | License={{MIT License}}
   | Manpage={{Manpage|collectd-dpdk_telemetry|5}}

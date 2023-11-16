@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status= {{in development}}
-  | FirstVersion={{Version|5.1}}
+  | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2010'' Ryan Cox
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_mongodb}}

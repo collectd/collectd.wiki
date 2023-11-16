@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.10}}
+  | FirstVersion=[[Version 4.10|4.10]]
   | Copyright=''2010'' noris network AG
   | License={{GPLv2}} ([[version 4.10|v4.10]])<br />{{LGPLv21}} (since [[version 5.0|v5.0]])
   | Manpage={{Manpage|collectd.conf|5|plugin_modbus}}

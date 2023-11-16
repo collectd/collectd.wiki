@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.9}}
+  | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2009'' Jeff&nbsp;B. Green
   | License={{GPLv2}}
   | Manpage=''none''

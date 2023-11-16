@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.8}}
+  | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2017'' Intel Corporation
   | License={{MIT_License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_dpdkevents}}

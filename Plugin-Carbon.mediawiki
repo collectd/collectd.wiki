@@ -3,7 +3,7 @@
   | Type=write
   | Callbacks={{Callback|write}}
   | Status={{deprecated}}
-  | FirstVersion={{Version|4.9}}
+  | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2010'' Gregory Szorc
   | License={{Apache 2.0 License}}
   | Manpage=[https://github.com/indygreg/collectd-carbon/blob/master/README.md README.md] (from project)

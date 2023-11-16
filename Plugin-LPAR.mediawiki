@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.0}}
+  | FirstVersion=[[Version 5.0|5.0]]
   | Copyright=''2010'' Aurélien Reynaud
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_lpar}}

@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|3.6}}
+  | FirstVersion=[[Version 3.6|3.6]]
   | Copyright=''2005–2009'' Florian octo Forster<br />''2009'' Paul Sadauskas
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_df}}
@@ -20,7 +20,7 @@ However, not all "partitions" are of interest. For example <code>/proc</code> an
    FSType "ext3"
    IgnoreSelected false
    ReportInodes false
-   # Only in Version 4 since {{Version|4.9}}
+   # Only in Version 4 since [[Version 4.9|4.9]]
    #ReportReserved false
  </Plugin>
 

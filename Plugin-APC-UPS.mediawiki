@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|3.10}}
+  | FirstVersion=[[Version 3.10|3.10]]
   | Copyright=''1996–1999'' Andre M. Hedrick<br />''2000–2004'' Kern Sibbald<br />''2006'' Anthony Gialluca<br />''2006–2007'' Florian octo Forster
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_apcups}}

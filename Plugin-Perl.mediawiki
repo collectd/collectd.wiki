@@ -3,7 +3,7 @@
   | Type=binding
   | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|init}}, {{Callback|log}}, {{Callback|notification}}, {{Callback|read}}, {{Callback|shutdown}}, {{Callback|write}}
   | Status={{supported}}
-  | FirstVersion={{Version|4.0}}
+  | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007–2009'' Sebastian Harl
   | License={{MIT License}}
   | Manpage={{Manpage|collectd-perl|5}}

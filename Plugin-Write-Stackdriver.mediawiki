@@ -3,7 +3,7 @@
   | Type=write
   | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|init}}, {{Callback|write}}
   | Status={{in development}}
-  | FirstVersion={{Version|5.9}}
+  | FirstVersion=[[Version 5.9|5.9]]
   | Copyright=''2018'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_write_stackdriver}}

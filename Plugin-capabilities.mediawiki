@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|init}}, {{Callback|config}}, {{Callback|shutdown}}
   | Status={{supported}}
-  | FirstVersion={{Version|5.11}}
+  | FirstVersion=[[Version 5.11|5.11]]
   | Copyright=''2019'' Intel Corporation<br />Kamil Wiatrowski
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_capabilities}}

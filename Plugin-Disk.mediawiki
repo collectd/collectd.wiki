@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|1.5}}
+  | FirstVersion=[[Version 1.5|1.5]]
   | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_disk}}
@@ -12,7 +12,7 @@ The '''Disk plugin''' collects performance statistics of hard-disks and, where s
 * <em>“merged”</em> are the number of operations, that could be merged into other, already queued operations, i.&nbsp;e. one physical disk access served two or more logical operations. Of course, the higher that number, the better.
 * <em>“time”</em> is the average time an I/O-operation took to complete. Since this is a little messy to calculate take the actual values with a grain of salt.
 
-Since {{Version|5.5}} there are also additional metrics on the Linux platform:
+Since [[Version 5.5|5.5]] there are also additional metrics on the Linux platform:
 
 * <em>“io_time”</em> - time spent doing I/Os (ms). You can treat this metric as a device load percentage (Value of 1 sec time spent matches 100% of load).
 * <em>“weighted_io_time”</em> - measure of both  I/O completion time and the backlog that may be accumulating.

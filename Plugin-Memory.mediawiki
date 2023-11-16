@@ -3,7 +3,7 @@
   | Type=read
   | Callbacks={{Callback|init}}, {{Callback|read}}
   | Status={{supported}}
-  | FirstVersion={{Version|1.0}}
+  | FirstVersion=[[Version 1.0|1.0]]
   | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
   | License={{GPLv2}}
   | Manpage=''n/a''
