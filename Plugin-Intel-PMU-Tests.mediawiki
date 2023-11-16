@@ -1,4 +1,6 @@
-{{Testplan|Intel_PMU}}
+This page contains tests instructions for the [[Plugin Intel PMU|Intel PMU plugin]]. This page is meant to aid in
+testing at release time and be a guide for developing automated tests. Please add any tests that you have run when
+testing this plugin.
 
 == OPNFV Barometer ==
 These tests are specified by the high level design guide in Barometer. They are run manually.

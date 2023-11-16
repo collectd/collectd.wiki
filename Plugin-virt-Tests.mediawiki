@@ -1,4 +1,6 @@
-{{Testplan|virt}}
+This page contains tests instructions for the [[Plugin virt|virt plugin]]. This page is meant to aid in testing at
+release time and be a guide for developing automated tests. Please add any tests that you have run when testing this
+plugin.
 
 == OPNFV Barometer ==
 
