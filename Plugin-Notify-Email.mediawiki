@@ -27,7 +27,7 @@
 |}
 The '''Notify Email plugin''' uses [http://www.stafford.uklinux.net/libesmtp/ libESMTP] to send notifications to a configured email address(es).
 
-{{Generic Plugin|notify_email}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_notify_email the ''Plugin notify_email'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 == Synopsis ==
 

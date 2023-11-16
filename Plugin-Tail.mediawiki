@@ -41,7 +41,7 @@ And there's even more: Per default, [http://exim.org/ Exim] logs the size of eac
 
  <nowiki>\<S=(\d+)\></nowiki>
 
-{{Generic Plugin|tail}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail the ''Plugin tail'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 === “Following” files ===
 

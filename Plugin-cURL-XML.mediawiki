@@ -28,7 +28,7 @@
 
 The '''cURL-XML plugin''' reads files using ''libcurl'' and parses it as ''Extensible Markup Language'' (XML). The parsed tree is then traversed according to the user's configuration, using the ''[http://www.w3schools.com/Xpath/ XML Path Language]'' (XPath).
 
-{{Generic Plugin|curl_xml}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_curl_xml the ''Plugin curl_xml'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 == Synopsis ==
 :''→ See: [[Plugin cURL-XML/Config]]''

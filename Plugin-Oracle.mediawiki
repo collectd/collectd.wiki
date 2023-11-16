@@ -26,7 +26,7 @@
   ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Oracle plugin''' uses the "Oracle call interface" (OCI) to connect to one or more Oracle database systems, execute SQL statements on them and read back the result. Depending on the configuration, the returned values are then converted into collectd "value lists" (the data structure used internally to pass statistics around).
-{{Generic Plugin|oracle}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_oracle the ''Plugin oracle'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 The configuration syntax of the <em>Oracle</em>, [[Plugin DBI|DBI]], and [[Plugin PostgreSQL|PostgreSQL]] plugins is very similar, because the configuration of those plugins is handled by the same module. Also, we tried to keep the syntax similar to that of the [[Plugin SNMP|SNMP]] plugin. So if you use any of those plugins already, most of the following will look familiar.
 

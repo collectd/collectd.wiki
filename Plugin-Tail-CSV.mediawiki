@@ -29,7 +29,7 @@
 
 The '''Tail CSV''' plugin "follows" (tails) and parses CSV files. 
 
-{{Generic Plugin|tail_csv}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail_csv the ''Plugin tail_csv'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 == Synopsis ==
 

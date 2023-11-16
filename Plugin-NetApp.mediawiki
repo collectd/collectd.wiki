@@ -31,7 +31,7 @@ The plugin uses ''libnetapp'', a library provided by ''NetApp, Inc.'', to connec
 
 The plugin was written in 2009 by ''Sven Trenkel'' for the ''noris network AG'' and licensed under the ''MIT license''.
 
-{{Generic Plugin|netapp}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netapp the ''Plugin netapp'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 == Synopsis ==
 

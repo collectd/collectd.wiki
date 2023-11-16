@@ -27,7 +27,7 @@
 |}
 The '''RouterOS plugin''' connects to a device running ''RouterOS'', the Linux-based operating system for routers by ''MikroTik''. The plugin uses ''librouteros'' to connect and reads information about the interfaces and wireless connections of the device. The configuration supports querying multiple routers.
 
-{{Generic Plugin|routeros}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_routeros the ''Plugin routeros'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 == Synopsis ==
 

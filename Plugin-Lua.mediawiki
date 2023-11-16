@@ -28,7 +28,7 @@
 
 The Lua plugin implements a Lua interpreter into collectd. This makes it possible to write plugins in Lua which are executed by collectd without the need to start a heavy interpreter every interval. See [http://collectd.org/documentation/manpages/collectd-lua.5.shtml collectd-lua(5)] for details.
 
-{{Generic Plugin|lua}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_lua the ''Plugin lua'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 == Synopsis ==
 

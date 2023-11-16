@@ -27,7 +27,7 @@
 |}
 The '''Java plugin''' embeds a <em>Java virtual machine</em> (JVM) into <em>collectd</em> and exposes the <em>application programming interface</em> (API) to Java programs. This allows to write own plugins in the popular language, which are then loaded and executed by the daemon without the need to start a new process and JVM every few seconds. Java classes written for the <em>Java</em> plugin are therefore more powerful and efficient than scripts executed by the [[Plugin Exec|Exec]] plugin.
 
-{{Generic Plugin|java}} The programming interface is documented in detail in the [http://collectd.org/documentation/manpages/collectd-java.5.shtml collectd-java(5)] manual page.
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_java the ''Plugin java'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration. The programming interface is documented in detail in the [http://collectd.org/documentation/manpages/collectd-java.5.shtml collectd-java(5)] manual page.
 
 The [http://collectd.org/documentation/javadoc/ ''JavaDoc'' documentation of the API] is available. 
 

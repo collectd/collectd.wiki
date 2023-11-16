@@ -26,7 +26,7 @@
   ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''PostgreSQL plugin''' connects to and executes SQL statements on a [http://www.postgresql.org/ PostgreSQL] database. It then reads back the results and, depending on the configuration, the returned values are then converted into collectd “value lists” (the data structure used internally to pass statistics around).
-{{Generic Plugin|postgresql}}
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_postgresql the ''Plugin postgresql'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
 The configuration syntax of the <em>PostgreSQL</em>, [[Plugin DBI|DBI]], and [[Plugin Oracle|Oracle]] plugins is very similar, because the configuration of those plugins is handled by the same module. Also, we tried to keep the syntax similar to that of the [[Plugin SNMP|SNMP]] plugin. So if you use any of those plugins already, most of the following will look familiar.
 

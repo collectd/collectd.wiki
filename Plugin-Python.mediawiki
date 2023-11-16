@@ -29,7 +29,7 @@
 
 The '''Python plugin''' embeds a [http://www.python.org/ Python] interpreter into ''collectd'' and exposes the ''application programming interface'' (API) to Python-scripts. This allows to write own plugins in the popular scripting language, which are then loaded and executed by the daemon without the need to start a new process and interpreter every few seconds. Python-modules written for the ''Python'' plugin are therefore more powerful and efficient than scripts executed by the [[Plugin Exec|Exec]] plugin.
 
-{{Generic Plugin|python}} Most aspects of the ''Python'' plugin are documented in the [http://collectd.org/documentation/manpages/collectd-python.5.shtml collectd-python(5)] manual page.
+This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_python the ''Plugin python'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration. Most aspects of the ''Python'' plugin are documented in the [http://collectd.org/documentation/manpages/collectd-python.5.shtml collectd-python(5)] manual page.
 
 == Synopsis ==
 
