@@ -1,11 +1,38 @@
-{{Infobox Target
-  | Name=Write
-  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2008–2010'' Florian octo Forster
-  | License=GPLv2
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
-}}
+{|
+|-
+  ! Name
+  ! Write target
+|-
+  | '''Type:'''
+  | target
+|-
+  | '''Status:'''
+  | supported
+|-
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|-
+  | '''Copyright:'''
+  | ''2008–2010'' Florian octo Forster
+|-
+  | '''License:'''
+  | GPLv2
+|-
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
+|-
+  ! [[Table of Targets|List of Targets]]
+  ! '''Plugins:'''
+* [[Target:Notification|Notification]]
+* [[Target:Replace|Replace]]
+* [[Target:Scale|Scale]]
+* [[Target:Set|Set]]
+'''Built-in:'''
+* Jump
+* Return
+* Stop
+* [[Target:Write|Write]]
+|}
 The '''Write target''' is a built-in target of ''collectd's'' [[Chains|filter subsystem]]. It is used to send [[value list]]s to one or all write plugins, for example the [[Plugin RRDtool|RRDtool plugin]].
 
 == Synopsis ==

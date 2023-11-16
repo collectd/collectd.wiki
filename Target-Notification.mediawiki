@@ -1,11 +1,38 @@
-{{Infobox Target
-  | Name=Notification
-  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2008'' Florian octo Forster
-  | License=GPLv2
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
-}}
+{|
+|-
+  ! Name
+  ! Notification target
+|-
+  | '''Type:'''
+  | target
+|-
+  | '''Status:'''
+  | supported
+|-
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|-
+  | '''Copyright:'''
+  | ''2008'' Florian octo Forster
+|-
+  | '''License:'''
+  | GPLv2
+|-
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
+|-
+  ! [[Table of Targets|List of Targets]]
+  ! '''Plugins:'''
+* [[Target:Notification|Notification]]
+* [[Target:Replace|Replace]]
+* [[Target:Scale|Scale]]
+* [[Target:Set|Set]]
+'''Built-in:'''
+* Jump
+* Return
+* Stop
+* [[Target:Write|Write]]
+|}
 == Description ==
 
 The '''Notification target''' can be used to create a notification with arbitrary text.

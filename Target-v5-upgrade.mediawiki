@@ -1,11 +1,38 @@
-{{Infobox Target
-  | Name=v5 upgrade
-  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.0|5.0]]
-  | Copyright=''2008–2010'' Florian octo Forster
-  | License=LGPLv2.1
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
-}}
+{|
+|-
+  ! Name
+  ! v5 upgrade target
+|-
+  | '''Type:'''
+  | target
+|-
+  | '''Status:'''
+  | supported
+|-
+  | '''FirstVersion:'''
+  | [[Version 5.0|5.0]]
+|-
+  | '''Copyright:'''
+  | ''2008–2010'' Florian octo Forster
+|-
+  | '''License:'''
+  | LGPLv2.1
+|-
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
+|-
+  ! [[Table of Targets|List of Targets]]
+  ! '''Plugins:'''
+* [[Target:Notification|Notification]]
+* [[Target:Replace|Replace]]
+* [[Target:Scale|Scale]]
+* [[Target:Set|Set]]
+'''Built-in:'''
+* Jump
+* Return
+* Stop
+* [[Target:Write|Write]]
+|}
 The '''v5 upgrade target''' can be used to upgrade ''version&nbsp;4'' data to a changed ''version&nbsp;5'' layout. For example, it ensures that the interface name is assigned to the ''[[Naming schema|plugin instance]]'' rather than the ''type instance'' and converts the ''df'' [[type]] to the ''df_complex'' type.
 
 == Synopsis ==

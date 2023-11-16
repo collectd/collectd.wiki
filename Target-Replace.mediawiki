@@ -1,11 +1,38 @@
-{{Infobox Target
-  | Name=Replace
-  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2008'' Florian octo Forster
-  | License=GPLv2
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
-}}
+{|
+|-
+  ! Name
+  ! Replace target
+|-
+  | '''Type:'''
+  | target
+|-
+  | '''Status:'''
+  | supported
+|-
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|-
+  | '''Copyright:'''
+  | ''2008'' Florian octo Forster
+|-
+  | '''License:'''
+  | GPLv2
+|-
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
+|-
+  ! [[Table of Targets|List of Targets]]
+  ! '''Plugins:'''
+* [[Target:Notification|Notification]]
+* [[Target:Replace|Replace]]
+* [[Target:Scale|Scale]]
+* [[Target:Set|Set]]
+'''Built-in:'''
+* Jump
+* Return
+* Stop
+* [[Target:Write|Write]]
+|}
 == Description ==
 
 The '''Replace target''' uses <em>regular expressions</em> to substitute parts of an [[identifier]] with another string. It is similar to the <code>s///</code> command known from <em>sed(1)</em> and <em>Perl</em>. This plugin is using the <em>extended POSIX</em> flavor of regular expressions, see <em>regex(7)</em>.
