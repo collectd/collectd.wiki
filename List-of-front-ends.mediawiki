@@ -11,19 +11,19 @@ The following is a '''list of front-ends''' to the data collected by ''collectd'
  | Web-based
  | PHP
  | RRDtool
- | {{Yes}}
+ | style="color: #006000; background: #e0ffe0;" | Yes
  |-
  | [[Collectd Graph Z]]
  | Web-based
  | PHP (based on CGP)
  | RRDtool
- | {{Yes}}
+ | style="color: #006000; background: #e0ffe0;" | Yes
  |-
  | [[Collectd-web]]
  | Web-based
  | CGI
  | RRDtool
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[CollectGraph]]
  | Web-based
@@ -35,79 +35,79 @@ The following is a '''list of front-ends''' to the data collected by ''collectd'
  | Web-based
  | CGI
  | RRDtool
- | {{Yes}}
+ | style="color: #006000; background: #e0ffe0;" | Yes
  |-
  | [[Collection 4]]
  | Web-based
  | FastCGI
  | gRaphaël, RRDtool
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[Collectd-carbon]]
  | Web-based
  | Django
  | Graphite/Carbon
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[collectw]]
  | Web-based
  | FastCGI
  | gRaphaël
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[EcoStats]]
  | Web-based
  | CGI
  | RRDtool
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[Facette]]
  | Web-based
  | Go http package
  | HighCharts
- | {{Yes}}
+ | style="color: #006000; background: #e0ffe0;" | Yes
  |-
  | [[Heymon]]
  | Web-based
  | Ruby on Rails
  | RRDtool
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[Jarmon]]
  | Web-based
  | jQuery, Javascript RRD, Flowplayer Tools, (Twisted)
  | Flot
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[kcollectd]]
  | Stand-alone
  | KDE
  | Qt
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[Observium]]
  | Web-based
  | PHP
  | RRDtool
- | {{Yes}}
+ | style="color: #006000; background: #e0ffe0;" | Yes
  |-
  | [[PerfWatcher]]
  | Web-based
  | PHP
  | RRDtool
- | {{Yes}}
+ | style="color: #006000; background: #e0ffe0;" | Yes
  |-
  | [[Visage]]
  | Web-based
  | Ruby + Sinatra, MooTools
  | HighCharts (SVG)
- | {{No}}
+ | style="color: #600000; background: #ffe0e0;" | No
  |-
  | [[Vizir]]
  | Web-based
  | Ruby on Rails
  | Rickshaw/D3js
- | {{Yes}}
+ | style="color: #006000; background: #e0ffe0;" | Yes
  |-
  | [[Sick_Muse|Sick Muse]]
  | Web-based
