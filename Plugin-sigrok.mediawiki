@@ -1,15 +1,32 @@
 The '''sigrok plugin''' …
 
-{{Infobox Plugin
-  | Name=sigrok
-  | Type=read
-  | Callbacks=config, init,shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.4|5.4]]
-  | Copyright=''2013'' Bert Vermeulen
-  | License={{GPLv2+}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_sigrok collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | sigrok plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init,shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.4|5.4]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2013'' Bert Vermeulen
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2+}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_sigrok collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 == Description ==
 
 The ''sigrok'' project aims at creating a portable, cross-platform, Free/Libre/Open-Source signal analysis software suite that supports various device types, such as logic analyzers, MSOs, oscilloscopes, multimeters, LCR meters, sound level meters, thermometers, hygrometers, anemometers, light meters, DAQs, dataloggers, function generators, spectrum analyzers, power supplies, GPIB interfaces, and more.

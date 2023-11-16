@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=ZeroMQ
-  | Type=read, write
-  | Callbacks=config, init, notification, shutdown, write
-  | Status={{in development}}
-  | FirstVersion=[[Version 5.1|5.1]]
-  | Copyright=''2005–2010'' [[User:Octo|Florian Forster]]<br />''2009'' Aman Gupta<br />''2010'' Julien Ammous
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_zeromq collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | ZeroMQ plugin
+|- valign="top"
+  | '''Type:'''
+  | read, write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, notification, shutdown, write
+|- valign="top"
+  | '''Status:'''
+  | {{in development}}
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.1|5.1]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005–2010'' [[User:Octo|Florian Forster]]<br />''2009'' Aman Gupta<br />''2010'' Julien Ammous
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_zeromq collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''ZeroMQ plugin''' transmits or receives values collected by ''collectd'' via the ''ØMQ'' ''(Zero Message Queue)'' messaging library. The data is encoded in the [[binary protocol]] used by the [[Plugin Network|Network plugin]], too. Depending on its configuration, the ''ZeroMQ plugin'' can operate in a number of messaging modes.
 
 Currently, the plugin can be configured to use the ''PUSH'', ''PULL'', ''PUBLISH'', and ''SUBSCRIBE'' patterns.

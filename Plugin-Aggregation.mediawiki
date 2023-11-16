@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Aggregate
-  | Type=read / write
-  | Callbacks=config, read, write
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.2|5.2]]
-  | Copyright=''2012'' [[User:Octo|Florian octo Forster]]
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_aggregation collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Aggregate plugin
+|- valign="top"
+  | '''Type:'''
+  | read / write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, read, write
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.2|5.2]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2012'' [[User:Octo|Florian octo Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_aggregation collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 
 The '''Aggregate plugin''' allows to aggregate multiple values into a single value using one or several consolidation functions, e.g. summation and average. This has a broad range of applications, e.g. calculating the average CPU utilization over all cores of each host. The full specification for the aggregation plugin can be found in the manpage for collect.conf(5): [https://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_aggregation].
 

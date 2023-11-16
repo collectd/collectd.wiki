@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=PostgreSQL
-  | Type=read
-  | Callbacks=config, init, read, write, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.5|4.5]]
-  | Copyright=''2008–2012'' Sebastian Harl<br />''2009'' Florian Forster
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_postgresql collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | PostgreSQL plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, write, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.5|4.5]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2008–2012'' Sebastian Harl<br />''2009'' Florian Forster
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_postgresql collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''PostgreSQL plugin''' connects to and executes SQL statements on a [http://www.postgresql.org/ PostgreSQL] database. It then reads back the results and, depending on the configuration, the returned values are then converted into collectd “value lists” (the data structure used internally to pass statistics around).
 {{Generic Plugin|postgresql}}
 

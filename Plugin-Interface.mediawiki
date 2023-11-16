@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Interface
-  | Type=read
-  | Callbacks=config, init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 1.0|1.0]]
-  | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_interface collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Interface plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 1.0|1.0]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_interface collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 == Description ==
 
 The <em>Interface</em> plugin collects information about the traffic (octets per second), packets per second and errors of interfaces (of course number of errors during one second). If you're not interested in all interfaces but want to exclude some, or only collect information of some selected interfaces, you can select the “interesting” interfaces using the plugin's configuration.

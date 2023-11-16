@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=cURL
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2006–2009''  Florian octo Forster<br />''2009'' Aman Gupta
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_curl collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | cURL plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2006–2009''  Florian octo Forster<br />''2009'' Aman Gupta
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_curl collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''cURL plugin''' uses [http://curl.haxx.se/libcurl/ libcurl] to read files and then parses them according to the configuration. The cURL library is best known to read web pages via HTTP, but a lot more protocol handlers are available, so reading via SSH or from FTP is available as well as local access via <code>file://</code>.
 
 {{Generic Plugin|curl}}

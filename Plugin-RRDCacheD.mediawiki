@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=RRDCacheD
-  | Type=write
-  | Callbacks=config, init, read, shutdown, write
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2008–2013'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_rrdcached collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | RRDCacheD plugin
+|- valign="top"
+  | '''Type:'''
+  | write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown, write
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2008–2013'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_rrdcached collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''RRDCacheD plugin''' connects to the “RRD caching daemon”, ''rrdcached'' and submits updates for ''RRD'' files to that daemon. ''rrdcached'' is based on the [[Plugin RRDtool|RRDtool plugin]] of ''collectd'' and basically uses the same principles that are described in “[[Inside the RRDtool plugin]]”.
 
 Having the cache in a separate process is some more work to set up, but has nice benefits, especially for big setups: You can restart ''collectd'' without flushing the cache, have the cache on a remote server and, of course, applications other than ''collectd'' can make use of it.

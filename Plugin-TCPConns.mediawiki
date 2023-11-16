@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=TCPConns
-  | Type=read
-  | Callbacks=config, init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.2|4.2]]
-  | Copyright=''2007–2008'' Florian octo Forster<br />''2008'' Michael Stapelberg
-  | License={{GPLv2}}<br />{{BSD License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tcpconns collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | TCPConns plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.2|4.2]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2007–2008'' Florian octo Forster<br />''2008'' Michael Stapelberg
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}<br />{{BSD License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tcpconns collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''TCPConns plugin''' counts the number of TCP connections to or from a specified port. Typically the connections where you specify the local port are incoming connections while the connections where you specify the remote port are outgoing connections.
 
 == Synopsis ==

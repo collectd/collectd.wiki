@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Modbus
-  | Type=read
-  | Callbacks=config, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.10|4.10]]
-  | Copyright=''2010'' noris network AG
-  | License={{GPLv2}} ([[version 4.10|v4.10]])<br />{{LGPLv21}} (since [[version 5.0|v5.0]])
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_modbus collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Modbus plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.10|4.10]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2010'' noris network AG
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}} ([[version 4.10|v4.10]])<br />{{LGPLv21}} (since [[version 5.0|v5.0]])
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_modbus collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Modbus plugin''' connects to a ''Modbus'' "slave" via ''Modbus/TCP'' and reads register values. It supports reading single registers (unsigned 16&nbsp;bit values), large integer values (unsigned 32&nbsp;bit values) and floating point values (two registers interpreted as IEEE floats in big endian notation).
 
 {{Generic Plugin|modbus}}

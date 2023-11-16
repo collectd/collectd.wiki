@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Apple Sensors
-  | Type=read
-  | Callbacks=init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.9|3.9]]
-  | Copyright=''2006–2007'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Apple Sensors plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.9|3.9]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2006–2007'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Apple Sensors plugin''' reads system temperatures and fan speeds from Apple computers.
 
 == Example graphs ==

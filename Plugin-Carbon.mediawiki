@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Carbon/Graphite
-  | Type=write
-  | Callbacks=write
-  | Status={{deprecated}}
-  | FirstVersion=[[Version 4.9|4.9]]
-  | Copyright=''2010'' Gregory Szorc
-  | License={{Apache 2.0 License}}
-  | Manpage=[https://github.com/indygreg/collectd-carbon/blob/master/README.md README.md] (from project)
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Carbon/Graphite plugin
+|- valign="top"
+  | '''Type:'''
+  | write
+|- valign="top"
+  | '''Callbacks:'''
+  | write
+|- valign="top"
+  | '''Status:'''
+  | {{deprecated}}
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.9|4.9]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2010'' Gregory Szorc
+|- valign="top"
+  | '''License:'''
+  | {{Apache 2.0 License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [https://github.com/indygreg/collectd-carbon/blob/master/README.md README.md] (from project)
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The ''Carbon'' plugin writes data collected by ''collectd'' to Carbon, [http://graphite.wikidot.com/start Graphite]'s storage API. It can be found at {{Github|indygreg|collectd-carbon}}
 
 In essence, this is an alternative writer to RRD. Graphite's web UI has very compelling features, such as interactive graphs and dynamic functions.

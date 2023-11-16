@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Tail
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.4|4.4]]
-  | Copyright=''2008'' Florian octo Forster
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Tail plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.4|4.4]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2008'' Florian octo Forster
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 == Description ==
 
 The <em>Tail</em> plugin can be used to “tail” log files, i.&nbsp;e. follow them as <code>tail&nbsp;-F</code> does. Each line is given to one or more “matches” which test if the line is relevant for any statistics using a [http://en.wikipedia.org/wiki/Regular_expression POSIX extended regular expression]. So you could, for example, count the number of failed login attempts via [http://en.wikipedia.org/wiki/Secure_Shell SSH] by using the following regular expression with the <code>/var/log/auth.log</code> logfile:

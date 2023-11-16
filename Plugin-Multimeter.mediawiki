@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Multimeter
-  | Type=read
-  | Callbacks=init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.11|3.11]]
-  | Copyright=''2005–2006'' Peter Holik
-  | License={{GPLv2+}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_multimeter collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Multimeter plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.11|3.11]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005–2006'' Peter Holik
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2+}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_multimeter collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Multimeter plugin''' reads a value (usually a voltage or current) from a multimeter connected to a serial bus. The plugin tries <code>/dev/ttyS0</code> … <code>/dev/ttyS9</code> in order to find a multimeter – no configuration is possible.
 
 The multimeter used for development was a <em>Metex M-4650CR</em>.

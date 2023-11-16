@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Syslog
-  | Type=log
-  | Callbacks=config, log, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 1.2|1.2]]
-  | Copyright=''2007'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_syslog collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Syslog plugin
+|- valign="top"
+  | '''Type:'''
+  | log
+|- valign="top"
+  | '''Callbacks:'''
+  | config, log, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 1.2|1.2]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2007'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_syslog collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''SysLog plugin''' receives log messages from the daemon and dispatches them to <em>syslog(3)</em>.  At version 5.1 and later, the Syslog plugin can also act as a consumer of [[Notifications_and_thresholds|Notifications]] if the ''NotifyLevel'' option is provided.
 
 Currently, using <tt>LogLevel "debug"</tt> is only valid if the collectd sources are built with <tt>-DCOLLECT_DEBUG</tt> at compilation time. 

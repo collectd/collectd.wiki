@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=HDDTemp
-  | Type=read
-  | Callbacks=config, init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.1|3.1]]
-  | Copyright=''2005–2006'' Vincent Stehlé<br />''2006–2007'' Florian octo Forster<br />''2008'' Sebastian Harl
-  | License={{GPLv2+}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_hddtemp collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | HDDTemp plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.1|3.1]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005–2006'' Vincent Stehlé<br />''2006–2007'' Florian octo Forster<br />''2008'' Sebastian Harl
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2+}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_hddtemp collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''HDDTemp plugin''' collects the temperature of hard disks. The temperatures are provided via SMART and queried by the external [http://www.guzu.net/linux/hddtemp.php hddtemp] daemon.
 
 == Synopsis ==

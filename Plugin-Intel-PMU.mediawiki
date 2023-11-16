@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Intel PMU
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.8|5.8]]
-  | Copyright=''2017–2018'' Intel Corporation
-  | License={{MIT_License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_pmu collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Intel PMU plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.8|5.8]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2017–2018'' Intel Corporation
+|- valign="top"
+  | '''License:'''
+  | {{MIT_License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_pmu collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 
 The ''intel_pmu plugin'' collects information provided by [https://perf.wiki.kernel.org/index.php/Main_Page Linux perf] interface which  provides rich generalized abstractions over hardware specific capabilities. All events are reported on a per core basis.
 

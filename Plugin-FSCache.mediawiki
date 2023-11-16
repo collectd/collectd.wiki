@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=FSCache
-  | Type=read
-  | Callbacks=read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.7|4.7]]
-  | Copyright=''2009'' Edward “Koko” Konetzko
-  | License={{GPLv2}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | FSCache plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.7|4.7]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' Edward “Koko” Konetzko
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''FSCache plugin''' collects information about the file-system based caching infrastructure for network file-systems and other slow media. The cache was introduced into the Linux kernel in version ''2.6.30''.
 
 == Example graphs ==

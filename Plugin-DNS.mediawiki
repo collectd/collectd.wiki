@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=DNS
-  | Type=read
-  | Callbacks=config, init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.11|3.11]]
-  | Copyright=''2006–2007'' Florian octo Forster<br />''2009'' Mirko Buffoni
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dns collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | DNS plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.11|3.11]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2006–2007'' Florian octo Forster<br />''2009'' Mirko Buffoni
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dns collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''DNS plugin''' has a similar functionality to [http://dns.measurement-factory.com/tools/dnstop/ dnstop]: It uses [http://www.tcpdump.org/ libpcap] to get a copy of all traffic from/to port UDP/53  (that's the DNS port), interprets the packets and collects statistics of your DNS traffic. The interface it should listen on and whether or not the packets sent by the own host should be collected or not can be set in the configuration file. The details are documented in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dns collectd.conf(5)]  manpage.
 
 The metrics collected by this plugin are:

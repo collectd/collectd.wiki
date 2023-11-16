@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=AMQP
-  | Type=write
-  | Callbacks=config, shutdown, write
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.0|5.0]]
-  | Copyright=''2009'' Sebastien Pahl<br />''2010'' Florian Forster
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_amqp collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | AMQP plugin
+|- valign="top"
+  | '''Type:'''
+  | write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, shutdown, write
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.0|5.0]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' Sebastien Pahl<br />''2010'' Florian Forster
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_amqp collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''AMQP plugin''' transmits or receives values collected by ''collectd'' via the ''Advanced Message Queuing Protocol'' (AMQP). Data is sent to or received from a "message broker" – a daemon relaying messages. The values are encoded in either the [[plain text protocol]] or [[JSON]], though only the plain-text protocol can be parsed by the plugin at the moment. Messages can be sent in either ''persistent'' (guaranteed delivery) or ''transient'' (higher efficiency but values may be lost) delivery mode.
 
 == Synopsis ==

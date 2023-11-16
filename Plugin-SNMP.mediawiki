@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=SNMP
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.1|4.1]]
-  | Copyright=''2007–2012'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_snmp collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | SNMP plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.1|4.1]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2007–2012'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_snmp collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 == Description ==
 
 The '''SNMP plugin''' uses the [http://net-snmp.sourceforge.net/ Net-SNMP library] to read values from network devices using the <em>Simple Network Management Protocol</em> (SNMP). SNMP is a widespread standard to provide management data from devices such as switches, routers, rack monitoring systems, uninterruptible power supplies (UPS), etc. While theoretically possible, collecting values from other computers via this protocol is discouraged in favor of collectd's own protocol, implemented by the [[Plugin Network|Network]] plugin.

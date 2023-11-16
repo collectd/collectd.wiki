@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Processes
-  | Type=read
-  | Callbacks=config, init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.2|3.2]]
-  | Copyright=''2005'' Lyonel Vincent<br />''2006–2008'' Florian octo Forster<br />''2008'' Oleg King<br />''2009'' Sebastian Harl<br />''2009'' Andrés&nbsp;J. Díaz<br />''2009'' Manuel Sanmartin<br />''2010'' Clément Stenac
-  | License={{GPLv2+}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_processes collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Processes plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.2|3.2]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005'' Lyonel Vincent<br />''2006–2008'' Florian octo Forster<br />''2008'' Oleg King<br />''2009'' Sebastian Harl<br />''2009'' Andrés&nbsp;J. Díaz<br />''2009'' Manuel Sanmartin<br />''2010'' Clément Stenac
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2+}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_processes collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Processes plugin''' collects the number of processes, grouped by their state (e.&nbsp;g. running, sleeping, zombies, etc.). In addition to that, it can select detailed statistics about selected processes, grouped by name.
 
 If processes are selected (the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_processes collectd.conf(5)] manpage can tell you how) the following information is gathered. All this information is aggregated by the process name.

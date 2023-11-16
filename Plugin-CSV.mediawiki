@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=CSV
-  | Type=write
-  | Callbacks=config, write
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.0|4.0]]
-  | Copyright=''2007–2009'' Florian octo Forster<br />''2009'' Doug MacEachern
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_csv collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | CSV plugin
+|- valign="top"
+  | '''Type:'''
+  | write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, write
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.0|4.0]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2007–2009'' Florian octo Forster<br />''2009'' Doug MacEachern
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_csv collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''CSV plugin''' writes values to plain text files in the well-known <em>comma separated values</em> (CSV) format. These files can then be imported in many other programs, such as the popular spreadsheet-programs.
 
 == Synopsis ==

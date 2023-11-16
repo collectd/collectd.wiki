@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=PF
-  | Type=read
-  | Callbacks=read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.2|5.2]]
-  | Copyright=''2010'' Pierre-Yves Ritschard<br />''2011'' Stefan Rinkes
-  | License={{ISC license}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | PF plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.2|5.2]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2010'' Pierre-Yves Ritschard<br />''2011'' Stefan Rinkes
+|- valign="top"
+  | '''License:'''
+  | {{ISC license}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''PF plugin''' collects statistics about BSD's ''packet filter'', PF.
 
 == Example graph ==

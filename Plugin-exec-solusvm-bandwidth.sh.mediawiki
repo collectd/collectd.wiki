@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=collectd-solusvm-bw.sh
-  | Type=read
-  | Callbacks=''n/a''
-  | Status=external
-  | FirstVersion=''n/a''
-  | Copyright=''2016'' Fredrik Lundhag
-  | License={{MIT License}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | collectd-solusvm-bw.sh plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | ''n/a''
+|- valign="top"
+  | '''Status:'''
+  | external
+|- valign="top"
+  | '''FirstVersion:'''
+  | ''n/a''
+|- valign="top"
+  | '''Copyright:'''
+  | ''2016'' Fredrik Lundhag
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 
 '''[https://gist.github.com/joltcan/718653fe18cf431612895b7c5a86f74b#file-collectd-solusvm-bw-sh collectd-solusvm-bw.sh]''' is a shell script which read bandwidth statistics from ''SolusVM'', a common platform for VPS providers. The script requires the [[Plugin Exec|Exec plugin]], [http://curl.haxx.se/ curl] and grep with -P ''(--perl-regexp'' support) to run and was written by ''Fredrik Lundhag''.
 

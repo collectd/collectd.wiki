@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Varnish
-  | Type=read
-  | Callbacks=config, init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.0|5.0]]
-  | Copyright=''2010'' [[User:Jerome|Jérôme Renard]]<br />''2010'' [[User:Mfournier|Marc Fournier]]<br />''2010'' [[User:Octo|Florian Forster]]
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_varnish collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Varnish plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.0|5.0]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2010'' [[User:Jerome|Jérôme Renard]]<br />''2010'' [[User:Mfournier|Marc Fournier]]<br />''2010'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_varnish collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 == Description ==
 
 The '''Varnish plugin''' collects information about [http://www.varnish-software.com/ Varnish], an HTTP accelerator.

@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=gmond
-  | Type=other
-  | Callbacks=config, init, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.7|4.7]]
-  | Copyright=''2009'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=''collectd.conf(5)''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | gmond plugin
+|- valign="top"
+  | '''Type:'''
+  | other
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.7|4.7]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''collectd.conf(5)''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''gmond plugin''' subscribes to a [http://en.wikipedia.org/wiki/Multicast Multicast group] to receive data from <em>gmond</em>, the client daemon of the [http://ganglia.info/ Ganglia] project. These values are mapped to types known to <em>collectd</em> and submitted to the system.
 
 === Built-in mappings ===

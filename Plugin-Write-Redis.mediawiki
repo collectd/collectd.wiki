@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Write Redis
-  | Type=write
-  | Callbacks=config, write
-  | Status={{in development|experimental}}
-  | FirstVersion=[[Version 5.0|5.0]]
-  | Copyright=''2010'' Florian octo Forster
-  | License={{MIT License}}
-  | Manpage=''to do''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Write Redis plugin
+|- valign="top"
+  | '''Type:'''
+  | write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, write
+|- valign="top"
+  | '''Status:'''
+  | {{in development|experimental}}
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.0|5.0]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2010'' Florian octo Forster
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''to do''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Write Redis plugin''' stores values in ''Redis'', a ''“data structures server”''.
 
 The plugin is currently ''experimental''. Different ways of structuring the data is being discussed at [[Plugin Write Redis Design]] – please feel free to add your ideas and experience.

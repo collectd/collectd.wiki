@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=MadWifi
-  | Type=read
-  | Callbacks=config, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.8|4.8]]
-  | Copyright=''2009'' Ondrej Zajicek
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_madwifi collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | MadWifi plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.8|4.8]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' Ondrej Zajicek
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_madwifi collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''MadWifi plugin''' collects information about Atheros wireless LAN chipsets from the ''MadWifi'' driver. It uses the <code>/sys</code> filesystem to identify cards handled by this driver automatically but can be configured manually, too. Because ''very many'' statistics are available, an advanced selection mechanism is provided.
 
 == Synopsis ==

@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Write Stackdriver
-  | Type=write
-  | Callbacks=config, flush, init, write
-  | Status={{in development}}
-  | FirstVersion=[[Version 5.9|5.9]]
-  | Copyright=''2018'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_stackdriver collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Write Stackdriver plugin
+|- valign="top"
+  | '''Type:'''
+  | write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, flush, init, write
+|- valign="top"
+  | '''Status:'''
+  | {{in development}}
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.9|5.9]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2018'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_stackdriver collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Write Stackdriver plugin''' stores metrics in ''Google Stackdriver''.
 
 == Synopsis ==

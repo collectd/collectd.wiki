@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=OpenVZ
-  | Type=read
-  | Callbacks=read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.9|4.9]]
-  | Copyright=''2009'' Jonathan Kolb<br />''2009'' Florian octo Forster
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd-perl.5.shtml collectd-perl(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | OpenVZ plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.9|4.9]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' Jonathan Kolb<br />''2009'' Florian octo Forster
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd-perl.5.shtml collectd-perl(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''OpenVZ plugin''' emulates several of the standard plugins available for ''collectd'' for each ''Virtual Environment'' (VE) on a host.  Current plugins emulated are [[Plugin Interface|interface]], [[Plugin CPU|cpu]], [[Plugin DF|df]], [[Plugin Load|load]], [[Plugin Processes|processes]], and [[Plugin Users|users]].  No configuration is currently supported.  The plugin will use the friendly name (set by <code>vzctl set --name</code>) for the reporting host field.
 
 == Synopsis ==

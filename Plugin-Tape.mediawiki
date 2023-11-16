@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Tape
-  | Type=read
-  | Callbacks=init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.3|3.3]]
-  | Copyright=''2005–2006'' Scott Garrett
-  | License={{GPLv2+}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Tape plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.3|3.3]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005–2006'' Scott Garrett
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2+}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Tape plugin''' collects the amount of data read from&nbsp;/ written to a tape drive.
 
 == Example graphs ==

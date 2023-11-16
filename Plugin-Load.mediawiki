@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Load
-  | Type=read
-  | Callbacks=read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 1.0|1.0]]
-  | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
-  | License={{GPLv2}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Load plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 1.0|1.0]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Load plugin''' collects the system load. These numbers give a rough overview over the utilization of a machine, though their meaning is mostly overrated.
 
 The <em>system load</em> is defined as the number of runnable tasks in the run-queue and is provided by many operating systems as a one, five or fifteen minute average.

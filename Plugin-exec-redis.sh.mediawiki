@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=exec-redis.sh
-  | Type=read
-  | Callbacks=''n/a''
-  | Status=external
-  | FirstVersion=''n/a''
-  | Copyright=''2010'' [[User:Astro|Astro]]
-  | License=''unknown''
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | exec-redis.sh plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | ''n/a''
+|- valign="top"
+  | '''Status:'''
+  | external
+|- valign="top"
+  | '''FirstVersion:'''
+  | ''n/a''
+|- valign="top"
+  | '''Copyright:'''
+  | ''2010'' [[User:Astro|Astro]]
+|- valign="top"
+  | '''License:'''
+  | ''unknown''
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''exec-redis.sh plugin''' reads statistics from ''Redis'', a high-performance NoSQL data structure server with persistent storage.
 
 == Code ==

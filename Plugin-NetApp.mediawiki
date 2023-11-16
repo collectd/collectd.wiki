@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=NetApp
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.9|4.9]]
-  | Copyright=''2009'' Sven Trenkel
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netapp collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | NetApp plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.9|4.9]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' Sven Trenkel
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netapp collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''NetApp plugin''' is a read plugin that connects to a ''NetApp'' storage system and queries various performance values from the system. Queried values include used&nbsp;/ free disk space, read and write operations, network&nbsp;IO, and CPU utilization.
 
 The plugin uses ''libnetapp'', a library provided by ''NetApp, Inc.'', to connect to one or more filers and receive information. This way information is available that isn't provided via [[Plugin SNMP|SNMP]], for example snapshot statistics. Due to a wide variety of available statistics, it is possible to control very fine-grained which information to collect using the configuration. Each group of statistics can be collected in a separate interval, so that free / used disk space can be collected less often than, say, CPU utilization.

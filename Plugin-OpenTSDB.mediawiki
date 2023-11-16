@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Write OpenTSDB
-  | Type=write
-  | Callbacks=init, config, write
-  | Status=
-  | FirstVersion=[[Version 4.9|4.9]]
-  | Copyright=''2014'' David Schmitt
-  | License={{GPLv3}}
-  | Manpage=
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Write OpenTSDB plugin
+|- valign="top"
+  | '''Type:'''
+  | write
+|- valign="top"
+  | '''Callbacks:'''
+  | init, config, write
+|- valign="top"
+  | '''Status:'''
+  | 
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.9|4.9]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2014'' David Schmitt
+|- valign="top"
+  | '''License:'''
+  | {{GPLv3}}
+|- valign="top"
+  | '''Manpage:'''
+  | 
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 
 The '''OpenTSDB plugin''' translates and queues collectd metrics to an OpenTSDB instance.
 

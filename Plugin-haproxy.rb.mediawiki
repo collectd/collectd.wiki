@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=haproxy.rb
-  | Type=read
-  | Callbacks=''n/a''
-  | Status=external
-  | FirstVersion=''n/a''
-  | Copyright=''2009'' Clinicsoft. LLC
-  | License={{GPLv2+}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | haproxy.rb plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | ''n/a''
+|- valign="top"
+  | '''Status:'''
+  | external
+|- valign="top"
+  | '''FirstVersion:'''
+  | ''n/a''
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' Clinicsoft. LLC
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2+}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''haproxy.rb plugin''' connects to the load balancing software ''HAproxy'' and requests status output. It parses the output and dispatches statistics (traffic, sessions) to ''collectd''. The plugin is written by ''Ryan Schlesinger'' in ''Ruby'' and is used via the [[Plugin Exec|Exec plugin]].
 
 == Synopsis ==

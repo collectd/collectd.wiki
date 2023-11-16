@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=OpenVPN
-  | Type=read
-  | Callbacks=config, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2008'' Doug MacEachern<br />''2009'' Florian octo Forster<br />''2009'' Marco Chiappero
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_openvpn collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | OpenVPN plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2008'' Doug MacEachern<br />''2009'' Florian octo Forster<br />''2009'' Marco Chiappero
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_openvpn collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''OpenVPN plugin''' reads the status file printed by [http://openvpn.net/ OpenVPN], an open source SSL VPN solution. If <em>OpenVPN</em> is configured to run in <em>Server</em> mode (sometimes known as <em>multi</em> mode, too), RX and TX statistics for each connected client are collected. If compression is activated, compression statistics are collected.
 
 == Synopsis ==

@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Disk
-  | Type=read
-  | Callbacks=config, init, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 1.5|1.5]]
-  | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_disk collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Disk plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 1.5|1.5]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_disk collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Disk plugin''' collects performance statistics of hard-disks and, where supported, partitions. While the “octets” and “operations” are quite straight forward, the other two datasets need a little explanation:
 * <em>“merged”</em> are the number of operations, that could be merged into other, already queued operations, i.&nbsp;e. one physical disk access served two or more logical operations. Of course, the higher that number, the better.
 * <em>“time”</em> is the average time an I/O-operation took to complete. Since this is a little messy to calculate take the actual values with a grain of salt.

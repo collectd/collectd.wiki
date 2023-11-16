@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Wireless
-  | Type=read
-  | Callbacks=read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.9|3.9]]
-  | Copyright=''2006–2007'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Wireless plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.9|3.9]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2006–2007'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Wireless plugin''' collects signal quality, signal power and signal-to-noise ratio for wireless LAN cards.
 
 == Example graphs ==

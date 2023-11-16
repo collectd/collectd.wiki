@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=GenericJMX
-  | Type=read
-  | Callbacks=config, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.8|4.8]]
-  | Copyright=''2009'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd-java.5.shtml#genericjmx_plugin collectd-java(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | GenericJMX plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.8|4.8]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd-java.5.shtml#genericjmx_plugin collectd-java(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''GenericJMX plugin''' reads ''Managed Beans'' (MBeans) from an ''MBeanServer'' using JMX. The plugin is written in Java and requires the [[Plugin Java|Java plugin]] to function.
 
 The ''Java Management Extensions'' (JMX) is a generic framework to provide and query various management information. The interface is used by the ''Java Virtual Machine'' (JVM) to provide information about the memory used, threads and so on. These basic performance values can therefore be collected for every Java process without any support in the Java process itself.

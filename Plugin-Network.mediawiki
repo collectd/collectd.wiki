@@ -1,12 +1,30 @@
-{{Infobox Plugin
-  | Name=Network
-  | Type=read, write
-  | Callbacks=config, flush, init, notification, shutdown, write  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.0|3.0]]
-  | Copyright=''2005–2009'' Florian Forster<br />''2009'' Aman Gupta
-  | License={{LGPLv21}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_network collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Network plugin
+|- valign="top"
+  | '''Type:'''
+  | read, write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, flush, init, notification, shutdown, write  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''Status:'''
+  | 
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.0|3.0]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2005–2009'' Florian Forster<br />''2009'' Aman Gupta
+|- valign="top"
+  | '''License:'''
+  | {{LGPLv21}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_network collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 :''This plugin communicates with other instances of collectd. For network related statistics see the [[Plugin Interface|Interface]], [[Plugin IPTables|IP-Tables]], [[Plugin Netlink|Netlink]], [[Plugin Protocols|Protocols]], and [[Plugin Wireless|Wireless]] plugins.''
 == Description ==
 

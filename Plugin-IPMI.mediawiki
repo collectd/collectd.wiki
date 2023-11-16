@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=IPMI
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.4|4.4]]
-  | Copyright=''2008–2009'' Florian octo Forster<br />''2008'' Peter Holik<br />''2009'' Bruno Prémont
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ipmi collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | IPMI plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.4|4.4]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2008–2009'' Florian octo Forster<br />''2008'' Peter Holik<br />''2009'' Bruno Prémont
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ipmi collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''IPMI plugin''' uses the [http://openipmi.sourceforge.net/ OpenIPMI library] to read hardware sensors from servers using the <em>Intelligent Platform Management Interface</em> (IPMI). IPMI is very common with server hardware but usually not available in consumer hardware.
 
 It might be reasonable to start with no specific configuration for sensors and look up the exact names after suitable sensor data has been logged since the strings needed aren't exactly <em>ipmitool sdr</em> names.

@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=WPAR
-  | Type=read
-  | Callbacks=init, read
-  | Status={{in development}}
-  | FirstVersion=[[Version 5.1|5.1]]
-  | Copyright=''2010'' Manuel Luis Sanmartín Rozada
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_wpar collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | WPAR plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | init, read
+|- valign="top"
+  | '''Status:'''
+  | {{in development}}
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.1|5.1]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2010'' Manuel Luis Sanmartín Rozada
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_wpar collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''WPAR plugin''' collects information from ''workload partitions'' ''(WPARs)'', a operating system level virtualization technique of IBM AIX.
 
 Currently, the plugin collectd the ''system load'', ''CPU utilization'' and ''memory usage'' of each partition on the system ''collectd'' is running on.

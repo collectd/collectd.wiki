@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=CvmFS
-  | Type=read
-  | Callbacks=''n/a''
-  | FirstVersion=[[Version 5.8|5.8]]
-  | Status=external
-  | Copyright=''2018'' CERN
-  | License={{Apache 2.0 License}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | CvmFS plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | ''n/a''
+|- valign="top"
+  | '''Status:'''
+  | external
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.8|5.8]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2018'' CERN
+|- valign="top"
+  | '''License:'''
+  | {{Apache 2.0 License}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 
 == Homepage ==
 http://github.com/cvmfs/collectd-cvmfs

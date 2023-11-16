@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=DPDK Stat
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.7|5.7]]
-  | Copyright=''2016'' Intel Corporation
-  | License={{MIT_License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkstat collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | DPDK Stat plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.7|5.7]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2016'' Intel Corporation
+|- valign="top"
+  | '''License:'''
+  | {{MIT_License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkstat collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The ''dpdkstat'' plugin collects information about DPDK interfaces using the
 extended NIC stats API in DPDK.
 For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkstat collectd.conf(5)] manual page.

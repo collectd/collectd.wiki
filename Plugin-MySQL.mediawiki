@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=MySQL
-  | Type=read
-  | Callbacks=config, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.6|3.6]]
-  | Copyright=''2006–2010'' [[User:Octo|Florian Forster]]<br />''2008'' Mirko Buffoni<br />''2009'' Doug MacEachern<br />''2009'' [[User:Tokkee|Sebastian Harl]]<br />''2009'' Rodolphe Quiédeville
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mysql collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | MySQL plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.6|3.6]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2006–2010'' [[User:Octo|Florian Forster]]<br />''2008'' Mirko Buffoni<br />''2009'' Doug MacEachern<br />''2009'' [[User:Tokkee|Sebastian Harl]]<br />''2009'' Rodolphe Quiédeville
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mysql collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 == Description ==
 
 The '''MySQL plugin''' connects to an MySQL-database and issues a [http://dev.mysql.com/doc/refman/5.0/en/show-status.html <code>SHOW STATUS</code> command] periodically. The command returns the server status variables, many of which are collected. The plugin has successfully been tested with the MySQL versions 4 and&nbsp;5.

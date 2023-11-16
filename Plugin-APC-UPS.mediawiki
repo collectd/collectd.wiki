@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=APC UPS
-  | Type=read
-  | Callbacks=config, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.10|3.10]]
-  | Copyright=''1996–1999'' Andre M. Hedrick<br />''2000–2004'' Kern Sibbald<br />''2006'' Anthony Gialluca<br />''2006–2007'' Florian octo Forster
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_apcups collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | APC UPS plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.10|3.10]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''1996–1999'' Andre M. Hedrick<br />''2000–2004'' Kern Sibbald<br />''2006'' Anthony Gialluca<br />''2006–2007'' Florian octo Forster
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_apcups collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''APC UPS plugin''' connects to an instance of [http://www.apcupsd.com/ Apcupsd] to read various statistics about a connected <em>uninterruptible power supply</em> (UPS), such as voltage, load, etc.
 
 == Synopsis ==

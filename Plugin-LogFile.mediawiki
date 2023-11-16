@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=LogFile
-  | Type=log
-  | Callbacks=config, log, notification
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 3.9|3.9]]
-  | Copyright=''2007'' Sebastian Harl<br />''2007–2008'' [[User:Octo|Florian Forster]]
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_logfile collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | LogFile plugin
+|- valign="top"
+  | '''Type:'''
+  | log
+|- valign="top"
+  | '''Callbacks:'''
+  | config, log, notification
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 3.9|3.9]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2007'' Sebastian Harl<br />''2007–2008'' [[User:Octo|Florian Forster]]
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_logfile collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''LogFile plugin''' receives log messages from the daemon and writes them to a text file.
 
 In order for other plugins to be able to report errors and warnings during initialization, the <em>LogFile</em> plugin should be loaded as one of the first plugins, if not as <em>the</em> first plugin. This means that its <code>LoadPlugin</code> line should be one of the first lines in the configuration file.

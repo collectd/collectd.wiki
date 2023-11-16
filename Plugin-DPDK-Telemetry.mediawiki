@@ -1,14 +1,31 @@
 
-{{Infobox Plugin
-  | Name=DPDK Telemetry
-  | Type=read
-  | Callbacks=init, read, config
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.11|5.11]]
-  | Copyright=''2019'' Intel Corporation
-  | License={{MIT License}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd-dpdk_telemetry.5.shtml collectd-dpdk_telemetry(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | DPDK Telemetry plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | init, read, config
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.11|5.11]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2019'' Intel Corporation
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd-dpdk_telemetry.5.shtml collectd-dpdk_telemetry(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 
 
 The '''DPDK telemetry plugin''' collects interface, application and global statistics. It is used as a replacement for the dpdkstat plugin from the DPDK 19.08.

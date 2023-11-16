@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=memcachec
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.7|4.7]]
-  | Copyright=''2009'' Doug MacEachern<br />''2006–2009'' Florian octo Forster
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_memcachec collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | memcachec plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.7|4.7]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' Doug MacEachern<br />''2006–2009'' Florian octo Forster
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_memcachec collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''memcachec plugin''' connects to a ''memcached'' server, queries one or more given ''pages'' and parses the returned data according to user specification.  The ''matches'' used are similar to the matches used in the [[Plugin cURL|cURL]] and [[Plugin Tail|Tail]] plugins.
 
 == Synopsis ==

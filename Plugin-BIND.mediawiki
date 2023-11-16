@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=BIND
-  | Type=read
-  | Callbacks=config, init, read, shutdown
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2009'' Bruno Prémont<br />''2009'' Florian octo Forster
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_bind collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | BIND plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, init, read, shutdown
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2009'' Bruno Prémont<br />''2009'' Florian octo Forster
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_bind collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 == Description ==
 
 Starting with [https://www.isc.org/software/bind BIND 9.5.0], the most widely used DNS server software provides [https://www.isc.org/software/bind/documentation/arm95#id2593121 extensive statistics] about queries, responses and lots of other information. The <em>BIND</em> plugin retrieves this information that's encoded in XML and provided via HTTP and submits the values to collectd.

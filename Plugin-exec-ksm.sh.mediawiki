@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=exec-ksm.sh
-  | Type=read
-  | Callbacks=''n/a''
-  | Status=external
-  | FirstVersion=''n/a''
-  | Copyright=''2011'' Florian Forster
-  | License={{MIT License}}
-  | Manpage=''n/a''
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | exec-ksm.sh plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | ''n/a''
+|- valign="top"
+  | '''Status:'''
+  | external
+|- valign="top"
+  | '''FirstVersion:'''
+  | ''n/a''
+|- valign="top"
+  | '''Copyright:'''
+  | ''2011'' Florian Forster
+|- valign="top"
+  | '''License:'''
+  | {{MIT License}}
+|- valign="top"
+  | '''Manpage:'''
+  | ''n/a''
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''exec-ksm.sh plugin''' reads information about ''Kernel Samepage Merging'' (KSM), a feature of the Linux kernel. KSM checks the virtual memory for duplicate blocks and, if it finds any, merges them. This is especially useful for systems hosting several virtual guests.
 
 == Synopsis ==

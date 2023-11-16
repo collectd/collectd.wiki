@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=Write Graphite
-  | Type=write
-  | Callbacks=config, flush, write
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.1|5.1]]
-  | Copyright=''2012'' Pierre-Yves Ritschard<br />''2011'' Scott Sanders<br />''2009'' Paul Sadauskas<br />''2009'' Doug MacEachern<br />''2007–2012'' Florian Forster
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_graphite collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | Write Graphite plugin
+|- valign="top"
+  | '''Type:'''
+  | write
+|- valign="top"
+  | '''Callbacks:'''
+  | config, flush, write
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.1|5.1]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2012'' Pierre-Yves Ritschard<br />''2011'' Scott Sanders<br />''2009'' Paul Sadauskas<br />''2009'' Doug MacEachern<br />''2007–2012'' Florian Forster
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_graphite collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''Write Graphite plugin''' stores values in ''Carbon'', the storage layer of ''Graphite''.
 
 The plugin aims to be very efficient. It keeps the TCP connection to ''Carbon'' open in order to minimize the connection handshake overhead. It buffers the data in a buffer to send many lines at once, rather than generating lots of small network packets. The size of this buffer (1428&nbsp;bytes) is dimensioned so that the buffer as well as the TCP and IP header fit into one Ethernet frame and can (hopefully) be delivered without fragmentation.

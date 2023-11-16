@@ -1,13 +1,30 @@
-{{Infobox Plugin
-  | Name=LPAR
-  | Type=read
-  | Callbacks=config, read
-  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 5.0|5.0]]
-  | Copyright=''2010'' Aurélien Reynaud
-  | License={{GPLv2}}
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_lpar collectd.conf(5)]
-}}
+{| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
+|-
+  ! colspan="2" style="font-size: 105%; text-align:center" | LPAR plugin
+|- valign="top"
+  | '''Type:'''
+  | read
+|- valign="top"
+  | '''Callbacks:'''
+  | config, read
+|- valign="top"
+  | '''Status:'''
+  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+|- valign="top"
+  | '''FirstVersion:'''
+  | [[Version 5.0|5.0]]
+|- valign="top"
+  | '''Copyright:'''
+  | ''2010'' Aurélien Reynaud
+|- valign="top"
+  | '''License:'''
+  | {{GPLv2}}
+|- valign="top"
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_lpar collectd.conf(5)]
+|-
+  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+|}
 The '''LPAR plugin''' collects information from ''logical partitions'' ''(LPARs)'', a hardware virtualization technique of IBM POWER CPUs.
 
 Currently the plugin focuses on collecting detailed and accurate CPU statistics, since CPUs are the most flexibly shared resource in a virtualized environment. LPAR knows ''shared'' partitions where a pool of CPUs is shared dynamically between a set of partitions and ''dedicated'' partitions where CPUs are assigned statically to a specific partition. Of course, partitions of both modes can coexist on the same hardware.
