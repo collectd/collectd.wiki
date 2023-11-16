@@ -4,7 +4,7 @@ These definitions are also available in the source code distribution as [https:/
 
 == Interfaces (IF-MIB) ==
 
-Interface statistics using the IF-MIB, as described in {{RFC|2863}}. Versions for 32bit counters (''ifTable'' table) and 64bit counters (''ifXTable'') are present.
+Interface statistics using the IF-MIB, as described in [http://tools.ietf.org/html/rfc2863 RFC&nbsp;2863]. Versions for 32bit counters (''ifTable'' table) and 64bit counters (''ifXTable'') are present.
 
 === 32bit counters ===
 
@@ -54,7 +54,7 @@ These configurations use ''ifName'' from ''ifXTable'' as ''type instance''.
 
 == Uninterruptible power supplies (UPS-MIB) ==
 
-The following definitions query information about ''Uninterruptible power supplies'' (UPSes). The information is described in the ''UPS-MIB'' from {{RFC|1628}}.
+The following definitions query information about ''Uninterruptible power supplies'' (UPSes). The information is described in the ''UPS-MIB'' from [http://tools.ietf.org/html/rfc1628 RFC&nbsp;1628].
 
 === Battery ===
 
