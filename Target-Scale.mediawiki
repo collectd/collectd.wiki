@@ -3,7 +3,7 @@
   | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2008–2009'' Florian octo Forster
-  | License={{GPLv2}}
+  | License=GPLv2
   | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
 }}
 The '''Scale target''' can be used to modify the values being handled by ''collectd''. Currently you can multiply the values by a constant (hence the name “scale”) and add an offset. This works not only for <code>GAUGE</code> but for all [[data source]] types.

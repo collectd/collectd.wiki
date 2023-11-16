@@ -19,7 +19,7 @@
   | ''2019'' Intel Corporation
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd-dpdk_telemetry.5.shtml collectd-dpdk_telemetry(5)]

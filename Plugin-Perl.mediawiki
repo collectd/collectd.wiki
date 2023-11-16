@@ -18,7 +18,7 @@
   | ''2007–2009'' Sebastian Harl
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd-perl.5.shtml collectd-perl(5)]

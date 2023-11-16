@@ -1,7 +1,7 @@
 {{Infobox Front-end
   | Name     = Vizir
   | Type     = Web
-  | License  = {{MIT License}}
+  | License  = MIT License
   | Language = Ruby, JavaScript
   | Author   = Jonathan Amiez & Renaud Chaput
   | URL      = http://github.com/Fotolia/vizir

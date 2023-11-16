@@ -18,7 +18,7 @@
   | ''2010'' Julien Ammous<br /> ''2010'' Florian Forster <br/> ''2016'' Ruben Kerkhof
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd-lua.5.shtml collectd-lua(5)]

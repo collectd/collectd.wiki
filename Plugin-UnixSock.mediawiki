@@ -18,7 +18,7 @@
   | ''2007–2008'' Florian octo Forster
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_unixsock collectd.conf(5)]<br />[http://collectd.org/documentation/manpages/collectd-unixsock.5.shtml collectd-unixsock(5)]

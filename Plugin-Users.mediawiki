@@ -18,7 +18,7 @@
   | ''2005–2007'' Sebastian Harl<br />''2005'' Niki W. Waibel<br />''2005–2007'' Florian octo Forster<br />''2008'' Oleg King
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | ''n/a''

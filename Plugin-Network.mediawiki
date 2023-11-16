@@ -18,7 +18,7 @@
   | ''2005–2009'' Florian Forster<br />''2009'' Aman Gupta
 |- valign="top"
   | '''License:'''
-  | {{LGPLv21}}
+  | LGPLv2.1
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_network collectd.conf(5)]

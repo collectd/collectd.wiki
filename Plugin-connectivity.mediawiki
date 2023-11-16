@@ -18,7 +18,7 @@
   | Red Hat<br />Andrew Bays<br />Aneesh Puttur<br />
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | 

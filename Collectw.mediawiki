@@ -1,7 +1,7 @@
 {{Infobox Front-end
   | Name       = collectw
   | Type       = Web
-  | License    = {{GPLv3}}
+  | License    = GPLv3
   | Screenshot = collectw.jpg
   | Language   = C, ECMAScript
   | Author     = Kayo Ayanami

@@ -18,7 +18,7 @@
   | ''2009'' [[User:Octo|Florian Forster]]
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd-java.5.shtml#genericjmx_plugin collectd-java(5)]

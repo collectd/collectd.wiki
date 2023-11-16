@@ -18,7 +18,7 @@
   | ''2007,2008'' Florian Forster
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | ''perldoc exec-munin.px''

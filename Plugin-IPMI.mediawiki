@@ -18,7 +18,7 @@
   | ''2008–2009'' Florian octo Forster<br />''2008'' Peter Holik<br />''2009'' Bruno Prémont
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ipmi collectd.conf(5)]

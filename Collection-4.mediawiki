@@ -1,7 +1,7 @@
 {{Infobox Front-end
   | Name       = Collection 4
   | Type       = Web
-  | License    = {{LGPLv21}}
+  | License    = LGPLv2.1
   | Screenshot = 
   | Language   = C&nbsp;/ JavaScript
   | Author     = [[User:Octo|Florian "octo" Forster]]

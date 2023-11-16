@@ -1,7 +1,7 @@
 {{Infobox Front-end
   | Name     = Graphs on Rails
   | Type     = Web
-  | License  = {{MIT License}}
+  | License  = MIT License
   | Language = Ruby, JavaScript
   | Author   = Renaud Chaput
   | URL      = http://github.com/renchap/graphs-on-rails

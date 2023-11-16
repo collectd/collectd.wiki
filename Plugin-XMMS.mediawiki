@@ -18,7 +18,7 @@
   | ''2007'' [[User:Octo|Florian Forster]]
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | ''n/a''

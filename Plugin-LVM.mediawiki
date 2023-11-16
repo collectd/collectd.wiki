@@ -18,7 +18,7 @@
   | ''2013'' Chad Malfait
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | ''n/a''

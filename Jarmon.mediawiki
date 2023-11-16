@@ -2,7 +2,7 @@
   | Name     = Jarmon
   | Type     = Web
   | Screenshot = Rrd2flot-screenshot1.png
-  | License  = {{MIT License}}
+  | License  = MIT License
   | Language = JavaScript
   | Author   = Richard Wall
   | URL      = http://launchpad.net/jarmon

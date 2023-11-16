@@ -18,7 +18,7 @@
   | ''2008–2012'' Sebastian Harl<br />''2009'' Florian Forster
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_postgresql collectd.conf(5)]

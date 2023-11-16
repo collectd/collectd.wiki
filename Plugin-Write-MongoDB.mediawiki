@@ -18,7 +18,7 @@
   | ''2010'' Akkarit Sangpetch<br />''2010'' [[User:Octo|Florian Forster]]<br />''2012'' Chris Lundquist
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_mongodb collectd.conf(5)]

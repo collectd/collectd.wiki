@@ -18,7 +18,7 @@
   | ''2008'' Doug MacEachern<br />''2009'' Florian octo Forster<br />''2009'' Marco Chiappero
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_openvpn collectd.conf(5)]

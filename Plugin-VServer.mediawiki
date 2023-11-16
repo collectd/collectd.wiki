@@ -18,7 +18,7 @@
   | ''2006–2007'' Sebastian Harl<br />''2007–2010'' [[User:Octo|Florian Forster]]
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_vserver collectd.conf(5)]

@@ -1,6 +1,6 @@
 '''collectd-tg''' is a ''traffic generator'' for ''collectd'' [[Binary protocol|network traffic]]. It creates bogus traffic with random host, plugin and values. However, the generated tries to mimic "real" traffic as closely as possible.
 
-''collectd-tg'' was added in [[version 5.2]]. It is licensed under the {{MIT License}}.
+''collectd-tg'' was added in [[version 5.2]]. It is licensed under the MIT License.
 
 == Synopsis ==
 

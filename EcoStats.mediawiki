@@ -1,7 +1,7 @@
 {{Infobox Front-end
   | Name       = EcoStats
   | Type       = Web
-  | License    = {{GPLv3}}
+  | License    = GPLv3
   | Screenshot = 
   | Language   = Python, JavaScript
   | Author     = Sergiusz Pawłowicz

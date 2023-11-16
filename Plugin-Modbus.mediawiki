@@ -18,7 +18,7 @@
   | ''2010'' noris network AG
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}} ([[version 4.10|v4.10]])<br />{{LGPLv21}} (since [[version 5.0|v5.0]])
+  | GPLv2 ([[version 4.10|v4.10]])<br />LGPLv2.1 (since [[version 5.0|v5.0]])
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_modbus collectd.conf(5)]

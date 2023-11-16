@@ -18,7 +18,7 @@
   | ''2014'' David Schmitt
 |- valign="top"
   | '''License:'''
-  | {{GPLv3}}
+  | GPLv3
 |- valign="top"
   | '''Manpage:'''
   | 

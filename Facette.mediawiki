@@ -1,7 +1,7 @@
 {{Infobox Front-end
   | Name       = Facette
   | Type       = Web
-  | License    = {{BSD License}}
+  | License    = BSD License
   | Screenshot = 
   | Language   = Go
   | Author     = Vincent Batoufflet<br />Marc Falzon

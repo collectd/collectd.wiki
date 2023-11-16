@@ -18,7 +18,7 @@
   | ''2009'' Sven Trenkel
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd-python.5.shtml collectd-python(5)]

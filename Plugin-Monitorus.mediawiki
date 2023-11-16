@@ -18,7 +18,7 @@
   | ''2009'' Jeff&nbsp;B. Green
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | ''none''

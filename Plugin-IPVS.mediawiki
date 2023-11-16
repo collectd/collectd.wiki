@@ -18,7 +18,7 @@
   | ''1997'' Steven Clarke<br />''1998–2004'' Wensong Zhang<br />''2003–2004'' Peter Kese<br />''2007'' Sebastian Harl
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | ''n/a''

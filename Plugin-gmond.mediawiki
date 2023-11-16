@@ -18,7 +18,7 @@
   | ''2009'' [[User:Octo|Florian Forster]]
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | ''collectd.conf(5)''

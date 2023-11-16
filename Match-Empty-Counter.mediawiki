@@ -3,7 +3,7 @@
   | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Florian octo Forster
-  | License={{MIT License}}
+  | License=MIT License
   | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_empty_counter collectd.conf(5)]
 }}
 == Description ==

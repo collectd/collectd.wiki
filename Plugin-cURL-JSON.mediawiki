@@ -18,7 +18,7 @@
   | ''2009'' Doug MacEachern<br />''2006–2009'' Florian octo Forster
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_curl_json collectd.conf(5)]

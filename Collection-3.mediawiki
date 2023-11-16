@@ -1,7 +1,7 @@
 {{Infobox Front-end
   | Name       = Collection 3
   | Type       = Web
-  | License    = {{GPLv2}}
+  | License    = GPLv2
   | Screenshot = 
   | Language   = Perl
   | Author     = [[User:Octo|Florian "octo" Forster]]

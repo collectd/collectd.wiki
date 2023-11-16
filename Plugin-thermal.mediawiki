@@ -18,7 +18,7 @@
   | ''2008'' Michał Mirosław
 |- valign="top"
   | '''License:'''
-  | {{GPLv2}}
+  | GPLv2
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_thermal collectd.conf(5)]

@@ -18,7 +18,7 @@
   | ''2012'' Exoscale
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | ''n/a''

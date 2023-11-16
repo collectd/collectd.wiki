@@ -1,7 +1,7 @@
 {{Infobox Front-end
   | Name       = Collectd Graph Z
   | Type       = Web
-  | License    = {{GPLv3}}
+  | License    = GPLv3
   | Screenshot = 
   | Language   = PHP, JavaScript
   | Author     = Poil

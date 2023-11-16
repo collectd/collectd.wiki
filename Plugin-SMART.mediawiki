@@ -18,7 +18,7 @@
   | ''2014'' Vincent Bernat
 |- valign="top"
   | '''License:'''
-  | {{MIT License}}
+  | MIT License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_smart collectd.conf(5)]

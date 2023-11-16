@@ -3,7 +3,7 @@
   | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2008–2009'' Florian octo Forster
-  | License={{GPLv2}}
+  | License=GPLv2
   | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
 }}
 == Description ==
