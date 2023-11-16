@@ -9,7 +9,7 @@
   | config, write
 |- valign="top"
   | '''Status:'''
-  | {{in development|experimental}}
+  | style="color: #303000; background: #ffffd0;" class="table-yellow" | experimental
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.0|5.0]]
