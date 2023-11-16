@@ -2,7 +2,8 @@ The '''sigrok plugin''' …
 
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! colspan="2" style="font-size: 105%; text-align:center" | sigrok plugin
+  ! Name
+  ! sigrok plugin
 |- valign="top"
   | '''Type:'''
   | read

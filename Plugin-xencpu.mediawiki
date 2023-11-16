@@ -1,7 +1,8 @@
 [[Category:Xen]]
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! colspan="2" style="font-size: 105%; text-align:center" | xencpu plugin
+  ! Name
+  ! xencpu plugin
 |- valign="top"
   | '''Type:'''
   | read
