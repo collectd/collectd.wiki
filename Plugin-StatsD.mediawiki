@@ -1,0 +1,43 @@
+{{Infobox Plugin
+  | Name=StatsD
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.4}}
+  | Copyright=''2013'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_statsd}}
+}}
+The '''StatsD plugin''' implements the ''StatsD'' network protocol to allow clients to report "events", such as the serving of a web page. These events are aggregated by ''collectd'' and dispatched regularly.
+
+The plugin supports four event types:
+
+* Counter
+* Timer
+* Gauge
+* Set
+
+It also supports "multi metric packets", i.e. packets containing multiple metrics and different metric types with the same name.
+
+== Synopsis ==
+
+ <Plugin statsd>
+   Host "::"
+   Port "8125"
+   DeleteSets     true
+   TimerPercentile 90.0
+ </Plugin>
+
+== Example graph ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* ''none''
+
+== See also ==
+
+* https://github.com/etsy/statsd/
+
+{{DEFAULTSORT:StatsD}}

@@ -1,0 +1,15 @@
+{{Infobox Front-end
+  | Name       = EcoStats
+  | Type       = Web
+  | License    = {{GPLv3}}
+  | Screenshot = 
+  | Language   = Python, JavaScript
+  | Author     = Sergiusz Pawłowicz
+  | URL        = http://code.google.com/p/ecostats/
+}}
+'''EcoStats''' is a web-based [[front-end]] for [[RRD]] files created by ''collectd''. It displays real-time numerical information in a table and shows graphs when hovering above the values with the mouse.
+
+== See also ==
+
+* [http://code.google.com/p/ecostats/ Project homepage]
+* [http://code.google.com/p/ecostats/source/browse/#svn%2Ftrunk Svn repository] (web interface)

@@ -1,0 +1,113 @@
+{{Infobox Plugin
+  | Name=Exec
+  | Type=other
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|notification}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.0}}
+  | Copyright=''2007–2010'' Florian “octo” Forster<br />''2007–2009'' Sebastian Harl<br />''2008'' Peter Holik
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_exec}}<br />{{Manpage|collectd-exec|5}}
+}}
+== Description ==
+
+The '''Exec plugin''' executes scripts&nbsp;/ applications and reads values back that are printed to <code>STDOUT</code> by that program. This allows you to extend the daemon in an easy and flexible way.
+
+The downside is that executing external programs is very inefficient and always a potential security concern. collectd tries to counter these problems with the following options&nbsp;/ mechanism:
+
+It is ensured, that only one instance of the program is executed by collectd at any time. Because executed programs can submit as many values as they want, it is common to let the custom program run in a loop, so that they don't have to be started frequently. Especially with scripts this is a big performance gain, because the interpreter doesn't need to be started over and over again and the script is parsed only once. The required memory for the interpreter to stay in memory is the trade-off though.
+
+Scripts that are implemented like that usually have the following form:
+<source lang="bash">
+ HOSTNAME="${COLLECTD_HOSTNAME:-localhost}"
+ INTERVAL="${COLLECTD_INTERVAL:-60}"
+ 
+ while sleep "$INTERVAL"; do
+   VALUE=do_magic()
+   echo "PUTVAL \"$HOSTNAME/exec-magic/gauge-magic_level\" interval=$INTERVAL N:$VALUE"
+ done
+</source>
+
+The security concerns are addressed by forcing the plugin to check that custom programs are never executed with superuser privileges. If the daemon runs as root, you <em>have to</em> configure another user ID with which the new process is created. To circumvent missing access privileges to files, you need to lean on the unix group concept. I.e. your script requires access to <em>/var/log/messages</em>, which is owned by <em>root</em>, its common practice to have this file being <em>group readable</em> by the <em>admin</em>-group. Given the used ID corrosponds to <em>MyWatcherUser</em>, you need to add that user to the <em>admin</em> group via <em>/etc/group</em> (or what else manages users / groups on your system).
+
+{{Generic Plugin|exec}}
+Information about the syntax the custom extension scripts must write to <code>STDOUT</code> can be found in the {{Manpage|collectd-exec|5}} manual page and on the [[Plain text protocol]] wiki page.
+
+=== Environment ===
+
+Starting with [[version 4.9]] the Exec plugin sets the <code>COLLECTD_INTERVAL</code> and <code>COLLECTD_HOSTNAME</code> environment variables. The former is set to the global [[interval]] setting, the latter to the global hostname.
+
+== Synopsis ==
+
+ <Plugin exec>
+   Exec "myuser:mygroup" "myprog"
+   Exec "otheruser" "/path/to/another/binary" "arg0" "arg1"
+   NotificationExec "user" "/usr/lib/collectd/exec/handle_notification"
+ </Plugin>
+
+== Example graph ==
+
+[[Image:Plugin-exec-temperature-3ware.png]]
+
+(Data for this graph was collected using the {{GitFile|contrib/exec-smartctl}} script which can be found in <code>contrib/</code>.)
+
+== Example scripts ==
+
+While the syntax required by the ''Exec'' plugin is documented in detail on the [[Plain text protocol]] page, example scripts are usually much easier to understand. The following scripts might be of interest for you:
+
+* {{Plugin|exec-munin.px}}
+* {{GitFile|contrib/exec-nagios.px}}
+* {{GitFile|contrib/exec-smartctl}}
+* {{Plugin|haproxy.rb}}
+* {{Plugin|haproxy-stat.sh}}
+* {{Plugin|exec-redis.sh}}
+* {{Plugin|exec-solusvm-bandwidth}}
+* The “[[:Category:Exec Plugins|Exec Plugins]]” category.
+
+== Dependencies ==
+
+* <em>none</em>
+
+== Caveats ==
+
+=== Output buffering ===
+
+A lot of programming environments (I/O-libraries, script interpreters) use ''buffered I/O'' when writing to the standard output. This may mean that data you're printing to the ''collectd'' process may be delayed until a 4&nbsp;kByte buffer gets filled (or something around that size), which can be several minutes later.
+
+To avoid this problem is it advisable to ''flush'' this buffer before calling ''sleep''. Many environments also provide means to disable buffering, for example the following will deactivate buffering on ''stdout'' using the standard C&nbsp;library:
+<source lang="c">
+ /* This needs to be done before *anything* is written to STDOUT! */
+ status = setvbuf (stdout,
+     /* buf  = */ NULL,
+     /* mode = */ _IONBF, /* unbuffered */
+     /* size = */ 0);
+ if (status != 0)
+ {
+   perror ("setvbuf");
+   exit (EXIT_FAILURE);
+ }
+</source>
+
+This ''Perl'' snipped will enable automatic flushing after each write:
+<source lang="perl">
+ # Enable auto flush
+ $| = 1;
+</source>
+
+In ''Ruby'' you'd do something like:
+<source lang="ruby">
+ # Enable auto flush
+ STDOUT.sync = true
+</source>
+
+''Heads up:'' While this behavior is merely confusing when you include timestamps in your messages, it may lead to invalid [[value list]]s if you use the <code>N</code> (now) abbreviation: Since the time is only filled in when ''collectd'' receives the values, it may be several minutes late. If the same [[identifier]] is contained in the buffer multiple times, all values will bear the same time stamp and all but the first value will be lost.
+
+''Heads up 2:'' The ''stdout'' macro, which is specified by POSIX and used by many environments as the underlying I/O mechanism, behaves differently when connected to a terminal and to a pipe: When connected to a terminal, the output is "line buffered", i.e. the buffer is flushed when a newline is printed. When connected to a pipe, the stream is "fully buffered", i.e. output is only actually written if a fixed size buffer is full. This means that the output can actually appear immediately when testing the code in the command line, but still suffer from the problem when actually running with ''collectd''.
+
+== See also ==
+
+* [[Plain text protocol]]
+* [[:Category:Exec Plugins|Category "Exec Plugins"]], a list of plugins using the ''Exec plugin''.
+
+[[Category:Plugins]]
+[[Category:Version 4.9]]
+{{DEFAULTSORT:Exec}}

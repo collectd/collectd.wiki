@@ -1,0 +1,19 @@
+{{Infobox Front-end
+  | Name     = Vizir
+  | Type     = Web
+  | License  = {{MIT License}}
+  | Language = Ruby, JavaScript
+  | Author   = Jonathan Amiez & Renaud Chaput
+  | URL      = http://github.com/Fotolia/vizir
+}}
+'''Vizir''' is a [[List of front-ends|Web-UI]] to display all your monitoring graphs. It can handle data from different sources (only ''Collectd'' [[RRD]] files supported at the moment). The main goal of the project is to provide an unified view of all your monitoring data, coming from multiple software and installations. 
+
+It uses a ruby DSL to define dashboards, graphs and metrics. This allows to programmatically define the way you want to display your data.
+
+The application is written in Ruby, using the Ruby on Rails&nbsp;3 framework (currently in beta). The graphs rendering is done using the [http://code.shutterstock.com/rickshaw/ Rickshaw] Javascript library and [http://jquery.com/ jQuery].
+
+== Dependencies ==
+
+* Ruby 1.9
+* bundler gem
+* librrd

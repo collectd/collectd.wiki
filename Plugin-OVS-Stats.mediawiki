@@ -1,0 +1,81 @@
+{{Infobox Plugin
+  | Name=OVS Events
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.8}}
+  | Copyright=''2017–2018'' Intel Corporation
+  | License={{MIT_License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_ovs_events}}
+}}
+
+Open vSwitch, sometimes abbreviated as OvS, is a production-quality open-source implementation of a distributed virtual multi-layer switch. The main purpose of Open vSwitch is to provide a switching stack for hardware virtualisation environments, while supporting multiple protocols and standards used in computer networks.
+
+== Synopsis ==
+
+ LoadPlugin ovs_stats     
+ <Plugin "ovs_stats">
+     <Instance default>
+         Port 6640
+         Address "127.0.0.1"
+         Socket "/var/run/openvswitch/db.sock"
+         Bridges "br0" "br_ext"
+     </Instance>
+ </Plugin>
+
+
+=== Parameters ===
+
+The following configuration options should be supported by ovs_stats collectd plugin:
+
+{| class="wikitable" 
+|-
+! <br />Name
+! <br />Description
+! <br />Comment
+|-
+| <br />Interval
+| <br />The interval   within which to retrieve statistics on monitored interfaces in seconds.
+| <br />Interval option is supported by collectd   and is defined in <LoadPlugin> block. No additional functionality   should be developed in ovs_stats plugin   to support this option.
+|-
+| <br />Instance
+| <br />This block   describes the OVS DB server configuration. The name of the instance must be   provided by the user. If no instance is configured, the default instance with   default configuration is used.
+| <br />Block.<br />   <br />E.g.: <br />   <br /><Instance name>  … </Instance>
+|}
+
+
+Instance block configuration options:
+
+{| class="wikitable" 
+|-
+! <br />Name
+! <br />Description
+! <br />Comment
+|-
+| <br />Address
+| <br />The address of the   OVS DB server JSON-RPC interface used by the plugin. To enable the interface,   OVS DB daemon should be running with "--remote=ptcp:" option. See   ovsdb-server(1) for more details. The option may be either network hostname,   IPv4 numbers-and-dots notation or IPv6 hexadecimal string format. Defaults to   'localhost'.
+| <br />
+|-
+| <br />Port
+| <br />TCP-port to   connect to. Either a service name or a port number may be given.    Defaults to 6640.
+| <br />
+|-
+| <br />Socket
+| <br />The UNIX domain   socket path of OVS DB server JSON-RPC interface used by the plugin. To enable   the interface, the OVS DB daemon should be running with   "--remote=punix:" option. See ovsdb-server(1) for more details. If   this option is set, Address and Port options are ignored.
+| <br />
+|-
+| <br />Bridges
+| <br />List of OVS bridge   names to be monitored by this plugin. If this option is omitted or is empty   then all OVS bridges will be monitored.)
+| <br />e.g: “br0”,   “br_ext”
+|}
+
+== Metrics ==
+
+
+== See also ==
+
+* [[Plugin:Intel_PMU/tests]]
+* [https://wiki.opnfv.org/display/fastpath/Openvswitch Openvswitch plugin high level design document]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:ovs_stats}}

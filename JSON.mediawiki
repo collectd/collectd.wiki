@@ -1,0 +1,31 @@
+The '''JavaScript Object Notation''' '''(JSON)''' is a data interchange format with a simple and straight forward grammar.
+
+A sample <code>[[value_list_t]]</code> converted to ''JSON'' would look like this:
+<source lang="javascript">
+ [
+   {
+     "values":  [1901474177],
+     "dstypes":  ["counter"],
+     "dsnames":    ["value"],
+     "time":      1280959128,
+     "interval":          10,
+     "host":            "leeloo.octo.it",
+     "plugin":          "cpu",
+     "plugin_instance": "0",
+     "type":            "cpu",
+     "type_instance":   "idle"
+   }
+ ]
+</source>
+
+You can use the header {{GitFile|src/utils_format_json.h}} for an interface to conversion functions.
+
+== See also ==
+
+* {{Plugin|cURL-JSON}}
+* {{Plugin|AMQP}}
+* {{Plugin|Write HTTP}}
+* http://www.json.org/
+
+[[Category:Development]]
+[[Category:Documentation]]

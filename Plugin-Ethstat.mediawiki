@@ -1,0 +1,28 @@
+{{Infobox Plugin
+  | Name=Ethstat
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.1}}
+  | Copyright=''2011'' Cyril Feraudet <br /> ''2012'' Florian "octo" Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_ethstat}}
+}}
+
+The '''Ethstat plugin''' reads performance statistics directly from ethernet cards.
+
+== Synopsis ==
+
+ <Plugin "ethstat">
+   Interface "eth0"
+   Map "rx_csum_offload_errors" "if_rx_errors" checksum_offload"
+   Map "multicast" "if_multicast"
+   MappedOnly false
+ </Plugin>
+
+== Example graphs ==
+{{No Example Graph}}
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Ethstat}}

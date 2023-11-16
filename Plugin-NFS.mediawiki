@@ -1,0 +1,22 @@
+{{Infobox Plugin
+  | Name=NFS
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.3}}
+  | Copyright=''2005–2006'' Jason Pepas<br />''2005–2007'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage=''n/a''
+}}
+The '''NFS plugin''' collects information about the usage of the Network File System (NFS), version&nbsp;2, 3 and&nbsp;4. It counts the number of procedure calls for each procedure, grouped by version and whether the system runs as server or client. NFS version&nbsp;4 is supported since collectd version 5.5.0.
+
+== Example graph ==
+
+[[Image:Plugin-nfs-procedures.png]]
+
+== Dependencies ==
+
+* Linux
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Nfs}}

@@ -1,0 +1,41 @@
+{{Infobox Plugin
+  | Name=Processes
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.2}}
+  | Copyright=''2005'' Lyonel Vincent<br />''2006–2008'' Florian octo Forster<br />''2008'' Oleg King<br />''2009'' Sebastian Harl<br />''2009'' Andrés&nbsp;J. Díaz<br />''2009'' Manuel Sanmartin<br />''2010'' Clément Stenac
+  | License={{GPLv2+}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_processes}}
+}}
+The '''Processes plugin''' collects the number of processes, grouped by their state (e.&nbsp;g. running, sleeping, zombies, etc.). In addition to that, it can select detailed statistics about selected processes, grouped by name.
+
+If processes are selected (the {{Manpage|collectd.conf|5|plugin_processes}} manpage can tell you how) the following information is gathered. All this information is aggregated by the process name.
+
+* Its ''Resident Segment Size'' (RSS; basically the amount of physical memory currently used by these processes)
+* Used user- and system-time (the "CPU usage")
+* The number of processes by that name
+* The number of threads (summed up over all the processes)
+* The number of open files (Linux only)<br /><small>(Since [[version 5.8]])</small>
+* The number of memory mapped files (Linux only)<br /><small>(Since [[version 5.8]])</small>
+* The rate of context switches (Linux only)
+* The rate of major and minor page faults.
+* Rough I/O-numbers (bytes written and read due to syscalls by the process).<br /><small>(Since [[version 4.9]])</small>
+
+== Example Graphs ==
+
+[[Image:Plugin-processes.png]]
+[[Image:Plugin-processes-rss.png]]
+
+== Dependencies ==
+
+* Linux, Solaris
+** <code>/proc</code>-file system
+* FreeBSD, Mac OS X
+** ''libkvm''
+* AIX
+** <code>&lt;procinfo.h&gt;</code>
+
+[[Category:Plugins]]
+[[Category:Version 4.9]]
+{{DEFAULTSORT:Processes}}

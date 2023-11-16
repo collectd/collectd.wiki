@@ -1,0 +1,24 @@
+{{Infobox Plugin
+  | Name=Serial
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.3}}
+  | Copyright=''2005–2006'' David Bacher
+  | License={{GPLv2+}}
+  | Manpage=''n/a''
+}}
+The '''Serial plugin''' collects the traffic on serial interfaces.
+
+== Example graphs ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* Linux
+** <code>/proc/tty/driver/serial</code> or
+** <code>/proc/tty/driver/ttyS</code>
+
+[[Category:Plugins]]
+[[Category:Plugins requiring privileges]]
+{{DEFAULTSORT:Serial}}

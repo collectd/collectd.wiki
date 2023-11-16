@@ -1,0 +1,34 @@
+{{Infobox Plugin
+  | Name=MIC
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.4}}
+  | Copyright=''2013'' Battelle Memorial Institute
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_mic}}
+}}
+The '''MIC plugin''' collects statistics about Intel ''Many Integrated Core'' (MIC) systems. Metrics collected are CPU utilization, memory utilization, temperatures and power consumption.
+
+== Synopsis ==
+
+ <Plugin "mic">
+   ShowCPU true
+   ShowTemperatures true
+   
+   Temperature "die"
+   Temperature "devmem"
+   Temperature "fin"
+   Temperature "fout"
+ </Plugin>
+
+== Example graph ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* MIC Access SDK
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Mic}}

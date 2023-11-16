@@ -1,0 +1,29 @@
+{{Infobox Plugin
+  | Name=thermal
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.5}}
+  | Copyright=''2008'' Michał Mirosław
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_thermal}}
+}}
+The '''thermal plugin''' reads ACPI thermal zone information from the <code>sysfs</code> or <code>procfs</code> file system, i.&nbsp;e. mostly system temperature information.
+
+== Synopsis ==
+
+ <Plugin "thermal">
+   Device "foo0"
+   IgnoreSelected false
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* Linux
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Thermal}}

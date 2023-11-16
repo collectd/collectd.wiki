@@ -1,0 +1,31 @@
+{{Infobox Plugin
+  | Name=TokyoTyrant
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status= {{supported}}
+  | FirstVersion={{Version|4.8}}
+  | Copyright=''2009'' Paul Sadauskas
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_tokyotyrant}}
+}}
+The '''TokyoTyrant plugin''' reads the number of records and file size from a running ''Tokyo Tyrant'' server.
+
+== Synopsis ==
+
+ LoadPlugin "tokyotyrant"
+ <Plugin "tokyotyrant">
+   Host "localhost"
+   Port "1978"
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* [http://tokyocabinet.sourceforge.net/ Tokyo Cabinet]
+* [http://tokyocabinet.sourceforge.net/tyrantdoc/ Tokyo Tyrant]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Tokyotyrant}}

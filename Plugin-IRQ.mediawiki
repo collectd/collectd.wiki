@@ -1,0 +1,30 @@
+{{Infobox Plugin
+  | Name=IRQ
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.0}}
+  | Copyright=''2007'' Peter Holik<br />''2007'' Florian octo Forster
+  | License={{GPLv2+}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_irq}}
+}}
+The '''IRQ plugin''' collects the number of times each interrupt has been handled by the operating system.
+
+== Synopsis ==
+
+ <Plugin "irq">
+   IRQ "23"
+   IgnoreSelected true
+ </Plugin>
+
+== Example graphs ==
+
+[[Image:IRQ.png]]
+
+== Dependencies ==
+
+* Linux
+** <code>/proc</code>-file system
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Irq}}

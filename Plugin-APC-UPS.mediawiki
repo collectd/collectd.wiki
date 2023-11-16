@@ -1,0 +1,36 @@
+{{Infobox Plugin
+  | Name=APC UPS
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.10}}
+  | Copyright=''1996–1999'' Andre M. Hedrick<br />''2000–2004'' Kern Sibbald<br />''2006'' Anthony Gialluca<br />''2006–2007'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_apcups}}
+}}
+The '''APC UPS plugin''' connects to an instance of [http://www.apcupsd.com/ Apcupsd] to read various statistics about a connected <em>uninterruptible power supply</em> (UPS), such as voltage, load, etc.
+
+== Synopsis ==
+
+ <Plugin "apcups">
+   Host "localhost"
+   Port "3551"
+ </Plugin>
+
+== Example graphs ==
+[[File:percent-load.png]]
+
+[[File:time-left.png]]
+
+[[File:voltage-input.png]]
+
+== Dependencies ==
+
+* <em>None</em>
+
+== See also ==
+
+* [[Plugin:NUT|NUT plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Apc ups}}

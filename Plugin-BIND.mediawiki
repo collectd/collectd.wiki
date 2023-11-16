@@ -1,0 +1,91 @@
+{{Infobox Plugin
+  | Name=BIND
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.6}}
+  | Copyright=''2009'' Bruno Prémont<br />''2009'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_bind}}
+}}
+== Description ==
+
+Starting with [https://www.isc.org/software/bind BIND 9.5.0], the most widely used DNS server software provides [https://www.isc.org/software/bind/documentation/arm95#id2593121 extensive statistics] about queries, responses and lots of other information. The <em>BIND</em> plugin retrieves this information that's encoded in XML and provided via HTTP and submits the values to collectd.
+
+This differs from the approach taken by the [[Plugin:DNS|DNS]] plugin: The <em>DNS</em> plugin uses <em>libpcap</em> to capture (“sniff”) the network traffic and analyzes the DNS packets itself. Because it received the information from the <em>BIND</em> daemon, the <em>BIND</em> plugin can provide a level of detail the <em>DNS</em> plugin can't achieve, because it's missing the required information or acquiring that information would be too hard.
+
+To see all the statistics provided by BIND, configure the <em>statistics-channels</em> as outlined below and point an XML-enabled browser to the appropriate port, for example [http://localhost:8053/ http://localhost:8053/]. The statistics recognized and handled by <em>collectd</em> are:
+
+=== Global statistics ===
+
+*OpCodes
+*Query types (A, MX, AAAA, …)
+*Overall server statistics (#Queries, #Responses, …)
+*Zone maintenance statistics (#Notifications, #Updates, …)
+*Resolver statistics (usually empty)
+*Memory statistics
+
+=== Per-view statistics ===
+
+*Query types
+*Resolver statistics (#Queries, #Responses, #NXDOMAIN, …)
+*RR-set cache statistics (#entries by type)
+
+=== Per-zone statistics ===
+
+*Overall statistics (Success, #NXRRSET, …)
+
+== Synopsis ==
+
+BIND configuration:
+
+ statistics-channels {
+   inet 127.0.0.1 port 8053;
+ };
+
+collectd configuration:
+
+ <Plugin "bind">
+   <nowiki>URL "http://localhost:8053/"</nowiki>
+   OpCodes         true
+   QTypes          true
+   
+   ServerStats     true
+   ZoneMaintStats  true
+   ResolverStats   false
+   MemoryStats     true
+   
+   <View "_default">
+     QTypes        true
+     ResolverStats true
+     CacheRRSets   true
+     
+     Zone "127.in-addr.arpa/IN"
+   </View>
+ </Plugin>
+
+== Example graphs ==
+
+Resolver specific graphs
+
+[[Image:Bind_resolver_cache.png|Resolver cache hits]]
+[[Image:Bind_resolver_qtype.png|Queries hitting resolver]]
+[[Image:Bind_resolver_lookup_responses.png‎|Responses to resolver]]
+[[Image:Bind_resolver_rcode.png|RCode of response to resolver]]
+
+Global statistics
+
+[[Image:Bind_global_query.png|Queries agains auth server]]
+[[Image:Bind_global_rcode.png‎|Responses of auth server]]
+
+== Dependencies ==
+
+* [http://curl.haxx.se/libcurl/ libcurl]
+* [http://xmlsoft.org/ libxml2]
+
+== See also ==
+
+* [[Plugin:DNS|DNS plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Bind}}

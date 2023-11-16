@@ -1,0 +1,61 @@
+{{Infobox Plugin
+  | Name=Write MongoDB
+  | Type=write
+  | Callbacks={{Callback|config}}, {{Callback|write}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.1}}
+  | Copyright=''2010'' Akkarit Sangpetch<br />''2010'' [[User:Octo|Florian Forster]]<br />''2012'' Chris Lundquist
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_write_mongodb}}
+}}
+The '''Write MongoDB plugin''' writes data collected by ''collectd'' to an instance of ''MongoDB'', a schema-less "NoSQL" database.
+
+== Synopsis ==
+
+ <Plugin "write_mongodb">
+   <Node "default">
+     Host "localhost"
+     Port     "27017"
+     Timeout    2000
+     StoreRates true
+   </Node>
+ </Plugin>
+
+This will register a writer with the following name:
+ write_mongodb/localhost
+
+== Example data ==
+
+Data is added to the ''collectd.${plugin}'' "collection". They currently have the following format:
+
+<source lang="javascript">
+ /* Collection "collectd.${plugin}" = */
+ {
+   "time": 1330940612.932, /* BSON date (UTC milliseconds) */
+   "host": "localhost",    /* string */
+   "plugin_instance": "",  /* string */
+   "type": "load",         /* string */
+   "type_instance": "",    /* string */
+   "values": [             /* array of numbers */
+     0.42, 0.37, 0.11
+   ],
+   "dstypes": [            /* array of strings */
+     "gauge", "gauge", "gauge"
+   ],
+   "dsnames": [            /* array of strings */
+     "shortterm", "midterm", "longterm"
+   ]
+ }
+</source>
+
+== Dependencies ==
+
+* ''libmongoc''<br />https://github.com/mongodb/mongo-c-driver
+
+== See also ==
+
+* [http://www.mongodb.org/ MongoDB project site]
+* {{Plugin|MongoDB}}
+* {{Plugin|Write Redis}}
+
+{{DEFAULTSORT:Write mongodb}}

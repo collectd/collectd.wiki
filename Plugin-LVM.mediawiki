@@ -1,0 +1,29 @@
+{{Infobox Plugin
+  | Name=LVM
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{deprecated}}
+  | FirstVersion={{Version|5.4}}
+  | Copyright=''2013'' Chad Malfait
+  | License={{GPLv2}}
+  | Manpage=''n/a''
+}}
+The '''LVM plugin''' collects the size of ''logical volumes'' (LV) and free space inside a ''volume group'' (VG) from Linux' ''Logical Volume Manager'' (LVM).
+
+NOTE: This plugin was removed in {{Version|5.11}}
+ 
+== Example graph ==
+
+Example from Grafana 5.1.x with graphite data source; white theme.
+
+[[File:Collectd.lvm.example.1.png]]
+[[File:Collectd.lvm.example.2.png]]
+
+[[File:Collectd.lvm.example.3.png|1280px]]
+
+== Dependencies ==
+
+* ''lvm2app'' library
+
+{{DEFAULTSORT:Lvm}}
+[[Category:Plugins]]

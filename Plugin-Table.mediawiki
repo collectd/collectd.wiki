@@ -1,0 +1,44 @@
+{{Infobox Plugin
+  | Name=Table
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.7}}
+  | Copyright=''2009'' Sebastian Harl
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_table}}
+}}
+The '''Table plugin''' parses table-like structured plain text files. This allows to parse many files found under <code>/proc</code> on Linux systems.
+
+== Synopsis ==
+
+ <Plugin "table">
+   &lt;Table "/proc/slabinfo"&gt;
+     Instance "slabinfo"
+     Separator " "
+     <Result>
+       Type gauge
+       InstancePrefix "active_objs"
+       InstancesFrom 0
+       ValuesFrom 1
+     </Result>
+     <Result>
+       Type gauge
+       InstancePrefix "objperslab"
+       InstancesFrom 0
+       ValuesFrom 4
+     </Result>
+   &lt;/Table&gt;
+ </Plugin>
+
+== Example graph ==
+
+[[Image:Plugin-table.png]]
+
+== Dependencies ==
+
+* ''none''
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Table}}

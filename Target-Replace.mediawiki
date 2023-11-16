@@ -1,0 +1,30 @@
+{{Infobox Target
+  | Name=Replace
+  | Status= {{supported}}
+  | FirstVersion={{Version|4.6}}
+  | Copyright=''2008'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|available_targets}}
+}}
+== Description ==
+
+The '''Replace target''' uses <em>regular expressions</em> to substitute parts of an [[identifier]] with another string. It is similar to the <code>s///</code> command known from <em>sed(1)</em> and <em>Perl</em>. This plugin is using the <em>extended POSIX</em> flavor of regular expressions, see <em>regex(7)</em>.
+
+== Synopsis ==
+
+Please note that backslashes need to be escaped in the configuration.
+
+ <Target "replace">
+   # Replace "example.net" with "example.com"
+   Host "\\<example.net\\>" "example.com"
+   
+   # Strip "www." from hostnames
+   Host "\\<www\\." ""
+ </Target>
+
+== Dependencies ==
+
+* <em>none</em>
+
+[[Category:Targets]]
+{{DEFAULTSORT:Replace}}

@@ -1,0 +1,31 @@
+{{Infobox Plugin
+  | Name=Syslog
+  | Type=log
+  | Callbacks={{Callback|config}}, {{Callback|log}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|1.2}}
+  | Copyright=''2007'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_syslog}}
+}}
+The '''SysLog plugin''' receives log messages from the daemon and dispatches them to <em>syslog(3)</em>.  At version 5.1 and later, the Syslog plugin can also act as a consumer of [[Notifications_and_thresholds|Notifications]] if the ''NotifyLevel'' option is provided.
+
+Currently, using <tt>LogLevel "debug"</tt> is only valid if the collectd sources are built with <tt>-DCOLLECT_DEBUG</tt> at compilation time. 
+
+== Synopsis ==
+
+ <Plugin "syslog">
+   LogLevel "info"
+   NotifyLevel "OKAY"
+ </Plugin>
+
+== Dependencies ==
+
+* <em>syslog(3)</em>
+
+== See also ==
+
+* [[Plugin:LogFile|LogFile plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Syslog}}

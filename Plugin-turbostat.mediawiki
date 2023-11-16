@@ -1,0 +1,49 @@
+{{Infobox Plugin
+  | Name=Turbostat
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.5}}
+  | Copyright=''2013'' Len Brown
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_turbostat}}
+}}
+The Turbostat plugin reads CPU frequency and C-state residency on modern Intel turbo-capable processors. The plugin is based on 'turbostat' tool of the Linux kernel.
+
+== Synopsis ==
+
+ <Plugin turbostat>
+   #None of the following option should be set manually
+   #This plugin automatically detect most optimal options
+   #Only set values here if:
+   #- The module asks you to
+   #- You want to disable the collection of some data
+   #- Your (Intel) CPU is not supported (yet) by the module
+   #- The module generates a lot of errors 'MSR offset 0x... read failed'
+   #In the last two cases, please open a bug request
+   TCCActivationTemp "100"
+   CoreCstates "392"
+   PackageCstates "396"
+   SystemManagementInterrupt true
+   DigitalTemperatureSensor true
+   PackageThermalManagement true
+   RunningAveragePowerLimit "7"
+ </Plugin>
+
+== Example graphs ==
+
+Here are examples of produced data (using [https://github.com/Feandil/collectd-turbostat/tree/master/CGP-plugin CGP]).
+
+Example 1 (Small load): <br/>
+[[Image:turbostat_small_load.png]]
+
+Example 2: (Big compilation near the end): <br/>
+
+[[Image:turbostat_big_load.png]]
+
+== Dependencies ==
+* libcap-devel
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Turbostat}}

@@ -1,0 +1,52 @@
+{{Infobox Plugin
+  | Name=gmond
+  | Type=other
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.7}}
+  | Copyright=''2009'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage=''collectd.conf(5)''
+}}
+The '''gmond plugin''' subscribes to a [http://en.wikipedia.org/wiki/Multicast Multicast group] to receive data from <em>gmond</em>, the client daemon of the [http://ganglia.info/ Ganglia] project. These values are mapped to types known to <em>collectd</em> and submitted to the system.
+
+=== Built-in mappings ===
+
+To map data collected by <em>Ganglia</em> to <em>collectd's</em> “types”, some additional information is necessary. You can specify this information in the configuration file, but for some common data the appropriate information is already built-in. The Ganglia <em>metrics</em> that are understood without configuration are:
+; System load
+: load_one, load_five, load_fifteen
+; CPU usage
+: cpu_user, cpu_system, cpu_idle, cpu_nice, cpu_wio
+; Memory usage
+: mem_free, mem_shared, mem_buffers, mem_cached, mem_total
+; Network traffic (octets)
+: bytes_in, bytes_out
+; Network traffic (packets)
+: pkts_in, pkts_out
+
+== Synopsis ==
+
+ <Plugin "gmond">
+   MCReceiveFrom "239.2.11.71" "8649"
+   <Metric "swap_total">
+     Type "swap"
+     TypeInstance "total"
+     DataSource "value"
+   </Metric>
+   <Metric "swap_free">
+     Type "swap"
+     TypeInstance "free"
+     DataSource "value"
+   </Metric>
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* <em>libganglia</em>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Gmond}}

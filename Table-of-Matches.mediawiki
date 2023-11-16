@@ -1,0 +1,37 @@
+Matches currently available:
+
+{| class="sortable with_background"
+|-
+! Name
+! Manpage
+! Available since
+|-
+| [[Match:Empty Counter|Empty Counter]]
+| {{Manpage|collectd.conf|5|item_empty_counter}}
+| 4.8
+|-
+| [[Match:Hashed|Hashed]]
+| {{Manpage|collectd.conf|5|item_hashed}}
+| 4.9
+|-
+| [[Match:RegEx|RegEx]]
+| {{Manpage|collectd.conf|5|item_regex}}
+| 4.6
+|-
+| [[Match:TimeDiff|TimeDiff]]
+| {{Manpage|collectd.conf|5|item_timediff}}
+| 4.6
+|-
+| [[Match:Value|Value]]
+| {{Manpage|collectd.conf|5|item_value}}
+| 4.6
+|-
+|}
+
+== See also ==
+
+* [[Table of Plugins]]
+* [[Table of Targets]]
+* [[Chains]] – in-depth explanation of the filter subsystem.
+
+[[Category:Matches]]

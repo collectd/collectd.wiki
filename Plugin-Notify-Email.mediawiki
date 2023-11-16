@@ -1,0 +1,28 @@
+{{Infobox Plugin
+  | Name=Notify Email
+  | Type=notification
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|notification}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.5}}
+  | Copyright=''2008'' Oleg King<br />''2008'' Florian octo Forster
+  | License={{GPLv2+}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_notify_email}}
+}}
+The '''Notify Email plugin''' uses [http://www.stafford.uklinux.net/libesmtp/ libESMTP] to send notifications to a configured email address(es).
+
+{{Generic Plugin|notify_email}}
+
+== Synopsis ==
+
+ <Plugin "notify_email">
+   From "collectd@somewhere"
+   Recipient "admin0@somewhere"
+   Recipient "admin1@somewhere"
+ </Plugin>
+
+== Dependencies ==
+
+* [http://www.stafford.uklinux.net/libesmtp/ libESMTP]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Notify email}}

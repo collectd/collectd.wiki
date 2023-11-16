@@ -1,0 +1,12 @@
+{{Navbox Version 3}}
+== Changes ==
+
+=== Release 3.0.0 ===
+
+Released on ''Friday, September 30, 2005''.
+
+* The ability to send/receive data to/from the [[Plugin:Network|network]] (think multicast) has been added.
+* Modules have been split up into shared libraries can be loaded at runtime. The biggest advantage is that the core program doesn't need to be linked against an external library.
+* A patch by ''George Kargiotakis'' has been applied: It fixes the [[Plugin:Sensors|sensors]] behavior when more than one sensor is being queried.
+
+[[Category:Version 3.0]]

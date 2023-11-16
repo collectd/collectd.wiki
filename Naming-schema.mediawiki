@@ -1,0 +1,50 @@
+''collectd'' uses are very powerful naming schema to identify each statistics value. It has been proven very generic and flexible, but may be confusing at first, especially to new plugin authors. This page tries to explain the schema in more detail.
+
+== Terminology ==
+
+Unfortunately it's necessary to get some terminology sorted out first: The main data type ''collectd'' handles when passing performance data around is a ''[[value list]]'' which we usually call ''“value”'' for short. The data type is called <code>[[value_list_t]]</code> and is defined in {{GitFile|src/plugin.h}}. The name ''value list'' is no mistake: It may consist of more than one actual data points. So keep in mind that we talk about a ''value'' but usually mean a group of values.
+
+== Identifier ==
+
+A ''value'' is identified by a unique name, which we usually call ''“identifier”''. The ''identifier'' consists of five parts, two of which are optional:
+* host
+* plugin
+* plugin instance ''(optional)''
+* type
+* type instance ''(optional)''
+
+Each field is basically a free-text field, though certain limitations apply:
+* Each field has a fixed maximum length. Currently this limit is 63&nbsp;characters, but may be extended in the future.
+* The fields ''host'', ''plugin instance'', and ''type instance'' may use all ASCII characters except the null-byte and the slash character (‘/’).
+* The fields ''plugin'' and ''type'' may use all ASCII characters except null-byte, the slash character (‘/’), and the dash character (‘-’).
+
+=== Serialization ===
+
+The serialized form of the identifier is:
+ host "/" plugin ["-" plugin instance] "/" type ["-" type instance]
+
+You can use the <code>format_name</code> function and the <code>FORMAT_VL</code> macro (both declared in {{GitFile|src/common.h}}) to serialize an identifier.
+
+Because no field may contain the slash character and the ''plugin'' and ''type'' fields may not contain the dash character, parsing the serialized form is easily possible. You can use the <code>parse_identifier</code> function (declared in {{GitFile|src/common.h}}) to do this.
+
+=== Examples ===
+
+These are a few examples of valid identifiers.
+* <code>leeloo/cpu-0/cpu-idle</code>
+* <code>alyja/memory/memory-used</code>
+* <code>wanda/disk-hdc1/disk_octets</code>
+* <code>leeloo/load/load</code>
+
+== Plugin instance and type instance ==
+
+The difference of the ''plugin instance'' field and the ''type instance'' field is not very intuitive.
+
+The idea is basically to group values belonging to one another using the same '''plugin instance'''. Take the [[Plugin:Disk|Disk]] plugin, for example: The ''plugin instance'' is set to the name of the disk or partition, grouping the ''values'' belonging together, for example the number of bytes and the number of operations.
+
+The '''type instance''' is used to separate ''values'' of identical ''type'' which nonetheless belong to one another. The [[Plugin:Memory|Memory]] plugin is an example of this: All ''values'' are of ''type'' “memory” and the ''type instance'' is set to “used”, “free”, etc. to describe the data contained in the file further. Using the ''plugin instance'' here would not be correct, because all files belong to the same physical memory.
+
+An example which combines both fields would be the [[Plugin:CPU|CPU]] plugin: ''Values'' for each CPU are grouped using the ''plugin instance''. Since all ''values'' are of ''type'' “cpu”, the ''type instance'' is used to specify which data is contained, “user”, “idle”, etc.
+
+Unfortunately, not all plugins use this correctly. The [[Plugin:Interface|Interface]] plugin sets the ''type instance'' to the name of the interface, when in fact it should use the ''plugin instance'' for this. Changing such mistakes is a backwards incompatible change, however, and is therefore on [[Plans for 5.0|our ToDo-list for the next major version]].
+
+[[Category:Development]]

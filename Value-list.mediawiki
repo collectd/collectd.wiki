@@ -1,0 +1,59 @@
+{{DISPLAYTITLE:value_list_t}}
+The '''<code>value_list_t</code>''' data structure is ''the'' main data structure because it is used to pass measured values around inside the daemon. It is often accompanied by <code>[[data_set_t]]</code> which is used to describe the stored values in more detail.
+
+The following information is included in the data structure:
+
+* One or more values of [[data source]]s of undefined type. Only the number of values is included in the structure. What type a specific ''data source'' has (for example <code>GAUGE</code> or <code>COUNTER</code>) is described by the <code>[[data_set_t]]</code> structure.
+* Fields to uniquely [[Naming schema|identify]] the value.
+* The [[High resolution time format|timestamp]] at which the value was collected.
+* The [[interval]] in which new values are to be expected.
+* A pointer to a [[Meta Data Interface|meta data]] structure.
+
+The structure is defined in {{GitFile|src/plugin.h}}. It should be initialized using <code>VALUE_LIST_INIT</code> or <code>VALUE_LIST_STATIC</code>.
+
+== Definition of the struct ==
+
+The structure is defined in {{GitFile|src/plugin.h}} as follows:
+
+<source lang="c">
+ struct value_list_s
+ {
+   value_t *values;
+   int      values_len;
+   cdtime_t time;
+   cdtime_t interval;
+   char     host[DATA_MAX_NAME_LEN];
+   char     plugin[DATA_MAX_NAME_LEN];
+   char     plugin_instance[DATA_MAX_NAME_LEN];
+   char     type[DATA_MAX_NAME_LEN];
+   char     type_instance[DATA_MAX_NAME_LEN];
+   meta_data_t *meta;
+ };
+ typedef struct value_list_s value_list_t;
+</source>
+
+== Example ==
+
+<source lang="c">
+ static void submit (int cpu_num, const char *type_instance, counter_t value)
+ {
+   value_t values[1];
+   value_list_t vl = VALUE_LIST_INIT;
+ 
+   values[0].counter = value;
+ 
+   vl.values = values;
+   vl.values_len = 1;
+   sstrncpy (vl.host, hostname_g, sizeof (vl.host));
+   sstrncpy (vl.plugin, "cpu", sizeof (vl.plugin));
+   ssnprintf (vl.plugin_instance, sizeof (vl.plugin_instance),
+       "%i", cpu_num);
+   sstrncpy (vl.type, "cpu", sizeof (vl.type));
+   sstrncpy (vl.type_instance, type_instance, sizeof (vl.type_instance));
+ 
+   plugin_dispatch_values (&vl);
+ }
+</source>
+This example initializes, fills and dispatches a ''value_list_t'' data structure as seen in nearly every ''collectd'' [[Table of Plugins|plugin]]. Please note that neither <code>vl.interval</code> nor <code>vl.time</code> are filled in. In this case the value of <code>interval_g</code> and <code>cdtime()</code> ("now") will be filled in by <code>plugin_dispatch_values()</code>. This is the recommended behavior if these values are applicable.
+
+[[Category:Development]]

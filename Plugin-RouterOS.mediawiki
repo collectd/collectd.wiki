@@ -1,0 +1,48 @@
+{{Infobox Plugin
+  | Name=RouterOS
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.9}}
+  | Copyright=''2009–2010'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_routeros}}
+}}
+The '''RouterOS plugin''' connects to a device running ''RouterOS'', the Linux-based operating system for routers by ''MikroTik''. The plugin uses ''librouteros'' to connect and reads information about the interfaces and wireless connections of the device. The configuration supports querying multiple routers.
+
+{{Generic Plugin|routeros}}
+
+== Synopsis ==
+
+ <Plugin "routeros">
+   <Router>
+     Host "router0.example.com"
+     User "collectd"
+     Password "secr3t"
+   </Router>
+   <Router>
+     Host "router1.example.com"
+     User "collectd"
+     Password "5ecret"
+   </Router>
+ </Plugin>
+
+== Example graph ==
+
+[[File:Plugin-routeros-bitrate.png]]
+[[File:Plugin-routeros-signal quality.png]]
+[[File:Plugin-routeros-snr.png]]
+
+== Dependencies ==
+
+* [http://verplant.org/librouteros/ librouteros]
+
+== See also ==
+
+* [http://www.mikrotik.com/ MikroTik's homepage]
+* [http://wiki.mikrotik.com/wiki/MikroTik_RouterOS Page “MikroTik RouterOS”] in MikroTik's wiki
+* [http://wiki.mikrotik.com/wiki/Librouteros Page “librouteros”] in MikroTik's wiki
+* [http://forum.mikrotik.com/viewtopic.php?f=2&t=37120 Announcement in the MikroTik forum]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Routeros}}

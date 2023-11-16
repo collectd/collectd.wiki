@@ -1,0 +1,45 @@
+{{Infobox Plugin
+  | Name=OpenVZ
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.9}}
+  | Copyright=''2009'' Jonathan Kolb<br />''2009'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd-perl|5}}
+}}
+The '''OpenVZ plugin''' emulates several of the standard plugins available for ''collectd'' for each ''Virtual Environment'' (VE) on a host.  Current plugins emulated are [[Plugin:Interface|interface]], [[Plugin:CPU|cpu]], [[Plugin:DF|df]], [[Plugin:Load|load]], [[Plugin:Processes|processes]], and [[Plugin:Users|users]].  No configuration is currently supported.  The plugin will use the friendly name (set by <code>vzctl set --name</code>) for the reporting host field.
+
+== Synopsis ==
+ 
+ <LoadPlugin "perl">
+   Globals true
+ </LoadPlugin>
+ 
+ <Plugin "perl">
+   BaseName "Collectd::Plugins"
+   LoadPlugin "OpenVZ"
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Caveats ==
+
+=== Globals ===
+
+If using versions [[Version 4.9|4.9]] or [[Version 4.10|4.10]], be sure to load the {{Plugin|Perl}} with the ''Globals'' option set to ''true''. Otherwise the OpenVZ module will ''not'' work properly. The appropriate configuration for loading the ''Perl plugin'' is:
+
+ <LoadPlugin "perl">
+   Globals true
+ </LoadPlugin>
+
+Versions before 4.9 don't support this option; it's possible the ''OpenVZ plugin'' doesn't work with these versions of ''collectd''. [[Version 5.0]] and later will automatically set this flag for the ''Perl plugin'', so the above syntax isn't required but still legal.
+
+== Dependencies ==
+
+* [[Plugin:Perl|Perl plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Openvz}}

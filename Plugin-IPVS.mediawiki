@@ -1,0 +1,23 @@
+{{Infobox Plugin
+  | Name=IPVS
+  | Type=read
+  | Callbacks={{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.2}}
+  | Copyright=''1997'' Steven Clarke<br />''1998–2004'' Wensong Zhang<br />''2003–2004'' Peter Kese<br />''2007'' Sebastian Harl
+  | License={{GPLv2}}
+  | Manpage=''n/a''
+}}
+The '''IPVS plugin''' extracts statistics from [http://www.linuxvirtualserver.org/software/ipvs.html IP Virtual Server] (IPVS), the transport-layer load-balancer of the [http://www.linuxvirtualserver.org/ Linux Virtual Server] (LVS) project. It stores traffic and connections history for each of the <em>Real Servers</em> (RS) behind a local <em>Virtual Server</em> (VS). collectd must be run on <em>Directors</em> (in LVS jargon).
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* <code>&lt;net/ip_vs.h&gt;</code> or <code>&lt;ip_vs.h&gt;</code><br />These header files are part of the Linux kernel. To build this plugin, you need to install the kernel headers or the kernel sources and make sure the ''configure'' script looks in the right place. By default the configure script looks in <code>"/lib/modules/`uname -r`/source"</code>. You can use the <code>KERNEL_DIR</code> environment variable to customize this behavior.
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Ipvs}}

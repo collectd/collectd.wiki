@@ -1,0 +1,111 @@
+{{Navbox Version 4}}
+'''Version 4.8''' has been released on ''Sunday, September&nbsp;13<sup>th</sup>''. The newest release of this version is ''4.8.3'' which was released on ''January&nbsp;14<sup>th</sup>''. Support for this version has ended. 
+
+== New features ==
+
+The following features first appeared in ''version 4.8''. This list is imported from the [[Roadmap]] page.
+
+=== [[Plugin:cURL-JSON|cURL-JSON]] plugin ===
+
+The ''cURL-JSON'' plugin queries JSON data using ''cURL'' and parses it using ''YAJL'',  similar to the [[Plugin:cURL|cURL]] and [[Plugin:memcachec|memcachec]] plugins. This can be used to query ''CouchDB'' instances. The plugin has been written by ''Doug MacEachern''.
+
+=== [[Plugin:olsrd|olsrd]] plugin ===
+
+The ''olsrd'' plugin queries information about meshed networks from the ''Optimized Link State Routing daemon'' (olsrd).
+
+=== Introduce a <code>DERIVE</code> data source type ===
+
+In order to handle counter resets more gracefully, <code>DERIVE</code> and <code>ABSOLUTE</code> data sources have been added in addition to the already existing data source types. The initial patch was written by ''Mariusz Gronczewski''.
+
+=== [[Plugin:TokyoTyrant|TokyoTyrant]] plugin ===
+
+Plugin to use [http://tokyocabinet.sourceforge.net/tyrantdoc/ TokyoTyrant] to collect information about a [http://tokyocabinet.sourceforge.net/ Tokyo Cabinet] database. The plugin was written by ''Paul Sadauskas''.
+:''See also:'' [http://github.com/absperf/collectd/commits/tokyotyrant Paul's Git repository]
+
+=== [[Match:Empty Counter|Empty Counter]] match ===
+
+This simple match can be used to match counters with a counter reading of zero. The intention is to be able to discard inactive counters.
+
+=== Meta data ===
+
+[[Meta Data Interface|Meta data]] has been added to the <code>[[value_list_t]]</code> structure in {{GitFile|src/plugin.h}} and the <code>[[cache_entry_t]]</code> structure in {{GitFile|src/utils_cache.c}}. This allows to attach meta data to a specific value list as it is passed around the daemon as well as attaching data to the identifier using the [[global cache]].
+
+=== [[Plugin:MadWifi|MadWifi]] plugin ===
+
+''Ondrej Zajicek'' writes:
+:''“I am developing a Collectd plugin for Madwifi (a driver for Atheros wifi cards). Madwifi driver allows to run wireless cards in AP mode and have several private ioctls to acquire statistics about stations assciated to that AP, so standard wireless plugin is completely inadequate in that case.”''
+The plugin has been commited to {{GitBranch|master}} on August 11<sup>th</sup>.
+
+=== [[Plugin:GenericJMX|GenericJMX]] plugin ===
+
+A [[Plugin:Java|Java-based]] plugin to read values from the ''Java Management Extensions'' (JMX). JMX is a generic framework to provide and query various management information. The interface is used by Java processes to provide internal statistics as well as by the ''Java Virtual Machine'' (JVM) to provide information about the memory used, threads and so on. The configuration is demonstrated in the {{GitFile|contrib/GenericJMX.conf}} file. Written by [[User:Octo|octo]], tested (also) by [http://mspo.com Matthew Sporleder].
+
+=== [[Plugin:RRDtool|RRDtool plugin]]: Random timeouts ===
+
+Adding random delays when writing values to RRD files helps to avoid sudden load peaks which appear when all data times out at the same time. Written and tested by ''Mariusz Gronczewski''.
+
+=== [[Plugin:Write HTTP|Write HTTP plugin]] ===
+
+Plugin to send data via HTTP POST requests to a web-server&nbsp;/ CGI-script. Written by ''Paul Sadauskas''.
+
+=== [[Plugin:ZFS ARC|ZFS ARC plugin]] ===
+
+This new plugin queries ZFS' ''Adaptive Replacement Cache'' (ARC). The patch was provided by ''Anthony Dewhurst'' (''Dagger'' in IRC) on August&nbsp;1<sup>st</sup>. It was merged to ''master'' on August&nbsp;30<sup>th</sup>.
+
+== Changes ==
+
+=== Release 4.8.0 ===
+
+Released on ''Sunday, September 13, 2009''.
+
+* ''collectd:'' Two new [[data source]] types, <code>DERIVE</code> and <code>ABSOLUTE</code>, have been added. <code>DERIVE</code> can be used for counters that are reset occasionally. Thanks to ''Mariusz Gronczewski'' for implementing this.
+* ''thresholds:'' The advanced threshold options “Percentage”, “Hits”, and “Hysteresis” have been added. Thanks to ''Andrés J. Díaz'' for hit patches.
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: The new cURL-JSON plugin reads JSON files using the cURL library and parses the contents according to user specification. Among other things, this allows to read statistics from a ''CouchDB'' instance. Thanks to ''Doug MacEachern'' for the patch.
+* [[Plugin:DF|DF plugin]]: Using the new “ReportByDevice” option the device rather than the mount point can be used to identify partitions. Thanks to ''Paul Sadauskas'' for the patch.
+* [[Plugin:DNS|DNS plugin]]: The possibility to ignore numeric QTypes has been added. Thanks to ''Mirko Buffoni'' for the patch.
+* [[Plugin:GenericJMX|GenericJMX plugin]]: The new, Java-based GenericJMX plugin allows to query arbitrary data from a Java process using the ''Java Management Extensions'' (JMX).
+* [[Plugin:MadWifi|MadWifi plugin]]: The new MadWifi plugin collects information about Atheros wireless LAN chipsets from the MadWifi driver. Thanks to ''Ondrej Zajicek'' for his patches.
+* [[Plugin:Network|Network plugin]]: The receive- and send-buffer-sizes have been made configurable, allowing for bigger and smaller packets. Thanks to ''Aman Gupta'' for the patch.
+* [[Plugin:olsrd|olsrd plugin]]: The new OLSR plugin queries routing information from the ''Optimized Link State Routing'' daemon.
+* [[Plugin:RRDtool|RRDtool plugin]]: A new configuration option allows to define a random write delay when writing RRD files. This spreads the load created by writing RRD files more evenly. Thanks to ''Mariusz Gronczewski'' for the patch.
+* [[Plugin:Swap|Swap plugin]]: The possibility to collect swapped in/out pages has been added to the Swap plugin. Thanks to ''Stefan Völkel'' for the patch.
+* [[Plugin:TokyoTyrant|TokyoTyrant plugin]]: The new TokyoTyrant plugin reads the number of records and file size from a running Tokyo Tyrant server. Thanks to ''Paul Sadauskas'' for the patch.
+* [[Plugin:UnixSock|UnixSock plugin]]: Add the <code>GETTHRESHOLD</code> command. This command can be used to query the thresholds configured for a particular [[identifier]].
+* [[Plugin:Write HTTP|Write HTTP plugin]]: The new Write HTTP plugin sends the values collected by collectd to a web-server using HTTP POST requests. Thanks to ''Paul Sadauskas'' for the patch.
+* [[Plugin:ZFS ARC|ZFS ARC plugin]]: The new ZFS&nbsp;ARC plugin collects information about the ''Adaptive Replacement Cache'' (ARC) of the ''Zeta File-System'' (ZFS). Thanks to ''Anthony Dewhurst'' for the patch.
+* [[Match:Empty Counter|Empty Counter match]]: The new Empty Counter match matches value lists, where at least one data source is of type <code>COUNTER</code> and the counter value of all counter data sources is zero.
+
+=== Release 4.8.1 ===
+
+Released on ''Sunday, October 04, 2009''.
+
+* ''Build system:'' Issues when building the [[Plugin:IPTables|IPTables plugin]] have been fixed.
+* [[Plugin:Exec|Exec plugin]]: Clear the signal block mask before calling ''exec(2)''.
+* [[Plugin:Perl|Perl plugin]]: Declare the <code>environ</code> variable. This solves build issues on some platforms.
+* [[Plugin:Processes|Processes plugin]]: Remove unnecessary call of ''realloc(3)''. Thanks to ''Andrés&nbsp;J. Díaz'' for the patch.
+* [[Plugin:UnixSock|UnixSock plugin]]: Fix a (well hidden) race condition related to file descriptor handling.
+
+=== Release 4.8.2 ===
+
+Released on ''Friday, December 18, 2009''.
+
+* ''Build system'', {{Plugin|Java}}: Don't use “find -L” to search for Java headers, because it's a GNU extension.
+* ''Build system:'' Support for parallel builds has been improved. Thanks ''Sebastian Harl'' and ''Stefan Völkel'' for looking into this.
+* ''collectd:'' Print error messages to <code>STDERR</code> if no log plugin has been loaded.
+* [[Plugin:GenericJMX|GenericJMX plugin]]: Close and re-open the connection upon I/O-errors.
+* [[Plugin:gmond|gmond plugin]]: Fix typos which caused syntax errors.
+* [[Plugin:Memory|Memory plugin]]: Handling of &gt;4 Gbyte of memory under Mac OS&nbsp;X has been fixed.
+* [[Plugin:Network|Network plugin]]: The license has been changed to LGPL&nbsp;2.1.
+* [[Plugin:Oracle|Oracle plugin]]: Reconnect to the database if the connection dies.
+* [[Plugin:RRDCacheD|RRDCacheD plugin]]: Work-around for a bug in RRDtool&nbsp;1.4rc2 has been added.
+* [[Plugin:SNMP|SNMP plugin]]: Handling of negative values has been fixed. Strings containing control characters are now interpreted as hex-strings.
+* [[Plugin:UnixSock|UnixSock plugin]]: A memory leak in the <code>LISTVAL</code> command has been fixed. Thanks to ''Ben Knight'' for his patch.
+
+=== Release 4.8.3 ===
+
+Released on ''Thursday, January 14, 2010''.
+
+* ''Documentation:'' Some manpage fixes.
+* {{Plugin|RRDtool}}: Fix a bug with random write timeouts. Due to an incorrect initialization some files may be suspended basically indefinitely. After flushing the files they were written regularly again.
+
+[[Category:Version 4.8]]

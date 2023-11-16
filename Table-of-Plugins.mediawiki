@@ -1,0 +1,872 @@
+Plugins currently available:
+
+{| class="sortable with_background"
+|-
+! Name
+! Type
+! Manpage
+! Available since
+|-
+| {{Plugin|Aggregation}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_aggregation}}
+| [[Version 5.2|5.2]]
+|-
+| {{Plugin|AMQP}}
+| Read, Write
+| {{Manpage|collectd.conf|5|plugin_amqp}}
+| [[Version 5.0|5.0]]
+|-
+| {{Plugin|AMQP1}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_amqp1}}
+| [[Version 5.9|5.9]]
+|-
+| {{Plugin|Apache}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_apache}}
+| [[Version 3.9|3.9]]
+|-
+| {{Plugin|APC UPS}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_apcups}}
+| [[Version 3.10|3.10]]
+|-
+| {{Plugin|Apple Sensors}}
+| Read
+|
+| [[Version 3.9|3.9]]
+|-
+| {{Plugin|Aquaero}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_aquaero}}
+| [[Version 5.4|5.4]]
+|-
+| {{Plugin|Ascent}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ascent}}
+| [[Version 4.4|4.4]]
+|-
+| {{Plugin|Barometer}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_barometer}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|Battery}}
+| Read
+|
+| [[Version 3.7|3.7]]
+|-
+| {{Plugin|BIND}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_bind}}
+| [[Version 4.6|4.6]]
+|-
+| {{Plugin|Buddyinfo}}
+| Read
+| 
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|capabilities}}
+| Read
+|
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|Carbon}}
+| Write
+|
+| [[Version 4.9|4.9]]
+|-
+| {{Plugin|Ceph}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ceph}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|cgroups}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_cgroups}}
+| [[Version 5.4|5.4]]
+|-
+| {{Plugin|Chrony}}
+| Read
+|
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|connectivity}}
+| Read
+|
+| [[Version 5.10|5.10]]
+|-
+| {{Plugin|ConnTrack}}
+| Read
+|
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|ContextSwitch}}
+| Read
+|
+| [[Version 4.9|4.9]]
+|-
+| {{Plugin|CPU}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_cpu}}
+| [[Version 1.3|1.3]]
+|-
+| {{Plugin|CPUFreq}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_cpufreq}}
+| [[Version 3.4|3.4]]
+|-
+| {{Plugin|cpusleep}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_cpusleep}}
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|CSV}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_csv}}
+| [[Version 4.0|4.0]]
+|-
+| {{Plugin|cURL}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_curl}}
+| [[Version 4.6|4.6]]
+|-
+| {{Plugin|cURL-JSON}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_curl_json}}
+| [[Version 4.8|4.8]]
+|-
+| {{Plugin|cURL-XML}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_curl_xml}}
+| [[Version 4.10|4.10]]
+|-
+| {{Plugin|CvmFS}}
+| Read
+| 
+| [[Version 5.8|5.8]]
+|-
+| {{Plugin|DBI}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_dbi}}
+| [[Version 4.6|4.6]]
+|-
+| {{Plugin|DCPMM}}
+| read
+| 
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|DF}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_df}}
+| [[Version 3.6|3.6]]
+|-
+| {{Plugin|Disk}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_disk}}
+| [[Version 1.5|1.5]]
+|-
+| {{Plugin|DNS}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_dns}}
+| [[Version 3.11|3.11]]
+|-
+| {{Plugin|DPDKEvents}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_dpdkevents}}
+| [[Version 5.8|5.8]]
+|-
+| {{Plugin|DPDKStat}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_dpdkstat}}
+| [[Version 5.7|5.7]]
+|-
+| {{Plugin|DPDK_Telemetry}}
+| Read
+|
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|DRBD}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_drbd}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|E-Mail}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_email}}
+| [[Version 3.11|3.11]]
+|-
+| {{Plugin|Entropy}}
+| Read
+|
+| [[Version 4.0|4.0]]
+|-
+| {{Plugin|Ethstat}}
+| Read
+|
+| [[Version 5.1|5.1]]
+|-
+| {{Plugin|Exec}}
+| Read
+| {{Manpage|collectd-exec|5}}
+| [[Version 4.0|4.0]]
+|-
+| {{Plugin|fhcount}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_fhcount}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|FileCount}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_filecount}}
+| [[Version 4.5|4.5]]
+|-
+| {{Plugin|FSCache}}
+| Read
+|
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|GenericJMX}}
+| Read
+| {{Manpage|collectd-java|5|genericjmx_plugin}}
+| [[Version 4.8|4.8]]
+|-
+| {{Plugin|gmond}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_gmond}}
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|GPS}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_gps}}
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|GPU Nvidia}}
+| Read
+|
+| [[Version 5.9|5.9]]
+|-
+| {{Plugin|gRPC}}
+| Read,Write
+| {{Manpage|collectd.conf|5|plugin_grpc}}
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|HDDTemp}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_hddtemp}}
+| [[Version 3.1|3.1]]
+|-
+| {{Plugin|Hugepages}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_hugepages}}
+| [[Version 5.7|5.7]]
+|-
+| {{Plugin|Infiniband}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_infiniband}}
+| [[Version 5.12|5.12]]
+|-
+| {{Plugin|Intel_PMU}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_intel_pmu}}
+| [[Version 5.8|5.8]]
+|-
+| {{Plugin|IntelRDT}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_intel_rdt}}
+| [[Version 5.7|5.7]]
+|-
+| {{Plugin|Interface}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_interface}}
+| [[Version 1.0|1.0]]
+|-
+| {{Plugin|IPC}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ipc}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|IPMI}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ipmi}}
+| [[Version 4.4|4.4]]
+|-
+| {{Plugin|Ipstats}}
+| Read
+| 
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|IPTables}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_iptables}}
+| [[Version 4.0|4.0]]
+|-
+| {{Plugin|IPVS}}
+| Read
+|
+| [[Version 4.2|4.2]]
+|-
+| {{Plugin|IRQ}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_irq}}
+| [[Version 4.0|4.0]]
+|-
+| {{Plugin|Java}}
+| Binding
+| {{Manpage|collectd.conf|5|plugin_java}}, {{Manpage|collectd-java|5}}
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|Load}}
+| Read
+|
+| [[Version 1.0|1.0]]
+|-
+| {{Plugin|LogFile}}
+| Logging
+| {{Manpage|collectd.conf|5|plugin_logfile}}
+| [[Version 3.9|3.9]]
+|-
+| {{Plugin|Logparser}}
+| Read
+| 
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|Log Logstash}}
+| Logging
+| {{Manpage|collectd.conf|5|plugin_log_logstash}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|LPAR}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_lpar}}
+| [[Version 5.0|5.0]]
+|-
+| {{Plugin|Lua}}
+| Binding
+| {{Manpage|collectd.conf|5|plugin_lua}}
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|LVM}}
+| Read
+|
+| [[Version 5.4|5.4]]
+|-
+| {{Plugin|MadWifi}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_madwifi}}
+| [[Version 4.8|4.8]]
+|-
+| {{Plugin|MBMon}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_mbmon}}
+| [[Version 3.11|3.11]]
+|-
+| {{Plugin|mcelog}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_mcelog}}
+| [[Version 5.8|5.8]]
+|-
+| {{Plugin|MD}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_md}}
+| [[Version 5.1|5.1]]
+|-
+| {{Plugin|mdevents}}
+| Read
+| {{ Manpage|collectd.conf|5|plugin_mdevents}}
+| [[Version 5.12|5.12]]
+|-
+| {{Plugin|memcachec}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_memcachec}}
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|memcached}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_memcached}}
+| [[Version 4.2|4.2]]
+|-
+| {{Plugin|Memory}}
+| Read
+|
+| [[Version 1.0|1.0]]
+|-
+| {{Plugin|MIC}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_mic}}
+| [[Version 5.4|5.4]]
+|-
+| {{Plugin|Modbus}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_modbus}}
+| [[Version 4.10|4.10]]
+|-
+| {{Plugin|Monitorus}}
+| Read
+|
+| [[Version 4.9|4.9]]
+|-
+| {{Plugin|MQTT}}
+| Read,Write
+| {{Manpage|collectd.conf|5|plugin_mqtt}}
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|Multimeter}}
+| Read
+|
+| [[Version 3.11|3.11]]
+|-
+| {{Plugin|MySQL}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_mysql}}
+| [[Version 3.6|3.6]]
+|-
+| {{Plugin|NetApp}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_netapp}}
+| [[Version 4.9|4.9]]
+|-
+| {{Plugin|Netlink}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_netlink}}
+| [[Version 4.1|4.1]]
+|-
+| {{Plugin|Network}}
+| Read, Write
+| {{Manpage|collectd.conf|5|plugin_network}}
+| [[Version 3.0|3.0]]
+|-
+| {{Plugin|NFS}}
+| Read
+|
+| [[Version 3.3|3.3]]
+|-
+| {{Plugin|nginx}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_nginx}}
+| [[Version 4.2|4.2]]
+|-
+| {{Plugin|Notify Desktop}}
+| Notification
+| {{Manpage|collectd.conf|5|plugin_notify_desktop}}
+| [[Version 4.5|4.5]]
+|-
+| {{Plugin|Notify Email}}
+| Notification
+| {{Manpage|collectd.conf|5|plugin_notify_email}}
+| [[Version 4.5|4.5]]
+|-
+| {{Plugin|Notify Nagios}}
+| Notification
+| {{Manpage|collectd.conf|5|plugin_notify_nagios}}
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|NTPd}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ntpd}}
+| [[Version 3.10|3.10]]
+|-
+| {{Plugin|numa}}
+| Read
+|
+| [[Version 5.1|5.1]]
+|-
+| {{Plugin|NUT}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_nut}}
+| [[Version 4.0|4.0]]
+|-
+| {{Plugin|olsrd}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_olsrd}}
+| [[Version 4.8|4.8]]
+|-
+| {{Plugin|OneWire}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_onewire}}
+| [[Version 4.5|4.5]]
+|-
+| {{Plugin|OpenLDAP}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_openldap}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|OpenTSDB}}
+| Write
+| 
+| [[Version 4.9|4.9]]
+|-
+| {{Plugin|OpenVPN}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_openvpn}}
+| [[Version 4.6|4.6]]
+|-
+| {{Plugin|OpenVZ}}
+| Read
+|
+| [[Version 4.9|4.9]]
+|-
+| {{Plugin|Oracle}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_oracle}}
+| [[Version 4.6|4.6]]
+|-
+| {{Plugin|OVS Events}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ovs_events}}
+| [[Version 5.8|5.8]]
+|-
+| {{Plugin|OVS Stats}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ovs_stats}}
+| [[Version 5.8|5.8]]
+|-
+| {{Plugin|PCIe Errors}}
+| Read
+|
+| [[Version 5.9|5.9]]
+|-
+| {{Plugin|Perl}}
+| Binding
+| {{Manpage|collectd-perl|5}}
+| [[Version 4.0|4.0]]
+|-
+| {{Plugin|PF}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_pf}}
+| [[Version 5.2|5.2]]
+|-
+| {{Plugin|Pinba}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_pinba}}
+| [[Version 4.10|4.10]]
+|-
+| {{Plugin|Ping}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ping}}
+| [[Version 1.0|1.0]]
+|-
+| {{Plugin|PostgreSQL}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_postgresql}}
+| [[Version 4.5|4.5]]
+|-
+| {{Plugin|PowerDNS}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_powerdns}}
+| [[Version 4.4|4.4]]
+|-
+| {{Plugin|Processes}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_processes}}
+| [[Version 3.2|3.2]]
+|-
+| {{Plugin|procevent}}
+| Read
+|
+|[[Version 5.10|5.10]]
+|-
+| {{Plugin|Protocols}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_protocols}}
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|puppet_reports}}
+| Read
+| n/a
+| n/a
+|-
+| {{Plugin|Python}}
+| Binding
+| {{Manpage|collectd-python|5}}
+| [[Version 4.9|4.9]]
+|-
+| {{Plugin|Redfish}}
+| Read
+|
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|Redis}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_redis}}
+| [[Version 5.0|5.0]]
+|-
+| {{Plugin|RouterOS}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_routeros}}
+| [[Version 4.9|4.9]]
+|-
+| {{Plugin|RRDCacheD}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_rrdcached}}
+| [[Version 4.6|4.6]]
+|-
+| {{Plugin|RRDtool}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_rrdtool}}
+| [[Version 1.0|1.0]]
+|-
+| {{Plugin|Sensors}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_sensors}}
+| [[Version 1.4|1.4]]
+|-
+| {{Plugin|Serial}}
+| Read
+|
+| [[Version 3.3|3.3]]
+|-
+| {{Plugin|sigrok}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_sigrok}}
+| [[Version 5.4|5.4]]
+|-
+| {{Plugin|Slurm}}
+| Read
+| 
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|SMART}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_smart}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|SNMP}}
+| Read
+| {{Manpage|collectd-snmp|5}}
+| [[Version 4.1|4.1]]
+|-
+| {{Plugin|SNMP Agent}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_snmp_agent}}
+| [[Version 5.8|5.8]]
+|-
+| {{Plugin|StatsD}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_statsd}}
+| [[Version 5.4|5.4]]
+|-
+| {{Plugin|sysevent}}
+| Read
+| 
+| [[Version 5.10|5.10]]
+|-
+| {{Plugin|Swap}}
+| Read
+|
+| [[Version 2.1|2.1]]
+|-
+| {{Plugin|Synproxy}}
+| Read
+| 
+| [[Version 5.8|5.8]]
+|-
+| {{Plugin|SysLog}}
+| Logging
+| {{Manpage|collectd.conf|5|plugin_syslog}}
+| [[Version 1.2|1.2]]
+|-
+| {{Plugin|Table}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_table}}
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|Tail}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_tail}}
+| [[Version 4.4|4.4]]
+|-
+| {{Plugin|Tail_CSV}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_tail_csv}}
+| [[Version 5.3|5.3]]
+|-
+| {{Plugin|Tape}}
+| Read
+|
+| [[Version 3.3|3.3]]
+|-
+| {{Plugin|TCPConns}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_tcpconns}}
+| [[Version 4.2|4.2]]
+|-
+| {{Plugin|TeamSpeak2}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_teamspeak2}}
+| [[Version 4.4|4.4]]
+|-
+| {{Plugin|TED}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_ted}}
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|thermal}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_thermal}}
+| [[Version 4.5|4.5]]
+|-
+| {{Plugin|threshold}}
+| Other
+| {{Manpage|collectd-threshold|5}}
+| [[Version 5.0|5.0]]
+|-
+| {{Plugin|TokyoTyrant}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_tokyotyrant}}
+| [[Version 4.8|4.8]]
+|-
+| {{Plugin|turbostat}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_turbostat}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|UBI}}
+| Read
+|
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|UnixSock}}
+| Read, Write
+| {{Manpage|collectd-unixsock|5}}
+| [[Version 4.0|4.0]]
+|-
+| {{Plugin|Uptime}}
+| Read
+|
+| [[Version 4.7|4.7]]
+|-
+| {{Plugin|Users}}
+| Read
+|
+| [[Version 3.5|3.5]]
+|-
+| {{Plugin|UUID}}
+| Other
+| {{Manpage|collectd.conf|5|plugin_uuid}}
+| [[Version 4.3|4.3]]
+|-
+| {{Plugin|Varnish}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_varnish}}
+| [[Version 5.0|5.0]]
+|-
+| {{Plugin|virt}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_virt}}
+| [[Version 4.3|4.3]]
+|-
+| {{Plugin|vmem}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_vmem}}
+| [[Version 4.4|4.4]]
+|-
+| {{Plugin|VServer}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_vserver}}
+| [[Version 3.9|3.9]]
+|-
+| {{Plugin|Wireless}}
+| Read
+|
+| [[Version 3.9|3.9]]
+|-
+| {{Plugin|Write Graphite}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_graphite}}
+| [[Version 5.1|5.1]]
+|-
+| {{Plugin|Write HTTP}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_http}}
+| [[Version 4.8|4.8]]
+|-
+| {{Plugin|Write_Influxdb_UDP}}
+| Write
+| 
+| [[Version 5.11|5.11]]
+|-
+| {{Plugin|Write Kafka}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_kafka}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|Write Log}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_log}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|Write MongoDB}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_mongodb}}
+| [[Version 5.1|5.1]]
+|-
+| {{Plugin|Write Prometheus}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_prometheus}}
+| [[Version 5.7|5.7]]
+|-
+| {{Plugin|Write Redis}}
+| Write
+|
+| [[Version 5.0|5.0]]
+|-
+| {{Plugin|Write Riemann}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_riemann}}
+| [[Version 5.3|5.3]]
+|-
+| {{Plugin|Write Sensu}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_sensu}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|Write Stackdriver}}
+| Write
+|
+| [[Version 5.9|5.9]]
+|-
+|{{Plugin|Write Syslog}}
+| Write
+|
+| [[Version 5.9|5.9]]
+|-
+| {{Plugin|Write TSDB}}
+| Write
+| {{Manpage|collectd.conf|5|plugin_write_tsdb}}
+| [[Version 5.5|5.5]]
+|-
+| {{Plugin|xencpu}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_xencpu}}
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|XMMS}}
+| Read
+|
+| [[Version 4.1|4.1]]
+|-
+| {{Plugin|ZFS ARC}}
+| Read
+|
+| [[Version 4.8|4.8]]
+|-
+| {{Plugin|zone}}
+| Read
+| 
+| [[Version 5.6|5.6]]
+|-
+| {{Plugin|Zookeeper}}
+| Read
+| {{Manpage|collectd.conf|5|plugin_zookeeper}}
+| [[Version 5.5|5.5]]
+|-
+|}
+
+== See also ==
+
+* [[Table of Matches]]
+* [[Table of Targets]]
+
+[[Category:Plugins]]

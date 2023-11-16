@@ -1,0 +1,13 @@
+== Changes ==
+
+=== Release 1.0 ===
+
+Released on ''Saturday, July 09, 2005''.
+
+* The following modules are provided:
+** [[Plugin:Load|Load average]]
+** [[Plugin:Ping|Ping time]]
+** [[Plugin:Interface|Traffic]]
+** [[Plugin:Memory|Memory info]]
+
+[[Category:Version 1.0]]

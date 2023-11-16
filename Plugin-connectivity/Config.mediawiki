@@ -1,0 +1,30 @@
+{{Example config|connectivity}}
+
+== Monitoring all interfaces ==
+This example shows the ''connectivity plugin'' monitoring all interfaces.
+
+  LoadPlugin connectivity
+  <Plugin connectivity>
+  </Plugin>
+
+== Monitoring specific interfaces ==
+This example shows ''connectivity plugin'' monitoring 2 interfaces, "eth0" and "eth1".
+
+ LoadPlugin connectivity
+ <Plugin connectivity>
+   Interface eth0
+   Interface eth1
+ </Plugin>
+
+== Excluding interfaces ==
+This example shows the ''connectivity plugin'' monitoring all interfaces except "eth1".
+
+ LoadPlugin connectivity
+ <Plugin connectivity>
+   Interface eth1
+   IgnoreSelected true
+ </Plugin>
+
+== See also ==
+
+* {{Plugin|connectivity}}

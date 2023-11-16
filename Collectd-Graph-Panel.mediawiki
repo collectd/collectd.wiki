@@ -1,0 +1,27 @@
+{{Infobox Front-end
+  | Name       = Collectd Graph Panel
+  | Type       = Web
+  | License    = {{GPLv3}}
+  | Screenshot = 
+  | Language   = PHP, JavaScript
+  | Engine     = RRDtool
+  | Author     = Pim van den Berg
+  | URL        = http://pommi.nethuis.nl/category/cgp/
+}}
+
+'''Collectd Graph Panel''' ''(CGP)'' is a web-based [[front-end]] for [[RRD]] data collected by ''collectd''.
+
+== Features == 
+
+* [[FLUSH]] support
+* [[Data set|Data-set]]-aware graphs
+
+== Requirements ==
+
+* Web server with PHP extension.
+
+== See also ==
+
+* [http://pommi.nethuis.nl/category/cgp/ Official website]
+* Clone URL: <code><nowiki>http://git.nethuis.nl/pub/cgp.git</nowiki></code>
+* [http://git.nethuis.nl/?p=cgp.git Gitweb interface]

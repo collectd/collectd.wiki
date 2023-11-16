@@ -1,0 +1,33 @@
+{{Infobox Plugin
+  | Name=numa
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.1}}
+  | Copyright=''2012'' Florian octo Forster
+  | License={{MIT License}}
+  | Manpage=
+}}
+
+The "numa" plugin reports statistics of the Non-Uniform Memory Access (NUMA) subsystem of Linux. 
+It uses the information reported in <code>/sys/devices/system/node/nodeXY/numastat</code>:
+
+* numa_hit
+* numa_miss
+* numa_foreign
+* interleave_hit
+* local_node
+* other_node
+
+See the kernel documentation [https://www.kernel.org/doc/Documentation/numastat.txt] or the numastat manpage [http://man7.org/linux/man-pages/man8/numastat.8.html] for more info on these values.
+
+== Example graphs ==
+
+[[File:ccosndli0110-numa.png]]
+
+== Dependencies ==
+
+* <em>Linux</em>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Numa}}

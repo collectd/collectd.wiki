@@ -1,0 +1,23 @@
+{{Infobox Plugin
+  | Name=cgroups
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.4}}
+  | Copyright=''2011'' Michael Stapelberg <br />''2013'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_cgroups}}
+}}
+
+This plugin collects CPU accounting information for processes in a cgroup.
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* <em>Linux</em>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Cgroups}}

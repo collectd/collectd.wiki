@@ -1,0 +1,43 @@
+{{Infobox Plugin
+  | Name=DPDK Stat
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.7}}
+  | Copyright=''2016'' Intel Corporation
+  | License={{MIT_License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_dpdkstat}}
+}}
+The ''dpdkstat'' plugin collects information about DPDK interfaces using the
+extended NIC stats API in DPDK.
+For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_dpdkstat}} manual page.
+DPDK 16.04 or later is required.
+
+== Synopsis ==
+
+ <Plugin "dpdkstat">
+   <EAL>
+     Coremask "0x4"
+     MemoryChannels "4"
+     FilePrefix "rte"
+     SocketMemory "1024"
+     LogLevel "7"
+     RteDriverLibPath "/usr/lib/dpdk-pmd"
+   </EAL>
+   SharedMemObj "dpdk_collectd_stats_0"
+   EnabledPortMask 0xffff
+   PortName "interface1"
+   PortName "interface2"
+ </Plugin>
+
+== Example Graph ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* [https://www.dpdk.org/ dpdk]
+
+* [https://git.dpdk.org/dpdk/ dpdk source]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:DPDKStat}}

@@ -1,0 +1,28 @@
+{{Infobox Plugin
+  | Name=Ascent
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.4}}
+  | Copyright=''2008'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_ascent}}
+}}
+The '''Ascent plugin''' reads and parses the statistics page of ''Ascent'', a free and open-source server software for the game ''World of Warcraft'' by ''Blizzard Entertainment''.
+
+== Synopsis ==
+
+ <Plugin "ascent">
+   URL <nowiki>"http://localhost/ascent/status/"</nowiki>
+ </Plugin>
+
+== Example graphs ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* ''libcurl''
+* ''libxml2''
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Ascent}}

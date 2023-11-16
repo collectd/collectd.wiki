@@ -1,0 +1,32 @@
+{{Infobox Plugin
+  | Name=TeamSpeak2
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.4}}
+  | Copyright=''2008'' Stefan Hacker<br />''2008'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_teamspeak2}}
+}}
+The '''TeamSpeak2 plugin''' connects to a [http://www.teamspeak.com/ TeamSpeak2] instance and collects traffic statistics and the number of current servers, channels and users. Statistics are collected for the global server and for all configured <em>vserver</em>.
+
+== Synopsis ==
+
+ <Plugin "teamspeak2">
+   Host "127.0.0.1"
+   Port "51234"
+   Server "my_vserver_name"
+ </Plugin>
+
+== Example graph ==
+
+[[Image:Plugin-teamspeak2-users.png]]
+[[Image:Plugin-teamspeak2-octets.png]]
+[[Image:Plugin-teamspeak2-packet loss.png]]
+
+== Dependencies ==
+
+* <em>none</em>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Teamspeak2}}

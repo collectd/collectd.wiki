@@ -1,0 +1,27 @@
+{{Infobox Plugin
+  | Name=FSCache
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.7}}
+  | Copyright=''2009'' Edward “Koko” Konetzko
+  | License={{GPLv2}}
+  | Manpage=''n/a''
+}}
+The '''FSCache plugin''' collects information about the file-system based caching infrastructure for network file-systems and other slow media. The cache was introduced into the Linux kernel in version ''2.6.30''.
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* ''none''
+
+== See also ==
+
+* http://people.redhat.com/~dhowells/fscache/FS-Cache.pdf
+* <code>Documentation/filesystems/caching/fscache.txt</code> (in the kernel sources)
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Fscache}}

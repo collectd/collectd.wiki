@@ -1,0 +1,37 @@
+{{Infobox Front-end
+  | Name       = Collectd-web
+  | Version    = 0.4.0
+  | Type       = Web
+  | License    = {{GPLv2+}}
+  | Screenshot = 
+  | Language   = Perl, JavaScript
+  | Author     = Kenneth Belitzky
+  | URL        = http://collectdweb.appspot.com
+}}
+'''Collectd-web''' is a web-based [[front-end]] for [[RRD]] data collected by ''collectd''. It is based on {{GitFile|contrib/collection.cgi}}, a demo CGI script included in ''collectd''.
+
+With strong emphasis on the usage of Jquery and JqueryUI, Collectd-Web manages to give sysadmins a nice yet functional interface.
+
+== Features == 
+
+* Host list and filtering
+* Panning & Zooming
+* jQuery-based web interface
+* Themable UI
+* Perl backend
+* Sortable graphs 
+* and many features to come!
+
+Check out the [http://github.com/httpdss/collectd-web/issues issues list] at Github to see whats going on.
+
+== Requirements ==
+
+* Web server with CGI execution enabled
+
+== External links ==
+
+* [http://collectdweb.appspot.com Official site]
+* [https://plus.google.com/b/111037505131782971511/111037505131782971511/posts Google+]
+* [http://twitter.com/collectdweb Twitter]
+* [http://www.facebook.com/pages/Collectd-web/132686910095150 Facebook]
+* [http://groups.google.com/group/collectd-web-users Collectd-Web Users Group]

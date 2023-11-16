@@ -1,0 +1,46 @@
+{{Infobox Plugin
+  | Name=CvmFS
+  | Type=read
+  | Callbacks=''n/a''
+  | FirstVersion={{Version|5.8}}
+  | Status=external
+  | Copyright=''2018'' CERN
+  | License={{Apache 2.0 License}}
+  | Manpage=''n/a''
+}}
+
+== Homepage ==
+http://github.com/cvmfs/collectd-cvmfs
+
+The '''CvmFS plugin''' monitors CvmFS clients.
+
+It can report the time to mount CvmFS,  the memory consumption of the cvmfs2 process.
+In addition the extended attribute values that CvmFS reports can be reported.
+
+==  Synopsis ==
+
+ <Plugin "python">
+  Import "collectd_cvmfs"
+  <Module "collectd_cvmfs">
+   Repo "alice.example.org" "atlas.example.org"
+   Repo "ams.example.org"
+   MountTime True
+   Memory True
+   Attribute ndownload nioerr
+   Attribute usedfd
+   Interval "300"
+  </Module>
+ </Plugin>
+
+== Example graphs ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* CvmFS - https://cernvm.cern.ch/portal/filesystem
+* ''python''
+* [[Plugin:Python|Python plugin]]
+
+[[Category:Plugins]]
+[[Category:Python Plugins]]
+{{DEFAULTSORT:CvmFS}}

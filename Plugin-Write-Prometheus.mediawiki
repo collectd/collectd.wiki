@@ -1,0 +1,32 @@
+{{Infobox Plugin
+  | Name=Write Prometheus
+  | Type=write
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|write}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.7}}
+  | Copyright=''2016'' Florian octo Forster
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_write_prometheus}}
+}}
+The '''Write Prometheus plugin''' starts an internal webserver on port <code>9103</code> (configurable) and accepts scrape requests from ''Prometheus'', an open-source monitoring system. This plugin is similar in scope to the ''collectd_exporter'' written by the Prometheus team and uses the same naming schema so it can be used as a drop-in alternative.
+
+== Synopsis ==
+
+ LoadPlugin write_prometheus
+ 
+ <Plugin "write_prometheus">
+   Port "9103"
+ </Plugin>
+
+== Dependencies ==
+
+* [https://github.com/protobuf-c/protobuf-c protobuf-c]
+* [https://www.gnu.org/software/libmicrohttpd/ libmicrohttpd]
+
+== See also ==
+
+* [https://prometheus.io/ Prometheus homepage]
+* [https://github.com/prometheus/collectd_exporter/ collectd_exporter]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Write Prometheus}}

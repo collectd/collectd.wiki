@@ -1,0 +1,33 @@
+{{Infobox Plugin
+  | Name=TED
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.7}}
+  | Copyright=''2009'' Eric Reed
+  | License={{GPLv2+}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_ted}}
+}}
+The '''TED plugin''' connects to a device named ''“The Energy Detective”'' (TED) and reads the current power going over connected power lines.
+
+== Synopsis ==
+
+ <Plugin "ted">
+   Device "/dev/ttyUSB0"
+   Retries 3
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* ''none''
+
+== See also ==
+
+* http://www.theenergydetective.com/
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Ted}}

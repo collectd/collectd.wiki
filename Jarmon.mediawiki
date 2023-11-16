@@ -1,0 +1,21 @@
+{{Infobox Front-end
+  | Name     = Jarmon
+  | Type     = Web
+  | Screenshot = Rrd2flot-screenshot1.png
+  | License  = {{MIT License}}
+  | Language = JavaScript
+  | Author   = Richard Wall
+  | URL      = http://launchpad.net/jarmon
+}}
+'''Jarmon''' is a web-based [[front-end]] to [[RRD]] files created by ''collectd''. It downloads binary RRD files using AJAX, parses the files with the ''JavaScriptRRD'' library and renders the data using Flot&nbsp;/ HTML5 canvas.
+
+== Dependencies ==
+* [http://javascriptrrd.sourceforge.net/ JavascriptRRD]
+* [http://jquery.com/ jQuery]
+* [http://code.google.com/p/flot/ Flot]
+* [http://www.mochikit.com/ MochiKit.Async]
+* [http://flowplayer.org/tools jQuery Tools]
+
+== See also ==
+
+* http://launchpad.net/jarmon<br />Jarmon homepage

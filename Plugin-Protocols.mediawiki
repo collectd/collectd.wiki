@@ -1,0 +1,35 @@
+{{Infobox Plugin
+  | Name=Protocols
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.7}}
+  | Copyright=''2009–2010'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_protocols}}
+}}
+The '''Protocols plugin''' collects information about the network protocols supported by the system, for example ''Internet Protocol'' (IP) and ''Transmission Control Protocol'' (TCP). Currently the plugin is only available under Linux and reads its information from the following two files in the <code>/proc</code> file-system:
+* <code>/proc/net/snmp</code>
+* <code>/proc/net/netstat</code>
+
+Because the available information is usually far too much to be useful, the interesting values can be selected using the configuration file.
+
+== Synopsis ==
+
+ <Plugin "protocols">
+   Value "Icmp:InDestUnreachs"
+   Value "/^Icmp:.*Echo/"
+   IgnoreSelected false
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* Linux
+** <code>/proc</code>-file system
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Protocols}}

@@ -1,0 +1,53 @@
+{{Infobox Plugin
+  | Name=Modbus
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.10}}
+  | Copyright=''2010'' noris network AG
+  | License={{GPLv2}} ([[version 4.10|v4.10]])<br />{{LGPLv21}} (since [[version 5.0|v5.0]])
+  | Manpage={{Manpage|collectd.conf|5|plugin_modbus}}
+}}
+The '''Modbus plugin''' connects to a ''Modbus'' "slave" via ''Modbus/TCP'' and reads register values. It supports reading single registers (unsigned 16&nbsp;bit values), large integer values (unsigned 32&nbsp;bit values) and floating point values (two registers interpreted as IEEE floats in big endian notation).
+
+{{Generic Plugin|modbus}}
+
+== Synopsis ==
+
+ <Plugin modbus>
+  <Data "voltage-input-1">
+    RegisterBase 0
+    RegisterType float
+    Type voltage
+    Instance "input-1"
+  </Data>
+  
+  <Data "voltage-input-2">
+    RegisterBase 2
+    RegisterType float
+    Type voltage
+    Instance "input-2"
+  </Data>
+  
+  <Host "modbus.example.com">
+    Address "192.168.0.42"
+    Port    "502"
+    Interval 60
+    
+    <Slave 1>
+      Instance "power-supply"
+      Collect  "voltage-input-1"
+      Collect  "voltage-input-2"
+    </Slave>
+  </Host>
+ </Plugin>
+
+== Example Graphs ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* [http://libmodbus.org/ libmodbus]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Modbus}}

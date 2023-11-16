@@ -1,0 +1,59 @@
+{{Infobox Plugin
+  | Name=TCPConns
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.2}}
+  | Copyright=''2007–2008'' Florian octo Forster<br />''2008'' Michael Stapelberg
+  | License={{GPLv2}}<br />{{BSD License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_tcpconns}}
+}}
+The '''TCPConns plugin''' counts the number of TCP connections to or from a specified port. Typically the connections where you specify the local port are incoming connections while the connections where you specify the remote port are outgoing connections.
+
+== Synopsis ==
+
+=== Single port ===
+
+ <Plugin "tcpconns">
+   ListeningPorts false
+   LocalPort "25"
+   RemotePort "25"
+ </Plugin>
+
+=== Multiple ports ===
+
+
+ <Plugin "tcpconns">
+   ListeningPorts false
+   LocalPort "25"
+   LocalPort "22"
+ </Plugin>
+
+=== All listening ports ===
+
+
+ <Plugin "tcpconns">
+   ListeningPorts true
+ </Plugin>
+
+=== Summary of all ports ===
+
+ <Plugin "tcpconns">
+   AllPortsSummary true
+ </Plugin>
+
+
+== Example graphs ==
+
+[[Image:Plugin-tcpconns-local.png]]
+[[Image:Plugin-tcpconns-remote.png]]
+
+== Dependencies ==
+
+* Linux
+** <code>/proc</code>-file system
+* Mac OS X (possibly also other *BSDs)
+** <code>sysctlbyname(3)</code>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Tcpconns}}

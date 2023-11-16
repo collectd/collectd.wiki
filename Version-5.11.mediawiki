@@ -1,0 +1,77 @@
+{{Navbox Version 5}}
+
+'''Version 5.11.0'''  has been released on ''March 19<sup>th</sup> 2020''.
+
+== Changes ==
+
+=== Release 5.11.0 ===
+
+==== New features ====
+* ''collectd'': A Code of Conduct has been added. Thanks to ''Florian Forster''. {{Issue|3401}}
+* ''text protocol'': Support for meta_data in PUTVAL has been added. Thanks to ''Rafael Marinheiro'', ''Dagobert Michelsen''. {{Issue|3381}}, {{Issue|2726}}
+* ''utils_cache'': Internal API has changed - exposed meta_data_toc function. Thanks to ''Javier Kohen''. {{Issue|3339}}
+* ''filter_chain'': Auto load matches and targets if AutoLoadPlugin option is set. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|1034}}
+* {{Plugin|AMQP}}: TLS support has been added. Thanks to ''Märt Bakhoff''. {{Issue|3391}}
+* {{Plugin|Battery}}: Read from Linux sysfs charge files has been added. Thanks to ''Nimrod Maclomhair''. {{Issue|3190}}
+* {{Plugin|Buddyinfo}}: New plugin for memory fragmentation info has been added. Thanks to ''Asaf Kahlon''. {{Issue|3303}}
+* {{Plugin|capabilities}}: New plugin to read static platform data has been added. Thanks to ''Kamil Wiatrowski'', ''Dagobert Michelsen''. {{Issue|3384}}, {{Issue|3292}}
+* {{Plugin|DCPMM}}: New plugin for Intel Optane DC Presistent Memory (DCPMM) has been added. Thanks to ''Hari TG''. {{Issue|3274}}
+* {{Plugin|DF}}: LogOnce option has been added. Thanks to ''themylogin''. {{Issue|2910}}
+* {{Plugin|DPDK Telemetry}}: New plugin to fetch DPDK metrics (with intent to replace dpdk_stat) has been added. Thanks to ''Reshma Pattan''. {{Issue|3273}}
+* {{Plugin|Disk}}: A native (sysctl-based) implementation for NetBSD has been added. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. {{Issue|3379}}, {{Issue|3334}}
+* {{Plugin|GPU_Nvidia‏‎}}: Configurable plugin instance by GPU name and/or GPU index has been added. Thanks to ''Robert Dietrich''. {{Issue|3264}}
+* {{Plugin|Intel_PMU}}: Support for uncore multi pmu has been added. Thanks to ''Kamil Wiatrowski''. {{Issue|3388}}
+* {{Plugin|Ipstats}}: New plugin to count incoming, outgoing, forwarded packets on FreeBSD has been added. Thanks to ''Marco van Tol''. {{Issue|3187}}
+* {{Plugin|Java}}: Support boolean input has been added. Thanks to ''Caden''. {{Issue|3044}}
+* {{Plugin|Logparser}}: New plugin for filtering and parsing log messages has been added. Thanks to ''Kamil Wiatrowski'', ''Krzysztof Matczak'', ''Marcin Możejko'', ''Adrian Boczkowski'', ''Radosław Jabłonski''. {{Issue|3045}}
+* {{Plugin|Network}}: New metadata "network:ip_address" has been added. Thanks to ''Takuro Ashie''. {{Issue|3191}}
+* {{Plugin|NFS}}: An implementation for NetBSD (using sysctl) has been added. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. {{Issue|3377}}, {{Issue|3333}}
+* {{Plugin|NUT}}: Support for the "output.realpower" value from the ups code has been added. Thanks to ''Michael Poetters''. {{Issue|2528}}
+* {{Plugin|Redfish}}: New read plugin to collect out-of-band sensor data from Redfish endpoints has been added. Thanks to ''Marcin Możejko'', ''Adrian Boczkowski'', ''Michal Kobyliński'', ''Krzysztof Kepka'', ''Man Singh'', ''Zoltan Szabo''. {{Issue|2926}}
+* {{Plugin|Slurm}}: The new SLURM plugin gathers metrics from the SLURM workload manager has been added. Thanks to ''Pablo Llopis''. {{Issue|3037}}
+* {{Plugin|SNMP}}: Support for SNMP bulk transfer has been added. Thanks to ''Benoit Plessis''. {{Issue|3269}}
+* {{Plugin|Tail_CSV}}: FieldSeparator option has been added. Thanks to ''Dheeraj Gupta''. {{Issue|3394}}
+* {{Plugin|UBI}}: The new "ubifs" plugin reports block state for flash memory devices with UBIFS filesystem has been added. Thanks to ''Pierre Lebleu''. {{Issue|3204}}
+* {{Plugin|Write_HTTP}}: Ability to configure cURL statistics has been added. Thanks to ''Nelson''. {{Issue|3265}}
+* {{Plugin|Write_Influxdb_UDP}}: New plugin to send values to InfluxDB using line protocol via udp has been added. Thanks to ''Carlos Peón Costa''. {{Issue|3162}}
+* {{Plugin|Zookeeper}}: 'quorum' stat has been added. Thanks to ''Chris Brown''. {{Issue|2991}}
+
+==== Removed support ====
+* {{Plugin|LVM}}: Plugin has been removed, as liblvm2app has been deprecated. Thanks to ''Ruben Kerkhof''. {{Issue|3309}}
+
+==== Bug fixes / Cleanup / Improvements ====
+* ''collectd'': Missing package in specfile has been fixed. Thanks to ''Fabien Wernli''. {{Issue|3399}}
+* ''collectd'': Factored out read_text_file_contents for reading text files and used it to fix a potential unterminated string in the thermal plugin. Thanks to ''Igor Peshansky''. {{Issue|3359}}
+* ''collectd'': Error/warning messages has been extended with more information. Thanks to ''Dagobert Michelsen''. {{Issue|3386}}
+* ''collectd'': Regression caused by {{Issue|3217}} has been fixed. Thanks to ''Pavel Rochnyak''. {{Issue|3349}}
+* ''collectd'': Consistent ssnprintf/__ssnprintf returns, new ssnprintf2 for error handling. Thanks to ''Zebity Spring''. {{Issue|3283}}
+* ''build'': version-gen.sh has been cleaned up. Thanks to ''William Pursell''. {{Issue|2635}}
+* ''build'': Linking with Python 3.8 has been fixed. Thanks to ''Alexander Meshcheryakov''. {{Issue|3344}}
+* ''build'': Avoid $< (implied source) in non-inference rules / Building grpc with non-GNU make has been fixed. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. {{Issue|3376}}, {{Issue|3330}}
+* ''build'': Fixed libtokyotyrant handling. Thanks to ''Edgar Fuß''. {{Issue|3329}}
+* ''build'': Refactored library for utils_llist. Thanks to ''Javier Kohen''. {{Issue|3331}}
+* ''filter_chain'': Constant for max plugin name length introduced in {{Issue|1034}} has been fixed. Thanks to ''Dagobert Michelsen''. {{Issue|3385}}
+* ''ignorelist'': Coding style has been fixed. Thanks to ''Dagobert Michelsen''. {{Issue|3397}}
+* ''match_regex'': Accept all data types of meta data. Thanks to ''Takuro Ashie''. {{Issue|3231}}
+* ''perl unixsock'': Made the module robust against socket errors and disconnects. Thanks to ''Guillem Jover''. {{Issue|3083}}
+* ''tree-wide'': Race condition when setting thread names has been fixed. Thanks to ''Michael Kaufmann''. {{Issue|2762}}
+* ''types.db'': ping_droprate range spec has been fixed. Thanks to ''Yousong Zhou''. {{Issue|3244}}
+* ''utils/format_graphite'': Comma sign has been added to the list of prohibited characters. Thanks to ''Marat Salimzianov''. {{Issue|2998}}
+* {{Plugin|Aggregation}}: Unreachable clause where both tmp_plugin and tmp_plugin_instance are non-empty has been fixed. Thanks to ''Ling Huang''. {{Issue|3350}}
+* {{Plugin|AMQP1}}: Leaks on error paths has been fixed. Thanks to ''Ryan McCabe''. {{Issue|3352}}
+* {{Plugin|Apache}}: BusyWorkers/IdleWorkers update has been fixed. Thanks to ''Christian W. Zuckschwerdt''. {{Issue|3131}}
+* {{Plugin|CPU}}, {{Plugin|Memory}}, {{Plugin|Swap}}, {{Plugin|UUID}}: Contain use of sysctl / sysctrlbyname to BSD variants, as deprecated on Linux. Thanks to ''Zebity Spring''. {{Issue|3342}}
+* {{Plugin|Exec}}: Select has been replaced with poll to allow more then 1024 open file descriptors. Thanks to ''Kamil Wiatrowski''. {{Issue|3363}}
+* {{Plugin|Exec}}: A race condition when setting environment variables has been fixed. Thanks to ''Michael Kaufmann''. {{Issue|3138}}
+* {{Plugin|Exec}}: Memory reclamation at plugin shutdown has been fixed. Thanks to ''Yousong Zhou''. {{Issue|3310}}
+* {{Plugin|GPU_Nvidia}}: Build issues has been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|3393}}
+* {{Plugin|Interface}}: Reorder so that Linux-specific code is actually executed. Thanks to ''Dagobert Michelsen''. {{Issue|3378}}
+* {{Plugin|NFS}}: Condition on existence of libkstat has been fixed. Thanks to ''Dagobert Michelsen''. {{Issue|3382}}
+* {{Plugin|Network}}: Memory leak has been fixed. Thanks to ''Ryan McCabe''. {{Issue|3352}}
+* {{Plugin|Network}}: Data race accessing sending_sockets has been fixed. Thanks to ''Yousong Zhou''. {{Issue|3310}}
+* {{Plugin|Processes}}: Number of running processes has been fixed. Thanks to ''Bart De Vos''. {{Issue|3243}}
+* {{Plugin|turbostat}}: Parsing warnings has been fixed. Thanks to ''Ryan McCabe''. {{Issue|3340}}
+* {{Plugin|Write_Riemann}}: Memory leak has been fixed. Thanks to ''Fabien Wernli''. {{Issue|3351}}
+* {{Plugin|Write_Stackdriver}}: NaN value handing with gauge metrics has been fixed. Thanks to ''Jaroslaw Przybylowicz''. {{Issue|3226}}
+
+[[Category:Version 5.11]]

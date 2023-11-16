@@ -1,0 +1,35 @@
+{{Infobox Plugin
+  | Name=memcached
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.2}}
+  | Copyright=''2007'' Antony Dovgal<br />''2007–2009'' Florian octo Forster<br />''2009'' Doug MacEachern
+  | License={{GPLv2+}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_memcached}}
+}}
+The memcached plugin connects to a [http://www.danga.com/memcached/ memcached daemon] and collects the number of connections and requests handled by the daemon, the CPU resources consumed, number of items cached, number of threads, and bytes sent and received.
+
+== Synopsis ==
+
+ <Plugin "memcached">
+   Host "127.0.0.1"
+   Port "11211"
+ </Plugin>
+
+== Example graph ==
+
+The following example graph shows the number of requests to a memcached daemon. You can see the <em>set</em> requests and the <em>get</em> requests, split up into cache hits and misses, too.
+
+[[Image:Plugin-memcached-requests.png]]
+
+== Dependencies ==
+
+* <em>none</em>
+
+== See also ==
+
+* [[Plugin:memcachec|memcachec plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Memcached}}

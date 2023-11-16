@@ -1,0 +1,24 @@
+{{Infobox Plugin
+  | Name=md
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.1}}
+  | Copyright=''2010-2011'' Michael Hanselmann
+  | License={{GPLv2}}
+  | Manpage=
+}}
+
+The "md" plugin reports the number of disks in various states in Linux software RAID devices.
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* <em>Linux</em>
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Md}}

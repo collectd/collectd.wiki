@@ -1,0 +1,33 @@
+Targets currently available:
+
+{| class="sortable with_background"
+|-
+! Name
+! Manpage
+! Available since
+|-
+| [[Target:Notification|Notification]]
+| {{Manpage|collectd.conf|5|item_notification}}
+| 4.6
+|-
+| [[Target:Replace|Replace]]
+| {{Manpage|collectd.conf|5|item_replace}}
+| 4.6
+|-
+| [[Target:Scale|Scale]]
+| {{Manpage|collectd.conf|5|item_scale}}
+| 4.9
+|-
+| [[Target:Set|Set]]
+| {{Manpage|collectd.conf|5|item_set}}
+| 4.6
+|-
+|}
+
+== See also ==
+
+* [[Table of Plugins]]
+* [[Table of Matches]]
+* [[Chains]] – in-depth explanation of the filter subsystem.
+
+[[Category:Targets]]

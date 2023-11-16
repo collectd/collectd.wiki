@@ -1,0 +1,67 @@
+{{Infobox Plugin
+  | Name=VServer
+  | Type=read
+  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.9}}
+  | Copyright=''2006–2007'' Sebastian Harl<br />''2007–2010'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_vserver}}
+}}
+The '''VServer plugin''' collects information about the virtual servers running on a system, using [http://linux-vserver.org/ Linux-Vserver].
+
+== Collected statistics ==
+
+=== Network traffic ===
+
+There are no real interface counters returned by "vserver", but summaries by socket type. Namely, these are:
+* unix
+* inet
+* inet6
+* unspec
+* other
+
+==== Example graph ====
+
+[[Image:Plugin-vserver-inet-traffic.png]]
+
+=== Thread count ===
+
+Number of threads running within a guest.
+
+==== Example graph ====
+
+[[Image:Plugin-vserver-threads.png]]
+
+=== Process count ===
+
+Counts the number of processes associated with a certain VServer.
+
+==== Example graph ====
+
+[[Image:Plugin-vserver-processes.png]]
+
+=== System load ===
+
+System load of a guest. This is identical to the values collected by the [[Plugin:Load|Load]] plugin, but representing a guest system, not the host system.
+
+==== Example graph ====
+
+[[Image:Plugin-vserver-load.png]]
+
+=== Memory usage ===
+
+Memory used by a VServer.
+
+==== Example graph ====
+
+[[Image:Plugin-vserver-memory.png]]
+
+== Dependencies ==
+
+* Linux
+** <code>/proc</code>-file system
+** [http://linux-vserver.org/ Linux VServer Kernel extensions]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Vserver}}

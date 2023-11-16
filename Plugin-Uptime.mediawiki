@@ -1,0 +1,30 @@
+{{Infobox Plugin
+  | Name=Memory
+  | Type=read
+  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.7}}
+  | Copyright=''2009'' Marco Chiappero
+  | License={{GPLv2}}
+  | Manpage=''n/a''
+}}
+The '''Uptime plugin''' keeps track of the system uptime, providing informations such as the average running time or
+the maximum reached uptime over a certain period of time.
+It can be useful especially on Linux based routers/firewalls.
+
+== Example graphs ==
+
+[[Image:Uptime.png]]
+
+== Dependencies ==
+
+* Linux
+** <code>/proc</code>-file system
+* Solaris
+** <code>libkstat(3KSTAT)</code>
+* *BSD / OS X
+** <code>sysctl(3)</code>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Uptime}}
+[[Category:Needs_Info]]

@@ -1,0 +1,22 @@
+{{Infobox Plugin
+  | Name=Entropy
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.0}}
+  | Copyright=''2007'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage=''n/a''
+}}
+The '''Entropy plugin''' collects the available entropy on a system. Entropy is important to generate random numbers, which are used for encryption, authorization and similar tasks.
+
+== Example graph ==
+
+[[Image:Plugin-entropy.png]]
+
+== Dependencies ==
+
+* Linux
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Entropy}}

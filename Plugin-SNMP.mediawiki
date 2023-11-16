@@ -1,0 +1,105 @@
+{{Infobox Plugin
+  | Name=SNMP
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.1}}
+  | Copyright=''2007–2012'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_snmp}}
+}}
+== Description ==
+
+The '''SNMP plugin''' uses the [http://net-snmp.sourceforge.net/ Net-SNMP library] to read values from network devices using the <em>Simple Network Management Protocol</em> (SNMP). SNMP is a widespread standard to provide management data from devices such as switches, routers, rack monitoring systems, uninterruptible power supplies (UPS), etc. While theoretically possible, collecting values from other computers via this protocol is discouraged in favor of collectd's own protocol, implemented by the [[Plugin:Network|Network]] plugin.
+
+{{Generic Plugin|snmp}} The majority of documentation for this plugin has been moved to the {{Manpage|collectd-snmp|5}} manual page.
+
+Some data definitions for the <em>SNMP</em> plugin can be found in the {{GitFile|contrib/snmp-data.conf}} file in the source tarball. If you have additions to this file, feel free to send them to the [[mailing list]].
+
+== Synopsis ==
+{{See|[[Plugin:SNMP/Config]]}}
+
+ LoadPlugin snmp
+ # ...
+ <Plugin snmp>
+   <Data "powerplus_voltge_input">
+     Type "voltage"
+     Table false
+     Instance "input_line1"
+     Scale 0.1
+     Values "SNMPv2-SMI::enterprises.6050.5.4.1.1.2.1"
+   </Data> 
+   <Data "hr_users">
+     Type "users" 
+     Table false
+     Instance ""
+     Shift -1
+     Values "HOST-RESOURCES-MIB::hrSystemNumUsers.0"
+   </Data> 
+   <Data "std_traffic">
+     Type "if_octets"
+     Table true
+     Instance "IF-MIB::ifDescr"
+     Values "IF-MIB::ifInOctets" "IF-MIB::ifOutOctets"
+   </Data> 
+ 
+   <Host "some.switch.mydomain.org">
+     Address "192.168.0.2"
+     Version 1
+     Community "community_string"
+     Collect "std_traffic"
+     Interval 120
+   </Host> 
+   <Host "some.server.mydomain.org">
+     Address "192.168.0.42"
+     Version 2
+     Community "another_string"
+     Collect "std_traffic" "hr_users"
+   </Host> 
+   <Host "some.ups.mydomain.org">
+     Address "192.168.0.3"
+     Version 1
+     Community "more_communities"
+     Collect "powerplus_voltge_input"
+     Interval 300
+   </Host> 
+ </Plugin>
+
+== Example graphs ==
+
+=== Data center power supply ===
+
+The following graphs are from a device monitoring a data center's power supply. The graphs show voltage, current, power and <math>\cos(\phi)</math> for a main line or fuse.
+
+[[File:Plugin-snmp-voltage.png]]
+
+[[File:Plugin-snmp-current.png]]
+
+[[File:Plugin-snmp-power.png]]
+
+[[File:Plugin-snmp-cosphi.png]]
+
+== Caveats ==
+
+=== Unique instance names ===
+
+You should be careful with the OID you use for the ''Instance'' parameter: For example <code>IF-MIB::ifDescr</code> is often not sufficiently unique, using <code>IF-MIB::ifName</code> may be better. In some of the provided examples this will bite you with certain devices (for example switches by Cisco).
+
+Another problem may arise from instance names being too long. Currently there is a 63&nbsp;character limit on instance names, see [[Naming schema]]. If two strings only differ after the 63<sup>rd</sup> character, the resulting name will not be unique.
+
+=== Maximum number of hosts ===
+
+While ''collectd'' and the ''SNMP plugin'' don't have any limitation on the number of hosts you can configure, the library used by the ''SNMP plugin'', ''libnetsnmp'', uses the ''select(2)'' system call. This system call uses a fixed-size bitfield to hold file descriptors. On many systems this limits the number of hosts you can query with the ''SNMP plugin'' to 1024 (for example when using the GNU libc).
+
+To solve this issue, the ''netsnmp'' library must be changed. A solution would be to switch to the ''poll(2)'' system call which doesn't have a static limit on the largest file descriptor it can handle.
+
+== Dependencies ==
+
+* [http://net-snmp.sourceforge.net/ Net-SNMP library]
+
+== See also ==
+
+* [[Plugin:SNMP/Config]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Snmp}}

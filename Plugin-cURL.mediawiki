@@ -1,0 +1,52 @@
+{{Infobox Plugin
+  | Name=cURL
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.6}}
+  | Copyright=''2006–2009''  Florian octo Forster<br />''2009'' Aman Gupta
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_curl}}
+}}
+The '''cURL plugin''' uses [http://curl.haxx.se/libcurl/ libcurl] to read files and then parses them according to the configuration. The cURL library is best known to read web pages via HTTP, but a lot more protocol handlers are available, so reading via SSH or from FTP is available as well as local access via <code>file://</code>.
+
+{{Generic Plugin|curl}}
+
+== Synopsis ==
+{{See|[[Plugin:cURL/Config|Example configurations]]}}
+
+ <Plugin curl>
+   <Page "stock_quotes">
+     <nowiki>URL "http://finance.google.com/finance?q=NYSE%3AAMD"</nowiki>
+     User "foo"
+     Password "bar"
+     <Match>
+       Regex "<span +class=\"pr\"[^>]*> *([0-9]*\\.[0-9]+) *</span>"
+       DSType "GaugeAverage"
+       # Note: "stock_value" is not a standard type.
+       # Read {{Manpage|types.db|5}} for details on "types".
+       Type "stock_value"
+       Instance "AMD"
+     </Match>
+   </Page>
+ </Plugin>
+
+== Example graphs ==
+
+[[Image:Libcurl_tattomedia_regexp_example.png]]
+
+* Example above from Scott M. Likens <scottatlikens.us>; from usage at Tatto Media.
+
+== Dependencies ==
+
+* [http://curl.haxx.se/libcurl/ libcurl]
+
+== See also ==
+
+* [[Plugin:cURL/Config|Example configurations]]
+* {{Plugin|cURL-JSON}}
+* {{Plugin|cURL-XML}}
+* {{Plugin|Apache}}
+
+[[Category:Version 4.9]]
+{{DEFAULTSORT:Curl}}

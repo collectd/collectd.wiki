@@ -1,0 +1,9 @@
+== Changes ==
+
+=== Release 2.1.0 ===
+
+Released on ''Friday, September 16, 2005''.
+
+* A module for [[Plugin:Swap|swap]] statistics has been added.
+
+[[Category:Version 2.1]]

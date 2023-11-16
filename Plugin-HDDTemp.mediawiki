@@ -1,0 +1,30 @@
+{{Infobox Plugin
+  | Name=HDDTemp
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.1}}
+  | Copyright=''2005–2006'' Vincent Stehlé<br />''2006–2007'' Florian octo Forster<br />''2008'' Sebastian Harl
+  | License={{GPLv2+}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_hddtemp}}
+}}
+The '''HDDTemp plugin''' collects the temperature of hard disks. The temperatures are provided via SMART and queried by the external [http://www.guzu.net/linux/hddtemp.php hddtemp] daemon.
+
+== Synopsis ==
+
+ <Plugin "hddtemp">
+   Host "127.0.0.1"
+   Port "7634"
+   TranslateDevicename true
+ </Plugin>
+
+== Example graph ==
+
+[[Image:Plugin-hddtemp.png]]
+
+== Dependencies ==
+
+* [https://savannah.nongnu.org/projects/hddtemp/ hddtemp]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Hddtemp}}

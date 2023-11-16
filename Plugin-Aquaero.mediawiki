@@ -1,0 +1,30 @@
+{{Infobox Plugin
+  | Name=Aquaero
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.4}}
+  | Copyright=''2013'' Alex Deymo
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_aquaero}}
+}}
+
+This plugin reads various metrics, e.g. fan speeds and temperatures, from Aquaero 5, a fan and water cooling control panel.
+
+== Synopsis ==
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* <em>Aquaero hardware</em>
+
+== Caveats ==
+== History ==
+== See also ==
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Aquaero}}

@@ -1,0 +1,24 @@
+{{Infobox Plugin
+  | Name=Multimeter
+  | Type=read
+  | Callbacks={{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.11}}
+  | Copyright=''2005–2006'' Peter Holik
+  | License={{GPLv2+}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_multimeter}}
+}}
+The '''Multimeter plugin''' reads a value (usually a voltage or current) from a multimeter connected to a serial bus. The plugin tries <code>/dev/ttyS0</code> … <code>/dev/ttyS9</code> in order to find a multimeter – no configuration is possible.
+
+The multimeter used for development was a <em>Metex M-4650CR</em>.
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* <em>none</em>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Multimeter}}

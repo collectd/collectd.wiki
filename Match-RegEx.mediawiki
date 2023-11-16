@@ -1,0 +1,37 @@
+{{Infobox Match
+  | Name=RegEx
+  | Status= {{supported}}
+  | FirstVersion={{Version|4.6}}
+  | Copyright=''2008'' Sebastian Harl<br />''2008'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|available_matches}}
+}}
+== Description ==
+
+The '''RegEx match''' uses <em>regular expressions</em> to match values using their [[identifier]]. The <em>identifier</em> consists of the five parts that are used to identify each [[value list]]: Host, plugin, plugin instance, type, and type instance. You can configure one <em>regular expression</em> for each part – the <em>RegEx</em> match matches if all <em>regular expressions</em> match.
+
+== Synopsis ==
+
+ LoadPlugin "match_regex"
+ <Chain "PreCache">
+   <Rule "ignore_non_fqdn">
+     <Match "regex">
+       Host "^[^\\.]*$"
+       Invert false
+     </Match>
+     Target "stop"
+   </Rule>
+ </Chain>
+
+The above example matches all values, where the <em>host</em> field does not contain at least one dot, and ignore them. This can be useful on server instances to filter out values from hosts that do not report their name as <em>fully qualified domain name</em> (FQDN).
+
+== Dependencies ==
+
+* <em>none</em>
+
+== History ==
+
+The <em>RegEx</em> match has been available since [[Version 4.6]].
+
+[[Category:Matches]]
+{{DEFAULTSORT:Regex}}

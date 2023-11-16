@@ -1,0 +1,36 @@
+{{Infobox Plugin
+  | Name=Swap
+  | Type=read
+  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|2.1}}
+  | Copyright=''2005–2009'' Florian octo Forster<br />''2009'' Stefan Völkel<br />''2009'' Manuel Sanmartin
+  | License={{GPLv2}}
+  | Manpage=''n/a''
+}}
+The '''Swap plugin''' collects the amount of memory currently written onto hard disk or whatever the system calls “swap”.
+
+== Example graph ==
+
+[[Image:Plugin-swap.png]]
+
+== Dependencies ==
+
+* Linux
+** <code>/proc</code>-file system
+* Solaris
+** <code>swapctl(2)</code> (Solaris version)
+* OpenBSD (possibly other *BSDs, too)
+** <code>swapctl(2)</code> (BSD version)
+* Mac OS X
+** <code>sysctl(3)</code> and <code>VM_SWAPUSAGE</code>
+* FreeBSD
+** <code>kvm_getswapinfo(3)</code>
+* AIX
+** ''libperfstat(3)''
+* Other
+** [http://www.i-scream.org/libstatgrab/ libstatgrab]
+
+[[Category:Plugins]]
+[[Category:Version 4.9]]
+{{DEFAULTSORT:Swap}}

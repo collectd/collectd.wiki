@@ -1,0 +1,44 @@
+{{Infobox Plugin
+  | Name=Write Sensu
+  | Type=write
+  | Callbacks={{Callback|config}}, {{Callback|notification}}, {{Callback|write}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.5}}
+  | Copyright=''2015'' Fabrice A. Marie
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_write_sensu}}
+}}
+The '''Write Sensu plugin''' sends metrics to ''Sensu Core'', an open-source monitoring project.
+
+== Synopsis ==
+
+ LoadPlugin "write_sensu"
+ <Plugin write_sensu>
+   Attribute "production" "true"
+   Tag "appserver"
+   <Node "example">
+     Host "localhost"
+     Port "3030"
+     EventServicePrefix "collectd/"
+     Separator "/"
+     StoreRates true
+     AlwaysAppendDS false
+     # Optionally specify Sensu handlers
+     Metrics false
+     #MetricHandler "example_metric_handler"
+     Notifications false
+     #NotificationHandler "example_notification_handler"
+   </Node>
+ </Plugin>
+
+This will register a write callback with the name <code>write_sensu/example</code>.
+
+== Dependencies ==
+
+* ''none''
+
+== See also ==
+
+* [https://sensuapp.org/ Sensu website]
+
+{{DEFAULTSORT:Write sensu}}

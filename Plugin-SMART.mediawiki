@@ -1,0 +1,36 @@
+{{Infobox Plugin
+  | Name=SMART
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.5}}
+  | Copyright=''2014'' Vincent Bernat
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_smart}}
+}}
+The '''SMART plugin''' reads ''Self-Monitoring, Analysis and Reporting Technology'' (SMART) information from hard disk drives.
+
+== Synopsis ==
+
+ <Plugin "smart">
+   Disk "sda"
+   IgnoreSelected false
+ </Plugin>
+
+== Example graph ==
+
+Example graphs from Graphite with Grafana 5.1.x
+
+[[File:Smart.status.example.1.png|1280px]]
+[[File:Smart.status.example.2.png|1280px]]
+[[File:Smart.status.example.3.png|1280px]]
+[[File:Smart.status.example.4.png|1280px]]
+
+== Dependencies ==
+
+
+* ''libatasmart''
+* ''libudev''
+
+{{DEFAULTSORT:Smart}}
+[[Category:Plugins]]

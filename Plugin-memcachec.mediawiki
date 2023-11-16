@@ -1,0 +1,41 @@
+{{Infobox Plugin
+  | Name=memcachec
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.7}}
+  | Copyright=''2009'' Doug MacEachern<br />''2006–2009'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_memcachec}}
+}}
+The '''memcachec plugin''' connects to a ''memcached'' server, queries one or more given ''pages'' and parses the returned data according to user specification.  The ''matches'' used are similar to the matches used in the [[Plugin:cURL|cURL]] and [[Plugin:Tail|Tail]] plugins.
+
+== Synopsis ==
+
+ <Plugin "memcachec">
+   <Page "plugin_instance">
+     Server "localhost"
+     Key "page_key"
+     <Match>
+       Regex "(\\d+) bytes sent"
+       DSType CounterAdd
+       Type "ipt_octets"
+       Instance "type_instance"
+     </Match>
+   </Page>
+ </Plugin>
+
+== Example graph ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* The [http://tangent.org/552/libmemcached.html memcached library] ''(libmemcached)''
+
+== See also ==
+
+* [[Plugin:memcached|memcached plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Memcachec}}

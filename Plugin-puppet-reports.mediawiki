@@ -1,0 +1,43 @@
+{{Infobox Plugin
+  | Name=puppet_reports
+  | Type=read
+  | Callbacks=''n/a''
+  | Status=external
+  | FirstVersion=''n/a''
+  | Copyright=''2012'' Exoscale
+  | License={{MIT License}}
+  | Manpage=''n/a''
+}}
+The '''puppet_reports plugin''' parses puppet catalogs and produces
+metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in ''Python'' and is used via the [[Plugin:Python|Python plugin]].
+
+== Synopsis ==
+
+ LoadPlugin python
+ <Plugin python>
+   ModulePath "/usr/lib/collectd"
+   
+   Import puppet_reports
+   
+   <Module puppet_reports>
+     ReportsDir /var/lib/puppet/reports
+     Verbose false
+   </Module>
+ </Plugin>
+
+== Example graphs ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* ''python''
+* ''pyyaml''
+* [[Plugin:Python|Python plugin]]
+
+== External links ==
+
+* http://github.com/exoscale/collectd-puppet-reports<br />Official Git repository at GitHub
+
+[[Category:Plugins]]
+[[Category:Python Plugins]]
+{{DEFAULTSORT:puppet_reports}}

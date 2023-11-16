@@ -1,0 +1,26 @@
+{{Infobox Plugin
+  | Name=CPUFreq
+  | Type=read
+  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.4}}
+  | Copyright=''2005–2007'' Peter Holik
+  | License={{GPLv2+}}
+  | Manpage=''n/a''
+}}
+== Description ==
+
+The <em>CPUFreq</em> plugin collects the current CPU's frequency, mostly for mobile computers.
+
+== Example graph ==
+
+[[Image:Plugin-cpufreq.png]]
+
+== Dependencies ==
+
+* Linux
+** <code>/sys/devices/system/cpu/cpu<em>0</em>/cpufreq/scaling_cur_freq</code>
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Cpufreq}}

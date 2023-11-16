@@ -1,0 +1,42 @@
+{{Infobox Plugin
+  | Name=UnixSock
+  | Type=other
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.0}}
+  | Copyright=''2007–2008'' Florian octo Forster
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_unixsock}}<br />{{Manpage|collectd-unixsock|5}}
+}}
+The '''UnixSock plugin''' opens a UNIX domain socket and accepts connections. Using this socket one can send commands to the daemon and receive information. The protocol used is documented in the {{Manpage|collectd-unixsock|5}} manual page and in the [[Plain text protocol]] wiki page.
+
+{{Generic Plugin|unixsock}}
+
+== Synopsis ==
+
+ LoadPlugin unixsock
+ # ...
+ <Plugin unixsock>
+   SocketFile "/path/to/socket"
+   SocketGroup "collectd"
+   SocketPerms "0770"
+   DeleteSocket true
+ </Plugin>
+
+== Dependencies ==
+
+* <em>none</em>
+
+== Examples ==
+
+ collectdctl listval # collectdctl is available since version 5.0.0
+
+ echo "PUTNOTIF severity=okay time=$(date +%s) message=hello" | \
+   socat - UNIX-CLIENT:/path/to/socket
+
+== See also ==
+
+* [[Plain text protocol]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Unixsock}}

@@ -1,0 +1,50 @@
+{{Infobox Plugin
+  | Name=Interface
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|1.0}}
+  | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_interface}}
+}}
+== Description ==
+
+The <em>Interface</em> plugin collects information about the traffic (octets per second), packets per second and errors of interfaces (of course number of errors during one second). If you're not interested in all interfaces but want to exclude some, or only collect information of some selected interfaces, you can select the “interesting” interfaces using the plugin's configuration.
+
+== Synopsis ==
+
+ <Plugin "interface">
+   Interface "lo"
+   Interface "sit0"
+   IgnoreSelected true
+ </Plugin>
+
+== Example graphs ==
+
+[[Image:Plugin-traffic.png]]
+[[Image:Plugin-traffic-if packets.png]]
+[[Image:Plugin-traffic-if errors.png]]
+
+== Dependencies ==
+
+* Linux
+** <code>/proc</code>-file system
+* Solaris
+** <code>kstat_read(3KSTAT)</code>
+* Mac OS X / Dawin, possibly others
+** <code>getifaddrs</code>
+* AIX
+** ''libperfstat(3)''
+* FreeBSD
+** none
+* Other
+** [http://www.i-scream.org/libstatgrab/ libstatgrab]
+
+== See also ==
+
+* [https://ssc-serv.com/interface.shtml Interface plugin] of [[SSC Serv]].
+
+[[Category:Plugins]]
+[[Category:Version 4.9]]
+{{DEFAULTSORT:Interface}}

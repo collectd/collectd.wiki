@@ -1,0 +1,16 @@
+{{Infobox Front-end
+  | Name       = collectw
+  | Type       = Web
+  | License    = {{GPLv3}}
+  | Screenshot = collectw.jpg
+  | Language   = C, ECMAScript
+  | Author     = Kayo Ayanami
+  | URL        = http://sf.net/projects/collectw/
+}}
+'''collectw''' is web-based [[front-end]] for ''collectd''. It allows you to monitor ''collectd's'' statistics (optionally any [[RRD]] data) through your browser in a modern way. Data from RRD is passed as [[JSON]] to the web-browser and ECMAScript draws charts through it.
+
+== See also ==
+
+* [http://sourceforge.net/projects/collectw/ Project homepage]
+* [http://collectw.git.sourceforge.net/git/gitweb-index.cgi?source=navbar Git repository] (web interface)
+* [http://sourceforge.net/projects/collectw/files/ Download]

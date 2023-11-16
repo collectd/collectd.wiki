@@ -1,0 +1,58 @@
+{{Infobox Plugin
+  | Name=RRDCacheD
+  | Type=write
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}, {{Callback|write}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.6}}
+  | Copyright=''2008–2013'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_rrdcached}}
+}}
+The '''RRDCacheD plugin''' connects to the “RRD caching daemon”, ''rrdcached'' and submits updates for ''RRD'' files to that daemon. ''rrdcached'' is based on the {{Plugin|RRDtool}} of ''collectd'' and basically uses the same principles that are described in “[[Inside the RRDtool plugin]]”.
+
+Having the cache in a separate process is some more work to set up, but has nice benefits, especially for big setups: You can restart ''collectd'' without flushing the cache, have the cache on a remote server and, of course, applications other than ''collectd'' can make use of it.
+
+''rrdcached'' has been included in the ''RRDtool'' distribution since version&nbsp;1.4.
+
+== Synopsis ==
+
+ <Plugin "rrdcached">
+   DaemonAddress "unix:/var/run/rrdcached.sock"
+   DataDir "/var/lib/collectd/rrd"
+   CreateFiles true
+ </Plugin>
+
+== Example graphs ==
+
+[[Image:Rrdcached-write updates.png]]<br />
+Number of write operations per second.
+
+[[Image:RRDCacheD-operations-write data sets.png]]<br />
+Values written to disk per second. Since many values are written in one write operation, the number of write operations per second is ''much'' lower. As you can see if you compare this graph with the one above, there are in average 490 data sets in one write operation.
+
+[[Image:Rrdcached-receive update.png]]<br />
+Number of update commands received per second.
+
+[[Image:Rrdcached-journal bytes.png]]<br />
+Bytes per second written to the journal.
+
+[[Image:Rrdcached-queue length.png]]<br />
+Length of the update queue.
+
+[[Image:Rrdcached-tree nodes.png]]<br />
+Number of nodes (RRD files) in the binary search tree of the caching daemon.
+
+[[Image:Rrdcached-tree depth.png]]<br />
+Depth of the binary search tree used by the daemon. This is basically the number of comparisons needed to find any file in the tree.
+
+== See also ==
+
+* [[Inside the RRDtool plugin]]
+* [[Plugin:RRDtool|RRDtool plugin]]
+
+== Dependencies ==
+
+* [http://oss.oetiker.ch/rrdtool/ librrd] (≧&nbsp;1.4. Version&nbsp;1.3 is ''not'' recent enough!)
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Rrdcached}}

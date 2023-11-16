@@ -1,0 +1,14 @@
+{{Infobox Front-end
+  | Name       = CollectGraph
+  | Type       = Web
+  | License    = {{GPLv2+}}
+  | Screenshot = 
+  | Language   = 
+  | Author     = [http://www.bbc.co.uk/ BBC]<br />Sergiusz Pawłowicz
+  | URL        = http://moinmo.in/MacroMarket/CollectGraph
+}}
+'''CollectGraph''' is a macro for the ''MoinMoin wiki engine''. It can present charts based on information gathered by ''collectd''.
+
+== See also ==
+
+* http://moinmo.in/ — Homepage of the MoinMoin wiki engine

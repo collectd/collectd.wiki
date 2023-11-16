@@ -1,0 +1,41 @@
+{{Infobox Plugin
+  | Name=Write Kafka
+  | Type=write
+  | Callbacks={{Callback|config}}, {{Callback|write}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.5}}
+  | Copyright=''2014'' Pierre-Yves Ritschard
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_write_kafka}}
+}}
+The '''Write Kafka plugin''' sends metrics to ''Apache Kafka'', a distributed message bus.
+
+The data sent can be formatted in three different ways:
+
+* [[PUTVAL]] commands, one line per metric.
+* ''collectd's'' standard [[JSON]] format.
+* [[Graphite]]'s ASCII format.
+
+== Synopsis ==
+
+ LoadPlugin "write_kafka"
+ <Plugin write_kafka>
+   Property "metadata.broker.list" "localhost:9092"
+   <Topic "mytopic">
+     Format JSON
+   </Topic>
+ </Plugin>
+
+This will register a write callback with the name <code>write_kafka/mytopic</code>. 
+
+== Dependencies ==
+
+* librdkafka
+* pthread
+* zlib
+
+== See also ==
+
+* [http://kafka.apache.org/ Kafka website]
+
+{{DEFAULTSORT:Write kafka}}

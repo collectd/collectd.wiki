@@ -1,0 +1,33 @@
+{{Infobox Plugin
+  | Name=LogFile
+  | Type=log
+  | Callbacks={{Callback|config}}, {{Callback|log}}, {{Callback|notification}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.9}}
+  | Copyright=''2007'' Sebastian Harl<br />''2007–2008'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_logfile}}
+}}
+The '''LogFile plugin''' receives log messages from the daemon and writes them to a text file.
+
+In order for other plugins to be able to report errors and warnings during initialization, the <em>LogFile</em> plugin should be loaded as one of the first plugins, if not as <em>the</em> first plugin. This means that its <code>LoadPlugin</code> line should be one of the first lines in the configuration file.
+
+== Synopsis ==
+
+ LoadPlugin "logfile"
+ <Plugin "logfile">
+   LogLevel "info"
+   File "/var/log/collectd.log"
+   Timestamp true
+ </Plugin>
+
+== Dependencies ==
+
+* <em>none</em>
+
+== See also ==
+
+* [[Plugin:SysLog|SysLog plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Logfile}}

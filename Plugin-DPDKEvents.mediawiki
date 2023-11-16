@@ -1,0 +1,50 @@
+{{Infobox Plugin
+  | Name=DPDK Events
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.8}}
+  | Copyright=''2017'' Intel Corporation
+  | License={{MIT_License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_dpdkevents}}
+}}
+The ''dpdkevents'' plugin collects events from DPDK such as link status of network ports and Keep Alive status of DPDK logical cores.
+In order to get Keep Alive events following requirements must be met:
+* DPDK >= 16.07
+* support for Keep Alive implemented in DPDK application. More details can be found here: [http://dpdk.org/doc/guides/sample_app_ug/keep_alive.html dpdk keep alive].
+For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_dpdkevents}} manual page.
+
+== Synopsis ==
+
+ <Plugin "dpdkevents">
+   <EAL>
+     Coremask "0x1"
+     MemoryChannels "4"
+     FilePrefix "rte"
+   </EAL>
+   <Event "link_status">
+     SendEventsOnUpdate true
+     EnabledPortMask 0xffff
+     PortName "interface1"
+     PortName "interface2"
+     SendNotification false
+   </Event>
+   <Event "keep_alive">
+     SendEventsOnUpdate true
+     LCoreMask "0xf"
+     KeepAliveShmName "/dpdk_keepalive_shm_name"
+     SendNotification false
+   </Event>
+ </Plugin>
+
+== Example Graph ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* [https://www.dpdk.org/ dpdk]
+
+* [https://git.dpdk.org/dpdk/ dpdk source]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:DPDKEvents}}

@@ -1,0 +1,29 @@
+{{Infobox Plugin
+  | Name=Monitorus
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.9}}
+  | Copyright=''2009'' Jeff&nbsp;B. Green
+  | License={{GPLv2}}
+  | Manpage=''none''
+}}
+The '''Monitorus plugin''' queries monitoring information from ''mon.itor.us'', a commercial external website monitoring service.
+
+The plugin is written in ''Perl'' and requires the [[Plugin:Perl|Perl plugin]] to operate. It uses the Perl module ''LWP::UserAgent'' to fetch web pages from ''mon.itor.us''.
+
+== Example Graphs ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* [[Plugin:Perl|Perl plugin]]
+* ''LWP::UserAgent''
+
+== See also ==
+
+* http://mon.itor.us/
+
+[[Category:Plugins]]
+[[Category:Perl Plugins]]
+{{DEFAULTSORT:Monitorus}}

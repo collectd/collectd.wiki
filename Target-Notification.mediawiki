@@ -1,0 +1,36 @@
+{{Infobox Target
+  | Name=Notification
+  | Status= {{supported}}
+  | FirstVersion={{Version|4.6}}
+  | Copyright=''2008'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|available_targets}}
+}}
+== Description ==
+
+The '''Notification target''' can be used to create a notification with arbitrary text.
+
+== Synopsis ==
+
+ <Target "notification">
+   Message "Oops, the %{type_instance} temperature is currently %{ds:value}!"
+   Severity "WARNING"
+ </Target>
+
+== Placeholders ==
+
+The following placeholders will be replaced by their respective values in the <strong>Message</strong> option:
+
+* <code>%{host}</code>
+* <code>%{plugin}</code>
+* <code>%{plugin_instance}</code>
+* <code>%{type}</code>
+* <code>%{type_instance}</code>
+* <code>%{ds:<em>name</em>}</code><br />Will be replaced by the current <em>rate</em> of the data source <em>"name"</em>. Because counter values need to be transformed to rates, using this target in the <em>PreCache</em> chain may yield unexpected results.
+
+== Dependencies ==
+
+* <em>none</em>
+
+[[Category:Targets]]
+{{DEFAULTSORT:Notification}}

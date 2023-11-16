@@ -1,0 +1,39 @@
+{{Infobox Plugin
+  | Name=MongoDB
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status= {{in development}}
+  | FirstVersion={{Version|5.1}}
+  | Copyright=''2010'' Ryan Cox
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_mongodb}}
+}}
+The '''MongoDB plugin''' connects to ''MongoDB'', a schema-less "NoSQL" database, and queries statistics about connections, operations, indexes, memory and so on.
+
+This plugin is in development. The code currently lives at {{Github|user=octo|repository=collectd|branch=rc/mongodb}} on ''Github''.
+
+== Synopsis ==
+
+ <Plugin "mongodb">
+   Host     "localhost"
+   Port     "27017"
+   Database "admin"
+   User     "collectd"
+   Password "oquu9Zow"
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* ''libmongoc''<br />https://github.com/mongodb/mongo-c-driver
+
+== See also ==
+
+* [http://www.mongodb.org/ MongoDB project site]
+* {{Plugin|Write MongoDB}}
+* {{Plugin|Redis}}
+
+{{DEFAULTSORT:Mongodb}}

@@ -1,0 +1,34 @@
+{{Infobox Plugin
+  | Name=NUT
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.0}}
+  | Copyright=''2007'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_nut}}
+}}
+The '''NUT plugin''' collects uninterruptible power supply (UPS) statistics using the [http://www.networkupstools.org/ Network UPS Tools] (NUT). These statistics include basically everything NUT will give us, including voltages, currents, power, frequencies, load, and temperatures.
+
+== Synopsis ==
+
+ <Plugin "nut">
+   UPS "upsname@localhost:12345"
+ </Plugin>
+
+== Example graphs ==
+
+[[Image:Plugin-nut-load.png]]
+[[Image:Plugin-nut-temperature.png]]
+[[Image:Plugin-nut-voltage.png]]
+
+== Dependencies ==
+
+* [http://www.networkupstools.org/ libupsclient]
+
+== See also ==
+
+* [[Plugin:APC UPS|APC UPS plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Nut}}

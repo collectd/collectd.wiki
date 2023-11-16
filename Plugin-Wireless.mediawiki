@@ -1,0 +1,26 @@
+{{Infobox Plugin
+  | Name=Wireless
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.9}}
+  | Copyright=''2006–2007'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage=''n/a''
+}}
+The '''Wireless plugin''' collects signal quality, signal power and signal-to-noise ratio for wireless LAN cards.
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* Linux
+
+== See also ==
+
+* [[Plugin:MadWifi|MadWifi plugin]]
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Wireless}}

@@ -1,0 +1,45 @@
+{{Infobox Plugin
+  | Name=Tail CSV
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|5.3}}
+  | Copyright=''2013'' Kris Nielander<br />''2013'' Florian Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_tail_csv}}
+}}
+== Description ==
+
+The '''Tail CSV''' plugin "follows" (tails) and parses CSV files. 
+
+{{Generic Plugin|tail_csv}}
+
+== Synopsis ==
+
+ <Plugin "tail_csv">
+   <Metric "snort-dropped">
+       Type "percent"
+       Instance "dropped"
+       Index 1
+   </Metric>
+   <File "/var/log/snort/snort.stats">
+       Instance "snort-eth0"
+       Interval 600
+       Collect "snort-dropped"
+   </File>
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* ''none''
+
+== See also ==
+
+* {{Plugin|Tail}}
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Tail CSV}}

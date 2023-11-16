@@ -1,0 +1,32 @@
+{{Infobox Target
+  | Name=Set
+  | Status= {{supported}}
+  | FirstVersion={{Version|4.6}}
+  | Copyright=''2008'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|available_targets}}
+}}
+== Description ==
+
+The '''Set target''' sets or re-sets parts of an [[identifier]].
+
+== Synopsis ==
+
+ <Target "set">
+   PluginInstance "coretemp"
+   TypeInstance "core3"
+ </Target>
+
+To "drop" the [[plugin instance|plugin]] or [[type instance]] you can set the field to an empty string. Please note that the ''Host'' and ''Plugin'' fields cannot be empty.
+
+ <Target "set">
+   Plugin "foobar"
+   PluginInstance ""
+ </Target>
+
+== Dependencies ==
+
+* <em>none</em>
+
+[[Category:Targets]]
+{{DEFAULTSORT:Set}}

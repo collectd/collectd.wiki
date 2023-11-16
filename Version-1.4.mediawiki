@@ -1,0 +1,22 @@
+== Changes ==
+
+=== Release 1.4 ===
+
+Released on ''Saturday, July 09, 2005''.
+
+* [[Plugin:Interface|Traffic]] is now collected for all interfaces that can be found
+* [[Plugin:Sensors|Temperature-statistics]] are read from lm-sensors if available
+
+=== Release 1.4.1 ===
+
+Released on ''Sunday, July 10, 2005''.
+
+* The traffic rrd-file is now created with [[Data source|DS]]-type `COUNTER' which I forgot to correct when I changed that module.
+
+=== Release 1.4.2 ===
+
+Released on ''Monday, July 11, 2005''.
+
+* The [[Plugin:Memory|meminfo]] module has been changed to work with more platforms and/or kernel versions.
+
+[[Category:Version 1.4]]

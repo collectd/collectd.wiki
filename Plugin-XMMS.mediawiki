@@ -1,0 +1,25 @@
+{{Infobox Plugin
+  | Name=XMMS
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.1}}
+  | Copyright=''2007'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage=''n/a''
+}}
+The '''XMMS plugin''' is a plugin for the XMMS music player. It graphs the bit-rate and sampling rate as you play songs.
+
+Not really useful, just something that got written because we can.
+
+== Example Graph ==
+
+[[Image:Plugin-xmms-bitrate.png|500px]]
+
+== Dependencies ==
+
+* XMMS&nbsp;1
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Xmms}}

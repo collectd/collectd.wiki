@@ -1,0 +1,35 @@
+{{Infobox Front-end
+  | Name       = Facette
+  | Type       = Web
+  | License    = {{BSD License}}
+  | Screenshot = 
+  | Language   = Go
+  | Author     = Vincent Batoufflet<br />Marc Falzon
+  | URL        = http://facette.io/
+}}
+'''Facette''' is a web-based [[front-end]] to data collected by ''collectd'', reading data from [[RRD|RRD files]], [[Graphite]] or InfluxDB.
+
+== Features ==
+
+* Dynamic graphs with zooming and panning.
+* Creation of new graphs and collections in the web front-end.
+* Interoperability with ''RRDCacheD'', e.g. flushing.
+
+== Requirements ==
+
+'''Runtime:'''
+
+* RRDtool library and development files (≥ 1.4.0)
+
+'''Build:'''
+
+* Go language environment (≥ 1.2)
+* pkg-config helper tool
+* Node.js "npm" package manager
+* Pandoc document converter
+
+== See also ==
+
+* [http://facette.io/ Project homepage]
+* [https://github.com/facette/facette/ Github repository]
+* [http://play.facette.io/ Public demo]

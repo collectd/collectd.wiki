@@ -1,0 +1,18 @@
+{{Infobox Front-end
+  | Name     = Graphs on Rails
+  | Type     = Web
+  | License  = {{MIT License}}
+  | Language = Ruby, JavaScript
+  | Author   = Renaud Chaput
+  | URL      = http://github.com/renchap/graphs-on-rails
+}}
+'''Graphs on Rails''' is a [[List of front-ends|Web-UI]] to display all your monitoring graphs. It can handle data from different sources (named ''Data Providers''). The main goal of the project is to provide an unified view of all your monitoring data, coming from multiple software and installations. 
+
+The first and only (at the moment) Data Provider uses ''Collectd'' [[RRD]] files.
+
+The application is written in Ruby, using the Ruby on Rails&nbsp;3 framework (currently in beta). The graphs rendering is done using the [http://code.google.com/p/flot/ Flot] Javascript library and [http://jquery.com/ jQuery].
+
+== Dependencies ==
+
+* Ruby 1.8.7 or 1.9.2-head
+* bundler gem

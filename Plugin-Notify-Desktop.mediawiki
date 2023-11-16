@@ -1,0 +1,25 @@
+{{Infobox Plugin
+  | Name=Notify Desktop
+  | Type=notification
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|notification}}, {{Callback|shutdown}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.5}}
+  | Copyright=''2008'' Sebastian Harl
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_notify_desktop}}
+}}
+The '''Notify Desktop plugin''' uses <em>libnotify</em> to display notifications to the user via the <em>desktop notification</em> specification, i.&nbsp;e. on an X&nbsp;display.
+
+== Synopsis ==
+
+ <Plugin "notify_desktop">
+   FailureTimeout 10000
+ </Plugin>
+
+== Dependencies ==
+
+* [http://www.galago-project.org/ libnotify]
+
+[[Category:Plugins]]
+[[Category:Needs Info]]
+{{DEFAULTSORT:Notify desktop}}

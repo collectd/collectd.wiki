@@ -1,0 +1,22 @@
+{{Infobox Plugin
+  | Name=Users
+  | Type=read
+  | Callbacks={{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.5}}
+  | Copyright=''2005–2007'' Sebastian Harl<br />''2005'' Niki W. Waibel<br />''2005–2007'' Florian octo Forster<br />''2008'' Oleg King
+  | License={{GPLv2}}
+  | Manpage=''n/a''
+}}
+The '''Users plugin''' counts the number of users currently logged into the system.
+
+== Example graph ==
+
+[[Image:Plugin-users.png]]
+
+== Dependencies ==
+
+* <code>getutxent(3)</code> or <code>getutent(3)</code>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Users}}

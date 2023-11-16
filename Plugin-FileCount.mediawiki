@@ -1,0 +1,47 @@
+{{Infobox Plugin
+  | Name=FileCount
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.5}}
+  | Copyright=''2008'' Alessandro Iurlano<br />''2008'' Florian octo Forster
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_filecount}}
+}}
+The '''FileCount plugin''' does something very simple: Count the number of files in a directory and all its subdirectories. This can be used for a variety of statistics, for example the queue length of an MTA, the number of PHP sessions of a web server or simply the number of files in your home directory.
+
+In addition to the number of files, the plugin also collects the total size of all files. Think: ''du(1)''.
+
+In come cases collecting all files in a directory is not desired. For instance, the session files of the [http://search.cpan.org/~markstos/CGI-Session/lib/CGI/Session.pm CGI::Session] Perl module reside in <em>/tmp</em>. But counting all files in <em>/tmp</em> doesn't tell you anything about the number of sessions. For this reason the plugin also allows you to specify which files to count. Files can be selected by:
+
+* Name (shell wildcards)
+* Size
+* Modification time
+
+{{Generic Plugin|filecount}}
+
+== Synopsis ==
+
+ <Plugin "filecount">
+   <Directory "/var/qmail/queue/mess">
+     Instance "qmail-message"
+   </Directory>
+   <Directory "/var/qmail/queue/todo">
+     Instance "qmail-todo"
+   </Directory>
+   <Directory "/var/lib/php5">
+     Instance "php5-sessions"
+     Name "sess_*"
+   </Directory>
+ </Plugin>
+
+== Example graphs ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* None
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Filecount}}

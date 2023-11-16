@@ -1,0 +1,22 @@
+{{Infobox Plugin
+  | Name=ZFS ARC
+  | Type=read
+  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|4.8}}
+  | Copyright=''2009'' Anthony Dewhurst
+  | License={{GPLv2}}
+  | Manpage=''n/a''
+}}
+The '''ZFS ARC plugin''' collects information about the ''Adaptive Replacement Cache'' (ARC) of the ''Zeta File-System'' (ZFS). It reports information such as the cache size, the various hits and misses (also as a ratio) and the transferred data.
+
+== Example graph ==
+
+[[Image:Plugin-zfs arc-hits.png]]
+
+== Dependencies ==
+
+* ''kstat(3)'' (Solaris)
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Zfs arc}}

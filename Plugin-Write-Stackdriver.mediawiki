@@ -1,0 +1,30 @@
+{{Infobox Plugin
+  | Name=Write Stackdriver
+  | Type=write
+  | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|init}}, {{Callback|write}}
+  | Status={{in development}}
+  | FirstVersion={{Version|5.9}}
+  | Copyright=''2018'' [[User:Octo|Florian Forster]]
+  | License={{MIT License}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_write_stackdriver}}
+}}
+The '''Write Stackdriver plugin''' stores metrics in ''Google Stackdriver''.
+
+== Synopsis ==
+
+ LoadPlugin "write_stackdriver"
+ <Plugin "write_stackdriver">
+   CredentialFile "/path/to/gcp-project-id-12345.json"
+ </Plugin>
+
+== Dependencies ==
+
+* libyajl, version&nbsp;2
+* libcurl
+* OpenSSL
+
+== See also ==
+
+* https://cloud.google.com/stackdriver/
+
+{{DEFAULTSORT:Write stackdriver}}

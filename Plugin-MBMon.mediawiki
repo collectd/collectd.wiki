@@ -1,0 +1,28 @@
+{{Infobox Plugin
+  | Name=MBMon
+  | Type=read
+  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Status={{supported}}
+  | FirstVersion={{Version|3.11}}
+  | Copyright=''2006'' Flavio Stanchina<br />''2006–2007'' Florian octo Forster
+  | License={{GPLv2+}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_mbmon}}
+}}
+The '''MBMon plugin''' uses [http://www.nt.phys.kyushu-u.ac.jp/shimizu/download/download.html mbmon] to collect information from mainboard sensors, such as temperatures, fan rotation speeds and voltages. It is similar in nature to the [[Plugin:Sensors|Sensors]] plugin.
+
+== Synopsis ==
+
+ <Plugin "mbmon">
+   Host "127.0.0.1"
+   Port "411"
+ </Plugin>
+
+== Example graphs ==
+{{No Example Graph}}
+
+== Dependencies ==
+
+* <em>none</em>
+
+[[Category:Plugins]]
+{{DEFAULTSORT:Mbmon}}

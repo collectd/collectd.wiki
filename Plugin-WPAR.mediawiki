@@ -1,0 +1,28 @@
+{{Infobox Plugin
+  | Name=WPAR
+  | Type=read
+  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Status={{in development}}
+  | FirstVersion={{Version|5.1}}
+  | Copyright=''2010'' Manuel Luis Sanmartín Rozada
+  | License={{GPLv2}}
+  | Manpage={{Manpage|collectd.conf|5|plugin_wpar}}
+}}
+The '''WPAR plugin''' collects information from ''workload partitions'' ''(WPARs)'', a operating system level virtualization technique of IBM AIX.
+
+Currently, the plugin collectd the ''system load'', ''CPU utilization'' and ''memory usage'' of each partition on the system ''collectd'' is running on.
+
+== Example graph ==
+
+{{No Example Graph}}
+
+== Dependencies ==
+
+* ''libperfstat(3)''
+
+== See also ==
+
+* {{Plugin|LPAR}}
+* {{Plugin|VServer}}
+
+{{DEFAULTSORT:Wpar}}

@@ -1,0 +1,10 @@
+{{Navbox Version 5}}
+'''Version 5.0''' is the first release of the fifth ''major version'' of ''collectd''. It is the first backwards incompatible release since [[Version 4.0]] has been released in June 2007.
+
+== See also ==
+
+* [[Version 5.0/Plans]]
+* [[V4 to v5 migration guide]]
+* [[:Category:Version 5.0]]
+
+[[Category:Version 5.0]]
