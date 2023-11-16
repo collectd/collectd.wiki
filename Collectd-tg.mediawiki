@@ -8,4 +8,4 @@
 
 == See also ==
 
-* Manpage: {{Manpage|collectd-tg|1}}
+* Manpage: [http://collectd.org/documentation/manpages/collectd-tg.1.shtml collectd-tg(1)]

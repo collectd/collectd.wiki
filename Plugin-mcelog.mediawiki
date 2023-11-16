@@ -6,14 +6,14 @@
   | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2016–2017'' Intel Corporation
   | License={{MIT_License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_mcelog}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mcelog collectd.conf(5)]
 }}
 The purpose of ''mcelog'' plugin is to send notifications and stats relevant to Machine Check Exceptions (MCE) when they occur. The plugin leverages the mcelog Linux utility to detect that an exception has occurred. mcelog supports a client server model and does the logging and accounting of exceptions when they occur. The plugin simply leverages the client protocol of mcelog to detect when an exception has occurred. The goal of this equivalence feature is to expose Reliability, Availability and Serviceability (RAS) features metrics and events provided by the platform to higher level fault management applications.
 The plugin does the following:
 * Checks mcelog server liveliness, reports a failure if it’s not running or if it fails.
 * Retrieve aggregated Memory Corrected and Uncorrected Errors from the client protocol (Submit event/stat).
 Mcelog must be configured to run on the platform in daemon mode and logging capabilities must be enabled.
-For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_mcelog}} manual page.
+For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mcelog collectd.conf(5)] manual page.
 
 == Synopsis ==
 

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2013'' Battelle Memorial Institute
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_mic}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mic collectd.conf(5)]
 }}
 The '''MIC plugin''' collects statistics about Intel ''Many Integrated Core'' (MIC) systems. Metrics collected are CPU utilization, memory utilization, temperatures and power consumption.
 

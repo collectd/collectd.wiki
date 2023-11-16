@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009–2010'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_protocols}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_protocols collectd.conf(5)]
 }}
 The '''Protocols plugin''' collects information about the network protocols supported by the system, for example ''Internet Protocol'' (IP) and ''Transmission Control Protocol'' (TCP). Currently the plugin is only available under Linux and reads its information from the following two files in the <code>/proc</code> file-system:
 * <code>/proc/net/snmp</code>

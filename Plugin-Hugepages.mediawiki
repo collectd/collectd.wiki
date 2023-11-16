@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.7|5.7]]
   | Copyright=''2016'' Intel Corporation
   | License={{MIT_License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_hugepages}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_hugepages collectd.conf(5)]
 }}
 The purpose of ''hugepages'' plugin is to report the number of free and used huge pages on a system for intelligent workload placement. Huge pages can be used by applications to improve performance such as the memory backing for virtual machines. They are allocated per socket across a platform through configuration files or systemctl. Huge pages help improve the performance of applications by reducing the TLB lookups as the page size is increased from 4KB to 2MB or 1GB. Please note, 1GB huge pages must be configured through grub so they are allocated at boot up time.
 To collect ''hugepages'' information, the following directories are read:
@@ -16,7 +16,7 @@ The plugin reads the ''free_hugepages'', ''surplus'' and ''nr_hugepages'' files 
 * The number
 * The size in bytes
 * The percentage
-For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_hugepages}} manual page.
+For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_hugepages collectd.conf(5)] manual page.
 
 == Synopsis ==
 

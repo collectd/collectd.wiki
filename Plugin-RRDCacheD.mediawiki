@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2008–2013'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_rrdcached}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_rrdcached collectd.conf(5)]
 }}
 The '''RRDCacheD plugin''' connects to the “RRD caching daemon”, ''rrdcached'' and submits updates for ''RRD'' files to that daemon. ''rrdcached'' is based on the [[Plugin RRDtool|RRDtool plugin]] of ''collectd'' and basically uses the same principles that are described in “[[Inside the RRDtool plugin]]”.
 

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2008–2009'' Florian octo Forster<br />''2008'' Peter Holik<br />''2009'' Bruno Prémont
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_ipmi}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ipmi collectd.conf(5)]
 }}
 The '''IPMI plugin''' uses the [http://openipmi.sourceforge.net/ OpenIPMI library] to read hardware sensors from servers using the <em>Intelligent Platform Management Interface</em> (IPMI). IPMI is very common with server hardware but usually not available in consumer hardware.
 

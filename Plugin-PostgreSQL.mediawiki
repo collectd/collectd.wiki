@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008–2012'' Sebastian Harl<br />''2009'' Florian Forster
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_postgresql}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_postgresql collectd.conf(5)]
 }}
 The '''PostgreSQL plugin''' connects to and executes SQL statements on a [http://www.postgresql.org/ PostgreSQL] database. It then reads back the results and, depending on the configuration, the returned values are then converted into collectd “value lists” (the data structure used internally to pass statistics around).
 {{Generic Plugin|postgresql}}

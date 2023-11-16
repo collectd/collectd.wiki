@@ -1,4 +1,4 @@
-Starting with [[version 4.3]] ''collectd'' introduces the concept of <em>notifications</em>. This document describes the concept and the related <em>thresholds</em> as they are implemented currently. The concept is also documented in the {{Manpage|collectd.conf|5|threshold_configuration}} manual page.
+Starting with [[version 4.3]] ''collectd'' introduces the concept of <em>notifications</em>. This document describes the concept and the related <em>thresholds</em> as they are implemented currently. The concept is also documented in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#threshold_configuration collectd.conf(5)] manual page.
 
 == Notifications ==
 

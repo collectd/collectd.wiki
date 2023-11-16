@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2011'' Cyril Feraudet <br /> ''2012'' Florian "octo" Forster
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_ethstat}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ethstat collectd.conf(5)]
 }}
 
 The '''Ethstat plugin''' reads performance statistics directly from ethernet cards.

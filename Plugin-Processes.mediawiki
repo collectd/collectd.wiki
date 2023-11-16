@@ -6,11 +6,11 @@
   | FirstVersion=[[Version 3.2|3.2]]
   | Copyright=''2005'' Lyonel Vincent<br />''2006–2008'' Florian octo Forster<br />''2008'' Oleg King<br />''2009'' Sebastian Harl<br />''2009'' Andrés&nbsp;J. Díaz<br />''2009'' Manuel Sanmartin<br />''2010'' Clément Stenac
   | License={{GPLv2+}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_processes}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_processes collectd.conf(5)]
 }}
 The '''Processes plugin''' collects the number of processes, grouped by their state (e.&nbsp;g. running, sleeping, zombies, etc.). In addition to that, it can select detailed statistics about selected processes, grouped by name.
 
-If processes are selected (the {{Manpage|collectd.conf|5|plugin_processes}} manpage can tell you how) the following information is gathered. All this information is aggregated by the process name.
+If processes are selected (the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_processes collectd.conf(5)] manpage can tell you how) the following information is gathered. All this information is aggregated by the process name.
 
 * Its ''Resident Segment Size'' (RSS; basically the amount of physical memory currently used by these processes)
 * Used user- and system-time (the "CPU usage")

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.7|5.7]]
   | Copyright=''2016–2018'' Intel Corporation<br /> ''Serhiy Pshyk'' <br /> ''Mateusz Starzyk'' <br /> ''Wojciech Andralojc'' <br /> ''Michał Aleksiński''
   | License={{MIT_License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_intel_rdt}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_rdt collectd.conf(5)]
 }}
 The ''intel_rdt'' plugin collects information provided by monitoring features of Intel Resource Director Technology (Intel(R) RDT) like Cache Monitoring Technology (CMT), Memory Bandwidth Monitoring (MBM), Cache Allocation Technology (CAT) and Code and Data Prioritization (CDP) Technology provide the hardware framework to monitor and control the utilization of shared resources, like last level cache, memory bandwidth. These Technologies comprise Intel’s Resource Director Technology (RDT). As multithreaded and multicore platform architectures emerge, running workloads in single-threaded, multithreaded, or complex virtual machine environment, the last level cache and memory bandwidth are key resources to manage. Intel introduces CMT, MBM, CAT and CDP to manage these various workloads across shared resources. 
 
@@ -43,7 +43,7 @@ The ''intel_rdt'' plugin collects information provided by monitoring features of
 | <br />New   type introduced in types.db
 |}
 
-For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_intel_rdt}} manual page.
+For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_rdt collectd.conf(5)] manual page.
 
 == Synopsis ==
 

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2007–2008'' C-Ware, Inc.<br />''2008'' Florian octo Forster
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_powerdns}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_powerdns collectd.conf(5)]
 }}
 The '''PowerDNS plugin''' connects to a local [http://www.powerdns.com/ PowerDNS] instance over the control sockets and queries information from the name server and the "recursor". Statistics include questions and answers by type, cache sizes, latency, etc.
 

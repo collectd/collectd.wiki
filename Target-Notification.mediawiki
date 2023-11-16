@@ -4,7 +4,7 @@
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2008'' Florian octo Forster
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|available_targets}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
 }}
 == Description ==
 

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007–2009'' Florian octo Forster<br />''2009'' Doug MacEachern
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_csv}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_csv collectd.conf(5)]
 }}
 The '''CSV plugin''' writes values to plain text files in the well-known <em>comma separated values</em> (CSV) format. These files can then be imported in many other programs, such as the popular spreadsheet-programs.
 

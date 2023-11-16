@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2013'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_statsd}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_statsd collectd.conf(5)]
 }}
 The '''StatsD plugin''' implements the ''StatsD'' network protocol to allow clients to report "events", such as the serving of a web page. These events are aggregated by ''collectd'' and dispatched regularly.
 

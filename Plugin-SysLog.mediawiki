@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 1.2|1.2]]
   | Copyright=''2007'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_syslog}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_syslog collectd.conf(5)]
 }}
 The '''SysLog plugin''' receives log messages from the daemon and dispatches them to <em>syslog(3)</em>.  At version 5.1 and later, the Syslog plugin can also act as a consumer of [[Notifications_and_thresholds|Notifications]] if the ''NotifyLevel'' option is provided.
 

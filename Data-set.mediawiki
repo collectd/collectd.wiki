@@ -34,7 +34,7 @@ The structure is defined in {{GitFile|src/plugin.h}} as follows:
 
 == Definition of new types ==
 
-Types are defined in a configuration file called ''types.db''. See the {{Manpage|types.db|5}} manual page for details.
+Types are defined in a configuration file called ''types.db''. See the [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)] manual page for details.
 
 == Look-up ==
 

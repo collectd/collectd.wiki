@@ -42,7 +42,7 @@ Last but not least: Compile and install the program. Per default it will be inst
 
 = Configuration =
 
-The configuration will lie in <code>&lt;prefix&gt;/etc/collectd.conf</code>. It's manual page is {{Manpage|collectd.conf|5}}. Open the file and pay particular attention to the <code>LoadPlugin</code> lines.
+The configuration will lie in <code>&lt;prefix&gt;/etc/collectd.conf</code>. It's manual page is [http://collectd.org/documentation/manpages/collectd.conf.5.shtml collectd.conf(5)]. Open the file and pay particular attention to the <code>LoadPlugin</code> lines.
 
  # vim etc/collectd.conf
 
@@ -115,7 +115,7 @@ The [[Interval]] setting controls how often values are read. You should set this
 
 To have the daemon resolve the local ''fully qualified host-name'' (FQDN) and use this as the name of the current instance, set the [[FQDNLookup]] option to ''true''. The system's host-name must be set correctly for this to work. Using this method is recommended.
 
-Some plugins take an additional configuration. Of interest here are the [[Plugin LogFile|LogFile]] and [[Plugin RRDtool|RRDtool]] plugins. Before setting anything explicitly, please read the relevant part of the {{Manpage|collectd.conf|5}} manpage. There are ''no'' undocumented options. The [[Plugin RRDtool|RRDtool]] plugin is especially prone of mis-configuration, please read the manual page especially careful when configuring this plugin.
+Some plugins take an additional configuration. Of interest here are the [[Plugin LogFile|LogFile]] and [[Plugin RRDtool|RRDtool]] plugins. Before setting anything explicitly, please read the relevant part of the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml collectd.conf(5)] manpage. There are ''no'' undocumented options. The [[Plugin RRDtool|RRDtool]] plugin is especially prone of mis-configuration, please read the manual page especially careful when configuring this plugin.
 
 = Starting the daemon =
 

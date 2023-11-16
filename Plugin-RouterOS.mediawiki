@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2009–2010'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_routeros}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_routeros collectd.conf(5)]
 }}
 The '''RouterOS plugin''' connects to a device running ''RouterOS'', the Linux-based operating system for routers by ''MikroTik''. The plugin uses ''librouteros'' to connect and reads information about the interfaces and wireless connections of the device. The configuration supports querying multiple routers.
 

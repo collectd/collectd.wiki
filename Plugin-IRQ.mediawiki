@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007'' Peter Holik<br />''2007'' Florian octo Forster
   | License={{GPLv2+}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_irq}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_irq collectd.conf(5)]
 }}
 The '''IRQ plugin''' collects the number of times each interrupt has been handled by the operating system.
 

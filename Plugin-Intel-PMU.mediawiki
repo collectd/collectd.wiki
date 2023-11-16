@@ -6,14 +6,14 @@
   | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2017–2018'' Intel Corporation
   | License={{MIT_License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_intel_pmu}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_pmu collectd.conf(5)]
 }}
 
 The ''intel_pmu plugin'' collects information provided by [https://perf.wiki.kernel.org/index.php/Main_Page Linux perf] interface which  provides rich generalized abstractions over hardware specific capabilities. All events are reported on a per core basis.
 
 Performance counters are CPU hardware registers that count hardware events such as instructions executed, cache-misses suffered, or branches mispredicted. They form a basis for profiling applications to trace dynamic control flow and identify hotspots. 
 
-For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_intel_pmu}} manual page.
+For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_pmu collectd.conf(5)] manual page.
 
 == Synopsis ==
 :''→ See: [[Plugin Intel PMU Config]]''
@@ -27,7 +27,7 @@ For a full description of available options please refer to the {{Manpage|collec
     DispatchMultiPmu false
   </Plugin>
 
-For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_intel_pmu}} manual page.
+For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_pmu collectd.conf(5)] manual page.
 
 === Parameters ===
 

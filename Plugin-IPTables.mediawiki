@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007'' Sjoerd van der Berg<br />''2007'' Florian octo Forster<br />''2009'' Marco Chiappero
   | License={{GPLv2+}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_iptables}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_iptables collectd.conf(5)]
 }}
 The '''IP-Tables plugin''' can gather statistics from your [http://netfilter.org/projects/iptables/index.html ip_tables] based packet filter (aka. firewall) for both the IPv4 and the IPv6 protocol. It can collect the byte- and packet-counters of selected rules and submit them to collectd. You can select rules that should be collected either by their position (e.&nbsp;g. “the fourth rule in the ‘INPUT’ queue in the ‘filter’ table”) or by its comment (using the “COMMENT” match). This means that depending on your firewall layout you can collect certain services (such as the amount of web-traffic), source or destination hosts or networks, dropped packets and much more.
 

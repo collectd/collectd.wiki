@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2014'' Pierre-Yves Ritschard
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_write_kafka}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_kafka collectd.conf(5)]
 }}
 The '''Write Kafka plugin''' sends metrics to ''Apache Kafka'', a distributed message bus.
 

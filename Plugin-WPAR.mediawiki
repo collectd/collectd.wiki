@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2010'' Manuel Luis Sanmartín Rozada
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_wpar}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_wpar collectd.conf(5)]
 }}
 The '''WPAR plugin''' collects information from ''workload partitions'' ''(WPARs)'', a operating system level virtualization technique of IBM AIX.
 

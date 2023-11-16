@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.3|4.3]]
   | Copyright=''2007'' Red Hat Inc.
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_uuid}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_uuid collectd.conf(5)]
 }}
 The '''UUID plugin''' tries hard to determine the UUID (an unique identifier) of the system it is running on, using a file (default: <code>/etc/uuid</code>), <em>freedesktop.org's</em> <em>“Hardware Abstraction Layer”</em> (HAL) if available, <em>dmidecode(8)</em>, and another file, this time <code>/sys/hypervisor/uuid</code>.
 

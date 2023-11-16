@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2008–2010'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_vmem}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_vmem collectd.conf(5)]
 }}
 The '''vmem plugin''' collects information about the <em>virtual memory</em> subsystem of the kernel. Per default, information such as page-faults, page-in and page-out to and from memory and swap, and the total number of pages are collected. When <em>verbose</em> statistics are enabled, all page actions (allocations, refills, steals, …) are collected per zone (DMA, DMA32, …).
 

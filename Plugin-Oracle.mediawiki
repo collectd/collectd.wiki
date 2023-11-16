@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2008–2009'' noris network AG<br />''2012'' Florian octo Forster
   | License={{GPLv2}} ([[#License|with exception]])
-  | Manpage={{Manpage|collectd.conf|5|plugin_oracle}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_oracle collectd.conf(5)]
 }}
 The '''Oracle plugin''' uses the "Oracle call interface" (OCI) to connect to one or more Oracle database systems, execute SQL statements on them and read back the result. Depending on the configuration, the returned values are then converted into collectd "value lists" (the data structure used internally to pass statistics around).
 {{Generic Plugin|oracle}}

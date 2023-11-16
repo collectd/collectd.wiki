@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Paul Sadauskas
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_tokyotyrant}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tokyotyrant collectd.conf(5)]
 }}
 The '''TokyoTyrant plugin''' reads the number of records and file size from a running ''Tokyo Tyrant'' server.
 

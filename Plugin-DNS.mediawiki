@@ -6,9 +6,9 @@
   | FirstVersion=[[Version 3.11|3.11]]
   | Copyright=''2006–2007'' Florian octo Forster<br />''2009'' Mirko Buffoni
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_dns}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dns collectd.conf(5)]
 }}
-The '''DNS plugin''' has a similar functionality to [http://dns.measurement-factory.com/tools/dnstop/ dnstop]: It uses [http://www.tcpdump.org/ libpcap] to get a copy of all traffic from/to port UDP/53  (that's the DNS port), interprets the packets and collects statistics of your DNS traffic. The interface it should listen on and whether or not the packets sent by the own host should be collected or not can be set in the configuration file. The details are documented in the {{Manpage|collectd.conf|5|plugin_dns}}  manpage.
+The '''DNS plugin''' has a similar functionality to [http://dns.measurement-factory.com/tools/dnstop/ dnstop]: It uses [http://www.tcpdump.org/ libpcap] to get a copy of all traffic from/to port UDP/53  (that's the DNS port), interprets the packets and collects statistics of your DNS traffic. The interface it should listen on and whether or not the packets sent by the own host should be collected or not can be set in the configuration file. The details are documented in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dns collectd.conf(5)]  manpage.
 
 The metrics collected by this plugin are:
 

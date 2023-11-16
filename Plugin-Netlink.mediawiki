@@ -6,11 +6,11 @@
   | FirstVersion=[[Version 4.1|4.1]]
   | Copyright=''2007'' Florian octo Forster
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_netlink}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netlink collectd.conf(5)]
 }}
 == Description ==
 
-The '''Netlink plugin''' will open a netlink socket to the Linux kernel and use it to get statistics for interfaces, ''qdiscs'', ''classes'', and, if you can make use of it, ''filters''. Since in most setups many of the statistics this plugin can collect aren't of interest, you can select which information to gather using the configuration. The details are documented in the {{Manpage|collectd.conf|5|plugin_netlink}}  manpage.
+The '''Netlink plugin''' will open a netlink socket to the Linux kernel and use it to get statistics for interfaces, ''qdiscs'', ''classes'', and, if you can make use of it, ''filters''. Since in most setups many of the statistics this plugin can collect aren't of interest, you can select which information to gather using the configuration. The details are documented in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netlink collectd.conf(5)]  manpage.
 
 The interface statistics has been split up in two parts:
 * The <em>normal</em> interface statistics include exactly the same information as is collected by the [[Plugin Interface|Interface]] plugin – it's only collected in another way.

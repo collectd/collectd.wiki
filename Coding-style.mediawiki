@@ -25,7 +25,7 @@ All code ''must'' be formatted with [https://clang.llvm.org/docs/ClangFormat.htm
 == Plugins ==
 
 * <em>All</em> functions within a plugin should be declared <code style="color: darkgreen;">static</code>. The obvious exception is the "<code>module_register</code>" function (see [[plugin architecture]]).
-* The behavior of a plugin should not depend on compile time settings. If this cannot be guaranteed, for example because the library a plugin uses must be a certain version for an optional feature, this has to be documented in the {{Manpage|collectd.conf|5}} manual page.
+* The behavior of a plugin should not depend on compile time settings. If this cannot be guaranteed, for example because the library a plugin uses must be a certain version for an optional feature, this has to be documented in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml collectd.conf(5)] manual page.
 
 == Standard functions ==
 

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 3.6|3.6]]
   | Copyright=''2005–2009'' Florian octo Forster<br />''2009'' Paul Sadauskas
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_df}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_df collectd.conf(5)]
 }}
 The '''DF plugin''' collects file system usage information, i. e. basically how much space on a mounted partition is used and how much is available. It's named after and very similar to the ''df(1)'' UNIX command that's been around forever.
 

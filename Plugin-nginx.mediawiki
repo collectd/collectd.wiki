@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''2006–2010'' [[User:Octo|Florian Forster]]<br />''2008'' Sebastian Harl
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_nginx}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_nginx collectd.conf(5)]
 }}
 The '''nginx plugin''' connects to [http://nginx.net/ nginx] (pronounced “engine&nbsp;x”), an HTTP and mail (reverse) proxy server. It collects the number of requests handled by the nginx daemon since startup and the number of current connections by connection state (reading, writing, …).
 

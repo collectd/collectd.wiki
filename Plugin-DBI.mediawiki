@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2008–2015'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_dbi}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dbi collectd.conf(5)]
 }}
 The '''DBI plugin''' uses [http://libdbi.sourceforge.net/ libdbi], a database abstraction library, to execute SQL statements on a database and read back the result. Depending on the configuration, the returned values are then converted into collectd "[[value list]]s" (the data structure used internally to pass statistics around).
 {{Generic Plugin|dbi}}

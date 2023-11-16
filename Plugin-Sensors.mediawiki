@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 1.4|1.4]]
   | Copyright=''2005–2008'' Florian octo Forster<br />''2006'' Luboš Staněk
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_sensors}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_sensors collectd.conf(5)]
 }}
 The '''Sensors plugin''' uses [http://www.lm-sensors.org/ lm-sensors] to read hardware sensors. You will need to configure lm-sensors (run <tt>sensors-detect</tt> as root) before this plugin will collect any useful and correct data. Try the <em>sensors(1)</em> application: If it works, so should this plugin.
 

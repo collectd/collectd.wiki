@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.3|5.3]]
   | Copyright=''2012,2013'' Pierre-Yves Ritschard<br />''2013'' Florian Forster
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_write_riemann}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_riemann collectd.conf(5)]
 }}
 The '''Write Riemann plugin''' stores values in ''Riemann'', a stream processing and monitoring system.
 

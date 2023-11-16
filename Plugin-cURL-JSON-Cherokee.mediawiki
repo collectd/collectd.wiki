@@ -36,7 +36,7 @@ Add the following configuration to your ''collectd.conf''.
  </Plugin>
 <code>URL</code> defines the URL used to retrieve the [[JSON]] data, so it is likely to change for you. 
 
-You'll need to create a custom {{Manpage|types.db|5}} and add these [[type]]s:
+You'll need to create a custom [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)] and add these [[type]]s:
  # types.db
  httpd_bytes             count:COUNTER:0:134217728
  httpd_connections       count:GAUGE:0:65535

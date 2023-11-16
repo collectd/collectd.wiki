@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.3|4.3]]
   | Copyright=''2007–2008'' Red Hat Inc.<br />''2007–2008'' Florian octo Forster
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_virt}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_virt collectd.conf(5)]
 }}
 The '''virt plugin''' uses the virtualization API [http://libvirt.org/ libvirt], created by RedHat's [http://et.redhat.com/ Emerging Technology group], to gather statistics about virtualized guests on a system. This way, you can collect CPU, network interface and block device usage for each guest <em>without</em> installing ''collectd'' on the guest systems. Because the statistics are received from the hypervisor directly, this works not only with para-virtualized hosts, but with hardware virtualized machines, too.
 
@@ -14,7 +14,7 @@ The used ''libvirt'' library provides abstracted access to a number of virtualiz
 
 Other statistics than the ones listed above can not be collected through this plugin. For more detailed statistics you will need to install ''collectd'' on each guest and use the [[Plugin Network|Network plugin]] to transmit the statistics.
 
-The plugin can be configured to only collect specific domains, block devices or interfaces. For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_virt}} manual page.
+The plugin can be configured to only collect specific domains, block devices or interfaces. For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_virt collectd.conf(5)] manual page.
 
 == Synopsis ==
 The virt plugin collects statistics by using virtualization API. Metrics are gathered directly from the hypervisor on a host system, which means that collectd doesn’t have to be installed and configured on a guest system. 

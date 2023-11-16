@@ -6,9 +6,9 @@
   | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007–2008'' Florian octo Forster
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_unixsock}}<br />{{Manpage|collectd-unixsock|5}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_unixsock collectd.conf(5)]<br />[http://collectd.org/documentation/manpages/collectd-unixsock.5.shtml collectd-unixsock(5)]
 }}
-The '''UnixSock plugin''' opens a UNIX domain socket and accepts connections. Using this socket one can send commands to the daemon and receive information. The protocol used is documented in the {{Manpage|collectd-unixsock|5}} manual page and in the [[Plain text protocol]] wiki page.
+The '''UnixSock plugin''' opens a UNIX domain socket and accepts connections. Using this socket one can send commands to the daemon and receive information. The protocol used is documented in the [http://collectd.org/documentation/manpages/collectd-unixsock.5.shtml collectd-unixsock(5)] manual page and in the [[Plain text protocol]] wiki page.
 
 {{Generic Plugin|unixsock}}
 

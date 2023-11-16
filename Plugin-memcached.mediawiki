@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''2007'' Antony Dovgal<br />''2007–2009'' Florian octo Forster<br />''2009'' Doug MacEachern
   | License={{GPLv2+}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_memcached}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_memcached collectd.conf(5)]
 }}
 The memcached plugin connects to a [http://www.danga.com/memcached/ memcached daemon] and collects the number of connections and requests handled by the daemon, the CPU resources consumed, number of items cached, number of threads, and bytes sent and received.
 

@@ -6,11 +6,11 @@
   | FirstVersion=[[Version 5.7|5.7]]
   | Copyright=''2016'' Intel Corporation
   | License={{MIT_License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_dpdkstat}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkstat collectd.conf(5)]
 }}
 The ''dpdkstat'' plugin collects information about DPDK interfaces using the
 extended NIC stats API in DPDK.
-For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_dpdkstat}} manual page.
+For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkstat collectd.conf(5)] manual page.
 DPDK 16.04 or later is required.
 
 == Synopsis ==

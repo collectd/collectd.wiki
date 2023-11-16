@@ -9,27 +9,27 @@ Plugins currently available:
 |-
 | [[Plugin Aggregation|Aggregation plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_aggregation}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_aggregation collectd.conf(5)]
 | [[Version 5.2|5.2]]
 |-
 | [[Plugin AMQP|AMQP plugin]]
 | Read, Write
-| {{Manpage|collectd.conf|5|plugin_amqp}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_amqp collectd.conf(5)]
 | [[Version 5.0|5.0]]
 |-
 | [[Plugin AMQP1|AMQP1 plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_amqp1}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_amqp1 collectd.conf(5)]
 | [[Version 5.9|5.9]]
 |-
 | [[Plugin Apache|Apache plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_apache}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_apache collectd.conf(5)]
 | [[Version 3.9|3.9]]
 |-
 | [[Plugin APC UPS|APC UPS plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_apcups}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_apcups collectd.conf(5)]
 | [[Version 3.10|3.10]]
 |-
 | [[Plugin Apple Sensors|Apple Sensors plugin]]
@@ -39,17 +39,17 @@ Plugins currently available:
 |-
 | [[Plugin Aquaero|Aquaero plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_aquaero}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_aquaero collectd.conf(5)]
 | [[Version 5.4|5.4]]
 |-
 | [[Plugin Ascent|Ascent plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ascent}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ascent collectd.conf(5)]
 | [[Version 4.4|4.4]]
 |-
 | [[Plugin Barometer|Barometer plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_barometer}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_barometer collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin Battery|Battery plugin]]
@@ -59,7 +59,7 @@ Plugins currently available:
 |-
 | [[Plugin BIND|BIND plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_bind}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_bind collectd.conf(5)]
 | [[Version 4.6|4.6]]
 |-
 | [[Plugin Buddyinfo|Buddyinfo plugin]]
@@ -79,12 +79,12 @@ Plugins currently available:
 |-
 | [[Plugin Ceph|Ceph plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ceph}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ceph collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin cgroups|cgroups plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_cgroups}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_cgroups collectd.conf(5)]
 | [[Version 5.4|5.4]]
 |-
 | [[Plugin Chrony|Chrony plugin]]
@@ -109,37 +109,37 @@ Plugins currently available:
 |-
 | [[Plugin CPU|CPU plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_cpu}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_cpu collectd.conf(5)]
 | [[Version 1.3|1.3]]
 |-
 | [[Plugin CPUFreq|CPUFreq plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_cpufreq}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_cpufreq collectd.conf(5)]
 | [[Version 3.4|3.4]]
 |-
 | [[Plugin cpusleep|cpusleep plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_cpusleep}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_cpusleep collectd.conf(5)]
 | [[Version 5.6|5.6]]
 |-
 | [[Plugin CSV|CSV plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_csv}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_csv collectd.conf(5)]
 | [[Version 4.0|4.0]]
 |-
 | [[Plugin cURL|cURL plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_curl}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_curl collectd.conf(5)]
 | [[Version 4.6|4.6]]
 |-
 | [[Plugin cURL-JSON|cURL-JSON plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_curl_json}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_curl_json collectd.conf(5)]
 | [[Version 4.8|4.8]]
 |-
 | [[Plugin cURL-XML|cURL-XML plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_curl_xml}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_curl_xml collectd.conf(5)]
 | [[Version 4.10|4.10]]
 |-
 | [[Plugin CvmFS|CvmFS plugin]]
@@ -149,7 +149,7 @@ Plugins currently available:
 |-
 | [[Plugin DBI|DBI plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_dbi}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dbi collectd.conf(5)]
 | [[Version 4.6|4.6]]
 |-
 | [[Plugin DCPMM|DCPMM plugin]]
@@ -159,27 +159,27 @@ Plugins currently available:
 |-
 | [[Plugin DF|DF plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_df}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_df collectd.conf(5)]
 | [[Version 3.6|3.6]]
 |-
 | [[Plugin Disk|Disk plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_disk}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_disk collectd.conf(5)]
 | [[Version 1.5|1.5]]
 |-
 | [[Plugin DNS|DNS plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_dns}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dns collectd.conf(5)]
 | [[Version 3.11|3.11]]
 |-
 | [[Plugin DPDKEvents|DPDKEvents plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_dpdkevents}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkevents collectd.conf(5)]
 | [[Version 5.8|5.8]]
 |-
 | [[Plugin DPDKStat|DPDKStat plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_dpdkstat}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkstat collectd.conf(5)]
 | [[Version 5.7|5.7]]
 |-
 | [[Plugin DPDK_Telemetry|DPDK_Telemetry plugin]]
@@ -189,12 +189,12 @@ Plugins currently available:
 |-
 | [[Plugin DRBD|DRBD plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_drbd}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_drbd collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin E-Mail|E-Mail plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_email}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_email collectd.conf(5)]
 | [[Version 3.11|3.11]]
 |-
 | [[Plugin Entropy|Entropy plugin]]
@@ -209,17 +209,17 @@ Plugins currently available:
 |-
 | [[Plugin Exec|Exec plugin]]
 | Read
-| {{Manpage|collectd-exec|5}}
+| [http://collectd.org/documentation/manpages/collectd-exec.5.shtml collectd-exec(5)]
 | [[Version 4.0|4.0]]
 |-
 | [[Plugin fhcount|fhcount plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_fhcount}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_fhcount collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin FileCount|FileCount plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_filecount}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_filecount collectd.conf(5)]
 | [[Version 4.5|4.5]]
 |-
 | [[Plugin FSCache|FSCache plugin]]
@@ -229,17 +229,17 @@ Plugins currently available:
 |-
 | [[Plugin GenericJMX|GenericJMX plugin]]
 | Read
-| {{Manpage|collectd-java|5|genericjmx_plugin}}
+| [http://collectd.org/documentation/manpages/collectd-java.5.shtml#genericjmx_plugin collectd-java(5)]
 | [[Version 4.8|4.8]]
 |-
 | [[Plugin gmond|gmond plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_gmond}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_gmond collectd.conf(5)]
 | [[Version 4.7|4.7]]
 |-
 | [[Plugin GPS|GPS plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_gps}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_gps collectd.conf(5)]
 | [[Version 5.6|5.6]]
 |-
 | [[Plugin GPU Nvidia|GPU Nvidia plugin]]
@@ -249,47 +249,47 @@ Plugins currently available:
 |-
 | [[Plugin gRPC|gRPC plugin]]
 | Read,Write
-| {{Manpage|collectd.conf|5|plugin_grpc}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_grpc collectd.conf(5)]
 | [[Version 5.6|5.6]]
 |-
 | [[Plugin HDDTemp|HDDTemp plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_hddtemp}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_hddtemp collectd.conf(5)]
 | [[Version 3.1|3.1]]
 |-
 | [[Plugin Hugepages|Hugepages plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_hugepages}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_hugepages collectd.conf(5)]
 | [[Version 5.7|5.7]]
 |-
 | [[Plugin Infiniband|Infiniband plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_infiniband}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_infiniband collectd.conf(5)]
 | [[Version 5.12|5.12]]
 |-
 | [[Plugin Intel_PMU|Intel_PMU plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_intel_pmu}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_pmu collectd.conf(5)]
 | [[Version 5.8|5.8]]
 |-
 | [[Plugin IntelRDT|IntelRDT plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_intel_rdt}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_rdt collectd.conf(5)]
 | [[Version 5.7|5.7]]
 |-
 | [[Plugin Interface|Interface plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_interface}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_interface collectd.conf(5)]
 | [[Version 1.0|1.0]]
 |-
 | [[Plugin IPC|IPC plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ipc}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ipc collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin IPMI|IPMI plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ipmi}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ipmi collectd.conf(5)]
 | [[Version 4.4|4.4]]
 |-
 | [[Plugin Ipstats|Ipstats plugin]]
@@ -299,7 +299,7 @@ Plugins currently available:
 |-
 | [[Plugin IPTables|IPTables plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_iptables}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_iptables collectd.conf(5)]
 | [[Version 4.0|4.0]]
 |-
 | [[Plugin IPVS|IPVS plugin]]
@@ -309,12 +309,12 @@ Plugins currently available:
 |-
 | [[Plugin IRQ|IRQ plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_irq}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_irq collectd.conf(5)]
 | [[Version 4.0|4.0]]
 |-
 | [[Plugin Java|Java plugin]]
 | Binding
-| {{Manpage|collectd.conf|5|plugin_java}}, {{Manpage|collectd-java|5}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_java collectd.conf(5)], [http://collectd.org/documentation/manpages/collectd-java.5.shtml collectd-java(5)]
 | [[Version 4.7|4.7]]
 |-
 | [[Plugin Load|Load plugin]]
@@ -324,7 +324,7 @@ Plugins currently available:
 |-
 | [[Plugin LogFile|LogFile plugin]]
 | Logging
-| {{Manpage|collectd.conf|5|plugin_logfile}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_logfile collectd.conf(5)]
 | [[Version 3.9|3.9]]
 |-
 | [[Plugin Logparser|Logparser plugin]]
@@ -334,17 +334,17 @@ Plugins currently available:
 |-
 | [[Plugin Log Logstash|Log Logstash plugin]]
 | Logging
-| {{Manpage|collectd.conf|5|plugin_log_logstash}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_log_logstash collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin LPAR|LPAR plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_lpar}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_lpar collectd.conf(5)]
 | [[Version 5.0|5.0]]
 |-
 | [[Plugin Lua|Lua plugin]]
 | Binding
-| {{Manpage|collectd.conf|5|plugin_lua}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_lua collectd.conf(5)]
 | [[Version 5.6|5.6]]
 |-
 | [[Plugin LVM|LVM plugin]]
@@ -354,22 +354,22 @@ Plugins currently available:
 |-
 | [[Plugin MadWifi|MadWifi plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_madwifi}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_madwifi collectd.conf(5)]
 | [[Version 4.8|4.8]]
 |-
 | [[Plugin MBMon|MBMon plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_mbmon}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mbmon collectd.conf(5)]
 | [[Version 3.11|3.11]]
 |-
 | [[Plugin mcelog|mcelog plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_mcelog}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mcelog collectd.conf(5)]
 | [[Version 5.8|5.8]]
 |-
 | [[Plugin MD|MD plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_md}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_md collectd.conf(5)]
 | [[Version 5.1|5.1]]
 |-
 | [[Plugin mdevents|mdevents plugin]]
@@ -379,12 +379,12 @@ Plugins currently available:
 |-
 | [[Plugin memcachec|memcachec plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_memcachec}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_memcachec collectd.conf(5)]
 | [[Version 4.7|4.7]]
 |-
 | [[Plugin memcached|memcached plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_memcached}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_memcached collectd.conf(5)]
 | [[Version 4.2|4.2]]
 |-
 | [[Plugin Memory|Memory plugin]]
@@ -394,12 +394,12 @@ Plugins currently available:
 |-
 | [[Plugin MIC|MIC plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_mic}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mic collectd.conf(5)]
 | [[Version 5.4|5.4]]
 |-
 | [[Plugin Modbus|Modbus plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_modbus}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_modbus collectd.conf(5)]
 | [[Version 4.10|4.10]]
 |-
 | [[Plugin Monitorus|Monitorus plugin]]
@@ -409,7 +409,7 @@ Plugins currently available:
 |-
 | [[Plugin MQTT|MQTT plugin]]
 | Read,Write
-| {{Manpage|collectd.conf|5|plugin_mqtt}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mqtt collectd.conf(5)]
 | [[Version 5.6|5.6]]
 |-
 | [[Plugin Multimeter|Multimeter plugin]]
@@ -419,22 +419,22 @@ Plugins currently available:
 |-
 | [[Plugin MySQL|MySQL plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_mysql}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mysql collectd.conf(5)]
 | [[Version 3.6|3.6]]
 |-
 | [[Plugin NetApp|NetApp plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_netapp}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netapp collectd.conf(5)]
 | [[Version 4.9|4.9]]
 |-
 | [[Plugin Netlink|Netlink plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_netlink}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netlink collectd.conf(5)]
 | [[Version 4.1|4.1]]
 |-
 | [[Plugin Network|Network plugin]]
 | Read, Write
-| {{Manpage|collectd.conf|5|plugin_network}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_network collectd.conf(5)]
 | [[Version 3.0|3.0]]
 |-
 | [[Plugin NFS|NFS plugin]]
@@ -444,27 +444,27 @@ Plugins currently available:
 |-
 | [[Plugin nginx|nginx plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_nginx}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_nginx collectd.conf(5)]
 | [[Version 4.2|4.2]]
 |-
 | [[Plugin Notify Desktop|Notify Desktop plugin]]
 | Notification
-| {{Manpage|collectd.conf|5|plugin_notify_desktop}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_notify_desktop collectd.conf(5)]
 | [[Version 4.5|4.5]]
 |-
 | [[Plugin Notify Email|Notify Email plugin]]
 | Notification
-| {{Manpage|collectd.conf|5|plugin_notify_email}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_notify_email collectd.conf(5)]
 | [[Version 4.5|4.5]]
 |-
 | [[Plugin Notify Nagios|Notify Nagios plugin]]
 | Notification
-| {{Manpage|collectd.conf|5|plugin_notify_nagios}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_notify_nagios collectd.conf(5)]
 | [[Version 5.6|5.6]]
 |-
 | [[Plugin NTPd|NTPd plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ntpd}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ntpd collectd.conf(5)]
 | [[Version 3.10|3.10]]
 |-
 | [[Plugin numa|numa plugin]]
@@ -474,22 +474,22 @@ Plugins currently available:
 |-
 | [[Plugin NUT|NUT plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_nut}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_nut collectd.conf(5)]
 | [[Version 4.0|4.0]]
 |-
 | [[Plugin olsrd|olsrd plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_olsrd}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_olsrd collectd.conf(5)]
 | [[Version 4.8|4.8]]
 |-
 | [[Plugin OneWire|OneWire plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_onewire}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_onewire collectd.conf(5)]
 | [[Version 4.5|4.5]]
 |-
 | [[Plugin OpenLDAP|OpenLDAP plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_openldap}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_openldap collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin OpenTSDB|OpenTSDB plugin]]
@@ -499,7 +499,7 @@ Plugins currently available:
 |-
 | [[Plugin OpenVPN|OpenVPN plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_openvpn}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_openvpn collectd.conf(5)]
 | [[Version 4.6|4.6]]
 |-
 | [[Plugin OpenVZ|OpenVZ plugin]]
@@ -509,17 +509,17 @@ Plugins currently available:
 |-
 | [[Plugin Oracle|Oracle plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_oracle}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_oracle collectd.conf(5)]
 | [[Version 4.6|4.6]]
 |-
 | [[Plugin OVS Events|OVS Events plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ovs_events}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ovs_events collectd.conf(5)]
 | [[Version 5.8|5.8]]
 |-
 | [[Plugin OVS Stats|OVS Stats plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ovs_stats}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ovs_stats collectd.conf(5)]
 | [[Version 5.8|5.8]]
 |-
 | [[Plugin PCIe Errors|PCIe Errors plugin]]
@@ -529,37 +529,37 @@ Plugins currently available:
 |-
 | [[Plugin Perl|Perl plugin]]
 | Binding
-| {{Manpage|collectd-perl|5}}
+| [http://collectd.org/documentation/manpages/collectd-perl.5.shtml collectd-perl(5)]
 | [[Version 4.0|4.0]]
 |-
 | [[Plugin PF|PF plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_pf}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_pf collectd.conf(5)]
 | [[Version 5.2|5.2]]
 |-
 | [[Plugin Pinba|Pinba plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_pinba}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_pinba collectd.conf(5)]
 | [[Version 4.10|4.10]]
 |-
 | [[Plugin Ping|Ping plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ping}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ping collectd.conf(5)]
 | [[Version 1.0|1.0]]
 |-
 | [[Plugin PostgreSQL|PostgreSQL plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_postgresql}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_postgresql collectd.conf(5)]
 | [[Version 4.5|4.5]]
 |-
 | [[Plugin PowerDNS|PowerDNS plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_powerdns}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_powerdns collectd.conf(5)]
 | [[Version 4.4|4.4]]
 |-
 | [[Plugin Processes|Processes plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_processes}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_processes collectd.conf(5)]
 | [[Version 3.2|3.2]]
 |-
 | [[Plugin procevent|procevent plugin]]
@@ -569,7 +569,7 @@ Plugins currently available:
 |-
 | [[Plugin Protocols|Protocols plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_protocols}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_protocols collectd.conf(5)]
 | [[Version 4.7|4.7]]
 |-
 | [[Plugin puppet_reports|puppet_reports plugin]]
@@ -579,7 +579,7 @@ Plugins currently available:
 |-
 | [[Plugin Python|Python plugin]]
 | Binding
-| {{Manpage|collectd-python|5}}
+| [http://collectd.org/documentation/manpages/collectd-python.5.shtml collectd-python(5)]
 | [[Version 4.9|4.9]]
 |-
 | [[Plugin Redfish|Redfish plugin]]
@@ -589,27 +589,27 @@ Plugins currently available:
 |-
 | [[Plugin Redis|Redis plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_redis}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_redis collectd.conf(5)]
 | [[Version 5.0|5.0]]
 |-
 | [[Plugin RouterOS|RouterOS plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_routeros}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_routeros collectd.conf(5)]
 | [[Version 4.9|4.9]]
 |-
 | [[Plugin RRDCacheD|RRDCacheD plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_rrdcached}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_rrdcached collectd.conf(5)]
 | [[Version 4.6|4.6]]
 |-
 | [[Plugin RRDtool|RRDtool plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_rrdtool}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_rrdtool collectd.conf(5)]
 | [[Version 1.0|1.0]]
 |-
 | [[Plugin Sensors|Sensors plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_sensors}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_sensors collectd.conf(5)]
 | [[Version 1.4|1.4]]
 |-
 | [[Plugin Serial|Serial plugin]]
@@ -619,7 +619,7 @@ Plugins currently available:
 |-
 | [[Plugin sigrok|sigrok plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_sigrok}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_sigrok collectd.conf(5)]
 | [[Version 5.4|5.4]]
 |-
 | [[Plugin Slurm|Slurm plugin]]
@@ -629,22 +629,22 @@ Plugins currently available:
 |-
 | [[Plugin SMART|SMART plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_smart}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_smart collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin SNMP|SNMP plugin]]
 | Read
-| {{Manpage|collectd-snmp|5}}
+| [http://collectd.org/documentation/manpages/collectd-snmp.5.shtml collectd-snmp(5)]
 | [[Version 4.1|4.1]]
 |-
 | [[Plugin SNMP Agent|SNMP Agent plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_snmp_agent}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_snmp_agent collectd.conf(5)]
 | [[Version 5.8|5.8]]
 |-
 | [[Plugin StatsD|StatsD plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_statsd}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_statsd collectd.conf(5)]
 | [[Version 5.4|5.4]]
 |-
 | [[Plugin sysevent|sysevent plugin]]
@@ -664,22 +664,22 @@ Plugins currently available:
 |-
 | [[Plugin SysLog|SysLog plugin]]
 | Logging
-| {{Manpage|collectd.conf|5|plugin_syslog}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_syslog collectd.conf(5)]
 | [[Version 1.2|1.2]]
 |-
 | [[Plugin Table|Table plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_table}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_table collectd.conf(5)]
 | [[Version 4.7|4.7]]
 |-
 | [[Plugin Tail|Tail plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_tail}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail collectd.conf(5)]
 | [[Version 4.4|4.4]]
 |-
 | [[Plugin Tail_CSV|Tail_CSV plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_tail_csv}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail_csv collectd.conf(5)]
 | [[Version 5.3|5.3]]
 |-
 | [[Plugin Tape|Tape plugin]]
@@ -689,37 +689,37 @@ Plugins currently available:
 |-
 | [[Plugin TCPConns|TCPConns plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_tcpconns}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tcpconns collectd.conf(5)]
 | [[Version 4.2|4.2]]
 |-
 | [[Plugin TeamSpeak2|TeamSpeak2 plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_teamspeak2}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_teamspeak2 collectd.conf(5)]
 | [[Version 4.4|4.4]]
 |-
 | [[Plugin TED|TED plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_ted}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ted collectd.conf(5)]
 | [[Version 4.7|4.7]]
 |-
 | [[Plugin thermal|thermal plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_thermal}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_thermal collectd.conf(5)]
 | [[Version 4.5|4.5]]
 |-
 | [[Plugin threshold|threshold plugin]]
 | Other
-| {{Manpage|collectd-threshold|5}}
+| [http://collectd.org/documentation/manpages/collectd-threshold.5.shtml collectd-threshold(5)]
 | [[Version 5.0|5.0]]
 |-
 | [[Plugin TokyoTyrant|TokyoTyrant plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_tokyotyrant}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tokyotyrant collectd.conf(5)]
 | [[Version 4.8|4.8]]
 |-
 | [[Plugin turbostat|turbostat plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_turbostat}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_turbostat collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin UBI|UBI plugin]]
@@ -729,7 +729,7 @@ Plugins currently available:
 |-
 | [[Plugin UnixSock|UnixSock plugin]]
 | Read, Write
-| {{Manpage|collectd-unixsock|5}}
+| [http://collectd.org/documentation/manpages/collectd-unixsock.5.shtml collectd-unixsock(5)]
 | [[Version 4.0|4.0]]
 |-
 | [[Plugin Uptime|Uptime plugin]]
@@ -744,27 +744,27 @@ Plugins currently available:
 |-
 | [[Plugin UUID|UUID plugin]]
 | Other
-| {{Manpage|collectd.conf|5|plugin_uuid}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_uuid collectd.conf(5)]
 | [[Version 4.3|4.3]]
 |-
 | [[Plugin Varnish|Varnish plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_varnish}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_varnish collectd.conf(5)]
 | [[Version 5.0|5.0]]
 |-
 | [[Plugin virt|virt plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_virt}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_virt collectd.conf(5)]
 | [[Version 4.3|4.3]]
 |-
 | [[Plugin vmem|vmem plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_vmem}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_vmem collectd.conf(5)]
 | [[Version 4.4|4.4]]
 |-
 | [[Plugin VServer|VServer plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_vserver}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_vserver collectd.conf(5)]
 | [[Version 3.9|3.9]]
 |-
 | [[Plugin Wireless|Wireless plugin]]
@@ -774,12 +774,12 @@ Plugins currently available:
 |-
 | [[Plugin Write Graphite|Write Graphite plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_graphite}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_graphite collectd.conf(5)]
 | [[Version 5.1|5.1]]
 |-
 | [[Plugin Write HTTP|Write HTTP plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_http}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_http collectd.conf(5)]
 | [[Version 4.8|4.8]]
 |-
 | [[Plugin Write_Influxdb_UDP|Write_Influxdb_UDP plugin]]
@@ -789,22 +789,22 @@ Plugins currently available:
 |-
 | [[Plugin Write Kafka|Write Kafka plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_kafka}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_kafka collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin Write Log|Write Log plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_log}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_log collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin Write MongoDB|Write MongoDB plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_mongodb}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_mongodb collectd.conf(5)]
 | [[Version 5.1|5.1]]
 |-
 | [[Plugin Write Prometheus|Write Prometheus plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_prometheus}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_prometheus collectd.conf(5)]
 | [[Version 5.7|5.7]]
 |-
 | [[Plugin Write Redis|Write Redis plugin]]
@@ -814,12 +814,12 @@ Plugins currently available:
 |-
 | [[Plugin Write Riemann|Write Riemann plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_riemann}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_riemann collectd.conf(5)]
 | [[Version 5.3|5.3]]
 |-
 | [[Plugin Write Sensu|Write Sensu plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_sensu}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_sensu collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin Write Stackdriver|Write Stackdriver plugin]]
@@ -834,12 +834,12 @@ Plugins currently available:
 |-
 | [[Plugin Write TSDB|Write TSDB plugin]]
 | Write
-| {{Manpage|collectd.conf|5|plugin_write_tsdb}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_tsdb collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 | [[Plugin xencpu|xencpu plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_xencpu}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_xencpu collectd.conf(5)]
 | [[Version 5.6|5.6]]
 |-
 | [[Plugin XMMS|XMMS plugin]]
@@ -859,7 +859,7 @@ Plugins currently available:
 |-
 | [[Plugin Zookeeper|Zookeeper plugin]]
 | Read
-| {{Manpage|collectd.conf|5|plugin_zookeeper}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_zookeeper collectd.conf(5)]
 | [[Version 5.5|5.5]]
 |-
 |}

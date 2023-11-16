@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2015'' Fabrice A. Marie
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_write_sensu}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_sensu collectd.conf(5)]
 }}
 The '''Write Sensu plugin''' sends metrics to ''Sensu Core'', an open-source monitoring project.
 

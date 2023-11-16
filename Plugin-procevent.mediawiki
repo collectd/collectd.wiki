@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.10|5.10]]
   | Copyright=''2017 Andrew Bays''
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_procevent}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_procevent collectd.conf(5)]
 }}
 
 This plugin utilizes the Netlink library to monitor process starts and exits.

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2009'' Sven Trenkel
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_netapp}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netapp collectd.conf(5)]
 }}
 The '''NetApp plugin''' is a read plugin that connects to a ''NetApp'' storage system and queries various performance values from the system. Queried values include used&nbsp;/ free disk space, read and write operations, network&nbsp;IO, and CPU utilization.
 

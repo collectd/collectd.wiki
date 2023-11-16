@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2010'' Ryan Cox
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_mongodb}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mongodb collectd.conf(5)]
 }}
 The '''MongoDB plugin''' connects to ''MongoDB'', a schema-less "NoSQL" database, and queries statistics about connections, operations, indexes, memory and so on.
 

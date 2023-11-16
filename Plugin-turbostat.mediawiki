@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2013'' Len Brown
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_turbostat}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_turbostat collectd.conf(5)]
 }}
 The Turbostat plugin reads CPU frequency and C-state residency on modern Intel turbo-capable processors. The plugin is based on 'turbostat' tool of the Linux kernel.
 

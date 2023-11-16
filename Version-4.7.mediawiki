@@ -7,7 +7,7 @@ The following features first appeared in ''version 4.7''.
 
 === [[Plugin Java|Java]] plugin ===
 
-The <em>Java</em> plugin exposes the <em>collectd</em> API to Java, making it possible to write new plugins in Java, too. Documentation of the plugin is already available as {{Manpage|collectd-java|5}}.
+The <em>Java</em> plugin exposes the <em>collectd</em> API to Java, making it possible to write new plugins in Java, too. Documentation of the plugin is already available as [http://collectd.org/documentation/manpages/collectd-java.5.shtml collectd-java(5)].
 
 === [[Plugin Table|Table]] plugin ===
 

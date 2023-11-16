@@ -83,7 +83,7 @@ The example config collects the rate of incoming and outgoing messages, bounces,
 The example config collects the number of connections, rejected messages, various status codes, messages size, and queue delay information.
 
 <!-- XXX: use the same type in all examples? -->
-<code>mail_counter</code> is defined as <code>value:DERIVE:0:U</code> (see {{Manpage|types.db|5}} for details) and is used instead of <code>counter</code> to prevent counter overflows when restarting collectd.
+<code>mail_counter</code> is defined as <code>value:DERIVE:0:U</code> (see [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)] for details) and is used instead of <code>counter</code> to prevent counter overflows when restarting collectd.
 
  <File "/var/log/mail.log">
  # or: <File "/srv/rsyslog/mail.log">

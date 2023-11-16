@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008'' Alessandro Iurlano<br />''2008'' Florian octo Forster
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_filecount}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_filecount collectd.conf(5)]
 }}
 The '''FileCount plugin''' does something very simple: Count the number of files in a directory and all its subdirectories. This can be used for a variety of statistics, for example the queue length of an MTA, the number of PHP sessions of a web server or simply the number of files in your home directory.
 

@@ -114,7 +114,7 @@ Generic heap&nbsp;/ nonheap memory usage.
    </Value>
  </MBean>
 
-This config uses the ''jmx_memory'' [[data set]] which is not defined by the default ''types.db'' shipped with ''collectd''. To use this config, add the following to your custom ''types.db''. See {{Manpage|types.db|5}} for details.
+This config uses the ''jmx_memory'' [[data set]] which is not defined by the default ''types.db'' shipped with ''collectd''. To use this config, add the following to your custom ''types.db''. See [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)] for details.
 
  jmx_memory      value:GAUGE:0:U
 

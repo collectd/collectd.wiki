@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 3.7|3.7]]
   | Copyright=''2006–2014'' Florian octo Forster<br>''2008'' Michał Mirosław<br>''2014'' Andy Parkins
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_amqp}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_amqp collectd.conf(5)]
 }}
 The '''Battery plugin''' collects the battery's charge, the drawn current and the battery's voltage. Right now the plugin works with ACPI- and PMU-batteries under Linux and under Mac OS&nbsp;X.
 

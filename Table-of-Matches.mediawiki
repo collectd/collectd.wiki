@@ -7,23 +7,23 @@ Matches currently available:
 ! Available since
 |-
 | [[Match:Empty Counter|Empty Counter]]
-| {{Manpage|collectd.conf|5|item_empty_counter}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_empty_counter collectd.conf(5)]
 | 4.8
 |-
 | [[Match:Hashed|Hashed]]
-| {{Manpage|collectd.conf|5|item_hashed}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_hashed collectd.conf(5)]
 | 4.9
 |-
 | [[Match:RegEx|RegEx]]
-| {{Manpage|collectd.conf|5|item_regex}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_regex collectd.conf(5)]
 | 4.6
 |-
 | [[Match:TimeDiff|TimeDiff]]
-| {{Manpage|collectd.conf|5|item_timediff}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_timediff collectd.conf(5)]
 | 4.6
 |-
 | [[Match:Value|Value]]
-| {{Manpage|collectd.conf|5|item_value}}
+| [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_value collectd.conf(5)]
 | 4.6
 |-
 |}

@@ -126,7 +126,7 @@ Add the following configuration to your ''collectd.conf''.
 * <code>URL</code> defines the URL where arangod listens; if you use collectd on the same machine, the above specified host & port are ok for you.
 * Adjust (and uncomment) User & Password with a user to your ArangoDB.
 
-We will create a custom {{Manpage|types.db|5}} (we configured it to /etc/collectd/collectd.conf.d/arangodb_types.db above)  and add these [[type]]s:
+We will create a custom [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)] (we configured it to /etc/collectd/collectd.conf.d/arangodb_types.db above)  and add these [[type]]s:
  totalTimeDistributionPercent_values		value:GAUGE:U:U
  totalTimeDistributionPercent_cuts		value:GAUGE:U:U
  requestTimeDistributionPercent_values		value:GAUGE:U:U

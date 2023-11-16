@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2008'' Florian octo Forster
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_tail}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail collectd.conf(5)]
 }}
 == Description ==
 

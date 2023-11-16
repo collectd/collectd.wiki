@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 1.5|1.5]]
   | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_disk}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_disk collectd.conf(5)]
 }}
 The '''Disk plugin''' collects performance statistics of hard-disks and, where supported, partitions. While the “octets” and “operations” are quite straight forward, the other two datasets need a little explanation:
 * <em>“merged”</em> are the number of operations, that could be merged into other, already queued operations, i.&nbsp;e. one physical disk access served two or more logical operations. Of course, the higher that number, the better.

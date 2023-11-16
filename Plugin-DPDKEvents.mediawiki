@@ -6,13 +6,13 @@
   | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2017'' Intel Corporation
   | License={{MIT_License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_dpdkevents}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkevents collectd.conf(5)]
 }}
 The ''dpdkevents'' plugin collects events from DPDK such as link status of network ports and Keep Alive status of DPDK logical cores.
 In order to get Keep Alive events following requirements must be met:
 * DPDK >= 16.07
 * support for Keep Alive implemented in DPDK application. More details can be found here: [http://dpdk.org/doc/guides/sample_app_ug/keep_alive.html dpdk keep alive].
-For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_dpdkevents}} manual page.
+For a full description of available options please refer to the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkevents collectd.conf(5)] manual page.
 
 == Synopsis ==
 

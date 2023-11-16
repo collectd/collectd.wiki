@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.9|5.9]]
   | Copyright=''2017'' Andy Smith
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_amqp1}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_amqp1 collectd.conf(5)]
 }}
 
 The '''AMQP1 plugin''' can be used to communicate with other instances of collectd or third party applications using an AMQP 1.0 message intermediary. Metric values or notifications are sent to the messaging intermediary which may handle direct messaging or queue based transfer.

@@ -26,7 +26,7 @@ I'm using the [[Plugin RRDtool|RRDtool plugin]] to record incoming data in RRD-f
 * Are the files re-created if you delete or rename the files?
 * Is the ''last update'' field in the RRD-file changing?
 *: <code>while sleep 10; do rrdtool info $RRD_FILE | grep last_update; done</code>
-* If the RRD-files are getting modified and (re)created correctly, check your {{Manpage|types.db|5}} file. If it is inconsistent between clients and server – especially if the [[data source]] type differs – then the server may not record any data. The [[Plugin Network|Network plugin]] uses the ''types.db'' to parse network traffic.
+* If the RRD-files are getting modified and (re)created correctly, check your [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)] file. If it is inconsistent between clients and server – especially if the [[data source]] type differs – then the server may not record any data. The [[Plugin Network|Network plugin]] uses the ''types.db'' to parse network traffic.
 * The interval of received packets might be too big, causing the server side graph software to consider the node offline. Check UDP packet loss and/or graph software settings - for testing, set the client ''interval'' configuration option to a small value (e.g., two seconds).
 * Make sure that only ''one'' client sends data for any given RRD file. The most common cause for two clients updating the same file is that they are using the same host name. In all likelihood this is a very bad idea.
 

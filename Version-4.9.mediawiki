@@ -47,7 +47,7 @@ Plugin to query devices running ''RouterOS'', a Linux-based operating system by 
 === [[Plugin Python|Python plugin]] ===
 
 Plugin which embeds a ''Python'' interpreter into ''collectd'' and provides the API in form of an object oriented Python API. Has been written by ''Sven Trenkel'' and currently lives in {{GitBranch|st/python}}. The code has been merged to {{GitBranch|master}} on December&nbsp;8<sup>th</sup>.
-:ToDo: Add {{Manpage|collectd-python|5}} to [[List of manual pages]]
+:ToDo: Add [http://collectd.org/documentation/manpages/collectd-python.5.shtml collectd-python(5)] to [[List of manual pages]]
 ::''☑ done'' -- [[User:Octo|octo]] 22:48, 11 December 2009 (UTC)
 
 === [[Plugin OpenVZ|OpenVZ plugin]] ===

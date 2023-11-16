@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd-java|5|genericjmx_plugin}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd-java.5.shtml#genericjmx_plugin collectd-java(5)]
 }}
 The '''GenericJMX plugin''' reads ''Managed Beans'' (MBeans) from an ''MBeanServer'' using JMX. The plugin is written in Java and requires the [[Plugin Java|Java plugin]] to function.
 

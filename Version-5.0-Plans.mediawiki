@@ -45,7 +45,7 @@ The following is a list of changes which are backwards-incompatible and therefor
 *: ☑ Committed to {{GitBranch|master}}. —[[User:Octo|octo]] 08:13, 5 July 2010 (UTC)
 * The [[type]]s used by the ''MySQL plugin'' are a legacy (to say the least). Break them up into files with one [[data source]] each.
 *: ☑ The ''mysql_qcache'' and ''mysql_threads'' types have been broken up. Code is in {{GitBranch|master}}. —[[User:Octo|octo]] 09:16, 5 July 2010 (UTC)
-*: ☑ The types themselves have also been removed from the {{Manpage|types.db|5}}. —[[User:Octo|octo]] 07:42, 29 August 2010 (UTC)
+*: ☑ The types themselves have also been removed from the [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)]. —[[User:Octo|octo]] 07:42, 29 August 2010 (UTC)
 
 === [[Plugin Network|Network plugin]] ===
 

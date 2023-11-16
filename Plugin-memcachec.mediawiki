@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Doug MacEachern<br />''2006–2009'' Florian octo Forster
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_memcachec}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_memcachec collectd.conf(5)]
 }}
 The '''memcachec plugin''' connects to a ''memcached'' server, queries one or more given ''pages'' and parses the returned data according to user specification.  The ''matches'' used are similar to the matches used in the [[Plugin cURL|cURL]] and [[Plugin Tail|Tail]] plugins.
 

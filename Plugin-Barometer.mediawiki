@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2014'' Tomas Menzl
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_barometer}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_barometer collectd.conf(5)]
 }}
 
 This plugin reads absolute air pressure using digital barometer sensor on a I2C bus. Supported sensors are:

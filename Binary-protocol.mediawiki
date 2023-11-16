@@ -55,7 +55,7 @@ Value parts encode an actual data sample. Preceding time, plugin, plugin instanc
 **: <code>GAUGE</code> → x86 (little endian) ''double''
 **: <code>DERIVE</code> → network (big endian) ''signed integer''
 **: <code>ABSOLUTE</code> → network (big endian) ''unsigned integer''
-Many data samples have a single value, such as "cpu" (see {{Manpage|types.db|5}}), but others have multiple values, such as "disk_merged", which has read and write values.
+Many data samples have a single value, such as "cpu" (see [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)]), but others have multiple values, such as "disk_merged", which has read and write values.
 
 In case you have many values, the types need to be defined first, then the values, like this: [type][type][type][value][value][value] and not [type][value][type][value][type][value].
 

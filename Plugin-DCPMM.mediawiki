@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.11|5.11]]
   | Copyright=''2019'' Intel Corporation<br /> Hari TG
   | License={{MIT_License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_dcpmm}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dcpmm collectd.conf(5)]
 }}
 
 The ''dcpmm plugin'' will collect Intel(R) Optane(TM) DC Persistent Memory (DCPMM) related performance and health statistics.

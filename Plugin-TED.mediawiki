@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Eric Reed
   | License={{GPLv2+}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_ted}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ted collectd.conf(5)]
 }}
 The '''TED plugin''' connects to a device named ''“The Energy Detective”'' (TED) and reads the current power going over connected power lines.
 

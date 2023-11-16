@@ -1,15 +1,15 @@
-* {{Manpage|collectd|1}}
-* {{Manpage|collectdmon|1}}
-* {{Manpage|collectd.conf|5}}
-* {{Manpage|collectd-email|5}}
-* {{Manpage|collectd-exec|5}}
-* {{Manpage|collectd-nagios|1}}
-* {{Manpage|collectd-perl|5}}
-* {{Manpage|collectd-python|5}}
-* {{Manpage|collectd-snmp|5}}
-* {{Manpage|collectd-threshold|5}}
-* {{Manpage|collectd-tg|1}}
-* {{Manpage|collectd-unixsock|5}}
-* {{Manpage|types.db|5}}
+* [http://collectd.org/documentation/manpages/collectd.1.shtml collectd(1)]
+* [http://collectd.org/documentation/manpages/collectdmon.1.shtml collectdmon(1)]
+* [http://collectd.org/documentation/manpages/collectd.conf.5.shtml collectd.conf(5)]
+* [http://collectd.org/documentation/manpages/collectd-email.5.shtml collectd-email(5)]
+* [http://collectd.org/documentation/manpages/collectd-exec.5.shtml collectd-exec(5)]
+* [http://collectd.org/documentation/manpages/collectd-nagios.1.shtml collectd-nagios(1)]
+* [http://collectd.org/documentation/manpages/collectd-perl.5.shtml collectd-perl(5)]
+* [http://collectd.org/documentation/manpages/collectd-python.5.shtml collectd-python(5)]
+* [http://collectd.org/documentation/manpages/collectd-snmp.5.shtml collectd-snmp(5)]
+* [http://collectd.org/documentation/manpages/collectd-threshold.5.shtml collectd-threshold(5)]
+* [http://collectd.org/documentation/manpages/collectd-tg.1.shtml collectd-tg(1)]
+* [http://collectd.org/documentation/manpages/collectd-unixsock.5.shtml collectd-unixsock(5)]
+* [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)]
 
 [[Category:Configuration]]

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2012'' Pierre-Yves Ritschard<br />''2011'' Scott Sanders<br />''2009'' Paul Sadauskas<br />''2009'' Doug MacEachern<br />''2007–2012'' Florian Forster
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_write_graphite}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_graphite collectd.conf(5)]
 }}
 The '''Write Graphite plugin''' stores values in ''Carbon'', the storage layer of ''Graphite''.
 

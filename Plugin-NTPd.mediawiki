@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 3.10|3.10]]
   | Copyright=''2006–2012'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_ntpd}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ntpd collectd.conf(5)]
 }}
 The '''NTPd plugin''' queries an NTP server (usually the local one, where statistics access is allowed) and extracts :
 * "local" clock parameters :
@@ -17,7 +17,7 @@ The '''NTPd plugin''' queries an NTP server (usually the local one, where statis
 ** dispersion
 ** delay
 
-Details of the configuration can be found in the {{Manpage|collectd.conf|5|plugin_ntpd}} manual page.
+Details of the configuration can be found in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ntpd collectd.conf(5)] manual page.
 
 == Synopsis ==
 

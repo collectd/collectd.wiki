@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.6|5.6]]
   | Copyright=''2014-2015'' Florian octo Forster<br />''2014'' Marc Falzon
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_mqtt}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mqtt collectd.conf(5)]
 }}
 
 The '''MQTT plugin''' transmits or receives values collected by ''collectd'' via the [http://mqtt.org/ MQTT] protocol.
@@ -164,7 +164,7 @@ The topic name (after the prefix) follows the following format:
 * '''<host>''' can be the name of the device the data is from 
 * '''<plugin>''' can be anything, but should probably be the name of the source
 * '''<plugin_instance>''' the instance name of the source ''(optional)''
-* '''<type>''' the name of the data type - must be listed in {{Manpage|types.db|5}}
+* '''<type>''' the name of the data type - must be listed in [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)]
 * '''<type_instance>''' a qualifier for the type - free text ''(optional)''
 
 See [[Naming  schema]] for more details about the path structure.

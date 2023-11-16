@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.7|5.7]]
   | Copyright=''2016'' Florian octo Forster
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_write_prometheus}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_prometheus collectd.conf(5)]
 }}
 The '''Write Prometheus plugin''' starts an internal webserver on port <code>9103</code> (configurable) and accepts scrape requests from ''Prometheus'', an open-source monitoring system. This plugin is similar in scope to the ''collectd_exporter'' written by the Prometheus team and uses the same naming schema so it can be used as a drop-in alternative.
 

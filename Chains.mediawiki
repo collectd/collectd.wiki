@@ -35,7 +35,7 @@ Using this filtering mechanism, you can rename values. If you want to do this, y
 
 Other filters in a chain may use the cache themselves. If you put such a rule before the value has been added to the cache, the rule may end up working with the rate from the previous round.
 
-Last but not least, if you chose to ignore values, the behavior of the [[Plugin UnixSock|UnixSock]] plugin depends on the chain you put such a rule in, too. If the ignore statement is reached in the pre-cache chain, the value will not be written to any files and also the [[Plugin UnixSock|UnixSock]] plugin will not report it. If the statement is in the post-cache chain, the value may not be written to disk, but programs using the UNIX domain socket will still be able to use it, e.&nbsp;g. ''collectd-nagios'' ({{Manpage|collectd-nagios|1}}).
+Last but not least, if you chose to ignore values, the behavior of the [[Plugin UnixSock|UnixSock]] plugin depends on the chain you put such a rule in, too. If the ignore statement is reached in the pre-cache chain, the value will not be written to any files and also the [[Plugin UnixSock|UnixSock]] plugin will not report it. If the statement is in the post-cache chain, the value may not be written to disk, but programs using the UNIX domain socket will still be able to use it, e.&nbsp;g. ''collectd-nagios'' ([http://collectd.org/documentation/manpages/collectd-nagios.1.shtml collectd-nagios(1)]).
 
 The actual names of the pre-cache and post-cache chains depends on the following configuration options:
 
@@ -59,7 +59,7 @@ The actual names of the pre-cache and post-cache chains depends on the following
 
 == Other matches and targets ==
 
-At the time of this writing, the following matches and targets were available. For more information on each match and target, please read the {{Manpage|collectd.conf|5}} manual page.
+At the time of this writing, the following matches and targets were available. For more information on each match and target, please read the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml collectd.conf(5)] manual page.
 
 === Matches ===
 

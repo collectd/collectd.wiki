@@ -4,7 +4,7 @@
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Florian octo Forster
   | License={{MIT License}}
-  | Manpage={{Manpage|collectd.conf|5|item_empty_counter}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_empty_counter collectd.conf(5)]
 }}
 == Description ==
 

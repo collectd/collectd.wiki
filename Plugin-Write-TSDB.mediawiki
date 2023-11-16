@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2012'' Pierre-Yves Ritschard<br />''2011'' Scott Sanders<br />''2009'' Paul Sadauskas<br />''2009'' Doug MacEachern<br />''2007–2012'' [[User:Octo|Florian Forster]]<br />''2013–2014'' Limelight Networks, Inc.
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_write_tsdb}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_tsdb collectd.conf(5)]
 }}
 The '''Write TSDB plugin''' writes metrics to ''OpenTSDB'', an open-source distributed time-series database based on ''Apache HBase''.
 

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 5.0|5.0]]
   | Copyright=''2010'' Andrés J. Díaz
   | License={{GPLv2+}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_redis}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_redis collectd.conf(5)]
 }}
 The '''Redis plugin''' connects to one or more instances of ''Redis'', a key-value store, and collects usage information using the ''credis'' library.
 

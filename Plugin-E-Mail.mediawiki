@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 3.11|3.11]]
   | Copyright=''2006–2008'' Sebastian Harl
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_email}}<br />{{Manpage|collectd-email|5}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_email collectd.conf(5)]<br />[http://collectd.org/documentation/manpages/collectd-email.5.shtml collectd-email(5)]
 }}
 The '''E-Mail plugin''' opens a UNIX domain socket and starts accepting connections on that socket. Clients can connect to this socket and submit statistics about email messages. A sample plugin for [http://spamassassin.apache.org/ SpamAssassin] can be found in <code>contrib/SpamAssassin/</code>.
 

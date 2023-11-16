@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Ondrej Zajicek
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_madwifi}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_madwifi collectd.conf(5)]
 }}
 The '''MadWifi plugin''' collects information about Atheros wireless LAN chipsets from the ''MadWifi'' driver. It uses the <code>/sys</code> filesystem to identify cards handled by this driver automatically but can be configured manually, too. Because ''very many'' statistics are available, an advanced selection mechanism is provided.
 

@@ -6,7 +6,7 @@
   | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007–2010'' Florian “octo” Forster<br />''2007–2009'' Sebastian Harl<br />''2008'' Peter Holik
   | License={{GPLv2}}
-  | Manpage={{Manpage|collectd.conf|5|plugin_exec}}<br />{{Manpage|collectd-exec|5}}
+  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_exec collectd.conf(5)]<br />[http://collectd.org/documentation/manpages/collectd-exec.5.shtml collectd-exec(5)]
 }}
 == Description ==
 
@@ -30,7 +30,7 @@ Scripts that are implemented like that usually have the following form:
 The security concerns are addressed by forcing the plugin to check that custom programs are never executed with superuser privileges. If the daemon runs as root, you <em>have to</em> configure another user ID with which the new process is created. To circumvent missing access privileges to files, you need to lean on the unix group concept. I.e. your script requires access to <em>/var/log/messages</em>, which is owned by <em>root</em>, its common practice to have this file being <em>group readable</em> by the <em>admin</em>-group. Given the used ID corrosponds to <em>MyWatcherUser</em>, you need to add that user to the <em>admin</em> group via <em>/etc/group</em> (or what else manages users / groups on your system).
 
 {{Generic Plugin|exec}}
-Information about the syntax the custom extension scripts must write to <code>STDOUT</code> can be found in the {{Manpage|collectd-exec|5}} manual page and on the [[Plain text protocol]] wiki page.
+Information about the syntax the custom extension scripts must write to <code>STDOUT</code> can be found in the [http://collectd.org/documentation/manpages/collectd-exec.5.shtml collectd-exec(5)] manual page and on the [[Plain text protocol]] wiki page.
 
 === Environment ===
 
