@@ -33,7 +33,7 @@ This since has been an FAQ: The <em>CPU</em> plugin does not collect percentages
 
 [[Image:Plugin-cpu.png]]<br />CPU utilization of a Linux machine.
 
-[[Image:Plugin-cpu-windows.png]]<br />CPU utilization of a {{Windows}} machine.
+[[Image:Plugin-cpu-windows.png]]<br />CPU utilization of a Windows machine.
 
 == Dependencies ==
 

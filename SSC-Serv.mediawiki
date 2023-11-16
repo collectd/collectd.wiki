@@ -1,7 +1,7 @@
 [[File:SSC Config General.png|thumb|right|Screenshot of the ''SSC Serv'' configuration panel.]]
-'''SSC Serv''' is a service for Microsoft<sup>®</sup>  {{Windows}}, which collects system statistics and submits them to a central statistics server. It is similar to and compatible with ''collectd''. ''SSC&nbsp;Serv'' is intended to be an outpost of ''collectd'' in the {{Windows}} world and isn't really useful without a ''collectd'' server instance.
+'''SSC Serv''' is a service for Microsoft<sup>®</sup>  Windows, which collects system statistics and submits them to a central statistics server. It is similar to and compatible with ''collectd''. ''SSC&nbsp;Serv'' is intended to be an outpost of ''collectd'' in the {{Windows}} world and isn't really useful without a ''collectd'' server instance.
 
-''SSC Serv'' was written by [[User:Octo|Florian Forster]] in order to allow ''collectd'' to be a solution in heterogeneous networks including {{Windows}} servers.
+''SSC Serv'' was written by [[User:Octo|Florian Forster]] in order to allow ''collectd'' to be a solution in heterogeneous networks including Windows servers.
 
 {{clear}}
 == Available plugins ==
