@@ -3,7 +3,7 @@
   | Name=DPDK Telemetry
   | Type=read
   | Callbacks=init, read, config
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.11|5.11]]
   | Copyright=''2019'' Intel Corporation
   | License={{MIT License}}

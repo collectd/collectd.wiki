@@ -2,7 +2,7 @@
   | Name=Aggregate
   | Type=read / write
   | Callbacks=config, read, write
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.2|5.2]]
   | Copyright=''2012'' [[User:Octo|Florian octo Forster]]
   | License={{MIT License}}

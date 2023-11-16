@@ -2,7 +2,7 @@
   | Name=Swap
   | Type=read
   | Callbacks=init, read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 2.1|2.1]]
   | Copyright=''2005–2009'' Florian octo Forster<br />''2009'' Stefan Völkel<br />''2009'' Manuel Sanmartin
   | License={{GPLv2}}

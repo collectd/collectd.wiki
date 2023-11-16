@@ -2,7 +2,7 @@
   | Name=Barometer
   | Type=read
   | Callbacks=init, config, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2014'' Tomas Menzl
   | License={{GPLv2}}

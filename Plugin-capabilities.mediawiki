@@ -2,7 +2,7 @@
   | Name=Capabilities
   | Type=read
   | Callbacks=init, config, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.11|5.11]]
   | Copyright=''2019'' Intel Corporation<br />Kamil Wiatrowski
   | License={{MIT License}}

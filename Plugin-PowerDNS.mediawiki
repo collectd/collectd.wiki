@@ -2,7 +2,7 @@
   | Name=PowerDNS
   | Type=read
   | Callbacks=config, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2007–2008'' C-Ware, Inc.<br />''2008'' Florian octo Forster
   | License={{GPLv2}}

@@ -2,7 +2,7 @@
   | Name=MQTT
   | Type=read, write
   | Callbacks=config, init, write
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.6|5.6]]
   | Copyright=''2014-2015'' Florian octo Forster<br />''2014'' Marc Falzon
   | License={{MIT License}}

@@ -2,7 +2,7 @@
   | Name=cURL
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2006–2009''  Florian octo Forster<br />''2009'' Aman Gupta
   | License={{GPLv2}}

@@ -2,7 +2,7 @@
   | Name=BIND
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2009'' Bruno Prémont<br />''2009'' Florian octo Forster
   | License={{GPLv2}}

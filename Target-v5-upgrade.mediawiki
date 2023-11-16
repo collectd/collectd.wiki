@@ -1,6 +1,6 @@
 {{Infobox Target
   | Name=v5 upgrade
-  | Status= {{supported}}
+  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.0|5.0]]
   | Copyright=''2008–2010'' Florian octo Forster
   | License={{LGPLv21}}

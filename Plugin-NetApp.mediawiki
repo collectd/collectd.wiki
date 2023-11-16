@@ -2,7 +2,7 @@
   | Name=NetApp
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2009'' Sven Trenkel
   | License={{MIT License}}

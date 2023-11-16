@@ -2,7 +2,7 @@
   | Name=SNMP
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.1|4.1]]
   | Copyright=''2007–2012'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}

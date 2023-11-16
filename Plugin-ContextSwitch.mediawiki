@@ -2,7 +2,7 @@
   | Name=ContextSwitch
   | Type=read
   | Callbacks=read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2009'' Patrik Weiskircher
   | License={{GPLv2}}

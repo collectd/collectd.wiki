@@ -2,7 +2,7 @@
   | Name=Ethstat
   | Type=read
   | Callbacks=read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2011'' Cyril Feraudet <br /> ''2012'' Florian "octo" Forster
   | License={{GPLv2}}

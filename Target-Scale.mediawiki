@@ -1,6 +1,6 @@
 {{Infobox Target
   | Name=Scale
-  | Status= {{supported}}
+  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2008–2009'' Florian octo Forster
   | License={{GPLv2}}

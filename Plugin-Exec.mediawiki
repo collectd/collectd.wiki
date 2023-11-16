@@ -2,7 +2,7 @@
   | Name=Exec
   | Type=other
   | Callbacks=config, init, notification, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007–2010'' Florian “octo” Forster<br />''2007–2009'' Sebastian Harl<br />''2008'' Peter Holik
   | License={{GPLv2}}

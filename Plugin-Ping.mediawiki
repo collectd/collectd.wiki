@@ -2,7 +2,7 @@
   | Name=Ping
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 1.0|1.0]]
   | Copyright=''2005–2012'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}

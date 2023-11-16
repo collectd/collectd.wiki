@@ -2,7 +2,7 @@
   | Name=Write MongoDB
   | Type=write
   | Callbacks=config, write
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2010'' Akkarit Sangpetch<br />''2010'' [[User:Octo|Florian Forster]]<br />''2012'' Chris Lundquist
   | License={{MIT License}}

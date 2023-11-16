@@ -2,7 +2,7 @@
   | Name=thermal
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008'' Michał Mirosław
   | License={{GPLv2}}

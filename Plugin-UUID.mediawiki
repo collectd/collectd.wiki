@@ -2,7 +2,7 @@
   | Name=UUID
   | Type=other
   | Callbacks=config, init
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.3|4.3]]
   | Copyright=''2007'' Red Hat Inc.
   | License={{GPLv2}}

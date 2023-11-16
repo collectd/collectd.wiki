@@ -2,7 +2,7 @@
   | Name=SNMP Agent
   | Type=write
   | Callbacks=init, config, write, missing, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2017'' Intel Corporation<br />Roman Korynkevych<br/>Serhiy Pshyk<br/>
   | License={{MIT License}}

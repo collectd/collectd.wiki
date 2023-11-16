@@ -2,7 +2,7 @@
   | Name=Modbus
   | Type=read
   | Callbacks=config, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.10|4.10]]
   | Copyright=''2010'' noris network AG
   | License={{GPLv2}} ([[version 4.10|v4.10]])<br />{{LGPLv21}} (since [[version 5.0|v5.0]])

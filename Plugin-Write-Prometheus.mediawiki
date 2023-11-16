@@ -2,7 +2,7 @@
   | Name=Write Prometheus
   | Type=write
   | Callbacks=config, init, write, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.7|5.7]]
   | Copyright=''2016'' Florian octo Forster
   | License={{MIT License}}

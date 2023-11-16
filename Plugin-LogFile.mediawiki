@@ -2,7 +2,7 @@
   | Name=LogFile
   | Type=log
   | Callbacks=config, log, notification
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 3.9|3.9]]
   | Copyright=''2007'' Sebastian Harl<br />''2007–2008'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}

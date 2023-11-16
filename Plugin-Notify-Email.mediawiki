@@ -2,7 +2,7 @@
   | Name=Notify Email
   | Type=notification
   | Callbacks=config, init, notification, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008'' Oleg King<br />''2008'' Florian octo Forster
   | License={{GPLv2+}}

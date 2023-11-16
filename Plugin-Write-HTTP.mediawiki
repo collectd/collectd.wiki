@@ -2,7 +2,7 @@
   | Name=Write HTTP
   | Type=write
   | Callbacks=config, flush, write
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Paul Sadauskas<br />''2009'' Doug MacEachern<br />''2007–2014'' Florian octo Forster
   | License={{GPLv2}}

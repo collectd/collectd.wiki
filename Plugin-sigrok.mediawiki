@@ -4,7 +4,7 @@ The '''sigrok plugin''' …
   | Name=sigrok
   | Type=read
   | Callbacks=config, init,shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2013'' Bert Vermeulen
   | License={{GPLv2+}}

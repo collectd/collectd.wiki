@@ -2,7 +2,7 @@
   | Name=cgroups
   | Type=read
   | Callbacks=config, init, read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2011'' Michael Stapelberg <br />''2013'' Florian octo Forster
   | License={{GPLv2}}

@@ -2,7 +2,7 @@
   | Name=Mcelog
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2016–2017'' Intel Corporation
   | License={{MIT_License}}

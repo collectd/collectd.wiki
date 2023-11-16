@@ -2,7 +2,7 @@
   | Name=md
   | Type=read
   | Callbacks=config, init, read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2010-2011'' Michael Hanselmann
   | License={{GPLv2}}

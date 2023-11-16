@@ -2,7 +2,7 @@
   | Name=DNS
   | Type=read
   | Callbacks=config, init, read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 3.11|3.11]]
   | Copyright=''2006–2007'' Florian octo Forster<br />''2009'' Mirko Buffoni
   | License={{GPLv2}}

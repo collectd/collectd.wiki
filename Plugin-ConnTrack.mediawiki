@@ -2,7 +2,7 @@
   | Name=ConnTrack
   | Type=read
   | Callbacks=read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Tomasz Pala
   | License={{GPLv2}}

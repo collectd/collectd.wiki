@@ -2,7 +2,7 @@
   | Name=Users
   | Type=read
   | Callbacks=read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 3.5|3.5]]
   | Copyright=''2005–2007'' Sebastian Harl<br />''2005'' Niki W. Waibel<br />''2005–2007'' Florian octo Forster<br />''2008'' Oleg King
   | License={{GPLv2}}

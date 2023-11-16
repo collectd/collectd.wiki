@@ -2,7 +2,7 @@
   | Name=Tail CSV
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.3|5.3]]
   | Copyright=''2013'' Kris Nielander<br />''2013'' Florian Forster
   | License={{GPLv2}}

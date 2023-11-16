@@ -2,7 +2,7 @@
   | Name=NTPd
   | Type=read
   | Callbacks=config, read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 3.10|3.10]]
   | Copyright=''2006–2012'' [[User:Octo|Florian Forster]]
   | License={{MIT License}}

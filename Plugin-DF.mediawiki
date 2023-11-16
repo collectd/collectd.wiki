@@ -2,7 +2,7 @@
   | Name=DF
   | Type=read
   | Callbacks=config, init, read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 3.6|3.6]]
   | Copyright=''2005–2009'' Florian octo Forster<br />''2009'' Paul Sadauskas
   | License={{GPLv2}}

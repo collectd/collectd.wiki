@@ -2,7 +2,7 @@
   | Name=cURL-JSON
   | Type=read
   | Callbacks=config, read
-  | Status= {{supported}}
+  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Doug MacEachern<br />''2006–2009'' Florian octo Forster
   | License={{GPLv2}}

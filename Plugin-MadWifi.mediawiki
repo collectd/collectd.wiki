@@ -2,7 +2,7 @@
   | Name=MadWifi
   | Type=read
   | Callbacks=config, read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Ondrej Zajicek
   | License={{GPLv2}}

@@ -2,7 +2,7 @@
   | Name=memcachec
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Doug MacEachern<br />''2006–2009'' Florian octo Forster
   | License={{GPLv2}}

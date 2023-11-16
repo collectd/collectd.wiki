@@ -2,7 +2,7 @@
   | Name=connectivity
   | Type=read
   | Callbacks=init, config, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.10|5.10]]
   | Copyright=Red Hat<br />Andrew Bays<br />Aneesh Puttur<br />
   | License={{MIT License}}

@@ -2,7 +2,7 @@
   | Name=virt
   | Type=read
   | Callbacks=config, init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.3|4.3]]
   | Copyright=''2007–2008'' Red Hat Inc.<br />''2007–2008'' Florian octo Forster
   | License={{GPLv2}}

@@ -2,7 +2,7 @@
   | Name=Lua
   | Type=binding
   | Callbacks=config, read, write, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.6|5.6]]
   | Copyright=''2010'' Julien Ammous<br /> ''2010'' Florian Forster <br/> ''2016'' Ruben Kerkhof
   | License={{MIT License}}

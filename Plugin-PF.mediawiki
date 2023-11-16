@@ -2,7 +2,7 @@
   | Name=PF
   | Type=read
   | Callbacks=read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.2|5.2]]
   | Copyright=''2010'' Pierre-Yves Ritschard<br />''2011'' Stefan Rinkes
   | License={{ISC license}}

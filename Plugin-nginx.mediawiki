@@ -2,7 +2,7 @@
   | Name=nginx
   | Type=read
   | Callbacks=config, init, read
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''2006–2010'' [[User:Octo|Florian Forster]]<br />''2008'' Sebastian Harl
   | License={{MIT License}}

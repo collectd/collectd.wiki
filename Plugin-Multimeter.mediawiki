@@ -2,7 +2,7 @@
   | Name=Multimeter
   | Type=read
   | Callbacks=init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 3.11|3.11]]
   | Copyright=''2005–2006'' Peter Holik
   | License={{GPLv2+}}

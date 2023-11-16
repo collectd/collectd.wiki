@@ -3,7 +3,7 @@
   | Name=xencpu
   | Type=read
   | Callbacks=init, read, shutdown
-  | Status={{supported}}
+  | Status=<span style="color: #006000; background: #e0ffe0;">supported</span>
   | FirstVersion=[[Version 5.6|5.6]]
   | Copyright=''2016'' Pavel Rochnyak<br />''2016'' Florian octo Forster
   | License={{GPLv2}}
