@@ -30,6 +30,7 @@ The '''AMQP plugin''' transmits or receives values collected by ''collectd'' via
 
 == Synopsis ==
 
+<source>
  <Plugin "amqp">
    # Send values to an AMQP broker
    <Publish "some_name">
@@ -59,6 +60,7 @@ The '''AMQP plugin''' transmits or receives values collected by ''collectd'' via
  #   RoutingKey "collectd.#"
    </Subscribe>
  </Plugin>
+</source>
 
 this registers a writer by the name 
   amqp/

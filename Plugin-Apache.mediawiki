@@ -36,13 +36,16 @@ Details of the configuration can be found in the [http://collectd.org/documentat
 
 === Apache ===
 
+<source>
  ExtendedStatus on
  <Location /mod_status>
    SetHandler server-status
  </Location>
+</source>
 
 === collectd ===
 
+<source>
  LoadPlugin "apache"
  <Plugin "apache">
     <Instance "apache80">
@@ -54,6 +57,7 @@ Details of the configuration can be found in the [http://collectd.org/documentat
         <nowiki>URL "http://localhost:8080/mod_status?auto"</nowiki>
     </Instance>   
  </Plugin>
+</source>
 
 '''NB:''' The "apache" plugin requires that you specify a URL which produces a "Machine Readable Status File" ( [//httpd.apache.org/docs/2.2/mod/mod_status.html#machinereadable httpd.apache.org/docs/2.2/mod/mod_status.html#machinereadable] ). Failing to append '?auto' to the end of the URL will result in the status page being returned with a MIME type of 'text/html' rather than 'text/plain', which is incompatible with the plugin.
 

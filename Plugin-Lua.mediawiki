@@ -33,6 +33,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  LoadPlugin lua
  # ...
  <Plugin lua>
@@ -40,6 +41,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
    Script "script1.lua"
    Script "script2.lua"
  </Plugin>
+</source>
 
 == Dependencies ==
 

@@ -47,12 +47,14 @@ A plugin for writing ''collectd'' data to a Redis database was written by ''[[Us
 
 [[User:Tokkee|Sebastian 'tokkee' Harl]] implemented per-plugin interval support. It is included in the core since [[Version_5.2|version 5.2]].
 
+<source>
  # foobar is updated every 42 seconds.
  <LoadPlugin "foobar">
    Interval 42
  </LoadPlugin>
  # qux is updated with the global default interval.
  LoadPlugin "qux"
+</source>
 
 ----
 
@@ -203,8 +205,10 @@ Starting with [[Version_5.2|version 5.2]], the [[Plugin PostgreSQL|PostgreSQL pl
 
 === [[Plugin Apache|Apache]] plugin: Per virtualhost stats ===
 mod_watch gives access to stats like:
+<source>
  domain.com 8190 539056 20965428 4813 4813 0 14.520 0 4286618408
  domain2.com 8190 539056 20965428 4813 4813 0 14.520 0 4286618408
+</source>
 Why not to use it?
 
 :Couldn't find a hopepage for this project. Where does it live? Is it still alive? --&nbsp;[[User:Octo|octo]] 21:16, 22 September 2009 (UTC)

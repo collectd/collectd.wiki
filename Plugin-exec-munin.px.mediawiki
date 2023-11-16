@@ -33,6 +33,7 @@ This script is included in the source code distribution as [https://github.com/c
 == Synopsis ==
 :''→ See: [https://github.com/collectd/collectd/blob/main/contrib/exec-munin.conf'' contrib/exec-munin.conf'']
 
+<source>
  # /etc/exec-munin.conf
  AddType temperature temperature
  
@@ -40,12 +41,15 @@ This script is included in the source code distribution as [https://github.com/c
  
  Script /usr/share/munin/plugins/ipmisens2
  Script /usr/share/munin/plugins/munin-sensors.pl
+</source>
 
+<source>
  LoadPlugin exec
  <Plugin exec>
    # userid plugin-executable plugin-args
    Exec "collectd" "/opt/collectd/bin/exec-munin.px"
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

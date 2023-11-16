@@ -34,11 +34,13 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <Plugin "iptables">
    Chain "filter" "FORWARD"
    Chain6 "filter" "OUTPUT"
    Chain  "filter" "FORWARD" "MatchThisComment"
  </Plugin>
+</source>
 
 == inspecting iptables ==
 by issuing 
@@ -46,6 +48,7 @@ by issuing
 
 you can get the current state of your system which may look like this:
 
+<source>
   Chain INPUT (policy DROP 502 packets, 46104 bytes)
       pkts      bytes target     prot opt in     out     source               destination         
          0        0 DROP       all  --  *      *       0.0.0.0/0            0.0.0.0/0            state INVALID
@@ -66,6 +69,7 @@ you can get the current state of your system which may look like this:
   Chain OUTPUT (policy ACCEPT 1121 packets, 77622 bytes)
       pkts      bytes target     prot opt in     out     source               destination         
       1280   477409 ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            state RELATED,ESTABLISHED
+</source>
 
 
 == Example graphs ==
@@ -120,14 +124,17 @@ The idea is to mix standard <em>Shorewall</em> accounting with <em>collectd</em>
 
 A standard <code>accounting</code> file looks like this:
 
+<source>
  #ACTION         CHAIN   SOURCE          DESTINATION    
  #                                                               
  scigacz:COUNT   -       -               81.218.94.95/32
  scigacz:COUNT   -       81.218.94.95/32 -               
  DONE            scigacz
+</source>
 
 To adapt it to <em>collectd's</em> <em>IP-Tables</em> plugin, you need to add comments to the <em>IP-Tables</em> rules:
 
+<source>
  #ACTION         CHAIN   SOURCE          DESTINATION    
  #                                                               
  COMMENT akonetin
@@ -136,20 +143,25 @@ To adapt it to <em>collectd's</em> <em>IP-Tables</em> plugin, you need to add co
  scigacz:COUNT   -       81.218.94.95/32 -               
  COMMENT
  DONE            scigacz
+</source>
 
 And then add a proper entry to <code>collectd.conf</code>:
 
+<source>
  <Plugin iptables>
         Chain filter accounting akonetin
         Chain filter accounting akonetout
  </Plugin>
+</source>
 
 That's all! Now you are logging separately in and out traffic into RRD files:
 
+<source>
  iptables-filter-accounting/ipt_bytes-akonetin.rrd
  iptables-filter-accounting/ipt_bytes-akonetout.rrd
  iptables-filter-accounting/ipt_packets-akonetin.rrd
  iptables-filter-accounting/ipt_packets-akonetout.rrd
+</source>
 
 And, finally you can use your graphing engine to achieve such a nice graph:
 
@@ -164,6 +176,7 @@ And, finally you can use your graphing engine to achieve such a nice graph:
 === How to do accounting with ferm and collectd ===
 Another widespread firewall utility generating very readable and compact firewalls is [http://ferm.foo-projects.org/ the ferm iptables fronted]; We will expand the default debian config to use it with collectd for counting:
 
+<source>
   @def &TCP_ACCOUNTING($PORT, $COMMENT, $SRCCHAIN) = {
       @def $FULLCOMMENT=@cat($COMMENT, "_", $SRCCHAIN);
       dport $PORT mod comment comment $FULLCOMMENT NOP;
@@ -219,14 +232,17 @@ Another widespread firewall utility generating very readable and compact firewal
           mod state state (ESTABLISHED RELATED) ACCEPT;
       }
   }
+</source>
 
 As you can inspect using iptables -N -nxv we can generate a match linke this:
+<source>
   <Plugin iptables>
     Chain filter "Accounting" "http_ssl_input"
     Chain filter "Accounting" "http_plain_input"
     Chain filter "Accounting" "http_ssl_output"
     Chain filter "Accounting" "http_plain_output"
   </Plugin>
+</source>
 
 
 [[Category:Plugins]]

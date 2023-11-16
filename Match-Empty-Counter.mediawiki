@@ -42,6 +42,7 @@ The goal of this match is to match ''“inactive”'' counters, such as inactive
 
 == Example ==
 
+<source>
  # Ignore all "irq" values if they are inactive
  <Rule "ignore_empty_irq">
    <Match "regex">
@@ -50,6 +51,7 @@ The goal of this match is to match ''“inactive”'' counters, such as inactive
    Match "empty_counter"
    Target "stop"
  </Rule>
+</source>
 
 == Dependencies ==
 

@@ -30,10 +30,12 @@ The '''thermal plugin''' reads ACPI thermal zone information from the <code>sysf
 
 == Synopsis ==
 
+<source>
  <Plugin "thermal">
    Device "foo0"
    IgnoreSelected false
  </Plugin>
+</source>
 
 == Example graphs ==
 

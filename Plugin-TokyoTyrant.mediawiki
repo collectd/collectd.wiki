@@ -30,11 +30,13 @@ The '''TokyoTyrant plugin''' reads the number of records and file size from a ru
 
 == Synopsis ==
 
+<source>
  LoadPlugin "tokyotyrant"
  <Plugin "tokyotyrant">
    Host "localhost"
    Port "1978"
  </Plugin>
+</source>
 
 == Example graphs ==
 

@@ -32,9 +32,11 @@ This plugin has been written to be used in highly virtualized environments, such
 
 == Synopsis ==
 
+<source>
  <Plugin "uuid">
    UUIDFile "/etc/uuid"
  </Plugin>
+</source>
 
 == Dependencies ==
 

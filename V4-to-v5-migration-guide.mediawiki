@@ -13,11 +13,13 @@ This step-by-step migration suggestion assumes you have one or more dedicated ''
 ** Install the v5 daemon.
 ** Adapt the configuration for plugins collecting data locally. Usually this is fairly easy on central ''collectd'' servers.
 ** Configure the [[Target v5 upgrade|v5 upgrade target]]. Usually this is as simple as adding the following block to your ''collectd'' configuration:
+<source>
  LoadPlugin target_v5upgrade
  PreCacheChain "PreCache"
  <Chain "PreCache">
    Target "v5upgrade"
  </Chain>
+</source>
 ** (Re)start the daemon.
 ** Look for files that are no longer upgraded and rename them or split them up. Look at [[#Migrating existing RRD files]] for details on this. Possibly ''rsync'' / ''scp'' the RRD files and run the migration script multiple times until you are satisfied with the migrated data.
 * On your original server / For each other server:
@@ -43,17 +45,21 @@ The old configuration was suited for one webserver only. The new configuration (
 ! <span style="color: green;">New</span>
 |-
 |
+<source>
  <Plugin "apache">
    
    URL "<nowiki>http://localhost/mod_status?auto</nowiki>"
    
  </Plugin>
+</source>
 |
+<source>
  <Plugin "apache">
    '''<Instance "">'''
      URL "<nowiki>http://localhost/mod_status?auto</nowiki>"
    '''</Instance>'''
  </Plugin>
+</source>
 |}
 
 The string argument of the ''Instance'' blocks is used as the [[plugin instance]]. The example above used an empty string ("") as the instance name to get the same behavior the previous version (without ''Instance'' blocks) used.
@@ -73,26 +79,34 @@ The new behavior is to ''not'' translate device names, i.e. behave as if the opt
 ! style="width: 50%;" | <span style="color: green;">New</span>
 |-
 |
+<source>
  <Plugin "hddtemp">
    … other options …
    '''TranslateDevicename false'''
  </Plugin>
+</source>
 |
+<source>
  <Plugin "hddtemp">
    … other options …
    
  </Plugin>
+</source>
 |-
 | style="vertical-align: top;" |
+<source>
  <Plugin "hddtemp">
    … other options …
    '''TranslateDevicename true'''
  </Plugin>
+</source>
 | style="vertical-align: top;" |
+<source>
  <Plugin "hddtemp">
    … other options …
    
  </Plugin>
+</source>
 +Rename RRD files!
 |}
 
@@ -107,6 +121,7 @@ In order to support collecting information from multiple ''MySQL'' instances, th
 ! style="width: 50%;" | <span style="color: green;">New</span>
 |-
 |
+<source>
  <Plugin "mysql">
    
    Host "localhost"
@@ -114,7 +129,9 @@ In order to support collecting information from multiple ''MySQL'' instances, th
    Password "password"
    
  </Plugin>
+</source>
 |
+<source>
  <Plugin "mysql">
    '''<Database "">'''
      Host "localhost"
@@ -122,6 +139,7 @@ In order to support collecting information from multiple ''MySQL'' instances, th
      Password "password"
    '''</Database>'''
  </Plugin>
+</source>
 |}
 
 The string argument of the ''Database'' block is used as [[plugin instance]]. The example above used an empty string ("") to mimic the old behavior.
@@ -148,6 +166,7 @@ The changes are:
 ! <span style="color: green;">New</span>
 |-
 |
+<source>
  <Plugin "postgresql">
    <Query "magic_qry">
      '''Query''' "SELECT magic_col FROM wizard;"
@@ -158,7 +177,9 @@ The changes are:
      
    </Query>
  </Plugin>
+</source>
 |
+<source>
  <Plugin "postgresql">
    <Query "magic_qry">
      '''Statement''' "SELECT magic_col FROM wizard;"
@@ -169,6 +190,7 @@ The changes are:
      '''</Result>'''
    </Query>
  </Plugin>
+</source>
 |}
 
 == Migrating existing RRD files ==

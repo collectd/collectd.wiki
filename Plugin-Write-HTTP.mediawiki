@@ -32,6 +32,7 @@ In order to improve performance the plugin fills a 4&nbsp;kByte buffer as full a
 
 == Synopsis ==
 
+<source>
  <Plugin "write_http">
    <Node "example"> 
      URL "<nowiki>http://example.com/post-collectd</nowiki>"
@@ -39,17 +40,20 @@ In order to improve performance the plugin fills a 4&nbsp;kByte buffer as full a
      Password "weCh3ik0"
    </Node>
  </Plugin>
+</source>
 
 == Example data ==
 
 The data transmitted to the web-server has the following form:
 
 '''Command format'''
+<source>
  PUTVAL leeloo.lan.home.verplant.org/disk-sda/disk_octets interval=10 1251533299:197141504:175136768
  PUTVAL leeloo.lan.home.verplant.org/disk-sda/disk_ops interval=10 1251533299:10765:12858
  PUTVAL leeloo.lan.home.verplant.org/disk-sda/disk_time interval=10 1251533299:5:140
  PUTVAL leeloo.lan.home.verplant.org/disk-sda/disk_merged interval=10 1251533299:4658:29899
  ⋮
+</source>
 
 '''JSON format'''
 <source lang="javascript">
@@ -78,6 +82,7 @@ You can use ''RestMQ'' with the ''collectd'' "entry point" to consume the data s
 You need to set the ''Format'' option to "Command" (the default) in order to work with this module:
 
 '''Synopsis'''
+<source>
  <Plugin "write_http">
    <Node "restmq_example">
      URL "<nowiki>http://restmq.example.com/collectd/data</nowiki>"
@@ -86,6 +91,7 @@ You need to set the ''Format'' option to "Command" (the default) in order to wor
      #Password "weCh3ik0"
    </Node>
  </Plugin>
+</source>
 
 '''Example JSON'''
 <source lang="javascript">
@@ -102,6 +108,7 @@ You need to set the ''Format'' option to "Command" (the default) in order to wor
 You need to set the ''Format'' option to "JSON" in order to work with this module:
 
 '''Synopsis'''
+<source>
  <Plugin "write_http">
    <Node "restmq_example">
      URL "<nowiki>http://restmq.example.com/collectd/data</nowiki>"
@@ -110,6 +117,7 @@ You need to set the ''Format'' option to "JSON" in order to work with this modul
      #Password "weCh3ik0"
    </Node>
  </Plugin>
+</source>
 
 '''Example JSON'''
 <source lang="javascript">
@@ -129,6 +137,7 @@ You need to set the ''Format'' option to "JSON" in order to work with this modul
 A common requirement is the ability to direct selected metrics toward the 'write_http' plugin, while continuing to process other metrics via another write plugin:
 
 '''Synopsis'''
+<source>
  LoadPlugin write_http
  <Plugin "write_http">
    <Node "example_node">
@@ -151,6 +160,7 @@ A common requirement is the ability to direct selected metrics toward the 'write
      Plugin "rrdtool"
    </Target>
  </Chain>
+</source>
 
 '''Weblinks'''
 * [http://restmq.com/ RestMQ's] official website

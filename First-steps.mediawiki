@@ -24,10 +24,12 @@ The daemon itself doesn't depend on any libraries, but the plugins that collect 
 
 After installing the build dependencies, you need to get and unpack the sources:
 
+<source>
  # cd /tmp/
  # wget <nowiki>http://collectd.org/files/collectd-x.y.z.tar.bz2</nowiki>
  # tar jxf collectd-x.y.z.tar.bz2
  # cd collectd-x.y.z
+</source>
 
 Now configure the sources with the usual:
 
@@ -37,8 +39,10 @@ After the <code>configure</code> script is done it will display a summary of the
 
 Last but not least: Compile and install the program. Per default it will be installed to <code>/opt/collectd</code>. If you prefer another directory, call the <code>configure</code> script with the <code>--prefix</code> option.
 
+<source>
  # make all install
  # cd /opt/collectd/
+</source>
 
 = Configuration =
 
@@ -151,8 +155,10 @@ First off: <strong>It is not collectd's focus to generate graphs!</strong> [[Lis
 
 That being said, here's how it's installed: In the <code>contrib/</code> directory (or the directory <code>/usr/share/doc/collectd/examples/</code> if you installed the Debian package) you will find a directory named <code>collection3</code>. This directory holds all the necessary files for the graph generation, grouped again in subdirectories. Copy the entire directory somewhere, where your web server expects to find something.
 
+<source>
  # cp -r contrib/collection3 /var/www/
  # cd /var/www/collection3/
+</source>
 
 In the subdirectory <code>bin/</code> are the CGI scripts, which must be executed by the web-server. In the <code>share/</code> subdirectory, there are supplementary files, such as style-sheets, which must not be executed. Since execution of files can't be turned off in directories referenced via <code>ScriptAlias</code>, using the standard <code>cgi-bin</code> directory provided by most distributions is probably problematic.
 

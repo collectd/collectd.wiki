@@ -37,6 +37,7 @@ For some documentation on the protocol used, please visit ''[[Binary protocol]]'
 
 == Synopsis ==
 
+<source>
  # Client
  <Plugin "network">
    Server "ff18::efc0:4a42"
@@ -46,6 +47,7 @@ For some documentation on the protocol used, please visit ''[[Binary protocol]]'
  <Plugin "network">
   Listen "ff18::efc0:4a42"
  </Plugin>
+</source>
 
 == Dependencies ==
 

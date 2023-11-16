@@ -30,6 +30,7 @@ The '''Table plugin''' parses table-like structured plain text files. This allow
 
 == Synopsis ==
 
+<source>
  <Plugin "table">
    &lt;Table "/proc/slabinfo"&gt;
      Instance "slabinfo"
@@ -48,6 +49,7 @@ The '''Table plugin''' parses table-like structured plain text files. This allow
      </Result>
    &lt;/Table&gt;
  </Plugin>
+</source>
 
 == Example graph ==
 

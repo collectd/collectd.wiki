@@ -33,6 +33,7 @@ The translation is done in python code and can easily be extended or modified to
 
 == Synopsis ==
 
+<source>
  ModulePath "/path/to/installed/tsdb.py"
  Import "tsdb"
  <Module tsdb>
@@ -44,6 +45,7 @@ The translation is done in python code and can easily be extended or modified to
    tag    "host" "my host name"
    tag    "dc"   "my datacenter"
  </Module>
+</source>
 
 This will register a writer using the specified SSL certificates. It adds additional tags to each event for filtering on the OpenTSDB side.
 

@@ -40,11 +40,13 @@ In the case of either a matching process start or exit (in the listening thread)
 
 == Synopsis ==
 
+<source>
  <Plugin procevent>
    BufferLength 10
    Process "name"
    ProcessRegex "regex"
  </Plugin>
+</source>
 
 === Parameters ===
 

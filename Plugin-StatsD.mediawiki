@@ -39,12 +39,14 @@ It also supports "multi metric packets", i.e. packets containing multiple metric
 
 == Synopsis ==
 
+<source>
  <Plugin statsd>
    Host "::"
    Port "8125"
    DeleteSets     true
    TimerPercentile 90.0
  </Plugin>
+</source>
 
 == Example graph ==
 

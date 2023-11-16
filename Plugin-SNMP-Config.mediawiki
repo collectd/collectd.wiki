@@ -10,6 +10,7 @@ Interface statistics using the IF-MIB, as described in [http://tools.ietf.org/ht
 
 These configurations use ''ifDescr'' from ''ifTable'' as ''type instance''.
 
+<source>
  <Data "ifmib_if_octets32">
    Type "if_octets"
    Table true
@@ -28,11 +29,13 @@ These configurations use ''ifDescr'' from ''ifTable'' as ''type instance''.
    Instance "IF-MIB::ifDescr"
    Values "IF-MIB::ifInErrors" "IF-MIB::ifOutErrors"
  </Data>
+</source>
 
 === 64bit counters ===
 
 These configurations use ''ifName'' from ''ifXTable'' as ''type instance''.
 
+<source>
  <Data "ifmib_if_octets64">
    Type "if_octets"
    Table true
@@ -51,6 +54,7 @@ These configurations use ''ifName'' from ''ifXTable'' as ''type instance''.
    Instance "IF-MIB::ifName"
    Values "IF-MIB::ifHCInErrors" "IF-MIB::ifHCOutErrors"
  </Data>
+</source>
 
 == Uninterruptible power supplies (UPS-MIB) ==
 
@@ -58,6 +62,7 @@ The following definitions query information about ''Uninterruptible power suppli
 
 === Battery ===
 
+<source>
  <Data "upsmib_timeleft_battery">
    Type "timeleft"
    Table false
@@ -90,9 +95,11 @@ The following definitions query information about ''Uninterruptible power suppli
    Instance "battery"
    Values ".1.3.6.1.2.1.33.1.2.7.0"
  </Data>
+</source>
 
 === Input ===
 
+<source>
  <Data "upsmib_frequency_input">
    Type "frequency"
    Table true
@@ -119,9 +126,11 @@ The following definitions query information about ''Uninterruptible power suppli
    InstancePrefix "input"
    Values ".1.3.6.1.2.1.33.1.3.3.1.5"
  </Data>
+</source>
 
 === Output ===
 
+<source>
  <Data "upsmib_frequency_output">
    Type "frequency"
    Table false
@@ -154,9 +163,11 @@ The following definitions query information about ''Uninterruptible power suppli
    InstancePrefix "load-output"
    Values ".1.3.6.1.2.1.33.1.4.4.1.5"
  </Data>
+</source>
 
 === Bypass ===
 
+<source>
  <Data "upsmib_frequency_bypass">
    Type "frequency"
    Table false
@@ -183,11 +194,13 @@ The following definitions query information about ''Uninterruptible power suppli
    InstancePrefix "bypass"
    Values ".1.3.6.1.2.1.33.1.5.3.1.4"
  </Data>
+</source>
 
 === Work-arounds ===
 
 Unfortunately not all vendors interpret the UPS-MIB correctly. The following are special definitions for handling common mistakes in broken UPSes.
 
+<source>
  <Data "upsmib_voltage_battery_unscaled">
    Type "voltage"
    Table false
@@ -206,11 +219,13 @@ Unfortunately not all vendors interpret the UPS-MIB correctly. The following are
    InstancePrefix "output"
    Values ".1.3.6.1.2.1.33.1.4.4.1.3"
  </Data>
+</source>
 
 == NetApp ==
 :''→ See: [[Plugin NetApp|NetApp plugin]]''
 Information about storage systems by ''NetApp, Inc.''.
 
+<source>
  <Data "netapp_cpu_system">
    Type "cpu"
    Table false
@@ -229,11 +244,13 @@ Information about storage systems by ''NetApp, Inc.''.
    Instance "net"
    Values ".1.3.6.1.4.1.789.1.2.2.12.0" ".1.3.6.1.4.1.789.1.2.2.14.0"
  </Data>
+</source>
 
 == MikroTik RouterOS ==
 :''→ See: [[Plugin RouterOS|RouterOS plugin]]''
 Information about devices running ''RouterOS'' by ''MikroTik''.
 
+<source>
  <Data "mikrotik_wl_sta_bitrate_tx">
    tYPE "Bitrate"
    Table true
@@ -299,6 +316,7 @@ Information about devices running ''RouterOS'' by ''MikroTik''.
    Instance ".1.3.6.1.4.1.14988.1.1.1.2.1.1"
    Values ".1.3.6.1.4.1.14988.1.1.1.2.1.3"
  </Data>
+</source>
 
 == See also ==
 

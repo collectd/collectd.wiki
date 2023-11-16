@@ -17,15 +17,19 @@ These tests are specified by the high level design guide in Barometer. They are 
 | n/a
 |	
 * Build jevents without specifying cflag option.
+<source>
     cd jevents
     make
     make install
+</source>
 
 * Build collectd without --with-libjevents argument.
+<source>
   ./build.sh
   ./configure --enable-syslog --enable-logfile --prefix=/root/orest/install --enable-debug
   make
   make install
+</source>
 * Make sure that collectd installation is completed and intel_pmu compilation skipped.
 | Collectd compilation fails and intel_pmu plugin compilation is not skipped.
 |-
@@ -34,25 +38,31 @@ These tests are specified by the high level design guide in Barometer. They are 
 | n/a
 |
 * Build jevents with cflag option.
+<source>
     cd jevents 
     make CFLAGS+='-fPIC'
     make install CFLAGS+='-fPIC'
+</source>
 * Build collectd without --with-libjevents argument.
+<source>
     ./build.sh
     ./configure --enable-syslog --enable-logfile --prefix=/root/orest/install --enable-debug
     make
     make install
+</source>
 * Make sure that collectd installation is completed and intel_pmu is compiled.
 | Collectd installation is completed and intel_pmu is compiled successfully.
 |-
 | 3
 | Verify only HWCacheEvents is collected when related field is set to True.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents false
   SWEvents false
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 2 read intervals.
@@ -64,11 +74,13 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 4
 | Verify only KernelPMUEvents is collected when related field is set to True.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents true
   SWEvents false
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 2 read intervals.
@@ -80,11 +92,13 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 5
 | Verify only SWEvents is collected when related field is set to True.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents false
   SWEvents true
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 2 read intervals.
@@ -96,12 +110,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 6
 | Verify only HWSpecificEvents is collected when related field is set to specific values.
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents false
   SWEvents false
   HWSpecificEvents "L2_RQSTS.CODE_RD_HIT"
  </Plugin>
+</source>
 |	
 * Make sure that events are downloaded using pmu-tool event_download.py
 * Run collectd with write plugin enabled as well.
@@ -114,12 +130,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 7
 | Verify that all metrics are collected when all fields have enabled flags.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents true
   SWEvents true
   HWSpecificEvents "L2_RQSTS.CODE_RD_HIT,L2_RQSTS.CODE_RD_MISS"
  </Plugin>
+</source>
 |	
 * Make sure that events are downloaded using pmu-tool event_download.py
 * Run collectd with write plugin enabled as well.
@@ -131,12 +149,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 8	
 | Verify number of counters for HWCacheEvents matches number of events defined in OPNFV metrics page.
 | 
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents false
   SWEvents false
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 2 read intervals.
@@ -148,12 +168,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 |9
 | Verify number of counters for KernelPMUEvents matches number of events defined in OPNFV metrics page.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents true
   SWEvents false
   HWSpecificEvents ""
  </Plugin>
+</source>
 |	
 * Run collectd with write plugin enabled as well.
 * Wait 2 read intervals.
@@ -165,12 +187,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 10
 | Verify number of counters for SWEvents matches number of events defined in OPNFV metrics page.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents false
   SWEvents true
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 2 read intervals.
@@ -182,12 +206,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 11
 | Verify that HWCacheEvents counters are incremented.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents false
   SWEvents false
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 10 read intervals.
@@ -199,12 +225,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 12
 | Verify that KernelPMUEvents counters are incremented.
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents true
   SWEvents true
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 10 read intervals.
@@ -216,12 +244,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 13
 | Verify that SWEvents counters are incremented.
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents false
   SWEvents true
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 10 read intervals.
@@ -233,12 +263,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 14
 | Verify that HWSpecificEvents counters are incremented.
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents false
   SWEvents false
   HWSpecificEvents "L2_RQSTS.CODE_RD_HIT,L2_RQSTS.CODE_RD_MISS"
  </Plugin>
+</source>
 |
 * Run collectd with write plugin enabled as well.
 * Wait 10 read intervals.
@@ -250,12 +282,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 15
 | Verify values reported for HWCacheEvents are in range of actual values reported by perf tool.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents false
   SWEvents false
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 * Run collectd and perf tool for HWCacheEvents simultaneously.(interval is set to 1 second)
 * Wait 20 seconds.
@@ -267,12 +301,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 16
 | Verify values reported for KernelPMUEvents are in range of actual values reported by perf tool.
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents true
   SWEvents false
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 * Run collectd and perf tool for KernelPMUEvents simultaneously.(interval is set to 1 second)
  perf stat -A -C 1,5,20 -e <events> sleep 20
@@ -285,12 +321,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 17
 | Verify values reported for SWEvents are in range of actual values reported by perf tool
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents false
   SWEvents true
   HWSpecificEvents ""
  </Plugin>
+</source>
 |	
 * Run collectd and perf tool for SWEvents simultaneously.(interval is set to 1 second)
   perf stat -A -C 1,5,20 -e <events> sleep 20
@@ -303,12 +341,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 18
 | Verify values reported for HWSpecificEvents are in range of actual values reported by perf tool	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents false
   KernelPMUEvents false
   SWEvents false
   HWSpecificEvents "L2_RQSTS.CODE_RD_HIT,L2_RQSTS.CODE_RD_MISS"
  </Plugin>
+</source>
 |
 * Run collectd and perf tool for HWSpecificEvents simultaneously.(interval is set to 1 second)
   perf stat -A -C 1,5,20 -e <events> sleep 20
@@ -321,12 +361,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 19
 | Verify intel_pmu counters are reported per each core and per all cores	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents {}
   KernelPMUEvents {}
   SWEvents {}
   HWSpecificEvents {}
  </Plugin>
+</source>
 |
 * Set HWCacheEvents to true in collectd.conf
 * Wait 10 seconds.
@@ -338,12 +380,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 20
 | Verify intel_pmu counters are not reported for unsupported events per core and per all cores.	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents false
   SWEvents false
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 * Set HWCacheEvents to true in collectd.conf
 * Make sure that perf list doesn't have some event that is in the list of collectd events.
@@ -355,12 +399,14 @@ These tests are specified by the high level design guide in Barometer. They are 
 | 21
 | Config-less testing - invalid HWCacheEvents field	
 | 
+<source>
  <Plugin intel_pmu>
   HWCacheEvents incorrect
   KernelPMUEvents true
   SWEvents false
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 Values to test = ['None', <nowiki>''</nowiki>, '1', 'incorrect']
 
@@ -372,12 +418,14 @@ Values to test = ['None', <nowiki>''</nowiki>, '1', 'incorrect']
 | 22
 | Config-less testing - invalid KernelPMUEventsfield	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents invalid_value
   SWEvents false
   HWSpecificEvents ""
  </Plugin>
+</source>
 |
 Values to test = ['None', <nowiki>''</nowiki>, '1', 'incorrect']
 * Set KernelPMUEvents to incorrect value in collectd.conf
@@ -388,12 +436,14 @@ Values to test = ['None', <nowiki>''</nowiki>, '1', 'incorrect']
 | 23
 | Config-less testing - invalid SWEventsfield	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents false
   SWEvents invalid_value
   HWSpecificEvents ""
  </Plugin>
+</source>
 | 
 Values to test = ['None', <nowiki>''</nowiki>, '1', 'incorrect']
 * Set SWEvents to incorrect value in collectd.conf
@@ -404,12 +454,14 @@ Values to test = ['None', <nowiki>''</nowiki>, '1', 'incorrect']
 | 24
 | Config-less testing - invalid HWSpecificEventsfield	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents false
   SWEvents false
   HWSpecificEvents 
  </Plugin>
+</source>
 |
 Values to test = [<nowiki>''</nowiki>]
 * Set HWSpecificEvents to incorrect value in collectd.conf
@@ -420,6 +472,7 @@ Values to test = [<nowiki>''</nowiki>]
 | 25
 | Config-less testing - invalid field name	
 |
+<source>
  <Plugin intel_pmu>
   HWCacheEvents true
   KernelPMUEvents false
@@ -427,6 +480,7 @@ Values to test = [<nowiki>''</nowiki>]
   HWSpecificEvents ""
   IncorrectField true
  </Plugin>
+</source>
 |
 Values to test = ['None', <nowiki>''</nowiki>, '1', 'true']
 * Set invalid field name in collectd.conf

@@ -37,6 +37,7 @@ In addition the extended attribute values that CvmFS reports can be reported.
 
 ==  Synopsis ==
 
+<source>
  <Plugin "python">
   Import "collectd_cvmfs"
   <Module "collectd_cvmfs">
@@ -49,6 +50,7 @@ In addition the extended attribute values that CvmFS reports can be reported.
    Interval "300"
   </Module>
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

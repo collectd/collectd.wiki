@@ -41,6 +41,7 @@ The '''Replace target''' uses <em>regular expressions</em> to substitute parts o
 
 Please note that backslashes need to be escaped in the configuration.
 
+<source>
  <Target "replace">
    # Replace "example.net" with "example.com"
    Host "\\<example.net\\>" "example.com"
@@ -48,6 +49,7 @@ Please note that backslashes need to be escaped in the configuration.
    # Strip "www." from hostnames
    Host "\\<www\\." ""
  </Target>
+</source>
 
 == Dependencies ==
 

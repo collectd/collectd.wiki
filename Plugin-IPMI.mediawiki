@@ -32,6 +32,7 @@ It might be reasonable to start with no specific configuration for sensors and l
 
 == Synopsis ==
 
+<source>
  <Plugin "ipmi">
      Sensor "some_sensor"
      Sensor "another_one"
@@ -42,6 +43,7 @@ It might be reasonable to start with no specific configuration for sensors and l
      SELEnabled false
      SELClearEvent false
  </Plugin>
+</source>
 
 === Parameters ===
 

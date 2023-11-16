@@ -31,6 +31,7 @@ Open vSwitch, sometimes abbreviated as OvS, is a production-quality open-source 
 
 == Synopsis ==
 
+<source>
  LoadPlugin ovs_stats     
  <Plugin "ovs_stats">
      <Instance default>
@@ -40,6 +41,7 @@ Open vSwitch, sometimes abbreviated as OvS, is a production-quality open-source 
          Bridges "br0" "br_ext"
      </Instance>
  </Plugin>
+</source>
 
 
 === Parameters ===

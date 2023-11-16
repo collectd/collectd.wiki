@@ -34,6 +34,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <LoadPlugin python>
    Globals true
  </LoadPlugin>
@@ -48,6 +49,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
      spam "wonderful" "lovely"
    </Module>
  </Plugin>
+</source>
 
 == Dependencies ==
 

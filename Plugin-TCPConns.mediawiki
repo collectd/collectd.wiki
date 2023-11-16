@@ -32,33 +32,41 @@ The '''TCPConns plugin''' counts the number of TCP connections to or from a spec
 
 === Single port ===
 
+<source>
  <Plugin "tcpconns">
    ListeningPorts false
    LocalPort "25"
    RemotePort "25"
  </Plugin>
+</source>
 
 === Multiple ports ===
 
 
+<source>
  <Plugin "tcpconns">
    ListeningPorts false
    LocalPort "25"
    LocalPort "22"
  </Plugin>
+</source>
 
 === All listening ports ===
 
 
+<source>
  <Plugin "tcpconns">
    ListeningPorts true
  </Plugin>
+</source>
 
 === Summary of all ports ===
 
+<source>
  <Plugin "tcpconns">
    AllPortsSummary true
  </Plugin>
+</source>
 
 
 == Example graphs ==

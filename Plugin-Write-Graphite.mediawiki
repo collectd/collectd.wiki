@@ -32,6 +32,7 @@ The plugin aims to be very efficient. It keeps the TCP connection to ''Carbon'' 
 
 == Synopsis ==
 
+<source>
  LoadPlugin "write_graphite"
  <Plugin "write_graphite">
   <Node "example">
@@ -48,6 +49,7 @@ The plugin aims to be very efficient. It keeps the TCP connection to ''Carbon'' 
     #UseTags false
   </Node>
  </Plugin>
+</source>
 
 This will register a writer under this string: 
  write_graphite/example
@@ -56,6 +58,7 @@ This will register a writer under this string:
 
 Data is sent as one metric per line, where each [[data source]] is on its own line. Each line consists of three fields: a name, the actual value, and the timestamp in ''epoch''. The following data was generated with <code>StoreRates</code> set to <code>true</code>:
 
+<source>
  myhost_example_com.cpu-2.cpu-idle 98.6103 1329168255
  myhost_example_com.cpu-2.cpu-nice 0 1329168255
  myhost_example_com.cpu-2.cpu-user 0.800076 1329168255
@@ -63,6 +66,7 @@ Data is sent as one metric per line, where each [[data source]] is on its own li
  myhost_example_com.cpu-2.cpu-system 0.20002 1329168255
  myhost_example_com.cpu-2.cpu-softirq 0 1329168255
  myhost_example_com.cpu-2.cpu-interrupt 0 1329168255
+</source>
 
 == Dependencies ==
 

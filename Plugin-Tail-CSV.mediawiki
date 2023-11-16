@@ -34,6 +34,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <Plugin "tail_csv">
    <Metric "snort-dropped">
        Type "percent"
@@ -46,6 +47,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
        Collect "snort-dropped"
    </File>
  </Plugin>
+</source>
 
 == Example graphs ==
 

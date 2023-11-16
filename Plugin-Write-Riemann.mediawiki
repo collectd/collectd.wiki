@@ -34,18 +34,23 @@ The ''Write Riemann plugin'' uses UDP packets or a TCP connection to send data t
 
 You can configure multiple <code>Node</code> blocks to send data to multiple instances of ''Riemann''. You can use the name specified in the block to send data selectively, using [[filter]]s. For example, if you configure the connection to an instance of ''Riemann'' with
 
+<source>
  <Node "foobar">
    # ...
  </Node>
+</source>
 
 you can write to this instance only using the block syntax of the [[Target Write|Write target]]:
 
+<source>
  <Target "write">
    Plugin "write_riemann/foobar"
  </Target>
+</source>
 
 == Synopsis ==
 
+<source>
  <Plugin "write_riemann">
   <Node "example">
     Host "localhost"
@@ -56,6 +61,7 @@ you can write to this instance only using the block syntax of the [[Target Write
   </Node>
   Tag "foobar"
  </Plugin>
+</source>
 
 This will register a writer with the name <code>write_riemann/example</code>.
 
@@ -63,6 +69,7 @@ This will register a writer with the name <code>write_riemann/example</code>.
 
 Data is sent as <code>Msg</code> objects, encoded in a ''protobuf''. You can find the definition of the message types in [https://github.com/collectd/collectd/blob/main/src/riemann.proto src/riemann.proto].
 
+<source>
  events {
    time: 1358875608
    service: "cpu-0/cpu-idle"
@@ -98,6 +105,7 @@ Data is sent as <code>Msg</code> objects, encoded in a ''protobuf''. You can fin
    ttl: 20
    metric_d: 66.600990955859146
  }
+</source>
 
 == Dependencies ==
 

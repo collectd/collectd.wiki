@@ -37,10 +37,12 @@ To use this script, do the following:
 * I recommend you to run the script manually first to make sure that the output looks correct and that the API URL works.
 * Add the section below the configuration of the [[Plugin Exec|Exec plugin]]:
 
+<source>
  LoadPlugin exec
  <Plugin exec>
      Exec <user>[:group] "/etc/collectd/collectd-solusvm-bw.sh" 
  </Plugin>
+</source>
 
 == Example graphs ==
 

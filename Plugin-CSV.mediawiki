@@ -30,10 +30,12 @@ The '''CSV plugin''' writes values to plain text files in the well-known <em>com
 
 == Synopsis ==
 
+<source>
  <Plugin "csv">
    DataDir "/var/lib/collectd/csv"
    StoreRates true
  </Plugin>
+</source>
 
 == Dependencies ==
 

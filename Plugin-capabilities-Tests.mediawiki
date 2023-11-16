@@ -67,8 +67,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the BIOS information returned by the plugin is consistent with DMIDECODE output
+<source>
   $ curl localhost:9104| jq .|awk '/BIOS/,/}/'
   $ dmidecode | awk '/type 2,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 6
@@ -77,8 +79,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the System information returned by the plugin is consistent with DMIDECODE output
+<source>
     $ curl localhost:9104| jq .|awk '/System Information/,/}/'
     $ dmidecode | awk '/type 1,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 7
@@ -87,8 +91,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the Baseboard information returned by the plugin is consistent with DMIDECODE output
+<source>
        $ curl localhost:9104| jq .|awk '/"BASEBOARD"/,/}/'
        $ dmidecode | awk '/type 2,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 8
@@ -97,8 +103,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the Processor information returned by the plugin is consistent with DMIDECODE output
+<source>
     $ curl localhost:9104| jq .|awk '/'PROCESSORS'/,/}/'
     $ dmidecode | awk '/type 4,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 9
@@ -107,8 +115,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the Cache information returned by the plugin is consistent with DMIDECODE output
+<source>
     $ curl localhost:9104| jq .|awk '/"CACHE"/,/"PHYSICAL/'
     $ dmidecode | awk '/type 7,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 10
@@ -117,8 +127,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the Physical Memory Array information returned by the plugin is consistent with DMIDECODE output
+<source>
     $ curl localhost:9104| jq .|awk '/"PHYSICAL
     $ dmidecode | awk '/type 16,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 11
@@ -127,8 +139,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the Memory Device information returned by the plugin is consistent with DMIDECODE output
+<source>
     $ curl localhost:9104| jq .|awk '/"MEMORY DEVICES"/,/]/'
     $ dmidecode | awk '/type 17,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 12
@@ -137,8 +151,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the IPMI Device information returned by the plugin is consistent with DMIDECODE output
+<source>
     $ curl localhost:9104| jq .|awk '/"IPMI DEVICE"/,/}/'
     $ dmidecode | awk '/type 38,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 13
@@ -147,8 +163,10 @@ testing this plugin.
 # Build and install collectd with basic configuration of capabilities plugin.
 # Start collectd
 # Compare if the Onboard Devices Extended information returned by the plugin is consistent with DMIDECODE output
+<source>
     $ curl localhost:9104| jq .|awk '/"ONBOARD DEVICES EXTENDED INFORMATION"/,/^$/'
     $ dmidecode | awk '/type 41,/,/^$/'
+</source>
 | The data should be 100% consistent
 |-
 | 14

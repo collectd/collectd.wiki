@@ -34,6 +34,7 @@ The [http://collectd.org/documentation/javadoc/ ''JavaDoc'' documentation of the
 
 == Synopsis ==
 
+<source>
  <Plugin "java">
    JVMArg "-verbose:jni"
    JVMArg "-Djava.class.path=/opt/collectd/lib/collectd/bindings/java"
@@ -42,6 +43,7 @@ The [http://collectd.org/documentation/javadoc/ ''JavaDoc'' documentation of the
      # To be parsed by the plugin
    </Plugin>
  </Plugin>
+</source>
 
 == Dependencies ==
 

@@ -41,6 +41,7 @@ The reduction or normalization to mean sea level pressure requires (depending on
 
 == Synopsis ==
 
+<source>
   <Plugin "barometer">
      Device            "/dev/i2c-0";
      Oversampling      512
@@ -50,6 +51,7 @@ The reduction or normalization to mean sea level pressure requires (depending on
      Altitude          238.0
      TemperatureSensor "myserver/onewire-F10FCA000800/temperature"
   </Plugin>
+</source>
 
 == Example Graph ==
 ''None yet. Add one now!''

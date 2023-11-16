@@ -33,6 +33,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 == Synopsis ==
 :''→ See: [[Plugin cURL Config|Example configurations]]''
 
+<source>
  <Plugin curl>
    <Page "stock_quotes">
      <nowiki>URL "http://finance.google.com/finance?q=NYSE%3AAMD"</nowiki>
@@ -48,6 +49,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
      </Match>
    </Page>
  </Plugin>
+</source>
 
 == Example graphs ==
 

@@ -31,6 +31,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <Plugin curl_json>
  # See: http://wiki.apache.org/couchdb/Runtime_Statistics
    <nowiki><URL "http://localhost:5984/_stats"></nowiki>
@@ -63,6 +64,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
      </Key>
    </URL>
  </Plugin>
+</source>
 
 == Example graphs ==
 

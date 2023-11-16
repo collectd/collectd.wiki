@@ -39,6 +39,7 @@ The virt plugin collects statistics by using virtualization API. Metrics are g
 Extended metrics can be enabled with virt plugin configuration option.
 Here is an example of the plugin configuration section of collectd.conf file:
 
+<source>
  <Plugin "virt">
    Connection "xen:///"
    RefreshInterval 60
@@ -49,6 +50,7 @@ Here is an example of the plugin configuration section of collectd.conf file:
    HostnameFormat "name"
    ExtraStats "cpu_util disk_err domain_state fs_info job_stats_background perf vcpupin"
  </Plugin>
+</source>
 
 === Parameters ===
 

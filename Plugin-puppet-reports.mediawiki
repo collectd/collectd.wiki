@@ -31,6 +31,7 @@ metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in 
 
 == Synopsis ==
 
+<source>
  LoadPlugin python
  <Plugin python>
    ModulePath "/usr/lib/collectd"
@@ -42,6 +43,7 @@ metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in 
      Verbose false
    </Module>
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

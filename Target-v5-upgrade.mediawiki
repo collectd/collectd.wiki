@@ -36,10 +36,12 @@
 The '''v5 upgrade target''' can be used to upgrade ''version&nbsp;4'' data to a changed ''version&nbsp;5'' layout. For example, it ensures that the interface name is assigned to the ''[[Naming schema|plugin instance]]'' rather than the ''type instance'' and converts the ''df'' [[type]] to the ''df_complex'' type.
 
 == Synopsis ==
+<source>
  LoadPlugin target_v5upgrade
  <Chain "PreCache">
     Target "v5upgrade"
  </Chain>
+</source>
 
 == Implemented upgrades ==
 

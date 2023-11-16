@@ -39,17 +39,21 @@ The '''Set target''' sets or re-sets parts of an [[identifier]].
 
 == Synopsis ==
 
+<source>
  <Target "set">
    PluginInstance "coretemp"
    TypeInstance "core3"
  </Target>
+</source>
 
 To "drop" the [[plugin instance|plugin]] or [[type instance]] you can set the field to an empty string. Please note that the ''Host'' and ''Plugin'' fields cannot be empty.
 
+<source>
  <Target "set">
    Plugin "foobar"
    PluginInstance ""
  </Target>
+</source>
 
 == Dependencies ==
 

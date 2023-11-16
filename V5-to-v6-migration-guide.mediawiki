@@ -10,6 +10,7 @@ A metric family of type '''metric_family_t''' contains a family name and a numbe
 
 Example:
 
+<source>
  static void commit(...) {
   // This is the family where we are going to add the metrics to 
  metric_family_t fam = {
@@ -42,5 +43,6 @@ Example:
   metric_reset(&m);
   metric_family_metric_reset(&fam);
 }
+</source>
 
 [[Category:Documentation]]

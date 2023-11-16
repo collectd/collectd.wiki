@@ -37,9 +37,11 @@ The '''Write target''' is a built-in target of ''collectd's'' [[Chains|filter su
 
 == Synopsis ==
 
+<source>
  <Target "write">
    Plugin "rrdtool"
  </Target>
+</source>
 
 == Common info messages ==
 

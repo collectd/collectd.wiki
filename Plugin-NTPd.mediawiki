@@ -39,11 +39,13 @@ Details of the configuration can be found in the [http://collectd.org/documentat
 
 == Synopsis ==
 
+<source>
  <Plugin "ntpd">
    Host "localhost"
    Port "123"
    ReverseLookups false
  </Plugin>
+</source>
 
 == Parameters ==
 {| class="wikitable"

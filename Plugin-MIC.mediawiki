@@ -30,6 +30,7 @@ The '''MIC plugin''' collects statistics about Intel ''Many Integrated Core'' (M
 
 == Synopsis ==
 
+<source>
  <Plugin "mic">
    ShowCPU true
    ShowTemperatures true
@@ -39,6 +40,7 @@ The '''MIC plugin''' collects statistics about Intel ''Many Integrated Core'' (M
    Temperature "fin"
    Temperature "fout"
  </Plugin>
+</source>
 
 == Example graph ==
 

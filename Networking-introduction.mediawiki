@@ -10,34 +10,42 @@ The most common and easiest setup is where you have one "server" and a bunch of 
 
 On the server you need to load the <em>Network</em> plugin, a plugin to store the data somewhere (the most common plugin to do that is the [[Plugin RRDtool|RRDtool plugin]]) and a plugin to handle log-messages, i.e. either the [[Plugin LogFile|LogFile plugin]] or the [[Plugin SysLog|SysLog plugin]]:
 
+<source>
  # Server
  LoadPlugin "logfile"
  LoadPlugin "network"
  LoadPlugin "rrdtool"
+</source>
 
 The <em>Network</em> plugin now needs to be told that it should be receiving data, making this instance a "server". This is done by telling it which IP-address to listen on using the <code>Listen</code> configuration option. We use the IP-address <code>192.168.0.42</code> in this example. You need to substitute that with the IP-address of the server. IPv6-addresses can be used here, too.
 
+<source>
  # Server
  <Plugin "network">
    Listen "192.168.0.42"
  </Plugin>
+</source>
 
 === The clients ===
 
 On the clients the <em>Network</em> plugin needs to be loaded, too. The output plugin (in our example that's the <em>RRDtool</em> plugin) does not need to be loaded. But you'll need some plugins that actually collect some data. In this example we'll use the [[Plugin CPU|CPU]] and [[Plugin Memory|Memory]] plugins as examples for plugins which collect data.
 
+<source>
  # Client
  LoadPlugin "logfile"
  LoadPlugin "network"
  LoadPlugin "cpu"
  LoadPlugin "memory"
+</source>
 
 Now you need to tell the <em>Network</em> plugin where it should send the data to. Again, in this example this will be the IPv4-address <code>192.168.0.42</code>:
 
+<source>
  # Client
  <Plugin "network">
    Server "192.168.0.42"
  </Plugin>
+</source>
 
 === Troubleshooting ===
 See [[Troubleshooting]].
@@ -46,24 +54,30 @@ See [[Troubleshooting]].
 
 <em>Multicast</em> addresses (both, IPv4 and IPv6) are recognized automatically. On the client there is no difference to sending to a unicast address. The server, however, needs to "subscribe" to the multicast group. This is done automatically when a multicast group is configured. So the following example is all there's to it:
 
+<source>
  # Server
  <Plugin "network">
    Listen "ff18::efc0:4a42"
  </Plugin>
+</source>
 
 == Using a different port ==
 
 By default UDP port <code>25826</code> is used. If that's a problem for some reason, you can configure a different port using the second argument to <code>Listen</code> and <code>Server</code>:
 
+<source>
  # Client
  <Plugin "network">
    Server "192.168.0.42" "25827"
  </Plugin>
+</source>
 
+<source>
  # Server
  <Plugin "network">
    Listen "192.168.0.42" "25827"
  </Plugin>
+</source>
 
 == Multiple servers ==
 
@@ -71,6 +85,7 @@ If you have multiple servers and your clients are sending to a multicast group, 
 
 If you have multiple unicast servers (or, of course, a mixture of unicast servers and multicast groups) you need to configure all the servers on the clients. Simply use the <code>Server</code> option multiple times:
 
+<source>
  # Client
  <Plugin "network">
    Server "192.168.0.42"
@@ -78,11 +93,13 @@ If you have multiple unicast servers (or, of course, a mixture of unicast server
    Server "239.192.74.66"
    Server "ff18::efc0:4a42"
  </Plugin>
+</source>
 
 == Multiple interfaces / multicast groups ==
 
 If you need to listen on more than just one interface, or you want to subscribe to more than one multicast group (or any variation of the two), just use the <code>Listen</code> option multiple times:
 
+<source>
  # Server
  <Plugin "network">
    Listen "192.168.0.42"
@@ -90,6 +107,7 @@ If you need to listen on more than just one interface, or you want to subscribe 
    Listen "239.192.74.66"
    Listen "ff18::efc0:4a42"
  </Plugin>
+</source>
 
 == Cryptographic setup ==
 
@@ -98,8 +116,10 @@ Starting with [[version 4.7]] the [[Plugin Network|Network plugin]] provides the
 === Server setup ===
 
 On the server side, i.e. on the instance receiving values, you first need to create a '''authentication file''' (or ''password file''). This file will be used to look up the password belonging the user the client claims to be. The syntax of the ''authentication file'' is very simple:
+<source>
  user0: foo
  user1: bar
+</source>
 This file would specify two users, “user0” and “user1”, with the passwords “foo” and “bar”. The file is re-read whenever it changes.
 
 You then need to decide on the '''security level''' required for incoming packets. The ''security level'' is one of three values:
@@ -109,12 +129,14 @@ You then need to decide on the '''security level''' required for incoming packet
 
 The server configuration then looks somewhat like this:
 
+<source>
  <Plugin "network">
    <Listen "192.168.0.42">
      SecurityLevel "Sign"
      AuthFile "/etc/collectd/auth_file"
    </Listen>
  </Plugin>
+</source>
 
 === Client setup ===
 
@@ -122,6 +144,7 @@ On the client the setup is a bit more straight forward: You have the same ''secu
 
 The client configuration then looks somewhat like this:
 
+<source>
  <Plugin "network">
    <Server "192.168.0.42">
      SecurityLevel "Encrypt"
@@ -129,6 +152,7 @@ The client configuration then looks somewhat like this:
      Password "foo"
    </Server>
  </Plugin>
+</source>
 
 === Possible interactions ===
 
@@ -175,43 +199,55 @@ This table gives an overview over what configurations between client and server 
 
 If for some reason the server is not directly reachable by the client, you can use a third instance as proxy between the two. This setup requires the option <code>Forward</code> to be set to <em>true</em> on the proxy:
 
+<source>
  # Client
  <Plugin "network">
    Server "172.16.0.42"
  </Plugin>
+</source>
 
+<source>
  # Proxy
  <Plugin "network">
    Listen "172.16.0.42"
    Server "192.168.0.42"
    Forward true
  </Plugin>
+</source>
 
+<source>
  # Server
  <Plugin "network">
    Listen "192.168.0.42"
  </Plugin>
+</source>
 
 == Advanced proxy setup ==
 
 Of course, you can use the above setting to translate between IPv4 and IPv6, or to convert between multicast and unicast communication. Or both at once. It's a proxy alright, I think you get the picture.
 
+<source>
  # Client, sending to IPv4 multicast group
  <Plugin "network">
    Server "239.192.74.66"
  </Plugin>
+</source>
 
+<source>
  # Proxy, translating from IPv4 multicast to IPv6 unicast
  <Plugin "network">
    Listen "239.192.74.66"
    Server "ff18::efc0:4a42"
    Forward true
  </Plugin>
+</source>
 
+<source>
  # Server
  <Plugin "network">
    Listen "ff18::efc0:4a42"
  </Plugin>
+</source>
 
 == Collectd as a transport layer ==
 Building on the idea of using a proxy, you can also write to a ''collectd'' server, and then from the server register a write plugin such as the [[Plugin Write Redis|Write Redis plugin]] or the [[Plugin Write MongoDB|Write MongoDB plugin]] to store the data. This gives you some access control as only the ''collectd'' ''servers'' will need database access. Furthermore, the dependencies of ''collectd'' ''client'' instances are reduced.

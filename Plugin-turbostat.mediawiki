@@ -30,6 +30,7 @@ The Turbostat plugin reads CPU frequency and C-state residency on modern Intel t
 
 == Synopsis ==
 
+<source>
  <Plugin turbostat>
    #None of the following option should be set manually
    #This plugin automatically detect most optimal options
@@ -47,6 +48,7 @@ The Turbostat plugin reads CPU frequency and C-state residency on modern Intel t
    PackageThermalManagement true
    RunningAveragePowerLimit "7"
  </Plugin>
+</source>
 
 == Example graphs ==
 

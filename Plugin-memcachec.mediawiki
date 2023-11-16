@@ -30,6 +30,7 @@ The '''memcachec plugin''' connects to a ''memcached'' server, queries one or mo
 
 == Synopsis ==
 
+<source>
  <Plugin "memcachec">
    <Page "plugin_instance">
      Server "localhost"
@@ -42,6 +43,7 @@ The '''memcachec plugin''' connects to a ''memcached'' server, queries one or mo
      </Match>
    </Page>
  </Plugin>
+</source>
 
 == Example graph ==
 

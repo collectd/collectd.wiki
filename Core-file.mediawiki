@@ -20,8 +20,10 @@ If you're using ''Debian'' or ''Ubuntu'', you can install such a debugging packa
 
 Or if you're using ''Fedora'' or ''RHEL/CentOS'':
 
+<source>
  # yum install yum-utils
  # debuginfo-install collectd
+</source>
 
 Other distributions may provide debugging packages, too. If you know of such a distribution, please add the information here.
 
@@ -42,14 +44,18 @@ Many distributions disable the creation of ''core files'' by default, so that th
 
 The size of the biggest core file allowed to be written to disk is controlled via <code>ulimit&nbsp;-c</code>. If creation of ''core files'' is disabled, you will get the following output:
 
+<source>
  $ ulimit -c
  0
+</source>
 
 This means that ''core dumps'' are only written if their size is smaller than ''0&nbsp;blocks'', i.e. never. You can increase this limit to a reasonable size or use ''unlimited'' to force the creation of a ''core file'' regardless of its size:
 
+<source>
  $ ulimit -c unlimited
  $ ulimit -c
  unlimited
+</source>
 
 Please note that this change only effects the shell it was issues from and the programs started from it. The setting it ''not'' global. You need to restart the daemon ''from this shell'' or add the ''ulimit''-line to the ''init-script'' for the changes to take effect.
 

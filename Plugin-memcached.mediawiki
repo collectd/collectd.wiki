@@ -30,10 +30,12 @@ The memcached plugin connects to a [http://www.danga.com/memcached/ memcached da
 
 == Synopsis ==
 
+<source>
  <Plugin "memcached">
    Host "127.0.0.1"
    Port "11211"
  </Plugin>
+</source>
 
 == Example graph ==
 

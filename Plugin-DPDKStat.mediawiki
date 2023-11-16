@@ -33,6 +33,7 @@ DPDK 16.04 or later is required.
 
 == Synopsis ==
 
+<source>
  <Plugin "dpdkstat">
    <EAL>
      Coremask "0x4"
@@ -47,6 +48,7 @@ DPDK 16.04 or later is required.
    PortName "interface1"
    PortName "interface2"
  </Plugin>
+</source>
 
 == Example Graph ==
 ''None yet. Add one now!''

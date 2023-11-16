@@ -57,12 +57,15 @@ To see all the statistics provided by BIND, configure the <em>statistics-channel
 
 BIND configuration:
 
+<source>
  statistics-channels {
    inet 127.0.0.1 port 8053;
  };
+</source>
 
 collectd configuration:
 
+<source>
  <Plugin "bind">
    <nowiki>URL "http://localhost:8053/"</nowiki>
    OpCodes         true
@@ -81,6 +84,7 @@ collectd configuration:
      Zone "127.in-addr.arpa/IN"
    </View>
  </Plugin>
+</source>
 
 == Example graphs ==
 

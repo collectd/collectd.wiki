@@ -44,6 +44,7 @@ In order to get meaningful and interesting statistics, it is possible to group t
 
 == Synopsis ==
 
+<source>
  <Plugin pinba>
    Address "::0"
    Port "30002"
@@ -64,6 +65,7 @@ In order to get meaningful and interesting statistics, it is possible to group t
      Script "/search.php"
    </View>
  </Plugin>
+</source>
 
 The above example assumes that you have website ''www.example.com'' which is served by two webservers, ''www-a'' and ''www-b'' using some form of load-balancing. The first ''view'' will gather statistics for the search script on both webservers, showing what the user experiences. The second and third view collect the same information, but only for one webserver each. This information may be interesting for an administrator, for example to judge whether load-balancing is working correctly.
 

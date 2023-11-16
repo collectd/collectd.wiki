@@ -30,6 +30,7 @@ The '''Write MongoDB plugin''' writes data collected by ''collectd'' to an insta
 
 == Synopsis ==
 
+<source>
  <Plugin "write_mongodb">
    <Node "default">
      Host "localhost"
@@ -38,6 +39,7 @@ The '''Write MongoDB plugin''' writes data collected by ''collectd'' to an insta
      StoreRates true
    </Node>
  </Plugin>
+</source>
 
 This will register a writer with the following name:
  write_mongodb/localhost

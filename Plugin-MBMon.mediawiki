@@ -30,10 +30,12 @@ The '''MBMon plugin''' uses [http://www.nt.phys.kyushu-u.ac.jp/shimizu/download/
 
 == Synopsis ==
 
+<source>
  <Plugin "mbmon">
    Host "127.0.0.1"
    Port "411"
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

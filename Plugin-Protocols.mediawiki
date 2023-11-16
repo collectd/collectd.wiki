@@ -34,11 +34,13 @@ Because the available information is usually far too much to be useful, the inte
 
 == Synopsis ==
 
+<source>
  <Plugin "protocols">
    Value "Icmp:InDestUnreachs"
    Value "/^Icmp:.*Echo/"
    IgnoreSelected false
  </Plugin>
+</source>
 
 == Example graphs ==
 

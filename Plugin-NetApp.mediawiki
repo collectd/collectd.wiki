@@ -36,6 +36,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <Plugin "netapp">
    <Host "netapp1.example.com">
     Protocol      "https"
@@ -85,6 +86,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
     </System>
    </Host>
  </Plugin>
+</source>
 
 == Example graphs ==
 
@@ -110,6 +112,7 @@ Hit ratio of the ''name cache''.
 == Netapp Configuration Required ==
 This is an example configuration that has to be done on the filer before collectd can start collecting data via the API.  A user with API access needs to be created, as stated above, but SSL also needs to be setup and enabled. 
 
+<source>
  zeus*> options httpd.admin
  httpd.admin.access           legacy     
  httpd.admin.enable           on         
@@ -133,6 +136,7 @@ This is an example configuration that has to be done on the filer before collect
  Thu May 20 08:55:23 PDT [zeus: secureadmin.ssl.setup.success:info]: Starting SSL with new certificate.
  zeus*> options httpd.admin.ssl.enable on
  zeus*>
+</source>
 
 == See also ==
 

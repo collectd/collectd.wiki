@@ -34,6 +34,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  # See "Caveats" below.
  <LoadPlugin perl>
    Globals true
@@ -49,6 +50,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
      Foo "Bar"
    </Plugin>
  </Plugin>
+</source>
 
 == Caveats ==
 
@@ -56,9 +58,11 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 If using versions [[Version 4.9|4.9]] or [[Version 4.10|4.10]], be sure to load the ''Perl plugin'' with the ''Globals'' option set to ''true''. Otherwise some Perl module will not work properly or at all. The appropriate configuration for loading the ''Perl plugin'' is:
 
+<source>
  <LoadPlugin "perl">
    Globals true
  </LoadPlugin>
+</source>
 
 Versions before 4.9 don't support this option; you'll have to compile with global visibility of symbols if you want to use certain Perl modules. [[Version 5.0]] and later will automatically set this flag for the ''Perl plugin'', so the above syntax isn't required but still legal.
 

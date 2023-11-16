@@ -44,6 +44,7 @@ To map data collected by <em>Ganglia</em> to <em>collectd's</em> “types”, so
 
 == Synopsis ==
 
+<source>
  <Plugin "gmond">
    MCReceiveFrom "239.2.11.71" "8649"
    <Metric "swap_total">
@@ -57,6 +58,7 @@ To map data collected by <em>Ganglia</em> to <em>collectd's</em> “types”, so
      DataSource "value"
    </Metric>
  </Plugin>
+</source>
 
 == Example graphs ==
 

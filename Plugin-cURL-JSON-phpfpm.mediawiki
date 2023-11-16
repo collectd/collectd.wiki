@@ -3,6 +3,7 @@ This page contains some example configurations for the [[Plugin cURL-JSON|cURL-J
 You can use [[Plugin cURL-JSON|cURL-JSON plugin]] plugin to collect stats from php-fpm instances. The example of config is below.
 
 == Config ==
+<source>
  LoadPlugin curl_json
  <Plugin curl_json>
  <URL "http://127.0.0.1/_fpmstatus?json">
@@ -29,23 +30,28 @@ You can use [[Plugin cURL-JSON|cURL-JSON plugin]] plugin to collect stats from p
   </Key>
  </URL>
  </Plugin>
+</source>
 
 Please note that the metod used to access php-fpm stats is not FastCGI but HTTP. So you need to configure your web-server to pass such requests to php-fpm instance.
 You can check your web-server configuration using "curl". You had to get something similar to:
 
+<source>
  #curl http://127.0.0.1/_fpmstatus?json
  {"pool":"pool_name","process manager":"dynamic","start time":1562671972,"start since":347271,"accepted conn":1082924,"listen queue":0,"max listen queue":0,"listen queue len":0,"idle processes":4,"active 
  processes":1,"total processes":5,"max active processes":25,"max children reached":8,"slow requests":0}
+</source>
 
 
 == Types ==
 
 You'll need to create a custom [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)] and add these [[type]]s:
+<source>
  # types.db
  phpfpm_listen_queue  value:GAUGE:0:65535
  phpfpm_processes     value:GAUGE:0:65535
  phpfpm_requests      value:DERIVE:0:U
  phpfpm_slow_requests value:DERIVE:0:U
+</source>
 
 See `TypesDB' configuration option in collectd config file for locations of default and custom `types.db' files.
 

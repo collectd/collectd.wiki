@@ -38,11 +38,13 @@ The interface statistics has been split up in two parts:
 It is possible to use regular expressions to match interface names, if the name is surrounded by I</.../> and collectd was compiled with support for regexps. This is useful if there's a need to collect (or ignore) data for a group of interfaces that are similarly named, without the need to explicitly list all of them (especially useful if the list is dynamic).
 Example:
 
+<source>
  <Plugin "netlink">
    Interface "/^eth/"
    Interface "/^ens[1-4]$|^enp[0-3]$/"
    VerboseInterface "/^eno[0-9]+/"
  </Plugin>
+</source>
 
 But extended interface statistics is not all. The <em>Netlink</em> plugin can also gather statistics from Linux' ''traffic control subsystem'', i.&nbsp;e. the bytes and packets that passed a certain ''qdisc'', ''class'', or ''filter''. I'm afraid there is no one sentence answer to what all that is, but there's an [http://www.docum.org/docum.org/faq/cache/16.html article in the LARTC HowTo] which tries to explain that. If you have a traffic shaping or ''Quality of Service'' (QoS) setup and you need or want to know how much traffic is going over which ''qdisc'' or ''class'', this is the right plugin for you.
 
@@ -52,6 +54,7 @@ If ''CollectVFStats'' is set to true plugin collects VF's statistics for Virtual
 
 == Synopsis ==
 
+<source>
  <Plugin "netlink">
    Interface "eth0"
    Interface "ppp0"
@@ -62,6 +65,7 @@ If ''CollectVFStats'' is set to true plugin collects VF's statistics for Virtual
    IgnoreSelected false
    CollectVFStats true
  </Plugin>
+</source>
 
 == History ==
 

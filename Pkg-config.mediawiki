@@ -4,8 +4,10 @@ If you installed the library and its development files using a packaging system,
 
 If you installed a library “by hand”, for example using
 
- <span style="color: silver;">libmodbus-2.0.3</span> $ ./configure --prefix=/opt/libmodbus-2.0.3
- <span style="color: silver;">libmodbus-2.0.3</span> $ make all install
+<source>
+ $ ./configure --prefix=/opt/libmodbus-2.0.3
+ $ make all install
+</source>
 
 the required ''.pc-files'' will be lying in a non-standard directory. You can instruct the ''configure'' script to look in additional paths by setting the <code>PKG_CONFIG_PATH</code> environment variable:
 

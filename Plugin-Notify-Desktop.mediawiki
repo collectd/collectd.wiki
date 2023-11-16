@@ -30,9 +30,11 @@ The '''Notify Desktop plugin''' uses <em>libnotify</em> to display notifications
 
 == Synopsis ==
 
+<source>
  <Plugin "notify_desktop">
    FailureTimeout 10000
  </Plugin>
+</source>
 
 == Dependencies ==
 

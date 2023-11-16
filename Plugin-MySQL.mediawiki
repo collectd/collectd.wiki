@@ -38,6 +38,7 @@ If you hoped to find a way to store data <em>in</em> a MySQL database, you're un
 
 Version ''4.7'' and later:
 
+<source>
  <Plugin "mysql">
    <Database "foo">
      Host "hostname"
@@ -56,9 +57,11 @@ Version ''4.7'' and later:
      SlaveNotifications true
    </Database>
  </Plugin>
+</source>
 
 Version ''4.6'' and before:
 
+<source>
  <Plugin "mysql">
    Host "localhost"
    User "collectd"
@@ -67,6 +70,7 @@ Version ''4.6'' and before:
    #Port "3306"
    #Socket "/path/to/unix/socket"
  </Plugin>
+</source>
 
 SQL required to create a user for ''collectd'':
 <source lang="sql">

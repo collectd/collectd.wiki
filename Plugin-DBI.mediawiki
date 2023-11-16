@@ -42,6 +42,7 @@ The configuration syntax of the <em>DBI</em>, [[Plugin Oracle|Oracle]], and [[Pl
 
 == Synopsis ==
 
+<source>
  <Plugin dbi>
    <Query "out_of_stock">
      Statement "SELECT category, COUNT(*) AS value FROM products WHERE in_stock = 0 GROUP BY category"
@@ -66,8 +67,10 @@ The configuration syntax of the <em>DBI</em>, [[Plugin Oracle|Oracle]], and [[Pl
      Query "out_of_stock"
    </Database>
  </Plugin>
+</source>
 
 
+<source>
   LoadPlugin dbi
   <Plugin dbi>
     ## Query sections must be before Database sections
@@ -88,6 +91,7 @@ The configuration syntax of the <em>DBI</em>, [[Plugin Oracle|Oracle]], and [[Pl
       Query "global_status"
     </Database>
   </Plugin>
+</source>
 
 == Example graphs ==
 

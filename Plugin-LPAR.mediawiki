@@ -38,10 +38,12 @@ If a shared partition is ''uncapped'', it may consume surplus processing power b
 
 == Synopsis ==
 
+<source>
  <Plugin "lpar">
    CpuPoolStats false
    ReportBySerial false
  </Plugin>
+</source>
 
 == Example graph ==
 

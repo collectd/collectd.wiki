@@ -32,6 +32,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <Plugin modbus>
   <Data "voltage-input-1">
     RegisterBase 0
@@ -59,6 +60,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
     </Slave>
   </Host>
  </Plugin>
+</source>
 
 == Example Graphs ==
 ''None yet. Add one now!''

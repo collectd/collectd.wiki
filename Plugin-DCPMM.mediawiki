@@ -33,12 +33,14 @@ The plugin requires root privileges to perform the statistics collection.
 == Synopsis ==
 :''→ See: [[Plugin DCPMM/Config]]''
 
+<source>
  <Plugin "dcpmm">
    Interval 10.0
    CollectHealth false
    CollectPerfMetrics true
    EnableDispatchAll false
  </Plugin>
+</source>
 
 === Parameters ===
 

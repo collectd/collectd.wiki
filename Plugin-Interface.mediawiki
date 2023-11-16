@@ -32,11 +32,13 @@ The <em>Interface</em> plugin collects information about the traffic (octets per
 
 == Synopsis ==
 
+<source>
  <Plugin "interface">
    Interface "lo"
    Interface "sit0"
    IgnoreSelected true
  </Plugin>
+</source>
 
 == Example graphs ==
 

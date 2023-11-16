@@ -35,14 +35,17 @@ It's possible that you're asked to make your changes against a certain branch of
 Then you create a ''copy'' of that branch (here it's named "foo/branch"), to which you will make your changes:
  git checkout -b foo/branch foo/branch-origin
 After making your changes to the "foo/branch"-branch you will need to create a (set of) patch(es) and send them in:
+<source>
  git format-patch -o output-directory -s foo/branch-origin..foo/branch
  git send-email --to collectd@verplant.org output-directory
+</source>
 
 == Patching a tarball ==
 
 If you don't want to work out the complexities of Git (or you read this page after you made the changes ;) you can take some release (at best the latest one) and make your changes there.
 
 I'll outline the typical steps one does when making the changes:
+<source>
  # Get the tarball
  wget <nowiki>http://collectd.org/files/collectd-version.tar.bz2</nowiki>
  
@@ -54,6 +57,7 @@ I'll outline the typical steps one does when making the changes:
  
  # Create the patch
  diff -pur collectd-version collectd-version-''mine'' >collectd-version-''mine''.patch
+</source>
 
 So the steps are typically:
 

@@ -32,11 +32,13 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <Plugin "notify_email">
    From "collectd@somewhere"
    Recipient "admin0@somewhere"
    Recipient "admin1@somewhere"
  </Plugin>
+</source>
 
 == Dependencies ==
 

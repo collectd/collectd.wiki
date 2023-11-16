@@ -36,6 +36,7 @@ The data sent can be formatted in three different ways:
 
 == Synopsis ==
 
+<source>
  LoadPlugin "write_kafka"
  <Plugin write_kafka>
    Property "metadata.broker.list" "localhost:9092"
@@ -43,6 +44,7 @@ The data sent can be formatted in three different ways:
      Format JSON
    </Topic>
  </Plugin>
+</source>
 
 This will register a write callback with the name <code>write_kafka/mytopic</code>. 
 

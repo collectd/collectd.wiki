@@ -30,11 +30,13 @@ The '''Write Prometheus plugin''' starts an internal webserver on port <code>910
 
 == Synopsis ==
 
+<source>
  LoadPlugin write_prometheus
  
  <Plugin "write_prometheus">
    Port "9103"
  </Plugin>
+</source>
 
 == Dependencies ==
 

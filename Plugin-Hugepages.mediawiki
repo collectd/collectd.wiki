@@ -38,6 +38,7 @@ For a full description of available options please refer to the [http://collectd
 
 == Synopsis ==
 
+<source>
   <Plugin hugepages>
     ReportPerNodeHP  true
     ReportRootHP     true
@@ -45,6 +46,7 @@ For a full description of available options please refer to the [http://collectd
     ValuesBytes      false
     ValuesPercentage false
   </Plugin>
+</source>
 
 == Example Graph ==
 ''None yet. Add one now!''

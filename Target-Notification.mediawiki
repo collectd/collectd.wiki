@@ -39,10 +39,12 @@ The '''Notification target''' can be used to create a notification with arbitrar
 
 == Synopsis ==
 
+<source>
  <Target "notification">
    Message "Oops, the %{type_instance} temperature is currently %{ds:value}!"
    Severity "WARNING"
  </Target>
+</source>
 
 == Placeholders ==
 

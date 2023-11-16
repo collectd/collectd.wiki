@@ -30,6 +30,7 @@ The '''Write TSDB plugin''' writes metrics to ''OpenTSDB'', an open-source distr
 
 == Synopsis ==
 
+<source>
  <Plugin write_tsdb>
    <Node>
      Host           "localhost"
@@ -39,6 +40,7 @@ The '''Write TSDB plugin''' writes metrics to ''OpenTSDB'', an open-source distr
      AlwaysAppendDS false
    </Node>
  </Plugin>
+</source>
 
 This will register a write callback named <code>write_tsdb/localhost/4242</code>.
 

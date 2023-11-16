@@ -31,12 +31,14 @@ The '''Ethstat plugin''' reads performance statistics directly from ethernet car
 
 == Synopsis ==
 
+<source>
  <Plugin "ethstat">
    Interface "eth0"
    Map "rx_csum_offload_errors" "if_rx_errors" checksum_offload"
    Map "multicast" "if_multicast"
    MappedOnly false
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

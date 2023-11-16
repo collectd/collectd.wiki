@@ -30,9 +30,11 @@ The '''vmem plugin''' collects information about the <em>virtual memory</em> sub
 
 == Synopsis ==
 
+<source>
  <Plugin vmem>
    Verbose false
  </Plugin>
+</source>
 
 == Example graphs ==
 

@@ -35,6 +35,7 @@ Advanced Java processes can use the JMX interface to provide performance informa
 == Synopsis ==
 :''→ See: [[Plugin GenericJMX Config]]''
 
+<source>
  <Plugin "java">
    # required JVM argument is the classpath
    # JVMArg "-Djava.class.path=/installpath/collectd/share/collectd/java"
@@ -65,6 +66,7 @@ Advanced Java processes can use the JMX interface to provide performance informa
      </Connection>
    </Plugin>
  </Plugin>
+</source>
 
 == Configuration ==
 

@@ -30,10 +30,12 @@ The '''capabilities plugin''' collects platform capabilities decoded from hardwa
 
 == Synopsis ==
 
+<source>
  <Plugin capabilities>
    Host "localhost"
    Port "9104"
  </Plugin>
+</source>
 
 '''Host''' - Bind to the given interface/address. By default, if option is not set, the plugin will bind to the "any" address, i.e. accept requests sent to any of the hosts interfaces/addresses. This option is supported only for libmicrohttpd newer than 0.9.0.
 

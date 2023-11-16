@@ -34,6 +34,7 @@ The '''TimeDiff match''' compares the time of values against the time it conside
 
 == Synopsis ==
 
+<source>
  LoadPlugin "timediff"
  <Chain "PreCache">
    <Rule "check_time">
@@ -45,6 +46,7 @@ The '''TimeDiff match''' compares the time of values against the time it conside
    </Rule>
    Target "continue"
  </Chain>
+</source>
 
 == Dependencies ==
 

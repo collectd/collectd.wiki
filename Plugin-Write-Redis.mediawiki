@@ -32,6 +32,7 @@ The plugin is currently ''experimental''. Different ways of structuring the data
 
 == Synopsis ==
 
+<source>
  <Plugin redis>
    <Node "mynode">
      Host "localhost"
@@ -39,6 +40,7 @@ The plugin is currently ''experimental''. Different ways of structuring the data
      Timeout 2000
    </Node>
  </Plugin>
+</source>
 
 This will register a writer by the name
  write_redis/localhost
@@ -49,6 +51,7 @@ This will register a writer by the name
 
 Per default ''Redis'' keeps all data in memory. This means that as more and more data is written to ''Redis'', your system will run out of memory. Once all memory is consumed, the system will start swapping and become unusable. It is therefore absolutely necessary that you use the ''virtual memory'' option that was added in ''Redis&nbsp;2.0''. You can start with the following example config when setting up virtual memory.
 
+<source>
  # Enable virtual memory and specify swap file location
  vm-enabled yes
  vm-swap-file /var/lib/redis/redis.swap
@@ -59,6 +62,7 @@ Per default ''Redis'' keeps all data in memory. This means that as more and more
  vm-pages 134217728
  # Number of I/O threads
  vm-max-threads 4
+</source>
 
 == Dependencies ==
 

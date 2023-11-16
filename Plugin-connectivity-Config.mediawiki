@@ -3,27 +3,33 @@ This page contains some example configurations for the [[Plugin connectivity|con
 == Monitoring all interfaces ==
 This example shows the ''connectivity plugin'' monitoring all interfaces.
 
+<source>
   LoadPlugin connectivity
   <Plugin connectivity>
   </Plugin>
+</source>
 
 == Monitoring specific interfaces ==
 This example shows ''connectivity plugin'' monitoring 2 interfaces, "eth0" and "eth1".
 
+<source>
  LoadPlugin connectivity
  <Plugin connectivity>
    Interface eth0
    Interface eth1
  </Plugin>
+</source>
 
 == Excluding interfaces ==
 This example shows the ''connectivity plugin'' monitoring all interfaces except "eth1".
 
+<source>
  LoadPlugin connectivity
  <Plugin connectivity>
    Interface eth1
    IgnoreSelected true
  </Plugin>
+</source>
 
 == See also ==
 

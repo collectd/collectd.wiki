@@ -12,10 +12,12 @@ For example:
 The status code is less than zero to signal failure and greater than or equal to zero to signal success. If the value is greater than or equal to zero, it indicates the number of lines that are following the initial <em>status message</em>.
 
 For example:
+<source>
  3 Success
  foo
  bar
  baz
+</source>
 
 Note that these status messages are never actually passed to the <em>Exec</em> plugin. If you write a script or program to be used with the <em>Exec</em> plugin, you don't have to worry about return values at all.
 
@@ -37,9 +39,11 @@ If the value identified by ''[[Naming schema|Identifier]]'' is found the complet
 
 ==== Example ====
 
+<source>
  <span style="color: silver;">-&gt; |</span> <span style="color: maroon;">GETVAL &quot;myhost/cpu-0/cpu-user&quot;</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">1 Value found</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">value=1.260000e+00</span>
+</source>
 
 ==== Implemented by ====
 
@@ -59,6 +63,7 @@ Returns a list of the values available in the value cache together with the time
 
 ==== Example ====
 
+<source>
  <span style="color: silver;">-&gt; |</span> <span style="color: maroon;">LISTVAL</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">69 Values found</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">1182204284 myhost/cpu-0/cpu-idle</span>
@@ -66,6 +71,7 @@ Returns a list of the values available in the value cache together with the time
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">1182204284 myhost/cpu-0/cpu-system</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">1182204284 myhost/cpu-0/cpu-user</span>
       ...
+</source>
 
 ==== Implemented by ====
 
@@ -99,8 +105,10 @@ The currently defined <em>Options</em> are:
 
 ==== Example ====
 
+<source>
  <span style="color: silver;">-&gt; |</span> <span style="color: maroon;">PUTVAL &quot;testhost/interface/if_octets-test0&quot; interval=10 1179574444:123:456</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">0 Success</span>
+</source>
 
 ==== Implemented by ====
 
@@ -136,8 +144,10 @@ Valid options are:
 
 ==== Example ====
 
+<source>
  <span style="color: silver;">-&gt; |</span> <span style="color: maroon;">PUTNOTIF type=temperature severity=warning time=1201094702 message=&quot;The roof is on fire!&quot;</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">0 Success</span>
+</source>
 
 ==== Implemented by ====
 
@@ -162,8 +172,10 @@ If the <em>identifier</em> option is given only the specified values will be flu
 
 ==== Example ====
 
+<source>
  <span style="color: silver;">-&gt; |</span> <span style="color: maroon;">FLUSH plugin=rrdtool identifier=&quot;localhost/df/df-root&quot; identifier=&quot;localhost/df/df-var&quot;</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">0 Done: 2 successful, 0 errors</span>
+</source>
 
 ==== Implemented by ====
 
@@ -184,6 +196,7 @@ Searched for a [[threshold]] for [[identifier]] and returns the configured limit
 
 ==== Example ====
 
+<source>
  <span style="color: silver;">-&gt; |</span> <span style="color: maroon;">GETTHRESHOLD &quot;myhost/cpu-0/cpu-idle&quot;</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">6 Threshold found</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">Type: cpu</span>
@@ -192,6 +205,7 @@ Searched for a [[threshold]] for [[identifier]] and returns the configured limit
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">Warning Max: 100</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">Failure Min: 1</span>
  <span style="color: silver;">&lt;- |</span> <span style="color: teal;">Failure Max: 120</span>
+</source>
 
 ==== Implemented by ====
 
@@ -209,6 +223,7 @@ The <em>collectdclient</em> library was added in [[version 4.6]] and is installe
 
 The [https://godoc.org/collectd.org/exec collectd.org/exec] Go package makes it easy to write <code>PUTVAL</code> to <code>STDOUT</code>:
 
+<source>
  import (
          "collectd.org/api"
          "collectd.org/exec"
@@ -216,9 +231,11 @@ The [https://godoc.org/collectd.org/exec collectd.org/exec] Go package makes it 
  
  vl := api.ValueList{/* … */}
  exec.Putval.Write(vl)
+</source>
 
 Alternatively, you can use the [https://godoc.org/collectd.org/format collectd.org/format] Go package to write the metrics elsewhere, for example a UNIX socket:
 
+<source>
  import (
          "io"
  
@@ -231,6 +248,7 @@ Alternatively, you can use the [https://godoc.org/collectd.org/format collectd.o
  var w io.Writer // e.g. UNIX socket
  f := format.NewPutval(w)
  f.Write(vl)
+</source>
 
 === Collectd::Unixsock ===
 

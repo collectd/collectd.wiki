@@ -34,10 +34,12 @@ The plugin listens to interfaces enumerated within the plugin configuration (see
 
 == Synopsis ==
 :''→ See: [[Plugin connectivity Config]]''
+<source>
  
  <Plugin connectivity>
    Interface eth0
  </Plugin>
+</source>
 
 === Parameters ===
 

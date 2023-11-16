@@ -35,14 +35,17 @@ For a full description of available options please refer to the [http://collectd
 
 == Synopsis ==
 
+<source>
   <Plugin mcelog>
     <Memory>
       McelogClientSocket "/var/run/mcelog-client"
       PersistentNotification false
     </Memory>
   </Plugin>
+</source>
 
 Will be changed after branch "feat_mcelog_mem_notification_level" is merged (default if all commented for now is socket):
+<source>
  # <Plugin mcelog>
  #   <Memory>
  #     McelogClientSocket "/var/run/mcelog-client"
@@ -50,6 +53,7 @@ Will be changed after branch "feat_mcelog_mem_notification_level" is merged (def
  #   </Memory>
  #   McelogLogfile "/var/log/mcelog"
  # </Plugin>
+</source>
 
 === Parameters ===
 

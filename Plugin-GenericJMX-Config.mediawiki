@@ -10,6 +10,7 @@ These values are provided by the ''Java Virtual Machine'' (JVM) itself and are t
 
 Number of classes loaded by the JVM.
 
+<source>
  <MBean "classes">
    ObjectName "java.lang:type=ClassLoading"
    #InstancePrefix ""
@@ -23,11 +24,13 @@ Number of classes loaded by the JVM.
      Attribute "LoadedClassCount"
    </Value>
  </MBean>
+</source>
 
 === Compilation ===
 
 Time spent by the JVM compiling or optimizing.
 
+<source>
  <MBean "compilation">
    ObjectName "java.lang:type=Compilation"
    #InstancePrefix ""
@@ -41,11 +44,13 @@ Time spent by the JVM compiling or optimizing.
      Attribute "TotalCompilationTime"
    </Value>
  </MBean>
+</source>
 
 === Garbage collector ===
 
 Garbage collector information
 
+<source>
  <MBean "garbage_collector">
    ObjectName "java.lang:type=GarbageCollector,*"
    InstancePrefix "gc-"
@@ -77,11 +82,13 @@ Garbage collector information
  #   Attribute "LastGcInfo.GcThreadCount"
  # </Value>
  </MBean>
+</source>
 
 === Memory ===
 
 Generic heap&nbsp;/ nonheap memory usage.
 
+<source>
  # Heap memory usage
  <MBean "memory-heap">
    ObjectName "java.lang:type=Memory"
@@ -113,6 +120,7 @@ Generic heap&nbsp;/ nonheap memory usage.
      Attribute "NonHeapMemoryUsage"
    </Value>
  </MBean>
+</source>
 
 This config uses the ''jmx_memory'' [[data set]] which is not defined by the default ''types.db'' shipped with ''collectd''. To use this config, add the following to your custom ''types.db''. See [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)] for details.
 
@@ -122,6 +130,7 @@ This config uses the ''jmx_memory'' [[data set]] which is not defined by the def
 
 Memory usage by memory pool.
 
+<source>
  <MBean "memory_pool">
    ObjectName "java.lang:type=MemoryPool,*"
    InstancePrefix "memory_pool-"
@@ -135,6 +144,7 @@ Memory usage by memory pool.
      Attribute "Usage"
    </Value>
  </MBean>
+</source>
 
 This config uses the non-standard [[data set]] ''jmx_memory''. For more details, see the [[#Memory|Memory section]] above.
 
@@ -146,6 +156,7 @@ The following ''MBeans'' are provided by ''Tomcat'', an application server by ''
 
 Traffic, number of requests and time used for each request processor.
 
+<source>
  <MBean "catalina/global_request_processor">
    ObjectName "Catalina:type=GlobalRequestProcessor,*"
    InstancePrefix "request_processor-"
@@ -176,11 +187,13 @@ Traffic, number of requests and time used for each request processor.
      Attribute "processingTime"
    </Value>
  </MBean>
+</source>
 
 === Request processors (detail) ===
 
 Traffic, number of requests and time used for each request processor. This is more detailed, I think it returns statistics for each thread or something. ''(Fixme)''
 
+<source>
  <MBean "catalina/detailed_request_processor">
    ObjectName "Catalina:type=RequestProcessor,*"
    InstancePrefix "request_processor-"
@@ -211,11 +224,13 @@ Traffic, number of requests and time used for each request processor. This is mo
      Attribute "processingTime"
    </Value>
  </MBean>
+</source>
 
 === Thread pool ===
 
 Total number of threads in each thread pool and the number of threads currently running.
 
+<source>
  <MBean "catalina/thread_pool">
    ObjectName "Catalina:type=ThreadPool,*"
    InstancePrefix "request_processor-"
@@ -237,6 +252,7 @@ Total number of threads in each thread pool and the number of threads currently 
      Attribute "currentThreadsBusy"
    </Value>
  </MBean>
+</source>
 
 == See also ==
 

@@ -44,6 +44,7 @@ New names are automatically generated for the aggregated values. They all have t
 
 :''→ See: [[Plugin Aggregation Config]]''
 
+<source>
  <Plugin "aggregation">
    <Aggregation>
      Plugin "example"
@@ -60,6 +61,7 @@ New names are automatically generated for the aggregated values. They all have t
      CalculateStddev false
    </Aggregation>
  </Plugin>
+</source>
 
 This registers a writer by the name 
  aggregation

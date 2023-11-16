@@ -34,12 +34,14 @@ Unfortunately most <em>mail transfer agents</em> (MTAs, also often inaccurately 
 
 == Synopsis ==
 
+<source>
  <Plugin email>
    SocketFile "/var/run/collectd-email"
    SocketGroup "mail"
    SocketPerms 660
    MaxConns 4
  </Plugin>
+</source>
 
 == Example graphs ==
 

@@ -34,9 +34,11 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <Plugin "ping">
    Host "example.com"
  </Plugin>
+</source>
 
 == Example graph ==
 

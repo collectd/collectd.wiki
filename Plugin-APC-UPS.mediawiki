@@ -30,10 +30,12 @@ The '''APC UPS plugin''' connects to an instance of [http://www.apcupsd.com/ Apc
 
 == Synopsis ==
 
+<source>
  <Plugin "apcups">
    Host "localhost"
    Port "3551"
  </Plugin>
+</source>
 
 == Example graphs ==
 [[File:percent-load.png]]

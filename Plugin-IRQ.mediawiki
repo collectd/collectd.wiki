@@ -30,10 +30,12 @@ The '''IRQ plugin''' collects the number of times each interrupt has been handle
 
 == Synopsis ==
 
+<source>
  <Plugin "irq">
    IRQ "23"
    IgnoreSelected true
  </Plugin>
+</source>
 
 == Example graphs ==
 

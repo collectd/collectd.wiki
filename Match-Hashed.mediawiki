@@ -33,6 +33,7 @@ The '''Hashed match''' calculates a hash value of the host part of the [[identif
 
 == Synopsis ==
 
+<source>
  <Chain "PreCache">
    <Rule>
      <Match "hashed">
@@ -47,6 +48,7 @@ The '''Hashed match''' calculates a hash value of the host part of the [[identif
    # Default target: stop processing immediately
   Target "stop"
  </Chain>
+</source>
 
 == Description ==
 
@@ -54,8 +56,10 @@ The ''Hashed match'' is meant for doing ''load-balancing'', i.e. writing each va
 
 In the synopsis above, there are the following two lines:
 
+<source>
  Match 0 6
  Match 3 6
+</source>
 
 This will calculate a hash value of the hostname modulo six, resulting in a number between zero and five, inclusively. This range is controlled by the second argument.
 
@@ -69,9 +73,11 @@ In the synopsis, the rule will tell ''collectd'' to continue processing the valu
 
 The hash function tries to distribute hosts into the given groups in a uniform matter, i.e. it tries to put a similar amount of hosts in each group. To do this, it calculates a hash value like this:
 
+<source>
  hash value = 0
  for each byte in hostname
    hash value = (hash value * 2184401929) + byte  (mod 2^32)
+</source>
 
 2,184,401,929 is just a large prime number. The appropriate group number is calculated using modulo, for example:
   3075075026 mod 6 = 2
@@ -85,30 +91,42 @@ At the same time, the value is calculated ''deterministically'', so that all nod
 
 For a simple load-balancing it is enough to handle each group on exactly one host. Lets say you want to split the data up into three groups to store on three hosts. To do that, you can use the following three configuration snippets:
 
+<source>
  # Host 0
  Match 0 3
+</source>
 
+<source>
  # Host 1
  Match 1 3
+</source>
 
+<source>
  # Host 2
  Match 2 3
+</source>
 
 Now, the plugin on each of these nodes will match about ⅓&nbsp;of all incoming data.
 
 Of course, very soon you will want to optimize for data loss: If one server goes down, one third of you data will be ignored by the other two servers and will thus be missing. One way around that is to store each value on two hosts, thus introducing a bit of redundancy. To configure this, add a second group to each server:
 
+<source>
  # Host 0
  Match 0 3
  Match 1 3
+</source>
 
+<source>
  # Host 1
  Match 1 3
  Match 2 3
+</source>
 
+<source>
  # Host 2
  Match 2 3
  Match 0 3
+</source>
 
 Now each server stores approximately ⅔&nbsp;of all data. Even when one server goes down, no data is lost because it's stored by one of the other servers.
 

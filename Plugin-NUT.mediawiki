@@ -30,9 +30,11 @@ The '''NUT plugin''' collects uninterruptible power supply (UPS) statistics usin
 
 == Synopsis ==
 
+<source>
  <Plugin "nut">
    UPS "upsname@localhost:12345"
  </Plugin>
+</source>
 
 == Example graphs ==
 

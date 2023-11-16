@@ -31,6 +31,7 @@ The '''AMQP1 plugin''' can be used to communicate with other instances of collec
 
 = Synopsis =
 
+<source>
   <Plugin "amqp1">
     # Send values to an AMQP 1.0 intermediary
    <Transport "name">
@@ -54,6 +55,7 @@ The '''AMQP1 plugin''' can be used to communicate with other instances of collec
      </Instance>
    </Transport>
   </Plugin>
+</source>
 
 = Dependencies =
 * Qpid-proton-c

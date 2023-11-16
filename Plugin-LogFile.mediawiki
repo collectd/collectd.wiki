@@ -32,12 +32,14 @@ In order for other plugins to be able to report errors and warnings during initi
 
 == Synopsis ==
 
+<source>
  LoadPlugin "logfile"
  <Plugin "logfile">
    LogLevel "info"
    File "/var/log/collectd.log"
    Timestamp true
  </Plugin>
+</source>
 
 == Dependencies ==
 

@@ -30,11 +30,13 @@ The '''TeamSpeak2 plugin''' connects to a [http://www.teamspeak.com/ TeamSpeak2]
 
 == Synopsis ==
 
+<source>
  <Plugin "teamspeak2">
    Host "127.0.0.1"
    Port "51234"
    Server "my_vserver_name"
  </Plugin>
+</source>
 
 == Example graph ==
 

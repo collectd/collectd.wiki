@@ -64,9 +64,11 @@ done
 == Configuration ==
 
 Configure the [[Plugin Exec|Exec plugin]]:
+<source>
  <Plugin exec>
  	Exec nobody "/etc/collectd/redis.sh"
  </Plugin>
+</source>
 
 == Example graph ==
 

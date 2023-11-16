@@ -30,6 +30,7 @@ The '''OpenVPN plugin''' reads the status file printed by [http://openvpn.net/ O
 
 == Synopsis ==
 
+<source>
  <Plugin "openvpn">
   StatusFile "/var/log/openvpn-status.log"
   StatusFile "/var/log/openvpn-status_pp.log"
@@ -51,6 +52,7 @@ The '''OpenVPN plugin''' reads the status file printed by [http://openvpn.net/ O
   # Use new NamingSchema
   ImprovedNamingSchema false
  </Plugin>
+</source>
 
 == Example graphs ==
 [[File:Openvpn-weekly.png|600px|left]]

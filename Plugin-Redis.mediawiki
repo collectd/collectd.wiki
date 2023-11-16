@@ -30,6 +30,7 @@ The '''Redis plugin''' connects to one or more instances of ''Redis'', a key-val
 
 == Synopsis ==
 
+<source>
  <Plugin redis>
    <Node "mynode">
      Host "localhost"
@@ -37,6 +38,7 @@ The '''Redis plugin''' connects to one or more instances of ''Redis'', a key-val
      Timeout 2000
    </Node>
  </Plugin>
+</source>
 
 == Example graphs ==
 

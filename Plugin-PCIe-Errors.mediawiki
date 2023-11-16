@@ -33,6 +33,7 @@ The purpose of this feature is to monitor and report PCI Express errors. There a
 
 [https://wiki.opnfv.org/display/fastpath/PCIe+Errors+High+Level+Design see PCIe Errors High Level Design]
 
+<source>
  <Plugin pcie_errors>
         Source "sysfs"
         AccessDir "/sys/bus/pci"
@@ -74,6 +75,7 @@ The purpose of this feature is to monitor and report PCI Express errors. There a
                 </Match>
         </MsgPattern>
  </Plugin>
+</source>
 
 
 === Parameters ===

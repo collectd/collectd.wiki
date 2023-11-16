@@ -30,11 +30,13 @@ The '''HDDTemp plugin''' collects the temperature of hard disks. The temperature
 
 == Synopsis ==
 
+<source>
  <Plugin "hddtemp">
    Host "127.0.0.1"
    Port "7634"
    TranslateDevicename true
  </Plugin>
+</source>
 
 == Example graph ==
 

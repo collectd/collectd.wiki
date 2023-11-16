@@ -30,11 +30,13 @@ The '''nginx plugin''' connects to [http://nginx.net/ nginx] (pronounced “engi
 
 == Synopsis ==
 
+<source>
  <Plugin "nginx">
    <nowiki>URL "https://localhost:8433"</nowiki>
    User "stats"
    Password "uleePi4A"
  </Plugin>
+</source>
 
 == Example graphs ==
 

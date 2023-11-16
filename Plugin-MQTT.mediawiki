@@ -36,6 +36,7 @@ It is possible to use three different levels of Quality of Service (QoS), which 
 
 == Synopsis ==
 
+<source>
  <Plugin "mqtt">
    # Send values to an MQTT server
    <Publish "some_name">
@@ -62,6 +63,7 @@ It is possible to use three different levels of Quality of Service (QoS), which 
  #   Topic "subscribetopic"
    </Subscribe>
  </Plugin>
+</source>
 
 The plugin's configuration is in Publish and/or Subscribe blocks, configuring the sending and receiving direction respectively.
 The plugin will register a write callback named "mqtt/name" where name is the string argument given to the Publish block.
@@ -122,6 +124,7 @@ This is an example of publishing from collectd and then subscribing using the mo
 
 Add the following configuration to collectd.conf:
 
+<source>
  <Plugin "mqtt">
     <Publish "name1">
       Host "localhost"
@@ -129,11 +132,13 @@ Add the following configuration to collectd.conf:
       Retain true
     </Publish>
  </Plugin>
+</source>
 
 Start a MQTT server (such as ''mosquitto'') on the same machine.
 
 Then subscribe using ''mosquitto_sub'' and you should start seeing pairs of topic names and MQTT payloads, separated by a space:
 
+<source>
   $ mosquitto_sub -t 'collectd/#' -v
   collectd/bob/memory/memory-wired 1448840558.555:1714962432
   collectd/bob/memory/memory-active 1448840558.555:9526575104
@@ -143,6 +148,7 @@ Then subscribe using ''mosquitto_sub'' and you should start seeing pairs of topi
   collectd/bob/memory/memory-inactive 1448840568.206:4315336704
   collectd/bob/memory/memory-free 1448840568.206:853004288
   collectd/bob/memory/memory-active 1448840568.206:9373102080
+</source>
 
 The payload is a serialised [[Value list]] of one or more values separated by colons, depending on the ''Type''.
 The first number is always the UNIX timestamp for the value(s). 
@@ -156,6 +162,7 @@ This is an example of publishing from mosquitto_pub command line tool and then s
 
 Add the following configuration to collectd.conf:
 
+<source>
  <Plugin "mqtt">
     <Subscribe "name2">
       Host "localhost"
@@ -163,6 +170,7 @@ Add the following configuration to collectd.conf:
       CleanSession true
     </Publish>
  </Plugin>
+</source>
 
 Start a MQTT server (such as ''mosquitto'') on the same machine.
 

@@ -32,10 +32,12 @@ Since often not all sensors that can be collected are actually useful (I never n
 
 == Synopsis ==
 
+<source>
  <Plugin "sensors">
    Sensor "it8712-isa-0290/voltage-in1"
    IgnoreSelected true
  </Plugin>
+</source>
 
 == Example graph ==
 

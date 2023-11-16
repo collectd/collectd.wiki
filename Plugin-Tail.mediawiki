@@ -64,6 +64,7 @@ Last but not least: In the previous interval, we have read to the end of the fil
 == Synopsis ==
 :''→ See: [[Plugin Tail Config]]''
 
+<source>
  <Plugin "tail">
   <File "/var/log/exim4/mainlog">
    Instance "exim"
@@ -81,6 +82,7 @@ Last but not least: In the previous interval, we have read to the end of the fil
    </Match>
   </File>
  </Plugin>
+</source>
 
 == Example graphs ==
 
@@ -92,6 +94,7 @@ Number of failed SSH log-in attempts (per second) due to a wrong user names. As 
 
 The configuration used when creating this graph was:
 
+<source>
  <Plugin "tail">
    <File "/var/log/auth.log">
      Instance "auth"
@@ -103,6 +106,7 @@ The configuration used when creating this graph was:
      </Match>
    </File>
  </Plugin>
+</source>
 
 === Emails received for local recipients ===
 
@@ -112,6 +116,7 @@ Number of emails (per second) for local recipients, i.&nbsp;e. mail that is pass
 
 The configuration used when creating this graph was:
 
+<source>
  <Plugin "tail">
    <File "/var/log/exim4/mainlog">
      Instance "exim"
@@ -123,6 +128,7 @@ The configuration used when creating this graph was:
      </Match>
    </File>
  </Plugin>
+</source>
 
 === Emails blocked by a real-time block list ===
 

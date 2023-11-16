@@ -30,6 +30,7 @@ The '''Write Sensu plugin''' sends metrics to ''Sensu Core'', an open-source mon
 
 == Synopsis ==
 
+<source>
  LoadPlugin "write_sensu"
  <Plugin write_sensu>
    Attribute "production" "true"
@@ -48,6 +49,7 @@ The '''Write Sensu plugin''' sends metrics to ''Sensu Core'', an open-source mon
      #NotificationHandler "example_notification_handler"
    </Node>
  </Plugin>
+</source>
 
 This will register a write callback with the name <code>write_sensu/example</code>.
 

@@ -40,11 +40,13 @@ For details about these metrics you can also read [https://www.kernel.org/doc/Do
 
 == Synopsis ==
 
+<source>
  <Plugin "disk">
    Disk "sda"
    Disk "/^hd/"
    IgnoreSelected false
  </Plugin>
+</source>
 
 == Example graphs ==
 

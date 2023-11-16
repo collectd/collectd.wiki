@@ -30,6 +30,7 @@ The '''olsrd plugin''' reads information about meshed networks from the ''txtinf
 
 == Synopsis ==
 
+<source>
  <Plugin olsrd>
    Host "127.0.0.1"
    Port "2006"
@@ -37,6 +38,7 @@ The '''olsrd plugin''' reads information about meshed networks from the ''txtinf
    CollectRoutes "Summary"
    CollectTopology "Summary"
  </Plugin>
+</source>
 
 == Example graph ==
 

@@ -30,10 +30,12 @@ The '''TED plugin''' connects to a device named ''“The Energy Detective”'' (
 
 == Synopsis ==
 
+<source>
  <Plugin "ted">
    Device "/dev/ttyUSB0"
    Retries 3
  </Plugin>
+</source>
 
 == Example graphs ==
 

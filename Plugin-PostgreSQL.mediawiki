@@ -33,6 +33,7 @@ The configuration syntax of the <em>PostgreSQL</em>, [[Plugin DBI|DBI]], and [[P
 
 == Synopsis ==
 
+<source>
  <Plugin postgresql>
    <Query magic>
      Statement "SELECT magic FROM wizard WHERE host = $1;"
@@ -75,6 +76,7 @@ The configuration syntax of the <em>PostgreSQL</em>, [[Plugin DBI|DBI]], and [[P
      Query rt36_tickets
    </Database>
  </Plugin>
+</source>
 
 == Example graphs ==
 

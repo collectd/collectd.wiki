@@ -40,6 +40,7 @@ Hardware supported by ''libsigrok'' generally provides samples at much higher th
 
 collectd configuration:
 
+<source>
  <Plugin "sigrok">
     LogLevel 3
     <Device "Sound level">
@@ -53,6 +54,7 @@ collectd configuration:
         MinimumInterval 1
     </Device>
  </Plugin>
+</source>
 
 
 == Example graphs ==

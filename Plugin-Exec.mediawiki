@@ -56,11 +56,13 @@ Starting with [[version 4.9]] the Exec plugin sets the <code>COLLECTD_INTERVAL</
 
 == Synopsis ==
 
+<source>
  <Plugin exec>
    Exec "myuser:mygroup" "myprog"
    Exec "otheruser" "/path/to/another/binary" "arg0" "arg1"
    NotificationExec "user" "/usr/lib/collectd/exec/handle_notification"
  </Plugin>
+</source>
 
 == Example graph ==
 

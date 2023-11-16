@@ -46,21 +46,27 @@ I've to do something similar and I've found out a solution with sorted set. The 
 
 Here is what I'll try to implement:
 
+<source>
  hosts        -> [host]
  host         -> (metric_available)
  metrics      -> {timestamp value}
+</source>
 
 Example:
 
  hosts = [example.com, example2.com]
 
+<source>
  example.com -> (example.com/cpu-0/cpu-idle, example.com/cpu-0/cpu-blabla)
  example2.com -> (example2.com/memory/used, example2.com/memory/free)
+</source>
 
+<source>
  example.com/cpu-0/cpu-idle -> {123456789: 1, 12345688: 2}
  example.com/cpu-0/cpu-blabla  -> {123456789: 100, 12345688: 150}
  example2.com/memory/used -> {123456789: 512, 12345688: 1024}
  example2.com/memory/free -> {123456789: 1024, 12345688: 512}
+</source>
 
 
 I think this schema is relatively easy to implement.

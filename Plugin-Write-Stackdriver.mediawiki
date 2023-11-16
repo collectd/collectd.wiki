@@ -30,10 +30,12 @@ The '''Write Stackdriver plugin''' stores metrics in ''Google Stackdriver''.
 
 == Synopsis ==
 
+<source>
  LoadPlugin "write_stackdriver"
  <Plugin "write_stackdriver">
    CredentialFile "/path/to/gcp-project-id-12345.json"
  </Plugin>
+</source>
 
 == Dependencies ==
 

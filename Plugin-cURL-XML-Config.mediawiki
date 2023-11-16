@@ -6,6 +6,7 @@ This page contains some example configurations for the [[Plugin cURL-XML|cURL-XM
 
 The example config collects the rate of incoming and outgoing traffic, rate of 3xx,4xx and 5xx errors and the rate of the web server requests for all the virtual servers. The config also collects the web server Java statistics like Java heap usage, current Java threads and total number of Java garbage collections for all the web server processes (if more than one).
 
+<source>
  <Plugin curl_xml>
    <URL "<nowiki>http://localhost:80/stats-xml</nowiki>">
        Instance "sunwebserver-inst1"
@@ -48,6 +49,7 @@ The example config collects the rate of incoming and outgoing traffic, rate of 3
        </xpath>
    </URL>
  </Plugin>
+</source>
 
 == Twitter statistics ==
 
@@ -55,6 +57,7 @@ The following configuration uses the [http://dev.twitter.com/doc REST API] for '
 
 This example demonstrates how data can be extracted from ''text nodes'' using the <code>text()</code> syntax.
 
+<source>
  <Plugin "curl_xml">
    <nowiki><URL "http://api.twitter.com/1/users/show.xml?screen_name=foobar"></nowiki>
      Instance "twitter"
@@ -74,6 +77,7 @@ This example demonstrates how data can be extracted from ''text nodes'' using th
      </XPath>
    </URL>
  </Plugin>
+</source>
 
 Because Twitter does some rate-limiting on the use that this API, you should ''not'' use a 10&nbsp;second interval when querying this data! Currently (July 2010) the limit is 150&nbsp;requests per hour, so querying the information every 30&nbsp;seconds should be fine. For more information, see http://dev.twitter.com/pages/rate-limiting.
 
@@ -81,6 +85,7 @@ Because Twitter does some rate-limiting on the use that this API, you should ''n
 
 Some models of Fritz!Box routers (e.g. 3270) allow retrieving some status information with a SOAP call. The following example shows how to call a SOAP function and parse the XML response using namespaces in order to retrieve the number of bytes sent and received by the router.
 
+<source>
  <Plugin "curl_xml">
     <URL <nowiki>"http://192.168.0.1:49000/upnp/control/WANCommonIFC1"></nowiki>
     Instance "router_stats"
@@ -107,6 +112,7 @@ etAddonInfos xmlns:u=\"urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1\"
     </XPath>
   </URL>
  </Plugin>
+</source>
 
 
 == See also ==

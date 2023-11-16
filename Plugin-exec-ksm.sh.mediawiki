@@ -30,10 +30,12 @@ The '''exec-ksm.sh plugin''' reads information about ''Kernel Samepage Merging''
 
 == Synopsis ==
 
+<source>
  LoadPlugin exec
  <Plugin exec>
    Exec "nobody:nogroup" "/usr/lib/collectd/exec/exec-ksm.sh"
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

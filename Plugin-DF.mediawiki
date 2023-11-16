@@ -32,6 +32,7 @@ However, not all "partitions" are of interest. For example <code>/proc</code> an
 
 == Synopsis ==
 
+<source>
  <Plugin "df">
    Device "/dev/hda1"
    MountPoint "/home"
@@ -41,16 +42,21 @@ However, not all "partitions" are of interest. For example <code>/proc</code> an
    # Only in Version 4 since [[Version 4.9|4.9]]
    #ReportReserved false
  </Plugin>
+</source>
 
 Collect data only for ext3 filesystems:
+<source>
  <Plugin "df">
    FSType "ext3"
  </Plugin>
+</source>
 
 Collect data for all filesystems:
+<source>
  <Plugin "df">
    IgnoreSelected true
  </Plugin>
+</source>
 
 == Parameters ==
 {| class="wikitable"

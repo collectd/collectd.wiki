@@ -26,15 +26,20 @@ Repo/branch used:
 Tests precondition:
 * libvirt version used 2.4.0 (3.1.0)
 * VM is started:
+<source>
   $ virsh start demo
   $ root@silpixa00390838:~/orest/csv# virsh list
   Id Name State
   ----------------------------------------------------
   6 demo running
+</source>
 * Collectd is started with csv write plugin enabled and the following libvirt configuration:
+<source>
   Interval 2
   LoadPlugin virt
+</source>
 
+<source>
   <Plugin virt>
     Connection "qemu:///system"
     RefreshInterval 60
@@ -50,6 +55,7 @@ Tests precondition:
     Instances 1
     #ExtraStats "cpu_util disk disk_err domain_state fs_info job_stats_background pcpu perf vcpupin memory_last_update"
   </Plugin>
+</source>
 
 {|class="wikitable"
 ! #
@@ -64,21 +70,25 @@ Tests precondition:
    Interval 1
 
 2. Get cmt metric from VM.
+<source>
    $ virsh domstats demo --perf
    Domain: 'demo'
    perf.cmt=196608
    perf.cpu_cycles=711466301
    perf.instructions=682427381
+</source>
 
 3. Wait 10 seconds(this is done in order to catch value written by collectd)
 
 4. Stop collectd
 
 5. Get collectd data:
+<source>
    $ tail -f demo/virt/perf-perf_cmt-2016-12-27
    1482836073.410,229376.000000
    1482836074.408,327680.000000
    1482836075.408,425984.000000
+</source>
 
 6. Verify that value perf.cmt=196608 is present in collectd data.
 |
@@ -90,19 +100,23 @@ Therefore we are verifying that perf.cmt=196608 is present in collectd data.
 | Verify that virt plugin does not dispatch CMT metrics when CMT has been disabled in VM	
 |
 1. Make sure that CMT metrics are dispatched by collectd:
+<source>
     $ tail -f demo/virt/perf-perf_cmt-2016-12-29
     1483023819.786,1376256.000000
     1483023821.786,1376256.000000
     1483023823.786,1376256.000000
+</source>
 
 2. Disable CMT metric in VM:
     $ virsh perf demo --disable cmt --live
 
 3. Verify that plugin stops dispatching cmt metrics:
+<source>
     $ tail -f demo/virt/perf-perf_cmt-2016-12-29
     1483023819.786,1376256.000000
     1483023821.786,1376256.000000
     1483023823.786,1376256.000000
+</source>
 |
 Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled for VM.
 |-
@@ -110,27 +124,35 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
 | Verify that virt plugin dispatches CPU pinning info metrics.
 |	
 1. Get CPU pinnning info using virsh tool:
+<source>
     $ virsh vcpupin demo
     VCPU: CPU Affinity
     ----------------------------------
     0: 0-15
+</source>
 
 2. Make sure that CPU pinning info metric is dispatched for all CPUs by collectd:
+<source>
     $ ls demo/virt/cpu_affinity-vcpu_0-cpu_
     cpu_affinity-vcpu_0-cpu_0-2017-01-03 cpu_affinity-vcpu_0-cpu_12-2017-01-03 cpu_affinity-vcpu_0-cpu_2-2017-01-03 cpu_affinity-vcpu_0-cpu_6-2017-01-03
     cpu_affinity-vcpu_0-cpu_10-2017-01-03 cpu_affinity-vcpu_0-cpu_13-2017-01-03 cpu_affinity-vcpu_0-cpu_3-2017-01-03 cpu_affinity-vcpu_0-cpu_7-2017-01-03
     cpu_affinity-vcpu_0-cpu_11-2017-01-03 cpu_affinity-vcpu_0-cpu_14-2017-01-03 cpu_affinity-vcpu_0-cpu_4-2017-01-03 cpu_affinity-vcpu_0-cpu_8-2017-01-03
     cpu_affinity-vcpu_0-cpu_1-2017-01-03 cpu_affinity-vcpu_0-cpu_15-2017-01-03 cpu_affinity-vcpu_0-cpu_5-2017-01-03 cpu_affinity-vcpu_0-cpu_9-2017-01-03
+</source>
 
 3. 
+<source>
   $ tail -f demo/virt/cpu_affinity-vcpu_0-cpu_0-2017-01-03
   1483439612.731,1.000000
   1483439614.729,1.000000
+</source>
 |
 * VCPU pinning info is dispatched for all CPUs:
+<source>
   $ tail -f demo/virt/cpu_affinity-vcpu_0-cpu_0-2017-01-03
   1483439612.731,1.000000
   1483439614.729,1.000000
+</source>
 
 * VCPU-0 is pinned to all 16 CPUs as it shown by virsh tool.
 |-
@@ -138,27 +160,33 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
 | Verify that virt plugin change CPU pinning info metric when its value is changed.	
 |
 1. Get CPU pinning info using virsh tool:
+<source>
    $ virsh vcpupin demo
    VCPU: CPU Affinity
    ----------------------------------
    0: 0-15
+</source>
 
 2. Make sure that pinning value for CPU-15 is equal to 1 in write collectd data:
+<source>
     $ tail -f demo/virt/cpu_affinity-vcpu_0-cpu_15-2017-01-03
     1483440114.729,1.000000
     1483440116.729,1.000000
     1483440118.729,1.000000
     1483440120.729,1.000000
+</source>
 
 3. Change CPU pinning using virsh tool:
     $ virsh vcpupin demo --vcpu 0 --cpulist 0-14
 
 4. Verify that CPU pinning info is changed to 0 in write collectd data:
+<source>
     $ tail -f demo/virt/cpu_affinity-vcpu_0-cpu_15-2017-01-03
     1483440132.730,1.000000
     1483440134.729,1.000000
     1483440136.729,0.000000
     1483440138.729,0.000000
+</source>
 | CPU pinning info is changed to 0 in collectd data when its value was changed using virsh tool.
 |-
 | 5
@@ -175,6 +203,7 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
 5. Compare utilizations for all vcpu in VM.
 |
 * Collectd, libvirt are running.
+<source>
    $ virsh vcpuinfo U2
    VCPU:           0
    CPU time:       668.8s
@@ -182,6 +211,7 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
    $ tail -n2 U2/virt/virt_vcpu-0-2017-02-14
    1487092445.317,668860000000
    1487092450.319,668860000000
+</source>
 * Values are equal (in seconds).
 |-
 | 6
@@ -212,11 +242,13 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
 | Verify that virt plugin starts dispatching data for newly created VM within RefreshInterval.	
 |
 1. One VM is in running state:
+<source>
     $ virsh list --all
     Id Name State
     ----------------------------------------------------
     4 demo running
     - demo1 shut off
+</source>
 
 2. Set RefreshInterval to 10 seconds in collectd.conf:
    RefreshInterval 10
@@ -232,11 +264,13 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
 | Verify that virt plugin stops dispatching data for deleted VM.	
 |
 1. Two VMs are running:
+<source>
     $ virsh list
     Id Name State
     ----------------------------------------------------
     4 demo running
     5 demo1 running
+</source>
 
 2. Set RefreshInterval to 10 seconds in collectd.conf:
     RefreshInterval 10
@@ -244,15 +278,19 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
 3. Start collectd, immediately stop second VM and remove collectd data.
 
 4. Make sure that some collectd metrics are still dispatched(State metrics)
+<source>
     $ ls; virsh destroy demo1; rm -rf ./*; sleep 2; tail -f demo1/virt/domain_state-2017-01-03;
     demo demo1
     Domain demo1 destroyed
+</source>
 
+<source>
     epoch,state,reason
     1483443087.341,5.000000,2.000000
     1483443089.340,5.000000,2.000000
     1483443091.341,5.000000,2.000000
     1483443093.340,5.000000,2.000000
+</source>
 
 5. Verify that collectd metrics stops dispatching after RefreshInterval
 |
@@ -265,10 +303,12 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
     $ systemctl restart libvirtd
 
 2. Wait until service is restarted.
+<source>
     $ systemctl status libvirtd
     ? libvirt-bin.service - Virtualization daemon
     Loaded: loaded (/lib/systemd/system/libvirt-bin.service; enabled; vendor preset: enabled)
     Active: active (running) since Tue 2017-01-03 11:36:04 GMT; 1min 49s ago
+</source>
 
 3. Verify that virt plugin resumes collecting metrics.
 | * Virt plugin resumes collecting metrics after libvirtd service has been restarted.
@@ -277,16 +317,22 @@ Virt plugin should stop dispatching CMT metric when CMT is dynamically disabled 
 | Verify that virt plugin resumes dispatching data after VM has been restarted	
 |
 1. Restart VM:
+<source>
     $ virsh destroy demo
     Domain demo destroyed
+</source>
 
+<source>
     $ virsh start demo
     Domain demo started
+</source>
 
 2. Tail one of VM metrics(CPU total utilization):
+<source>
     root@silpixa00390838:~/orest/csv# tail -f demo/virt/percent-virt_cpu_total-2017-01-03
     1483443552.844,0.000000
     1483443554.844,0.031250
+</source>
 
 3. Verify that virt plugin resumes collecting metrics.
 |
@@ -533,30 +579,37 @@ NOTE: virt-top cuts output to 1 tenth symbol, and speed of values increment is d
 2. Make sure that exec plugin is enabled for capturing collectd notifications.
 exec_script:
 
+<source>
     #!/bin/bash
     rm -f /home/test/notifications
     while read x y
     do
     echo $x$y >> /home/test/notifications
     done
+</source>
 
 
 collectd.conf for exec:
 
+<source>
     <Plugin exec>
     Exec "test:test" "/home/test/exec_notification"
     NotificationExec "test:test" "/home/test/exec_notification"
     </Plugin>
+</source>
 
 3. Get file system information using virsh utility:
 
+<source>
     virsh domfsinfo silvixa00398939a
     Mountpoint Name Type Target
     -------------------------------------------------------------------
     / sda1 ext4 hda
+</source>
 
 4. Get Notification data reported by collectd:
 
+<source>
     Severity:OKAY
     Time:1490705042.261
     Host:silvixa00398939a
@@ -567,6 +620,7 @@ collectd.conf for exec:
     fstype:ext4
     ndevAlias:1
     devAlias:hda
+</source>
 
     Filesystem information
 5. Verify that notification data corresponds to data retrieved by virsh utility.
@@ -609,8 +663,10 @@ Test preconditions:
 | Verify CPU cycles/instructions upon enable/disable of perf.	
 |
 1. Get CPU cycles metric from VM.
+<source>
    $ virsh domstats U2 --perf | grep -e cpu_cycles
      perf.cpu_cycles=3304247062191
+</source>
 
 2. Compare CPU cycles values from virsh and write plugin (CSV).
 
@@ -671,12 +727,16 @@ Test preconditions:
 | Verify cache misses/references upon enable/disable of perf.	
 |
 1. Get cache misses metric from VM.
+<source>
       $ virsh domstats U2 --perf | grep -e cache_misses
       perf.cache_misses=36683
+</source>
 
 2. Compare cache misses values from virsh and write plugin (CSV).
+<source>
       tail -n1 U2/virt/perf-perf_cache_misses-2017-02-15
       1487151170.074,36389.000000
+</source>
 3. Disable  cache misses
     $ virsh perf U2 --disable cache_misses
 
@@ -690,8 +750,10 @@ Test preconditions:
 * Cache misses metric is not updated by write plugin.
 * Cache misses metric is similar.
 * Same as above for cache references metric:
+<source>
     perf.cache_references=1815957
     1487151170.074,1795347.000000
+</source>
 |-
 | 5
 | Verify cache misses/references upon collectd start/stop, change interval.	
@@ -736,9 +798,11 @@ Test preconditions:
 | Verify disk metrics upon collectd start/stop, change interval.	
 |
 1. Get disk number of operations/bytes read/write metrics from VM and collectd write plugin.
+<source>
     virsh domblkstat --human Ubuntu-QA had [ | grep -e operations -e bytes]
     tail -n4 disk_octets-hda-2017-02-15
     tail -n4 disk_ops-hda-2017-02-15
+</source>
 
 2. Stop collectd. Get disk metrics from VM and collectd write plugin.
 
@@ -778,8 +842,10 @@ Test preconditions:
 1. Get interface statistic from VM and collectd write plugin.
     virsh domifstat Ubuntu-QA vnet0; ls | grep if_.*vnet0 | xargs -i -t tail -n4 {}
 (files are:
+<source>
     if_dropped-vnet0-2017-02-15; if_errors-vnet0-2017-02-15; 
     if_octets-vnet0-2017-02-15; if_packets-vnet0-2017-02-15
+</source>
 )
 
 2. Stop collectd. Get interface statistic from VM and collectd write plugin.
@@ -815,6 +881,7 @@ Test preconditions:
 * Interface statistic are updated and similar.
 * Interface statistic cannot be retrieved from VM.
 * Interface statistic are updated and similar.
+<source>
     vnet0 rx_bytes 2098
     vnet0 rx_packets 32
     vnet0 rx_errs 0
@@ -831,6 +898,7 @@ Test preconditions:
     1487172921.637,2098,1402
     tail -n1 if_packets-vnet0-2017-02-15
     1487172921.637,32,15
+</source>
 |-
 | 11
 | Verify memory metrics upon collectd start/stop, change interval.	
@@ -838,11 +906,13 @@ Test preconditions:
 1. Get memory metrics from VM and collectd write plugin.
     virsh domstats Ubuntu-QA | grep balloon ; ls | grep memory | xargs -i -t tail -n3 {}
 (files are:
+<source>
    memory-actual_balloon-2017-02-15;
    memory-last_update-2017-02-15;
    memory-rss-2017-02-15;
    memory-swap_in-2017-02-15;
    memory-total-2017-02-15
+</source>
 )
 
 2. Stop collectd. Get memory metrics from VM and collectd write plugin.
@@ -884,8 +954,10 @@ NOTE:
 |
 * Memory metrics are updated and similar.
 * Memory total metrics updated in configuration but not updated by collectd write plugin.
+<source>
     virsh domstats Ubuntu-QA | grep balloon.maximum
     Memory total metrics updated in VM and collectd write plugin.
+</source>
 |}
 
 == See also ==

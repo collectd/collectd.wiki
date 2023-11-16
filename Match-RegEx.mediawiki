@@ -34,6 +34,7 @@ The '''RegEx match''' uses <em>regular expressions</em> to match values using th
 
 == Synopsis ==
 
+<source>
  LoadPlugin "match_regex"
  <Chain "PreCache">
    <Rule "ignore_non_fqdn">
@@ -44,6 +45,7 @@ The '''RegEx match''' uses <em>regular expressions</em> to match values using th
      Target "stop"
    </Rule>
  </Chain>
+</source>
 
 The above example matches all values, where the <em>host</em> field does not contain at least one dot, and ignore them. This can be useful on server instances to filter out values from hosts that do not report their name as <em>fully qualified domain name</em> (FQDN).
 

@@ -34,6 +34,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 == Synopsis ==
 :''→ See: [[Plugin cURL-XML/Config]]''
 
+<source>
  <Plugin "curl_xml">
    <URL "<nowiki>http://localhost/stats.xml</nowiki>">
      Host "my_host"
@@ -52,6 +53,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
      </xpath>
    </URL>
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

@@ -36,12 +36,14 @@ This match only works with the values converted to a rate. If you match network 
 
 == Synopsis ==
 
+<source>
  <Match "value">
    Min   0
    Max 100
    Invert true
    Satisfy "Any"
  </Match>
+</source>
 
 Match if the value of any data source is outside the range of 0–100.
 

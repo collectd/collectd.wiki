@@ -30,9 +30,11 @@ The '''Ascent plugin''' reads and parses the statistics page of ''Ascent'', a fr
 
 == Synopsis ==
 
+<source>
  <Plugin "ascent">
    URL <nowiki>"http://localhost/ascent/status/"</nowiki>
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

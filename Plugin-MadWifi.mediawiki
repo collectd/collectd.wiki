@@ -30,6 +30,7 @@ The '''MadWifi plugin''' collects information about Atheros wireless LAN chipset
 
 == Synopsis ==
 
+<source>
  <Plugin "madwifi">
    Interface "wlan0"
    Source "SysFS"
@@ -39,6 +40,7 @@ The '''MadWifi plugin''' collects information about Atheros wireless LAN chipset
    WatchAdd "is_rx_acl"
    WatchAdd "is_scan_active"
  </Plugin>
+</source>
 
 == Example graphs ==
 

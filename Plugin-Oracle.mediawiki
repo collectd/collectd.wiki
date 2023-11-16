@@ -33,6 +33,7 @@ The configuration syntax of the <em>Oracle</em>, [[Plugin DBI|DBI]], and [[Plugi
 
 == Synopsis ==
 
+<source>
  <Plugin oracle> 
    <Query "out_of_stock">
      Statement "SELECT category, COUNT(*) AS value \
@@ -53,6 +54,7 @@ The configuration syntax of the <em>Oracle</em>, [[Plugin DBI|DBI]], and [[Plugi
      Query "out_of_stock"
    </Database>
  </Plugin>
+</source>
 
 == Example graphs ==
 
@@ -60,6 +62,7 @@ The configuration syntax of the <em>Oracle</em>, [[Plugin DBI|DBI]], and [[Plugi
 
 Based on the following query:
 
+<source>
  <Query "io_per_tablespace">
    Statement "SELECT sum(vf.PHYBLKRD)*8192 AS PHY_BLK_R, \
                      sum(vf.PHYBLKWRT)*8192 AS PHY_BLK_W, \
@@ -74,6 +77,7 @@ Based on the following query:
      ValuesFrom "PHY_BLK_R" "PHY_BLK_W"
    </Result>
  </Query>
+</source>
 
 [[Image:Io per tbs.png]]
 
@@ -81,6 +85,7 @@ Based on the following query:
 
 Based on the following query:
 
+<source>
  <Query "db_efficientcy">
    Statement "SELECT round(sum(decode(METRIC_NAME, 'Database Wait Time Ratio', value)),2) AS DATABASE_WAIT_TIME_RATIO, \
                      round(sum(decode(METRIC_NAME, 'Database CPU Time Ratio', value)),2) AS DATABASE_CPU_TIME_RATIO, \
@@ -94,6 +99,7 @@ Based on the following query:
      ValuesFrom "DATABASE_WAIT_TIME_RATIO" "DATABASE_CPU_TIME_RATIO"
    </Result>
  </Query>
+</source>
 
 [[Image:Db efficiency.png]]
 
@@ -103,6 +109,7 @@ Because the ''GPLv2'' (the license of the ''Oracle'' plugin itself) and the ''�
 
 The exception reads:
 
+<source>
  Linking src/oracle.c ("the oracle plugin") statically or dynamically with
  other modules is making a combined work based on the oracle plugin. Thus,
  the terms and conditions of the GNU General Public License cover the whole
@@ -127,6 +134,7 @@ The exception reads:
  
  Oracle® is a registered trademark of Oracle Corporation and/or its
  affiliates. Other names may be trademarks of their respective owners.
+</source>
 
 == Building the Oracle plugin ==
 
@@ -140,6 +148,7 @@ You need to set or export the <code>ORACLE_HOME</code> environment variable befo
 
 The end of the ''configure'' output should contain:
 
+<source>
  Configuration:
    Libraries:
      …
@@ -148,6 +157,7 @@ The end of the ''configure'' output should contain:
    Modules:
      …
      oracle  . . . . . . . yes
+</source>
 
 === Building with Oracle Instant Client ===
 

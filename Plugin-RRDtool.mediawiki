@@ -35,11 +35,13 @@ Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#pl
 
 == Synopsis ==
 
+<source>
  <Plugin "rrdtool">
    DataDir "/var/lib/collectd/rrd"
    CacheFlush 120
    WritesPerSecond 50
  </Plugin>
+</source>
 
 == See also ==
 

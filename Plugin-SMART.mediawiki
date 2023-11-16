@@ -30,10 +30,12 @@ The '''SMART plugin''' reads ''Self-Monitoring, Analysis and Reporting Technolog
 
 == Synopsis ==
 
+<source>
  <Plugin "smart">
    Disk "sda"
    IgnoreSelected false
  </Plugin>
+</source>
 
 == Example graph ==
 

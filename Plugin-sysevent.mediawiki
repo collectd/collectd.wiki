@@ -44,12 +44,14 @@ The listening thread waits for incoming messages and writes them into the ring b
 
 == Synopsis ==
 
+<source>
  <Plugin sysevent>
     Listen "192.168.0.2" "6666"
     BufferSize 1024
     BufferLength 10
     RegexFilter "regex"
   </Plugin>
+</source>
 
 === Parameters ===
 

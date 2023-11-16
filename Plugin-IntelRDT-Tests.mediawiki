@@ -97,9 +97,11 @@ Tests precondition:
   $ vim /install_folder/etc/collectd.conf
 
 2. Configure <code>intel_rdt</code>: 
+<source>
   <LoadPlugin intel_rdt>
     Interval 1
   </LoadPlugin>
+</source>
 
 3. Start collectd daemon:
   $ /install_folder/sbin/collectd

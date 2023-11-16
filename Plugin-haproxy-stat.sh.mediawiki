@@ -65,8 +65,10 @@ You can use any combination of HAProxy parameters (see ''read'' command in inner
 
 To use this script add the following line to the configuration of the [[Plugin Exec|Exec plugin]]:
 
+<source>
  Exec "haproxy:haproxy" "/etc/collectd/haproxy-stat.sh" \
       "-s" "/var/run/haproxy-stat" "-h" "localhost" "-p" "10"
+</source>
 
 And add next type in types.db:
 

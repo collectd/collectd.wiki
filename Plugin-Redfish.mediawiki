@@ -51,6 +51,7 @@ The following types of Redfish sensors are supported:
 
 == Synopsis ==
 
+<source>
   <Plugin redfish>
     <Query "fans">
       Endpoint "/Chassis[0]/Thermal"
@@ -86,6 +87,7 @@ The following types of Redfish sensors are supported:
       Queries "fans" "voltages" "temperatures"
     </Service>
   </Plugin>
+</source>
 
 === Parameters ===
 The following configuration options are supported by Redfish collectd plugin:  

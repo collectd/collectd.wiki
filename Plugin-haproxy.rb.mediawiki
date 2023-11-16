@@ -30,6 +30,7 @@ The '''haproxy.rb plugin''' connects to the load balancing software ''HAproxy'' 
 
 == Synopsis ==
 
+<source>
  LoadPlugin exec
  <Plugin exec>
    # userid plugin-executable plugin-args
@@ -40,6 +41,7 @@ The '''haproxy.rb plugin''' connects to the load balancing software ''HAproxy'' 
      "-n" "www" \
      "-w" "10"
  </Plugin>
+</source>
 
 == Example graphs ==
 ''None yet. Add one now!''

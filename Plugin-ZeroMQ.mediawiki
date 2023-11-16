@@ -32,6 +32,7 @@ Currently, the plugin can be configured to use the ''PUSH'', ''PULL'', ''PUBLISH
 
 == Synopsis ==
 
+<source>
  <Plugin "zeromq">
    <Socket Publish>
      Endpoint "tcp://localhost:6666"
@@ -41,6 +42,7 @@ Currently, the plugin can be configured to use the ''PUSH'', ''PULL'', ''PUBLISH
      Endpoint "tcp://collectd.example.com:6666"
    </Socket>
  </Plugin>
+</source>
 
 == Example Graph ==
 ''None yet. Add one now!''

@@ -32,6 +32,7 @@ The '''Varnish plugin''' collects information about [http://www.varnish-software
 
 == Synopsis ==
 
+<source>
  <Plugin "varnish">
    <Instance>
      CollectCache       true
@@ -48,6 +49,7 @@ The '''Varnish plugin''' collects information about [http://www.varnish-software
      CollectWorkers     false
    </Instance>
  </Plugin>
+</source>
 
 == Example graphs ==
 
@@ -537,6 +539,7 @@ There's a thread on the [[mailing list]] discussing these problems starting at: 
 
 Without going in the details, check that the commands below return the same result on you system:
 
+<source>
   $ pkg-config --libs varnishapi
   -lvarnishapi -lvarnish -lvarnishcompat
   
@@ -544,6 +547,7 @@ Without going in the details, check that the commands below return the same resu
   libvarnishcompat.so (libc6,x86-64) => /usr/lib/libvarnishcompat.so
   libvarnishapi.so (libc6,x86-64) => /usr/lib/libvarnishapi.so
   libvarnish.so (libc6,x86-64) => /usr/lib/libvarnish.so
+</source>
 
 If not, the details of how to work around the problem 
 [http://mailman.verplant.org/pipermail/collectd/2010-June/003877.html are found here].

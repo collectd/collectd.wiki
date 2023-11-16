@@ -22,6 +22,7 @@ As of now (version 5.0), the output of collectd-nagios is hard-wired into the to
 
 The idea is to make the output configurable through a configuration file and by specifing a format string with placeholders. The syntax might look like the following:
 
+<source>
   <Service "disk_percent-root">
     # none of the following options are required
     Output "DISK {status} - free space /: {value:df-root/df_complex-free} ({value}%)"
@@ -38,6 +39,7 @@ The idea is to make the output configurable through a configuration file and by 
       # ...
     </Service>
   </Host>
+</source>
 
 The service name may then be specified using a newly added command line option.
 

@@ -21,6 +21,7 @@ It's probably a good idea to just search for the macro and copy one of the exist
 == automake ==
 
 The <code>AC_PLUGIN</code> macro (see above) sets a conditional to be used in [https://github.com/collectd/collectd/blob/main/src/Makefile.am src/Makefile.am], the input files for ''automake''. There are multiple Makefile.am's, one in each directory. If you want to add your own plugin to src/, the on in that directory is the one you need to edit. The conditionals are named <code>BUILD_PLUGIN_''PLUGIN''</code>. Conditionals are similar to <code>#ifdef</code> preprocessor statements in C: They surround the block that defines the plugin so that it's only build if the conditional is true. A typical block looks like this:
+<source>
  if BUILD_PLUGIN_FOOBAR
  pkglib_LTLIBRARIES += foobar.la
  foobar_la_SOURCES = foobar.c
@@ -28,6 +29,7 @@ The <code>AC_PLUGIN</code> macro (see above) sets a conditional to be used in [h
  collectd_LDADD += "-dlopen" foobar.la
  collectd_DEPENDENCIES += foobar.la
  endif
+</source>
 
 Again, your best bet is to copy an existing block and adapt it to your needs.
 

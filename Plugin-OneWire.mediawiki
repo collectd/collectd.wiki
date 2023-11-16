@@ -32,11 +32,13 @@ The plugin can easily be extended to support other metrics than temperatures, to
 
 == Synopsis ==
 
+<source>
  <Plugin "onewire">
    Device "-s localhost:4304"
    Sensor "F10FCA000800"
    IgnoreSelected false
  </Plugin>
+</source>
 
 == Example graph ==
 

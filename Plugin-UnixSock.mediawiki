@@ -32,6 +32,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  LoadPlugin unixsock
  # ...
  <Plugin unixsock>
@@ -40,6 +41,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
    SocketPerms "0770"
    DeleteSocket true
  </Plugin>
+</source>
 
 == Dependencies ==
 
@@ -49,8 +51,10 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
  collectdctl listval # collectdctl is available since version 5.0.0
 
+<source>
  echo "PUTNOTIF severity=okay time=$(date +%s) message=hello" | \
    socat - UNIX-CLIENT:/path/to/socket
+</source>
 
 == See also ==
 

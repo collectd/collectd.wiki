@@ -36,6 +36,7 @@ That makes assembling single message from multiple log lines quite easy. Utility
 
 == Synopsis ==
 
+<source>
  <Plugin logparser>
    <Logfile "/var/log/syslog">
      FirstFullRead false
@@ -94,6 +95,7 @@ That makes assembling single message from multiple log lines quite easy. Utility
      </Message>
    </Logfile>
  </Plugin>
+</source>
 
 
 == Example graph ==

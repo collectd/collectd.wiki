@@ -33,6 +33,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Synopsis ==
 
+<source>
  <nowiki><Plugin snmp_agent>
    <Data "memAvailReal">
      Plugin "memory"
@@ -56,6 +57,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
      </Data>
    </Table>
  </Plugin></nowiki>
+</source>
 
 === Parameters ===
 For more information on the configuration parameters, see [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_snmp_agent collectd.conf(5)].

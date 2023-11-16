@@ -32,10 +32,12 @@ Currently, using <tt>LogLevel "debug"</tt> is only valid if the collectd sources
 
 == Synopsis ==
 
+<source>
  <Plugin "syslog">
    LogLevel "info"
    NotifyLevel "OKAY"
  </Plugin>
+</source>
 
 == Dependencies ==
 

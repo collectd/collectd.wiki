@@ -32,10 +32,12 @@ This ''log logstash'' plugin writes collectd logs and events as Logstash JSON fo
 
 == Synopsis ==
 
+<source>
  <Plugin log_logstash>
    LogLevel @DEFAULT_LOG_LEVEL@
    File "@localstatedir@/log/@PACKAGE_NAME@.json.log"
  </Plugin>
+</source>
 
 == Parameters ==
 

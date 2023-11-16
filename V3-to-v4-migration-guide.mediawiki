@@ -25,6 +25,7 @@ The script [https://github.com/collectd/collectd/blob/main/contrib/rrd_filter.px
 
 We recommend to use those scripts along this lines:
 
+<source>
  ~/collectd-4.0.0 $ contrib/migrate-3-4.px \
    -i /var/lib/collectd \
    -o /tmp/collectd-4.0.0/var/lib/collectd/rrd \
@@ -33,6 +34,7 @@ We recommend to use those scripts along this lines:
  ~/collectd-4.0.0 $ cd /tmp/
  /tmp $ vim migration.sh
  /tmp $ ./migration.sh
+</source>
 
 When the script is done start the (version&nbsp;4) daemon and see if all files that were updated before are still being updated. If some filenames didn't get translated correctly (the [[Plugin Disk|Disk]] plugin is a likely candidate for this) make the appropriate changes to the <code>/tmp/migration.sh</code> (or however you named it) and try again.
 
