@@ -18,7 +18,7 @@
   | ''2010'' Pierre-Yves Ritschard<br />''2011'' Stefan Rinkes
 |- valign="top"
   | '''License:'''
-  | {{ISC license}}
+  | ISC License
 |- valign="top"
   | '''Manpage:'''
   | ''n/a''
