@@ -32,10 +32,10 @@ The Lua plugin implements a Lua interpreter into collectd. This makes it possibl
 * {{Version|5.9}}: A memory leak was fixed.
 
 == See also ==
-* [[Plugin:Python|Python plugin]]
-* [[Plugin:Perl|Perl plugin]]
-* [[Plugin:Java|Java plugin]]
-* [[Plugin:Exec|Exec plugin]]
+* [[Plugin Python|Python plugin]]
+* [[Plugin Perl|Perl plugin]]
+* [[Plugin Java|Java plugin]]
+* [[Plugin Exec|Exec plugin]]
 
 
 [[Category:Plugins]]

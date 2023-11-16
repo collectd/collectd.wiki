@@ -11,7 +11,7 @@
 The '''PostgreSQL plugin''' connects to and executes SQL statements on a [http://www.postgresql.org/ PostgreSQL] database. It then reads back the results and, depending on the configuration, the returned values are then converted into collectd “value lists” (the data structure used internally to pass statistics around).
 {{Generic Plugin|postgresql}}
 
-The configuration syntax of the <em>PostgreSQL</em>, [[Plugin:DBI|DBI]], and [[Plugin:Oracle|Oracle]] plugins is very similar, because the configuration of those plugins is handled by the same module. Also, we tried to keep the syntax similar to that of the [[Plugin:SNMP|SNMP]] plugin. So if you use any of those plugins already, most of the following will look familiar.
+The configuration syntax of the <em>PostgreSQL</em>, [[Plugin DBI|DBI]], and [[Plugin Oracle|Oracle]] plugins is very similar, because the configuration of those plugins is handled by the same module. Also, we tried to keep the syntax similar to that of the [[Plugin SNMP|SNMP]] plugin. So if you use any of those plugins already, most of the following will look familiar.
 
 == Synopsis ==
 
@@ -68,8 +68,8 @@ The configuration syntax of the <em>PostgreSQL</em>, [[Plugin:DBI|DBI]], and [[P
 
 == See also ==
 
-* [[Plugin:DBI|DBI plugin]]
-* [[Plugin:Oracle|Oracle plugin]]
+* [[Plugin DBI|DBI plugin]]
+* [[Plugin Oracle|Oracle plugin]]
 
 {{DEFAULTSORT:Postgresql}}
 [[Category:Plugins]]

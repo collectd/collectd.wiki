@@ -7,22 +7,22 @@ Released on ''Friday, December 22, 2006''.
 
 * ''collectd:'' The new command line option `-P' makes it easier for distributors to change the location of PID-files.
 * ''collectd:'' The daemon shuts down faster now which makes it easier to write init.d-scripts for it.
-* [[Plugin:Apache|Apache plugin]]: Increase the buffersize to 16k, because the 4k buffer caused problems every now and then.
-* [[Plugin:DF|DF plugin]]: New config options allow to ignore certain mountpoints, filesystem types or devices.
-* [[Plugin:DNS|DNS plugin]]: The new dns plugin uses `libpcap' to capture DNS traffic and interprets it. It collects traffic as well as qtype, opcode and rcode counts.
-* [[Plugin:E-Mail|E-Mail plugin]]: ''Sebastian Harl'' has contributed this plugin which counts received mails in categories (e.g. ham, spam, virus), spam score (as given by [http://spamassassin.apache.org/ SpamAssassin]) and check types.
-* [[Plugin:MBMon|MBMon plugin]]: ''Flavio Stanchina'' has contributed this plugin which uses `mbmon' to gather information from sensors on the motherboard.
-* [[Plugin:Processes|Processes plugin]]: Collect detailed statistics for configured processes, that's process and thread count, CPU usage, resident segment size and pagefaults.
-* [[Plugin:Multimeter|Multimeter plugin]]: ''Peter Holik'' contributed a new plugin which queries multimeters.
-* [[Plugin:Sensors|Sensors plugin]]: ''Lubos Stanek'' has put much effort into improving this plugin, including ''extended naming'', collection of voltage values and the possibility to ignore certain values.
+* [[Plugin Apache|Apache plugin]]: Increase the buffersize to 16k, because the 4k buffer caused problems every now and then.
+* [[Plugin DF|DF plugin]]: New config options allow to ignore certain mountpoints, filesystem types or devices.
+* [[Plugin DNS|DNS plugin]]: The new dns plugin uses `libpcap' to capture DNS traffic and interprets it. It collects traffic as well as qtype, opcode and rcode counts.
+* [[Plugin E-Mail|E-Mail plugin]]: ''Sebastian Harl'' has contributed this plugin which counts received mails in categories (e.g. ham, spam, virus), spam score (as given by [http://spamassassin.apache.org/ SpamAssassin]) and check types.
+* [[Plugin MBMon|MBMon plugin]]: ''Flavio Stanchina'' has contributed this plugin which uses `mbmon' to gather information from sensors on the motherboard.
+* [[Plugin Processes|Processes plugin]]: Collect detailed statistics for configured processes, that's process and thread count, CPU usage, resident segment size and pagefaults.
+* [[Plugin Multimeter|Multimeter plugin]]: ''Peter Holik'' contributed a new plugin which queries multimeters.
+* [[Plugin Sensors|Sensors plugin]]: ''Lubos Stanek'' has put much effort into improving this plugin, including ''extended naming'', collection of voltage values and the possibility to ignore certain values.
 
 === Release 3.11.1 ===
 
 Released on ''Saturday, February 10, 2007''.
 
-* [[Plugin:DF|DF plugin]]: Some wrong defines have been fixed so the plugin works under Solaris again.
-* [[Plugin:DNS|DNS plugin]]: The usage of a struct has been fixed to work with non-GNU libcs.
-* [[Plugin:Processes|Processes plugin]]: Some missing defines have been added so the plugin compiles cleanly under FreeBSD and presumably other UNIXes.
+* [[Plugin DF|DF plugin]]: Some wrong defines have been fixed so the plugin works under Solaris again.
+* [[Plugin DNS|DNS plugin]]: The usage of a struct has been fixed to work with non-GNU libcs.
+* [[Plugin Processes|Processes plugin]]: Some missing defines have been added so the plugin compiles cleanly under FreeBSD and presumably other UNIXes.
 
 === Release 3.11.2 ===
 
@@ -40,26 +40,26 @@ Released on ''Friday, March 30, 2007''.
 
 Released on ''Tuesday, April 10, 2007''.
 
-* [[Plugin:DNS|DNS plugin]]: Change the order of includes to make the plugin compile under FreeBSD.
+* [[Plugin DNS|DNS plugin]]: Change the order of includes to make the plugin compile under FreeBSD.
 
 === Release 3.11.5 ===
 
 Released on ''Tuesday, May 29, 2007''.
 
 * ''configure:'' Added `AC_SYS_LARGEFILE' for LFS.
-* [[Plugin:NTPd|NTPd plugin]]: Fix a potential buffer overflow.
-* [[Plugin:Processes|Processes plugin]]: Fix a bug when run under Linux 2.4. All processes were accounted as `zombies'.
+* [[Plugin NTPd|NTPd plugin]]: Fix a potential buffer overflow.
+* [[Plugin Processes|Processes plugin]]: Fix a bug when run under Linux 2.4. All processes were accounted as `zombies'.
 
 === Release 3.11.6 ===
 
 Released on ''Friday, August 31, 2007''.
 
-* [[Plugin:Processes|Processes plugin]]: Fix a potential segmentation fault.
+* [[Plugin Processes|Processes plugin]]: Fix a potential segmentation fault.
 
 === Release 3.11.7 ===
 
 Released on ''Friday, September 28, 2007''.
 
-* [[Plugin:Wireless|Wireless plugin]]: Correct the handling of cards returning signal and noise quality as percentage.
+* [[Plugin Wireless|Wireless plugin]]: Correct the handling of cards returning signal and noise quality as percentage.
 
 [[Category:Version 3.11]]

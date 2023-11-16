@@ -24,7 +24,7 @@ New names are automatically generated for the aggregated values. They all have t
 
 == Synopsis ==
 
-{{See|[[Plugin:Aggregation/Config]]}}
+{{See|[[Plugin Aggregation/Config]]}}
 
  <Plugin "aggregation">
    <Aggregation>

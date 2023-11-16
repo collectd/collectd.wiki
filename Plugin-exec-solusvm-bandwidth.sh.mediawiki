@@ -9,7 +9,7 @@
   | Manpage=''n/a''
 }}
 
-'''[https://gist.github.com/joltcan/718653fe18cf431612895b7c5a86f74b#file-collectd-solusvm-bw-sh collectd-solusvm-bw.sh]''' is a shell script which read bandwidth statistics from ''SolusVM'', a common platform for VPS providers. The script requires the [[Plugin:Exec|Exec plugin]], [http://curl.haxx.se/ curl] and grep with -P ''(--perl-regexp'' support) to run and was written by ''Fredrik Lundhag''.
+'''[https://gist.github.com/joltcan/718653fe18cf431612895b7c5a86f74b#file-collectd-solusvm-bw-sh collectd-solusvm-bw.sh]''' is a shell script which read bandwidth statistics from ''SolusVM'', a common platform for VPS providers. The script requires the [[Plugin Exec|Exec plugin]], [http://curl.haxx.se/ curl] and grep with -P ''(--perl-regexp'' support) to run and was written by ''Fredrik Lundhag''.
 
 == Synopsis ==
 
@@ -17,7 +17,7 @@ To use this script, do the following:
 * Download or copy the gist [https://gist.github.com/joltcan/718653fe18cf431612895b7c5a86f74b#file-collectd-solusvm-bw-sh collectd-solusvm-bw.sh] from GitHub into /etc/collectd.
 * Enable API in the VPS SolusVM control panel, then copy your API key + hash and put them into the script together with the path to the API.
 * I recommend you to run the script manually first to make sure that the output looks correct and that the API URL works.
-* Add the section below the configuration of the [[Plugin:Exec|Exec plugin]]:
+* Add the section below the configuration of the [[Plugin Exec|Exec plugin]]:
 
  LoadPlugin exec
  <Plugin exec>
@@ -30,7 +30,7 @@ To use this script, do the following:
 
 == Dependencies ==
 
-* [[Plugin:Exec]]
+* [[Plugin Exec]]
 * Bash
 * grep (with -P, --perl-regexp support)
 * [https://curl.haxx.se/ curl]

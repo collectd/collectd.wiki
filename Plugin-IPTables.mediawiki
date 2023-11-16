@@ -80,10 +80,10 @@ So you're basically left with three options:
 
 Other network related plugins:
 
-* [[Plugin:Interface|Interface plugin]]
-* [[Plugin:Netlink|Netlink plugin]]
-* [[Plugin:Protocols|Protocols plugin]]
-* [[Plugin:Wireless|Wireless plugin]]
+* [[Plugin Interface|Interface plugin]]
+* [[Plugin Netlink|Netlink plugin]]
+* [[Plugin Protocols|Protocols plugin]]
+* [[Plugin Wireless|Wireless plugin]]
 
 Other resources on the web:
 * [http://lartc.org The Linux Advanced Routing & Traffic Control Howto]

@@ -888,4 +888,4 @@ NOTE:
 
 == See also ==
 * [https://wiki.opnfv.org/display/fastpath/Libvirt+Executed+tests Barometer test plan]
-* [[Plugin:virt]]
+* [[Plugin virt]]

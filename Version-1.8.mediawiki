@@ -4,7 +4,7 @@
 
 Released on ''Monday, August 29, 2005''.
 
-* Support for collecting [[Plugin:Disk|disk statistics]] under ''Solaris''.
+* Support for collecting [[Plugin Disk|disk statistics]] under ''Solaris''.
 
 === Release 1.8.1 ===
 

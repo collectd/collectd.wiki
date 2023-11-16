@@ -1,7 +1,7 @@
 {{Example config|cURL-JSON}}
 
 == Cherokee webserver ==
-The ''Cherokee'' webserver exposes its statistics as [[JSON]] format which make easy to grab the values with collectd using the [[Plugin:cURL-JSON|cURL-JSON plugin]].<br/>
+The ''Cherokee'' webserver exposes its statistics as [[JSON]] format which make easy to grab the values with collectd using the [[Plugin cURL-JSON|cURL-JSON plugin]].<br/>
 
 This chapter will explain how to get information about traffic and connections from ''Cherokee''. This is an extract of a small article I wrote on my [http://damnpeople.fr/articles/monitoring_cherokee_with_collectd.html website].
 

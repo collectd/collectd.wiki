@@ -10,7 +10,7 @@
 }}
 The '''Write Redis plugin''' stores values in ''Redis'', a ''“data structures server”''.
 
-The plugin is currently ''experimental''. Different ways of structuring the data is being discussed at [[Plugin:Write Redis/Design]] – please feel free to add your ideas and experience.
+The plugin is currently ''experimental''. Different ways of structuring the data is being discussed at [[Plugin Write Redis/Design]] – please feel free to add your ideas and experience.
 
 == Synopsis ==
 
@@ -50,6 +50,6 @@ Per default ''Redis'' keeps all data in memory. This means that as more and more
 
 * [http://code.google.com/p/redis/ Redis project page] on ''Google Project Hosting''.
 * [http://code.google.com/p/credis/ Credis project page] on ''Google Project Hosting''.
-* [[Plugin:Redis]]
+* [[Plugin Redis]]
 
 {{DEFAULTSORT:Write redis}}

@@ -10,14 +10,14 @@
 }}
 == Description ==
 
-The '''SNMP plugin''' uses the [http://net-snmp.sourceforge.net/ Net-SNMP library] to read values from network devices using the <em>Simple Network Management Protocol</em> (SNMP). SNMP is a widespread standard to provide management data from devices such as switches, routers, rack monitoring systems, uninterruptible power supplies (UPS), etc. While theoretically possible, collecting values from other computers via this protocol is discouraged in favor of collectd's own protocol, implemented by the [[Plugin:Network|Network]] plugin.
+The '''SNMP plugin''' uses the [http://net-snmp.sourceforge.net/ Net-SNMP library] to read values from network devices using the <em>Simple Network Management Protocol</em> (SNMP). SNMP is a widespread standard to provide management data from devices such as switches, routers, rack monitoring systems, uninterruptible power supplies (UPS), etc. While theoretically possible, collecting values from other computers via this protocol is discouraged in favor of collectd's own protocol, implemented by the [[Plugin Network|Network]] plugin.
 
 {{Generic Plugin|snmp}} The majority of documentation for this plugin has been moved to the {{Manpage|collectd-snmp|5}} manual page.
 
 Some data definitions for the <em>SNMP</em> plugin can be found in the {{GitFile|contrib/snmp-data.conf}} file in the source tarball. If you have additions to this file, feel free to send them to the [[mailing list]].
 
 == Synopsis ==
-{{See|[[Plugin:SNMP/Config]]}}
+{{See|[[Plugin SNMP/Config]]}}
 
  LoadPlugin snmp
  # ...
@@ -99,7 +99,7 @@ To solve this issue, the ''netsnmp'' library must be changed. A solution would b
 
 == See also ==
 
-* [[Plugin:SNMP/Config]]
+* [[Plugin SNMP/Config]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Snmp}}

@@ -7,19 +7,19 @@ Released on ''Thursday, September 04, 2008''.
 
 * ''collectd:'' Added the ability to flush certain identifiers.
 * ''collectd:'' The concept of `notification meta data' has been introduced.
-* [[Plugin:FileCount|FileCount plugin]]: The new filecount plugin counts the number of files in a directory and its subdirectories.
-* [[Plugin:IPMI|IPMI plugin]]: Sensor names have been changed to ensure unique names. Notifications upon added and removed sensors can now be generated.
-* [[Plugin:Notify Desktop|Notify Desktop plugin]]: This new plugin sends notifications to the X desktop using the structure defined in the `Desktop Notification Specification'.
-* [[Plugin:Notify Email|Notify Email plugin]]: This new plugin sends out notifications via email, using the `esmtp' library.
-* [[Plugin:OneWire|OneWire plugin]]: The new experimental(!) onewire plugin reads values, such as temperatures, from sensors connected to the computer via the onewire bus.
-* [[Plugin:Perl|Perl plugin]]: Improved synchronized access to internal data structures and fixed a possible dead-lock.
-* [[Plugin:Perl|Perl plugin]]: Added the ability to flush certain identifiers and marked plugin_flush_all() and plugin_flush_one() as deprecated in favor of plugin_flush().
-* [[Plugin:Perl|Perl plugin]]: Added the ability to configure Perl plugins.
-* [[Plugin:PostgreSQL|PostgreSQL plugin]]: The new postgresql plugin collects statistics about or from a PostgreSQL database.
-* [[Plugin:Processes|Processes plugin]]: The `ProcessMatch' option has been added.
-* [[Plugin:RRDtool|RRDtool plugin]]: Implement throttling of the `update queue' to lessen IO load.
-* [[Plugin:TCPConns|TCPConns plugin]]: This plugin has been ported to OpenBSD.
-* [[Plugin:thermal|thermal plugin]]: The new thermal plugin collects system temperatures using Linux ACPI thermal zone data.
+* [[Plugin FileCount|FileCount plugin]]: The new filecount plugin counts the number of files in a directory and its subdirectories.
+* [[Plugin IPMI|IPMI plugin]]: Sensor names have been changed to ensure unique names. Notifications upon added and removed sensors can now be generated.
+* [[Plugin Notify Desktop|Notify Desktop plugin]]: This new plugin sends notifications to the X desktop using the structure defined in the `Desktop Notification Specification'.
+* [[Plugin Notify Email|Notify Email plugin]]: This new plugin sends out notifications via email, using the `esmtp' library.
+* [[Plugin OneWire|OneWire plugin]]: The new experimental(!) onewire plugin reads values, such as temperatures, from sensors connected to the computer via the onewire bus.
+* [[Plugin Perl|Perl plugin]]: Improved synchronized access to internal data structures and fixed a possible dead-lock.
+* [[Plugin Perl|Perl plugin]]: Added the ability to flush certain identifiers and marked plugin_flush_all() and plugin_flush_one() as deprecated in favor of plugin_flush().
+* [[Plugin Perl|Perl plugin]]: Added the ability to configure Perl plugins.
+* [[Plugin PostgreSQL|PostgreSQL plugin]]: The new postgresql plugin collects statistics about or from a PostgreSQL database.
+* [[Plugin Processes|Processes plugin]]: The `ProcessMatch' option has been added.
+* [[Plugin RRDtool|RRDtool plugin]]: Implement throttling of the `update queue' to lessen IO load.
+* [[Plugin TCPConns|TCPConns plugin]]: This plugin has been ported to OpenBSD.
+* [[Plugin thermal|thermal plugin]]: The new thermal plugin collects system temperatures using Linux ACPI thermal zone data.
 
 === Release 4.5.1 ===
 
@@ -30,12 +30,12 @@ Released on ''Thursday, October 16, 2008''.
 * ''collectd:'' Fix an off-by-one error in the ignorelist functionality. When using regular expressions, the last character would be missing, possibly matching differently from what one would expect.
 * ''collectdmon:'' Don't block SIGCHLD. This fixes a potential portability problem.
 * ''collectd-nagios:'' Fix handling of the `-d' option. Thanks to Fabian Linzberger for reporting the bug.
-* [[Plugin:IPTables|IPTables plugin]]: Fix an off-by-one error. If a string was just one character too long, it was truncated instead of reporting an error.
-* [[Plugin:Network|Network plugin]]: Fix a memory leak in the configuration handling code. Thanks to Niraj Tolia for reporting this issue.
-* [[Plugin:Perl|Perl plugin]]: Log an error message if bootstrapping `Collectd' fails.
-* [[Plugin:PostgreSQL|PostgreSQL plugin]]: Don't reopen connection during reinitialization. This fixes a bug under Solaris and potentially other platforms. Missing calls to `PQclear' have been added, too. This fixes memory leaks. Thanks to ``Admin'' for reporting these bugs.
-* [[Plugin:SNMP|SNMP plugin]]: Don't expect null-terminated strings from the Net-SNMP library.
-* [[Plugin:Tail|Tail plugin]]: Call `clearerr(3)' after reading an EOF. This fixes problems with some `libc's. Thanks to Matthias Lay for reporting the bug.
+* [[Plugin IPTables|IPTables plugin]]: Fix an off-by-one error. If a string was just one character too long, it was truncated instead of reporting an error.
+* [[Plugin Network|Network plugin]]: Fix a memory leak in the configuration handling code. Thanks to Niraj Tolia for reporting this issue.
+* [[Plugin Perl|Perl plugin]]: Log an error message if bootstrapping `Collectd' fails.
+* [[Plugin PostgreSQL|PostgreSQL plugin]]: Don't reopen connection during reinitialization. This fixes a bug under Solaris and potentially other platforms. Missing calls to `PQclear' have been added, too. This fixes memory leaks. Thanks to ``Admin'' for reporting these bugs.
+* [[Plugin SNMP|SNMP plugin]]: Don't expect null-terminated strings from the Net-SNMP library.
+* [[Plugin Tail|Tail plugin]]: Call `clearerr(3)' after reading an EOF. This fixes problems with some `libc's. Thanks to Matthias Lay for reporting the bug.
 
 === Release 4.5.2 ===
 
@@ -47,11 +47,11 @@ Released on ''Friday, January 02, 2009''.
 * ''collectd.conf(5):'' Various fixes and clarifications.
 * ''collectd:'' Remove a GNUism (unnamed unions), thus improving portability.
 * ''collectd, apcups plugin:'' Include "collectd.h" before <stdlib.h>. This solves portability problems, especially for Solaris.
-* [[Plugin:DNS|DNS plugin]]: Fix a portability problem with NetBSD.
-* [[Plugin:FileCount|FileCount plugin]]: Fix an off-by-one error. This error may cause a segmentation fault.
-* [[Plugin:Network|Network plugin]]: Fix the handling of `type' in the network protocol. Due to a programming mistake, only 4 or 8 bytes would be copied to a much larger buffer. This caused the `type' to be transferred much more often than necessary. In some cases, e. g. the `cpu' and `cpufreq' plugins being used at the same time, data may be corrupted in those files. Thanks to Bruno Prémont for debugging and reporting this issue.
-* [[Plugin:Processes|Processes plugin]]: Fix a possible segmentation fault when specifying invalid configuration options.
-* [[Plugin:UnixSock|UnixSock plugin]]: Make sure the initialization function is run only once. This resolves a file descriptor leak under systems which run the initialization more than once, such as Solaris.
+* [[Plugin DNS|DNS plugin]]: Fix a portability problem with NetBSD.
+* [[Plugin FileCount|FileCount plugin]]: Fix an off-by-one error. This error may cause a segmentation fault.
+* [[Plugin Network|Network plugin]]: Fix the handling of `type' in the network protocol. Due to a programming mistake, only 4 or 8 bytes would be copied to a much larger buffer. This caused the `type' to be transferred much more often than necessary. In some cases, e. g. the `cpu' and `cpufreq' plugins being used at the same time, data may be corrupted in those files. Thanks to Bruno Prémont for debugging and reporting this issue.
+* [[Plugin Processes|Processes plugin]]: Fix a possible segmentation fault when specifying invalid configuration options.
+* [[Plugin UnixSock|UnixSock plugin]]: Make sure the initialization function is run only once. This resolves a file descriptor leak under systems which run the initialization more than once, such as Solaris.
 
 === Release 4.5.3 ===
 
@@ -61,8 +61,8 @@ Released on ''Sunday, February 22, 2009''.
 * ''collectd:'' Fix error handling in the global cache.
 * Collectd::Unixsock: Error handling has been improved.
 * ''ascent plugin:'' Fix a memory leak. Thanks to Bruno Prémont for his patch.
-* [[Plugin:IPMI|IPMI plugin]]: Fix an off-by-one error which could cause segmentation faults. Thanks to Peter Holik for his patch.
-* [[Plugin:TCPConns|TCPConns plugin]]: An endianness problem has been fixed in the *BSD code. Thanks to "thated" for reporting this.
+* [[Plugin IPMI|IPMI plugin]]: Fix an off-by-one error which could cause segmentation faults. Thanks to Peter Holik for his patch.
+* [[Plugin TCPConns|TCPConns plugin]]: An endianness problem has been fixed in the *BSD code. Thanks to "thated" for reporting this.
 
 === Release 4.5.4 ===
 
@@ -70,12 +70,12 @@ Released on ''Saturday, May 09, 2009''.
 
 * ''Build system, various plugins:'' Many build fixes for FreeBSD, OpenBSD, NetBSD, Solaris and Mac OS X. Big thanks to Doug MacEachern for many fixes and providing a build system for many platforms, Ulf Zimmermann for providing a FreeBSD system and Simon Kuhnle for providing an OpenBSD system.
 * ''collectd:'' Fix a potential race condition when creating directories.
-* [[Plugin:Battery|Battery plugin]]: Don't complain about a missing directory every interval.
-* [[Plugin:DNS|DNS plugin]]: Slight portability fixes.
-* [[Plugin:Exec|Exec plugin]]: Allow executed programs to close STDERR. Thanks to Thorsten von Eicken for reporting this problem.
-* [[Plugin:IRQ|IRQ plugin]]: Fix handling of overflowing 32-bit counters. Thanks to Tomasz Pala for the patch.
-* [[Plugin:Perl|Perl plugin]]: Portability build-fixes. Thanks to Doug MacEachern for the patch.
-* [[Plugin:RRDtool|RRDtool plugin]]: Fix a possible race condition: If the network plugin is initialized and dispatches a value before the rrdtool plugin is initialized, the daemon may crash.
-* [[Plugin:Memory|Memory plugin]]: Fix a potential problem under Solaris.
+* [[Plugin Battery|Battery plugin]]: Don't complain about a missing directory every interval.
+* [[Plugin DNS|DNS plugin]]: Slight portability fixes.
+* [[Plugin Exec|Exec plugin]]: Allow executed programs to close STDERR. Thanks to Thorsten von Eicken for reporting this problem.
+* [[Plugin IRQ|IRQ plugin]]: Fix handling of overflowing 32-bit counters. Thanks to Tomasz Pala for the patch.
+* [[Plugin Perl|Perl plugin]]: Portability build-fixes. Thanks to Doug MacEachern for the patch.
+* [[Plugin RRDtool|RRDtool plugin]]: Fix a possible race condition: If the network plugin is initialized and dispatches a value before the rrdtool plugin is initialized, the daemon may crash.
+* [[Plugin Memory|Memory plugin]]: Fix a potential problem under Solaris.
 
 [[Category:Version 4.5]]

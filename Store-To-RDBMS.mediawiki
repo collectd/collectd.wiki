@@ -1,4 +1,4 @@
-The idea has been around for a while and with the implementation of the [[Plugin:DBI|DBI]] plugin it has come to my mind once again.
+The idea has been around for a while and with the implementation of the [[Plugin DBI|DBI]] plugin it has come to my mind once again.
 
 ''The'' big challenge with this is to map the data collected by collectd into tables in an efficient and elegant way.
 

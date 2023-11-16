@@ -49,14 +49,14 @@ The '''cURL-JSON plugin''' queries ''JavaScript Object Notation'' ([[JSON]]) dat
 == Example graphs ==
 
 [[File:Curl_json_cherokee_io_cache.png]]
-* Example above from Baptiste Mille-Mathias  <baptiste.millemathias@gmail.com> taken from the configuration example in [[Plugin:cURL-JSON/Cherokee]]
+* Example above from Baptiste Mille-Mathias  <baptiste.millemathias@gmail.com> taken from the configuration example in [[Plugin cURL-JSON/Cherokee]]
 
 == Usage examples ==
 
-* [[Plugin:cURL-JSON/Cherokee|Cherokee webserver]]
-* [[Plugin:cURL-JSON/phpfpm|Gathering php-fpm stats]]
+* [[Plugin cURL-JSON/Cherokee|Cherokee webserver]]
+* [[Plugin cURL-JSON/phpfpm|Gathering php-fpm stats]]
 * CouchDB statistics (this page)
-* [[Plugin:cURL-JSON/ArangoDB|ArangoDB Nosql Database]]
+* [[Plugin cURL-JSON/ArangoDB|ArangoDB Nosql Database]]
 
 == Dependencies ==
 
@@ -65,8 +65,8 @@ The '''cURL-JSON plugin''' queries ''JavaScript Object Notation'' ([[JSON]]) dat
 
 == See also ==
 
-* [[Plugin:cURL|cURL plugin]]
-* [[Plugin:cURL-XML|cURL-XML plugin]]
+* [[Plugin cURL|cURL plugin]]
+* [[Plugin cURL-XML|cURL-XML plugin]]
 
 {{DEFAULTSORT:Curl-json}}
 [[Category:Plugins]]

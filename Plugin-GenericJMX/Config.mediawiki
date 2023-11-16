@@ -240,4 +240,4 @@ Total number of threads in each thread pool and the number of threads currently 
 
 == See also ==
 
-* [[Plugin:GenericJMX|GenericJMX plugin]]
+* [[Plugin GenericJMX|GenericJMX plugin]]

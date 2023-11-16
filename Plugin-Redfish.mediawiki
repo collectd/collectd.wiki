@@ -201,7 +201,7 @@ To support the Redfish based sensor monitoring, the standard Redfish interfaces 
 
 == See also ==
 
-* [[Plugin:Redfish/tests]]
+* [[Plugin Redfish/tests]]
 * [https://www.dmtf.org/sites/default/files/2017_12_RedfishTechnicalOverview.pdf Redfish technical overview]
 * [https://www.dmtf.org/sites/default/files/2017_12_Redfish_Introduction_and_Overview.pdf Redfish intro and overview]
 * [https://wiki.opnfv.org/display/fastpath/Redfish Redfish plugin high level design documents]

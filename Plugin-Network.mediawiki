@@ -7,7 +7,7 @@
   | License={{LGPLv21}}
   | Manpage={{Manpage|collectd.conf|5|plugin_network}}
 }}
-:''This plugin communicates with other instances of collectd. For network related statistics see the [[Plugin:Interface|Interface]], [[Plugin:IPTables|IP-Tables]], [[Plugin:Netlink|Netlink]], [[Plugin:Protocols|Protocols]], and [[Plugin:Wireless|Wireless]] plugins.''
+:''This plugin communicates with other instances of collectd. For network related statistics see the [[Plugin Interface|Interface]], [[Plugin IPTables|IP-Tables]], [[Plugin Netlink|Netlink]], [[Plugin Protocols|Protocols]], and [[Plugin Wireless|Wireless]] plugins.''
 == Description ==
 
 The '''Network plugin''' can send values <em>to</em> other instances and receive values <em>from</em> from other instances. Which action is taken depends on the configuration. The configuration options are documented in {{Manpage|collectd.conf|5|plugin_network}}, a detailed step by step introduction with many examples is ''[[Networking introduction]]'', and if you run into problems, see ''[[Troubleshooting]]''.

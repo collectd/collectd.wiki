@@ -9,7 +9,7 @@
   | Manpage=''n/a''
 }}
 The '''puppet_reports plugin''' parses puppet catalogs and produces
-metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in ''Python'' and is used via the [[Plugin:Python|Python plugin]].
+metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in ''Python'' and is used via the [[Plugin Python|Python plugin]].
 
 == Synopsis ==
 
@@ -32,7 +32,7 @@ metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in 
 
 * ''python''
 * ''pyyaml''
-* [[Plugin:Python|Python plugin]]
+* [[Plugin Python|Python plugin]]
 
 == External links ==
 

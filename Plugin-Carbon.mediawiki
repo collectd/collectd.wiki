@@ -12,7 +12,7 @@ The ''Carbon'' plugin writes data collected by ''collectd'' to Carbon, [http://g
 
 In essence, this is an alternative writer to RRD. Graphite's web UI has very compelling features, such as interactive graphs and dynamic functions.
 
-For [[version 5.1]] and later using the [[Plugin:Write Graphite|Write Graphite plugin]] is highly recommended.
+For [[version 5.1]] and later using the [[Plugin Write Graphite|Write Graphite plugin]] is highly recommended.
 
 == Synopsis ==
  
@@ -36,7 +36,7 @@ Uses Graphite for rendering. See http://graphite.wikidot.com/screen-shots for so
 
 === Globals ===
 
-If using versions [[Version 4.9|4.9]] or [[Version 4.10|4.10]], be sure to load the [[Plugin:Python|Python plugin]] with the ''Globals'' option set to ''true''. Otherwise the Carbon module will ''not'' work properly. The appropriate configuration for loading the ''Python plugin'' is:
+If using versions [[Version 4.9|4.9]] or [[Version 4.10|4.10]], be sure to load the [[Plugin Python|Python plugin]] with the ''Globals'' option set to ''true''. Otherwise the Carbon module will ''not'' work properly. The appropriate configuration for loading the ''Python plugin'' is:
 
  <LoadPlugin "python">
    Globals true
@@ -46,11 +46,11 @@ Versions before 4.9 don't support this option; it's possible the ''Carbon plugin
 
 == See also ==
 
-* [[Plugin:Write Graphite|Write Graphite plugin]]<br />C-based plugin to send data to Graphite / Carbon efficiently. Included in ''collectd'' since [[version 5.1]].
+* [[Plugin Write Graphite|Write Graphite plugin]]<br />C-based plugin to send data to Graphite / Carbon efficiently. Included in ''collectd'' since [[version 5.1]].
 
 == Dependencies ==
 
-* [[Plugin:Python|Python plugin]]
+* [[Plugin Python|Python plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:carbon}}

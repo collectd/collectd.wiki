@@ -419,7 +419,7 @@ The following statistics are available per physical ''(master)'' interface, usua
 == See also ==
 
 * http://madwifi-project.org/
-* [[Plugin:Wireless|Wireless plugin]]
+* [[Plugin Wireless|Wireless plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Madwifi}}

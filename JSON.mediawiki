@@ -22,9 +22,9 @@ You can use the header {{GitFile|src/utils_format_json.h}} for an interface to c
 
 == See also ==
 
-* [[Plugin:cURL-JSON|cURL-JSON plugin]]
-* [[Plugin:AMQP|AMQP plugin]]
-* [[Plugin:Write HTTP|Write HTTP plugin]]
+* [[Plugin cURL-JSON|cURL-JSON plugin]]
+* [[Plugin AMQP|AMQP plugin]]
+* [[Plugin Write HTTP|Write HTTP plugin]]
 * http://www.json.org/
 
 [[Category:Development]]

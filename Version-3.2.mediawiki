@@ -5,8 +5,8 @@
 
 Released on ''Wednesday, October 26, 2005''.
 
-* Support for graphing the [[Plugin:Processes|processes]] has been added (thanks to ''Lyonel Vincent'')
-* If reading from [[Plugin:HDDTemp|hddtemp]] fails ''collectd'' will increase the time between polls up to one day.
+* Support for graphing the [[Plugin Processes|processes]] has been added (thanks to ''Lyonel Vincent'')
+* If reading from [[Plugin HDDTemp|hddtemp]] fails ''collectd'' will increase the time between polls up to one day.
 * The init.d files have been improved.
 * Problems with the spec file have been fixed.
 

@@ -5,9 +5,9 @@
 
 Released on ''Friday, December 16, 2005''.
 
-* A bug in the [[Plugin:Load|load]] module under Solaris has been fixed.
-* The [[Plugin:Users|users]] module has been contributed by ''Sebastian Harl''. It counts currently logged in users.
-* The [[Plugin:CPU|CPU]] module now works under FreeBSD without the use of ''libstatgrab'', however SMP support is missing.
+* A bug in the [[Plugin Load|load]] module under Solaris has been fixed.
+* The [[Plugin Users|users]] module has been contributed by ''Sebastian Harl''. It counts currently logged in users.
+* The [[Plugin CPU|CPU]] module now works under FreeBSD without the use of ''libstatgrab'', however SMP support is missing.
 * The default directories for the RRD files and the PID file now depend on the compile time setting of `localstatedir'.
 
 === Release 3.5.1 ===

@@ -25,7 +25,7 @@ Currently, using <tt>LogLevel "debug"</tt> is only valid if the collectd sources
 
 == See also ==
 
-* [[Plugin:LogFile|LogFile plugin]]
+* [[Plugin LogFile|LogFile plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Syslog}}

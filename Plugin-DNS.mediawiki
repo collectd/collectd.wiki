@@ -36,7 +36,7 @@ Since with this plugin acts as a packet sniffer, tools like [http://www.chkrootk
 
 == See also ==
 
-* [[Plugin:BIND|BIND plugin]]
+* [[Plugin BIND|BIND plugin]]
 
 [[Category:Plugins]]
 [[Category:Plugins requiring privileges]]

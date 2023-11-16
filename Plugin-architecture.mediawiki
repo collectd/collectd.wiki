@@ -1,6 +1,6 @@
 This article describes the ''collectd'' plugin architecture. It is aimed at people who want to write a plugin in C.
 
-The plugin structure in itself is not very complicated, but it's easy to forget something anyway. We recommend copying a simple plugin (the [[Plugin:Load|Load plugin]], for example) and start from there.
+The plugin structure in itself is not very complicated, but it's easy to forget something anyway. We recommend copying a simple plugin (the [[Plugin Load|Load plugin]], for example) and start from there.
 
 Here's a walk-through or a checklist of things a plugin needs.
 
@@ -82,7 +82,7 @@ To register the callback use the <code>plugin_register_complex_config</code> fun
  }
 </source>
 
-For example code on how to handle the configuration tree see the source code of the [[Plugin:SNMP|SNMP plugin]], {{GitFile|src/snmp.c}}.
+For example code on how to handle the configuration tree see the source code of the [[Plugin SNMP|SNMP plugin]], {{GitFile|src/snmp.c}}.
 
 === Initialization callbacks ===
 
@@ -128,7 +128,7 @@ Use the <code>plugin_register_read</code> function to register the callback like
 
 ==== Complex read callbacks ====
 
-Complex read callbacks differ from simple read callbacks in that they are passed a <code>[[user_data_t]]</code> pointer. This is used for example by the [[Plugin:Java|Java]] plugin (and should be used by [[Plugin:Perl|Perl]] plugin) to decide ''which'' registration was called and call the appropriate opcode&nbsp;/ script implementation.
+Complex read callbacks differ from simple read callbacks in that they are passed a <code>[[user_data_t]]</code> pointer. This is used for example by the [[Plugin Java|Java]] plugin (and should be used by [[Plugin Perl|Perl]] plugin) to decide ''which'' registration was called and call the appropriate opcode&nbsp;/ script implementation.
 
 The callback function must have the following prototype:
 <source lang="c">
@@ -168,7 +168,7 @@ Use the <code>plugin_register_write</code> function to register the callback lik
 
 === Flush callbacks ===
 
-Many write callbacks do some sort of caching to improve IO-performance. The [[Plugin:RRDtool|RRDtool plugin]] is a prominent example for this. If possible, plugin that implement a write function should also provide a ''flush'' callback to empty those buffers&nbsp;/ caches.
+Many write callbacks do some sort of caching to improve IO-performance. The [[Plugin RRDtool|RRDtool plugin]] is a prominent example for this. If possible, plugin that implement a write function should also provide a ''flush'' callback to empty those buffers&nbsp;/ caches.
 
 The callback function must have the following prototype:
 <source lang="c">
@@ -239,6 +239,6 @@ The ''C&nbsp;API'' is considered ''internal'' and no guarantees about its backwa
 
 We have done changes accross the entire code base in the past. For example, we used to have a function called <code>ssnprintf()</code> which was very widely used before being removed. Such changes will surely happen again. If you want to be sure that your plugin works next year, ''create a pull request''. We will then take care of it and adapt the interface should it change.
 
-This does ''not'' apply to other APIs, for example the [[plain text protocol]], e.g. used by the [[Plugin:Exec|Exec plugin]], the APIs provided by the [[Plugin:Perl|Perl]], [[Plugin:Python|Python]] and [[Plugin:Java|Java]] plugins, etc. These APIs are explicitly ''external'' and will not be broken by minor versions.
+This does ''not'' apply to other APIs, for example the [[plain text protocol]], e.g. used by the [[Plugin Exec|Exec plugin]], the APIs provided by the [[Plugin Perl|Perl]], [[Plugin Python|Python]] and [[Plugin Java|Java]] plugins, etc. These APIs are explicitly ''external'' and will not be broken by minor versions.
 
 [[Category:Development]]

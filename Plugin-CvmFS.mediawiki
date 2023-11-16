@@ -39,7 +39,7 @@ In addition the extended attribute values that CvmFS reports can be reported.
 
 * CvmFS - https://cernvm.cern.ch/portal/filesystem
 * ''python''
-* [[Plugin:Python|Python plugin]]
+* [[Plugin Python|Python plugin]]
 
 [[Category:Plugins]]
 [[Category:Python Plugins]]

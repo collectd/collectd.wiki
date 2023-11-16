@@ -6,9 +6,9 @@
 Released on ''Tuesday, January 17, 2006''.
 
 * A config file has been added. This allows for loading only specific plugins.
-* A [[Plugin:DF|DF plugin]] has been added.
-* A [[Plugin:MySQL|MySQL plugin]] has been added.
-* The [[Plugin:Ping|Ping plugin]] doesn't entirely give up hope when a socket error occurred, but will back of and increase the intervals between tries.
+* A [[Plugin DF|DF plugin]] has been added.
+* A [[Plugin MySQL|MySQL plugin]] has been added.
+* The [[Plugin Ping|Ping plugin]] doesn't entirely give up hope when a socket error occurred, but will back of and increase the intervals between tries.
 
 === Release 3.6.1 ===
 

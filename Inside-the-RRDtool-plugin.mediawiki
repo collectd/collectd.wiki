@@ -1,4 +1,4 @@
-The [[Plugin:RRDtool|RRDtool]] plugin is one of collectd's most complex plugins. The reason for this is that it has been tuned to work well in big setups, where updating RRD-files causes serious IO-problems. A detailed description of the problem can be found in the [http://oss.oetiker.ch/rrdtool-trac/wiki/TuningRRD Tuning RRDTool for performance] article in the RRDTool wiki.
+The [[Plugin RRDtool|RRDtool]] plugin is one of collectd's most complex plugins. The reason for this is that it has been tuned to work well in big setups, where updating RRD-files causes serious IO-problems. A detailed description of the problem can be found in the [http://oss.oetiker.ch/rrdtool-trac/wiki/TuningRRD Tuning RRDTool for performance] article in the RRDTool wiki.
 
 == What is IO-hell? ==
 
@@ -42,11 +42,11 @@ The idea behind "flushing" is, that the number of values is much higher than the
 
 The <em>RRDtool</em> plugin can be told to write all values for one RRD file to disk <em>right now</em> (to "flush" the values). If the "<code>FLUSH</code>" request for a node is received, it is put into the "flush queue". If the node was already in the update queue, it is removed from there and enqueued in the flush queue instead. The queue thread handles the flush queue with absolute priority, i. e. nodes are only dequeued from the update queue if the flush queue is empty. This is the reason why dequeuing from the update queue can be limited: All files that were flushed are written to disk at the highest possible speed, not regarding the "speed limit" imposed on the update queue.
 
-To send the "<code>FLUSH</code>" command to the <em>RRDtool</em> plugin, load the [[Plugin:UnixSock|UnixSock]] plugin. Connect to the UNIX domain socket it opens and send the command as described in [[Plain text protocol]] and {{Manpage|collectd-unixsock|5}}. The sample graphing script in <code>contrib/</code>, <em>collection3</em>, can automatically send the "<code>FLUSH</code>" command before drawing a graph. If you need a pointer how to send the command with your own graphing solution, take a look at that script.
+To send the "<code>FLUSH</code>" command to the <em>RRDtool</em> plugin, load the [[Plugin UnixSock|UnixSock]] plugin. Connect to the UNIX domain socket it opens and send the command as described in [[Plain text protocol]] and {{Manpage|collectd-unixsock|5}}. The sample graphing script in <code>contrib/</code>, <em>collection3</em>, can automatically send the "<code>FLUSH</code>" command before drawing a graph. If you need a pointer how to send the command with your own graphing solution, take a look at that script.
 
 === Performance graphs ===
 
-The following graphs are from a system that has been upgraded from ''collectd 4.4'' to ''collectd 4.6''. With the new version, the <code>WritesPerSecond</code> configuration option of the [[Plugin:RRDtool|RRDtool]] plugin has been activated and set to 50&nbsp;write operations per second. The overall system performance increased by a lot, especially since the system now has some spare time to create graphs and similar.
+The following graphs are from a system that has been upgraded from ''collectd 4.4'' to ''collectd 4.6''. With the new version, the <code>WritesPerSecond</code> configuration option of the [[Plugin RRDtool|RRDtool]] plugin has been activated and set to 50&nbsp;write operations per second. The overall system performance increased by a lot, especially since the system now has some spare time to create graphs and similar.
 
 [[Image:Rrdtool-writes-per-second.png]]
 

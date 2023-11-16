@@ -14,16 +14,16 @@ Attendees: Slawomir Strehlau, [[User:Octo|Octo]], Pawel Zak, Matthias Runge, Rob
 ** Functions that work today already: 
 *** Dispatching / routing of metrics to write plugins.
 *** The metrics cache: converting counters to rates, storing meta data with metric identifiers.
-** The [[Plugin:CPU|CPU]], [[Plugin:Write Stackdriver|Write Stackdriver]], and [[Plugin:Write Log|Write Log]] plugins have been ported.
+** The [[Plugin CPU|CPU]], [[Plugin Write Stackdriver|Write Stackdriver]], and [[Plugin Write Log|Write Log]] plugins have been ported.
 ** Formatting in "Graphite", [[JSON]], and Stackdriver works.
 ** A few unit tests Still need to updating.
 ** Code that is looking up metrics with partial matches, e.g. thresholds, aggregation, is not written yet and needs a solid design.
 * Migrating plugins
-** 173 plugins potentially build in today's ''collectd'', some of them are barely used and could be removed, for example [[Plugin:Ascent|Ascent plugin]], [[Plugin:XMMS|XMMS plugin]].
-** Quite a few decisions to be taken. For example, the [[Plugin:CSV|CSV plugin]] is easy to migrate but needs to figure out how to map metric labels to a filesystem path.
+** 173 plugins potentially build in today's ''collectd'', some of them are barely used and could be removed, for example [[Plugin Ascent|Ascent plugin]], [[Plugin XMMS|XMMS plugin]].
+** Quite a few decisions to be taken. For example, the [[Plugin CSV|CSV plugin]] is easy to migrate but needs to figure out how to map metric labels to a filesystem path.
 ** Each write plugins needs to be updated to accept the new <code>metric_family_t</code>. 
 ** Many read plugins potentially build due to the compatibility layer but should be looked at to make use of the new naming schema.
-** Plugins that allow users to map inputs to plugin instance or type instance need special care, e.g. [[Plugin:PostgreSQL|PostgreSQL plugin]].
+** Plugins that allow users to map inputs to plugin instance or type instance need special care, e.g. [[Plugin PostgreSQL|PostgreSQL plugin]].
 ** '''Suggestion:''' Let ''collectd 6'' ship with fewer plugins than ''collectd 5''. Let community migrate the plugins they depend on and drop unused plugins.
 ** '''Suggestion:''' Move infrequently used plugins into a separate repository, similar to the ''go-plugins'' and ''python-plugins'' repositories.
 ** '''AI([[User:Octo|octo]]):''' put together a single document on design decisions, trade off with one huge document vs. many small ones is that all the info is consolidated into one place.
@@ -31,7 +31,7 @@ Attendees: Slawomir Strehlau, [[User:Octo|Octo]], Pawel Zak, Matthias Runge, Rob
 ** Not quite ready for everyone to jump in port plugins, but not far off. Would be great if folks could ear-mark some time.
 ** [[User:Octo|octo]] will clean up git history, once it's in {{GitBranch|collectd-6.0}} more people can migrate plugins. Then will ask everyone to contribute – either collaborate in a [https://docs.google.com/spreadsheets/d/1ss4NJeJ00CwAmGgIRGQ2EJM9LFifPPrJcq_c0tGN_vY/edit Google Doc] or wiki.
 ** Migrating a few plugins to get a feel for the API and make improvements.
-*** Currently migrating the [[Plugin:Memory|Memory plugin]] to figure out an elegant way to create a metric family with many similar metrics.
+*** Currently migrating the [[Plugin Memory|Memory plugin]] to figure out an elegant way to create a metric family with many similar metrics.
 * Misc
 ** Ensuring backward compatibility is subtle and expect changes
 ** Release end of the year might be realistic, depends on how many are contributing to the migration effort and whether or not we migrate all 173 plugins.

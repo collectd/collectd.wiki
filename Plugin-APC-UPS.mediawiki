@@ -30,7 +30,7 @@ The '''APC UPS plugin''' connects to an instance of [http://www.apcupsd.com/ Apc
 
 == See also ==
 
-* [[Plugin:NUT|NUT plugin]]
+* [[Plugin NUT|NUT plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Apc ups}}

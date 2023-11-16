@@ -27,7 +27,7 @@ In order for other plugins to be able to report errors and warnings during initi
 
 == See also ==
 
-* [[Plugin:SysLog|SysLog plugin]]
+* [[Plugin SysLog|SysLog plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Logfile}}

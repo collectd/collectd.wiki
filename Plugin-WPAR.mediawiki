@@ -22,7 +22,7 @@ Currently, the plugin collectd the ''system load'', ''CPU utilization'' and ''me
 
 == See also ==
 
-* [[Plugin:LPAR|LPAR plugin]]
-* [[Plugin:VServer|VServer plugin]]
+* [[Plugin LPAR|LPAR plugin]]
+* [[Plugin VServer|VServer plugin]]
 
 {{DEFAULTSORT:Wpar}}

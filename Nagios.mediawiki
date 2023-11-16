@@ -2,4 +2,4 @@
 '''Nagios''' is a free, open source monitoring tool. ''collectd'' can interact with ''Nagios'' in a number of ways:
 
 * '''[[collectd-nagios]]''', a tool that can export ''collectd'' data in a ''Nagios''-compatible format. See the {{Manpage|collectd-nagios|1}} manpage for details.
-* '''[[Plugin:exec-nagios.px|exec-nagios.px]]''', a script for the [[Plugin:Exec|Exec plugin]] that can be used to execute ''Nagios'' checks and import “performance data”. See the inline documentation in {{GitFile|contrib/exec-nagios.px}} for more information.
+* '''[[Plugin exec-nagios.px|exec-nagios.px]]''', a script for the [[Plugin Exec|Exec plugin]] that can be used to execute ''Nagios'' checks and import “performance data”. See the inline documentation in {{GitFile|contrib/exec-nagios.px}} for more information.

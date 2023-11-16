@@ -16,7 +16,7 @@ The ''sigrok'' project aims at creating a portable, cross-platform, Free/Libre/O
 
 The '''sigrok plugin''' is a fully fledged ''libsigrok'' client, and can use any supported hardware to feed measurements to collectd. Only analog sources are supported.
 
-Hardware supported by ''libsigrok'' generally provides samples at much higher than 1Hz. The default output plugin in ''collectd'', [[Plugin:RRDtool|RRDtool]], cannot deal with updates more than once per second, so the <code>MinimumInterval</code> keyword is recommended in this case.
+Hardware supported by ''libsigrok'' generally provides samples at much higher than 1Hz. The default output plugin in ''collectd'', [[Plugin RRDtool|RRDtool]], cannot deal with updates more than once per second, so the <code>MinimumInterval</code> keyword is recommended in this case.
 
 == Synopsis ==
 

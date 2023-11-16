@@ -9,8 +9,8 @@ The following is a list of changes which are backwards-incompatible and therefor
 === Rename plugins ===
 
 * The type of the plugin should be included in the plugin names somehow. I.e. similar to the <code>notify_*</code> plugins.
-** Renaming all plugins is probably not worth it, but it would be systematic to at least rename the write plugins. Affected are the [[Plugin:CSV|CSV]], [[Plugin:RRDCacheD|RRDCacheD]] and [[Plugin:RRDtool|RRDtool]] plugins. Other plugins, such as the [[Plugin:Network|Network plugin]], are I/O plugins rather than write plugins. —[[User:Octo|octo]] 06:52, 7 January 2011 (UTC)
-** The [[Plugin:libvirt|libvirt plugin]] causes trouble because some parts of the ''autotools'' assume it's a library. Maybe it should be renamed to "virt". —[[User:Octo|octo]] 08:53, 8 January 2011 (UTC)
+** Renaming all plugins is probably not worth it, but it would be systematic to at least rename the write plugins. Affected are the [[Plugin CSV|CSV]], [[Plugin RRDCacheD|RRDCacheD]] and [[Plugin RRDtool|RRDtool]] plugins. Other plugins, such as the [[Plugin Network|Network plugin]], are I/O plugins rather than write plugins. —[[User:Octo|octo]] 06:52, 7 January 2011 (UTC)
+** The [[Plugin libvirt|libvirt plugin]] causes trouble because some parts of the ''autotools'' assume it's a library. Maybe it should be renamed to "virt". —[[User:Octo|octo]] 08:53, 8 January 2011 (UTC)
 
 == Done ==
 
@@ -19,27 +19,27 @@ The following is a list of changes which are backwards-incompatible and therefor
 * Make ''collectd'' use the ''fully qualified domain name'' (FQDN) by default. Currently the string returned by ''gethostname(2)'' is used, which is not appropriate for large setups.
 *:☑ Committed to {{GitBranch|master}} on May 1st. —[[User:Octo|octo]] 13:25, 1 May 2010 (UTC)
 
-=== [[Plugin:DF|DF]] plugin ===
+=== [[Plugin DF|DF]] plugin ===
 
-* The df plugin currently stores the disk name in the ''type-instance'', and the [[Plugin:Disk|Disk plugin]] stores it in the ''plugin-instance''. These should be made consistent (''plugin-instance'' is the convention in other plugins).
+* The df plugin currently stores the disk name in the ''type-instance'', and the [[Plugin Disk|Disk plugin]] stores it in the ''plugin-instance''. These should be made consistent (''plugin-instance'' is the convention in other plugins).
 *: ☑ Committed to {{GitBranch|master}} —[[User:Octo|octo]] 14:19, 1 May 2010 (UTC)
 
-=== [[Plugin:Exec|Exec]] plugin ===
+=== [[Plugin Exec|Exec]] plugin ===
 
 * Remove support for lines that do not start with a command. Currently, <code>PUTVAL</code> is prepended to such lines.
 *:☑ Committed to {{GitBranch|master}}. —[[User:Octo|octo]] 07:28, 5 July 2010 (UTC)
 
-=== [[Plugin:HDDTemp|HDDTemp plugin]] ===
+=== [[Plugin HDDTemp|HDDTemp plugin]] ===
 
 * Remove the ''TranslateDevicename'' and change the (default) behavior.
 *: ☑ Committed to {{GitBranch|master}}. —[[User:Octo|octo]] 09:27, 5 July 2010 (UTC)
 
-=== [[Plugin:Interface|Interface]] plugin ===
+=== [[Plugin Interface|Interface]] plugin ===
 
-* The [[Plugin:Interface|Interface]] plugin currently stores the interface in the type-instance. It'd be more in line with other plugins to use the plugin-instance here.
+* The [[Plugin Interface|Interface]] plugin currently stores the interface in the type-instance. It'd be more in line with other plugins to use the plugin-instance here.
 *: ☑ Fixed in {{GitBranch|master}}. —[[User:Octo|octo]] 13:51, 1 May 2010 (UTC)
 
-=== [[Plugin:MySQL|MySQL]] plugin ===
+=== [[Plugin MySQL|MySQL]] plugin ===
 
 * Due to backwards compatibility code it's possible to omit the <code>&lt;Database&nbsp;/&gt;</code> block. This legacy mode should be removed.
 *: ☑ Committed to {{GitBranch|master}}. —[[User:Octo|octo]] 08:13, 5 July 2010 (UTC)
@@ -47,23 +47,23 @@ The following is a list of changes which are backwards-incompatible and therefor
 *: ☑ The ''mysql_qcache'' and ''mysql_threads'' types have been broken up. Code is in {{GitBranch|master}}. —[[User:Octo|octo]] 09:16, 5 July 2010 (UTC)
 *: ☑ The types themselves have also been removed from the {{Manpage|types.db|5}}. —[[User:Octo|octo]] 07:42, 29 August 2010 (UTC)
 
-=== [[Plugin:Network|Network plugin]] ===
+=== [[Plugin Network|Network plugin]] ===
 
 * Increase the default buffer size to ''1452 bytes'' (one ethernet frame minus IPv6 and UDP headers). The networking code in {{GitBranch|ff/netlib}} already uses this default. —[[User:Octo|octo]] 20:48, 4 September 2010 (UTC)
 *: ☑ Committed to {{GitBranch|master}}. —[[User:Octo|octo]] 06:40, 30 September 2010 (UTC)
 
-=== [[Plugin:Perl|Perl]] plugin ===
+=== [[Plugin Perl|Perl]] plugin ===
 
 * <code>src/perl.c</code> and <code>bindings/perl/Collectd.pm</code> include various deprecated compatibility layers (look for the string "deprecated" in the source files) for earlier versions of the plugin that should be removed.
 *: ☑ Compatibility code has been removed from <code>Collectd_plugin_dispatch_values</code>. —[[User:Octo|octo]] 07:52, 29 August 2010 (UTC)
 *: ☑ The deprecated <code>plugin_flush_{all,one}</code> functions have been removed. —[[User:Octo|octo]] 07:57, 29 August 2010 (UTC)
 
-=== [[Plugin:PostgreSQL|PostgreSQL]] plugin ===
+=== [[Plugin PostgreSQL|PostgreSQL]] plugin ===
 
-* <code>src/utils_db_query.c</code> includes compatibility code for early versions of the [[Plugin:PostgreSQL|PostgreSQL]] plugin. This code should be removed.
+* <code>src/utils_db_query.c</code> includes compatibility code for early versions of the [[Plugin PostgreSQL|PostgreSQL]] plugin. This code should be removed.
 *: ☑ Commited to {{GitBranch|master}}. —[[User:Octo|octo]] 13:58, 11 August 2010 (UTC)
 
-=== [[Plugin:ZFS ARC|ZFS ARC plugin]] ===
+=== [[Plugin ZFS ARC|ZFS ARC plugin]] ===
 
 *The [[type]]s used by this plugin should be split up. Especially <code>arc_counts</code> and <code>arc_size</code> which have four [[data source]]s each and are not extensible. —[[User:Octo|octo]] 07:27, 30 September 2010 (UTC)
 *: ☑ This has been changed in {{GitBranch|master}} and the [[Target:v5 upgrade|v5 upgrade target]] has been extended to take care of this change. —[[User:Octo|octo]] 14:57, 11 November 2010 (UTC)
@@ -71,17 +71,17 @@ The following is a list of changes which are backwards-incompatible and therefor
 === Sub-second timestamps ===
 
 *Would be really good to support the sub-second timestamps <strike>that I believe rrdtool now supports</strike>.
-** Some work has been put into this. The result can be found in {{GitBranch|ff/subsecond}}. There are only few known places left to adapt, for example the [[Plugin:Python|Python plugin]], so any problem encountered should be reported as error. —[[User:Octo|octo]] 08:58, 11 November 2010 (UTC)
+** Some work has been put into this. The result can be found in {{GitBranch|ff/subsecond}}. There are only few known places left to adapt, for example the [[Plugin Python|Python plugin]], so any problem encountered should be reported as error. —[[User:Octo|octo]] 08:58, 11 November 2010 (UTC)
 ** Sven has fixed the ''Python plugin''. —[[User:Octo|octo]] 14:57, 11 November 2010 (UTC)
-** The [[Plugin:Network|Network plugin]] has been changed to emit new high-resolution parts. —[[User:Octo|octo]] 09:04, 16 November 2010 (UTC)
+** The [[Plugin Network|Network plugin]] has been changed to emit new high-resolution parts. —[[User:Octo|octo]] 09:04, 16 November 2010 (UTC)
 * The new time format has been documented at ''[[High resolution time format]]''.
 * ☑ Merged to {{GitBranch|master}}. —[[User:Octo|octo]] 14:25, 17 November 2010 (UTC)
 
-=== [[Plugin:Swap|Swap plugin]] ===
+=== [[Plugin Swap|Swap plugin]] ===
 
 * ''Aurélien Reynaud'' has provided a patch to change the ''Swap plugin'' to using <code>swapctl()</code> rather than ''kstat(3)''. This provides the actual space used on-disk but changes the behavior of the plugin. The original kstat-based implementation may be interesting for the virtual memory subsystem stuff. Feedback is very welcome. The patch has been sent to the mailing list on ''May&nbsp;4th,&nbsp;2010''.
 ** ☑ Commited to {{GitBranch|master}}. —[[User:Octo|octo]] 10:14, 6 December 2010 (UTC)
-* The ''kstat(3)'' based code has been removed from the ''Swap plugin'' with the intention to reintroducing it into the [[Plugin:vmem|vmem plugin]]. This hasn't been done yet, though. —[[User:Octo|octo]] 07:53, 2 January 2011 (UTC)
+* The ''kstat(3)'' based code has been removed from the ''Swap plugin'' with the intention to reintroducing it into the [[Plugin vmem|vmem plugin]]. This hasn't been done yet, though. —[[User:Octo|octo]] 07:53, 2 January 2011 (UTC)
 
 === Rename [[data source]]s ===
 
@@ -98,7 +98,7 @@ The following is a list of changes which are backwards-incompatible and therefor
 ** An initial version is available as {{GitFile|contrib/migrate-4-5.px}}. —[[User:Octo|octo]] 07:47, 2 January 2011 (UTC)
 ** Options parsing has been committed to the repository. —[[User:Octo|octo]] 09:16, 5 January 2011 (UTC)
 
-=== [[Plugin:Apache|Apache]] plugin ===
+=== [[Plugin Apache|Apache]] plugin ===
 
 * Rename the plugin to “httpd”, “mod_status” or similar, since <em>lighttpd</em> can be queried, too.
 ** Won't do that now. Too much hassle for users without any real gain. —[[User:Octo|octo]] 06:43, 7 January 2011 (UTC)

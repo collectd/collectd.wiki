@@ -2,7 +2,7 @@
 
 == Average delay of served requests ==
 
-The following real-world example queries the status page of a custom web-service and fetches the average time it took to handle the last 1000 requests. This is the configuration used to create the example graph on the [[Plugin:cURL|cURL plugin]] page.
+The following real-world example queries the status page of a custom web-service and fetches the average time it took to handle the last 1000 requests. This is the configuration used to create the example graph on the [[Plugin cURL|cURL plugin]] page.
 
  <Plugin curl>
    <Page "banners_served_latency">
@@ -53,7 +53,7 @@ Plugin config for system and HDD temperatures, along with fan RPM is below:
      </Page>
  </Plugin>
 
-Note that (at least in my case) the RPMs reported are double of the actual RPMs. Oh well... I was too lazy to write a whole [[Plugin:Perl|Perl plugin]] to divide this by 2, hence the name: doubleRPM...
+Note that (at least in my case) the RPMs reported are double of the actual RPMs. Oh well... I was too lazy to write a whole [[Plugin Perl|Perl plugin]] to divide this by 2, hence the name: doubleRPM...
 
 HWM.TXT file:
 
@@ -92,4 +92,4 @@ HWM.TXT file:
 
 == See also ==
 
-* [[Plugin:cURL|cURL plugin]]
+* [[Plugin cURL|cURL plugin]]

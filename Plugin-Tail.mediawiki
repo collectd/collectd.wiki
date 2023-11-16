@@ -37,14 +37,14 @@ To “follow” files, the <em>Tail</em> plugin does the following each interval
 
 To understand what's going on completely, you need to have a basic understanding of UNIX file systems. Especially: An <em>inode</em> is a number that determines the position of data on the disk (or whatever storage medium is in use). It's similar to an IP&nbsp;address, for example. A <em>file name</em> is basically a human readable name for an <em>inode</em>, similar to a domain name. A <em>file descriptor</em> is the representation of an opened file to a running program. To complete the analogy, it's similar to a TCP connection.
 
-Once a file is opened (a <em>file descriptor</em> has been created), changes to the <em>file name</em> no longer affect the the running program directly. The <em>file name</em> can be removed or renamed, but since it is only an alias for an <em>inode</em>, the running program won't notice. By the way: This is why you have to notify some daemons when “rotating” the log file. <em>collectd's</em> [[Plugin:LogFile|LogFile]] plugin doesn't keep the <em>file descriptor</em> open, though. (Analogy: Once a TCP connection is established, changes to the DNS won't be noticed.)
+Once a file is opened (a <em>file descriptor</em> has been created), changes to the <em>file name</em> no longer affect the the running program directly. The <em>file name</em> can be removed or renamed, but since it is only an alias for an <em>inode</em>, the running program won't notice. By the way: This is why you have to notify some daemons when “rotating” the log file. <em>collectd's</em> [[Plugin LogFile|LogFile]] plugin doesn't keep the <em>file descriptor</em> open, though. (Analogy: Once a TCP connection is established, changes to the DNS won't be noticed.)
 
 Because changes to the <em>file name</em> aren't noticed automatically, the <em>inode</em> currently open is compared to the (newly looked up) <em>inode</em> the <em>file name</em> points to. If they differ, the <em>file name</em> now points to a new piece of data on the disk. We then assume that the file has been rotated, open the new <em>file name</em> and start reading from the beginning. (Analogy: Re-resolve the host name and compare IP&nbsp;addresses.)
 
 Last but not least: In the previous interval, we have read to the end of the file. If the file has been shortened in the meantime, our <em>file descriptor</em> will now point to an undefined void somewhere after the file. We'll assume that the file has been truncated to length zero. Some daemons do this rather than change the <em>file name</em> and create a new file with the old name. The <em>Tail</em> plugin will therefore start processing this file from the beginning.
 
 == Synopsis ==
-{{See|[[Plugin:Tail/Config]]}}
+{{See|[[Plugin Tail/Config]]}}
 
  <Plugin "tail">
   <File "/var/log/exim4/mainlog">
@@ -118,7 +118,7 @@ Number of emails rejected due to the sender's IP-address being contained in a re
 
 == See also ==
 
-* [[Plugin:Tail/Config]], example configurations for the ''Tail'' plugin.
+* [[Plugin Tail/Config]], example configurations for the ''Tail'' plugin.
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Tail}}

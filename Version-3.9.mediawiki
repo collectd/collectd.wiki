@@ -5,13 +5,13 @@
 
 Released on ''Sunday, April 02, 2006''.
 
-* A plugin to monitor the [[Plugin:Apache|Apache webserver]] has been added. &lt;http://httpd.apache.org/&gt;
-* A plugin to collect statistics about virtual servers using [[Plugin:VServer|VServer]]. &lt;http://linux-vserver.org/&gt; Thanks to ''Sebastian Harl'' for writing this plugin :)
-* A plugin for [[Plugin:Wireless|wireless LAN cards]] has been added. It monitors signal strength, link quality and noise ratio..
-* A plugin for [[Plugin:Apple Sensors|Apple hardware sensors]] has been added.
+* A plugin to monitor the [[Plugin Apache|Apache webserver]] has been added. &lt;http://httpd.apache.org/&gt;
+* A plugin to collect statistics about virtual servers using [[Plugin VServer|VServer]]. &lt;http://linux-vserver.org/&gt; Thanks to ''Sebastian Harl'' for writing this plugin :)
+* A plugin for [[Plugin Wireless|wireless LAN cards]] has been added. It monitors signal strength, link quality and noise ratio..
+* A plugin for [[Plugin Apple Sensors|Apple hardware sensors]] has been added.
 * An option to compile ''collectd'' with different `step' and `heartbeat' settings has been added. The size of RRAs is no longer static but calculated based on the settings for `step' and `width'.
-* The [[Plugin:Ping|Ping plugin]] can now be configured to use a certain TTL.
-* The plugins [[Plugin:CPU|CPU]], [[Plugin:Memory|Memory]], [[Plugin:Processes|Processes]] and [[Plugin:Interface|Traffic]] have been ported to Mach/Darwin (Mac OS&nbsp;X).
+* The [[Plugin Ping|Ping plugin]] can now be configured to use a certain TTL.
+* The plugins [[Plugin CPU|CPU]], [[Plugin Memory|Memory]], [[Plugin Processes|Processes]] and [[Plugin Interface|Traffic]] have been ported to Mach/Darwin (Mac OS&nbsp;X).
 * The `log mode' has been contributed by ''Christophe Kalt''. It writes the data into text files rather than RRD files.
 
 === Release 3.9.1 ===
@@ -19,27 +19,27 @@ Released on ''Sunday, April 02, 2006''.
 Released on ''Friday, April 21, 2006''.
 
 * Build issues with Solaris and possible other architectures have been resolved.
-* Problems when building the [[Plugin:Apache|Apache plugin]] without ''libcurl'' have been resolved.
-* A bug in the [[Plugin:Ping|Ping plugin]] has been fixed. Sorry folks.
+* Problems when building the [[Plugin Apache|Apache plugin]] without ''libcurl'' have been resolved.
+* A bug in the [[Plugin Ping|Ping plugin]] has been fixed. Sorry folks.
 
 === Release 3.9.2 ===
 
 Released on ''Tuesday, May 09, 2006''.
 
-* Applied a patch to the ''liboping'' library. Due to a bug in the sequence checking the [[Plugin:Ping|Ping plugin]] stopped working after approximately 7.6 days.
+* Applied a patch to the ''liboping'' library. Due to a bug in the sequence checking the [[Plugin Ping|Ping plugin]] stopped working after approximately 7.6 days.
 
 === Release 3.9.3 ===
 
 Released on ''Thursday, June 01, 2006''.
 
-* Fixed the [[Plugin:Ping|Ping plugin]] under FreeBSD and Mac OS&nbsp;X. Potentially other operating systems also profit from the changes, but I wasn't able to check that.
+* Fixed the [[Plugin Ping|Ping plugin]] under FreeBSD and Mac OS&nbsp;X. Potentially other operating systems also profit from the changes, but I wasn't able to check that.
 * Changed the build system to find the <code>netinet</code> includes under FreeBSD and therefore successfully build the ''liboping'' library there.
 
 === Release 3.9.4 ===
 
 Released on ''Sunday, June 25, 2006''.
 
-* The Solaris code in the [[Plugin:Swap|Swap plugin]] has been changed to reflect the numbers returned by <code>swap&nbsp;-s</code>. Thanks to ''Christophe Kalt'' for working this out.
+* The Solaris code in the [[Plugin Swap|Swap plugin]] has been changed to reflect the numbers returned by <code>swap&nbsp;-s</code>. Thanks to ''Christophe Kalt'' for working this out.
 * The debugging system has been fixed to work with the Sun libc.
 * When built without ''librrd'' the variable <code>operating_mode</code> could be uninitialized. Thanks to ''David Elliot'' for reporting the bug.
 

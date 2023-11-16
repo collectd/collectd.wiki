@@ -28,7 +28,7 @@ The '''NUT plugin''' collects uninterruptible power supply (UPS) statistics usin
 
 == See also ==
 
-* [[Plugin:APC UPS|APC UPS plugin]]
+* [[Plugin APC UPS|APC UPS plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Nut}}

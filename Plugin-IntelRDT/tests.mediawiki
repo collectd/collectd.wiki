@@ -254,5 +254,5 @@ Limitations:
 |}
  
 == See also ==
-* [[Plugin:IntelRDT|IntelRDT plugin]]
+* [[Plugin IntelRDT|IntelRDT plugin]]
 * [https://wiki.opnfv.org/display/fastpath/RDT+Cache+Plugin+Executed+Tests OPNFV Barometer tests]

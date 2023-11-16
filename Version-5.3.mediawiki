@@ -10,19 +10,19 @@ Released on ''Tuesday, April 9<sup>th</sup> 2013''.
 
 * ''collectd:'' The <code>Include</code> statements can now be limited to include only matching files in a directory. Thanks to [[User:Tokkee|Sebastian Harl]] for his patch.
 * ''collectd:'' Dispatches / writes are now handled by a thread pool. This improves reliability and throughput for instances configured to act as a &quot;server&quot;. Thanks to [[User:Tokkee|Sebastian Harl]] and ''Dan Fandrich'' for reviewing this change and fixing bugs.
-* [[Plugin:Aggregation|Aggregation plugin]]: Selection of value lists is now possible using regular expressions. Parts of the identifier of the resulting metric can now be set via the configuration file.
-* [[Plugin:APC UPS|APC UPS plugin]]: The <code>ReportSeconds</code> option has been implemented.
+* [[Plugin Aggregation|Aggregation plugin]]: Selection of value lists is now possible using regular expressions. Parts of the identifier of the resulting metric can now be set via the configuration file.
+* [[Plugin APC UPS|APC UPS plugin]]: The <code>ReportSeconds</code> option has been implemented.
 * curl* plugins: Support for POST requests and custom request headers has been added. Thanks to ''Dan Fandrich'' for his patch.
-* [[Plugin:cURL-XML|cURL-XML plugin]]: Support for XML namespaces has been added. Thanks to ''Dan Fandrich'' for his patch.
-* [[Plugin:DBI|DBI plugin]]: Support for numeric options has been added. The <code>Host</code> option has been added. Thanks to ''Daniel Hilst'' for his patch.
-* [[Plugin:Disk|Disk plugin]]: Support for systems with &gt;256 disks has been fixed. Thanks to ''Greg Mason'' for his patch.
-* [[Plugin:libvirt|libvirt plugin]]: Support for memory allocation has been added. Thanks to ''Johan Wirén'' for his patch.
-* [[Plugin:NetApp|NetApp plugin]]: Support for <code>SnapVault</code>, <code>VFiler</code> and deduplication / compression and quota metrics. Thanks to [[User:Tokkee|Sebastian Harl]] for his patches and ''teamix GmbH'' for sponsoring this work.
-* [[Plugin:PostgreSQL|PostgreSQL plugin]]: The reconnection logic has been improved. Thanks to [[User:Tokkee|Sebastian Harl]] for his patches.
-* [[Plugin:RRDtool|RRDtool]], [[Plugin:RRDCacheD|RRDCacheD]] plugins: The <code>CreateFilesAsync</code> option has been implemented. When enabled, new RRD files will be created asynchronously, which improved throughput of server instances. Many thanks to Yves Mettier for all his input and code.
-* [[Plugin:Tail CSV|Tail CSV plugin]]: This new plugins allows to read metrics from CSV files, such as Snort's statistics file. Thanks to ''Kris Nielander'' for his patch.
-* [[Plugin:Write MongoDB|Write MongoDB plugin]]: Authentication options have been added.
-* [[Plugin:Write Riemann|Write Riemann plugin]]: This new plugin allows sending metrics to Riemann, a stream processing and alerting tool. Big thanks to ''Pierre-Yves Ritschard'' for his work.
+* [[Plugin cURL-XML|cURL-XML plugin]]: Support for XML namespaces has been added. Thanks to ''Dan Fandrich'' for his patch.
+* [[Plugin DBI|DBI plugin]]: Support for numeric options has been added. The <code>Host</code> option has been added. Thanks to ''Daniel Hilst'' for his patch.
+* [[Plugin Disk|Disk plugin]]: Support for systems with &gt;256 disks has been fixed. Thanks to ''Greg Mason'' for his patch.
+* [[Plugin libvirt|libvirt plugin]]: Support for memory allocation has been added. Thanks to ''Johan Wirén'' for his patch.
+* [[Plugin NetApp|NetApp plugin]]: Support for <code>SnapVault</code>, <code>VFiler</code> and deduplication / compression and quota metrics. Thanks to [[User:Tokkee|Sebastian Harl]] for his patches and ''teamix GmbH'' for sponsoring this work.
+* [[Plugin PostgreSQL|PostgreSQL plugin]]: The reconnection logic has been improved. Thanks to [[User:Tokkee|Sebastian Harl]] for his patches.
+* [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: The <code>CreateFilesAsync</code> option has been implemented. When enabled, new RRD files will be created asynchronously, which improved throughput of server instances. Many thanks to Yves Mettier for all his input and code.
+* [[Plugin Tail CSV|Tail CSV plugin]]: This new plugins allows to read metrics from CSV files, such as Snort's statistics file. Thanks to ''Kris Nielander'' for his patch.
+* [[Plugin Write MongoDB|Write MongoDB plugin]]: Authentication options have been added.
+* [[Plugin Write Riemann|Write Riemann plugin]]: This new plugin allows sending metrics to Riemann, a stream processing and alerting tool. Big thanks to ''Pierre-Yves Ritschard'' for his work.
 
 === Release 5.3.1 ===
 
@@ -30,12 +30,12 @@ Released on ''Saturday, July 13<sup>th</sup> 2013''.
 
 * ''Documentation:'' Various fixes.
 * ''Configuration:'' Fix error handling: Errors in included files were ignored, causing configuration mistakes to go unnoticed.
-* [[Plugin:DNS|DNS plugin]]: Don't abort when PCAP returns an error.
-* [[Plugin:Modbus|Modbus plugin]]: The reconnection strategy was improved, fixing a segfault in the libmodbud library. Thanks to ''Stefan Nickl'' and ''Fabien Wernli'' for their patches.
-* [[Plugin:MySQL|MySQL plugin]]: The notification about a newly running MySQL slave thread has been fixed. Thanks to ''Joaquín Cuenca Abela'' for the patch.
-* [[Plugin:SNMP|SNMP plugin]]: A build issue has been fixed (C99 mixed declaration). The end-of-tree check has been improved by ''Pierre-Yves Ritschard''.
-* [[Plugin:Threshold|Threshold plugin]]: Handling of the <code>Interesting</code> configuration option has been fixed. Thanks to ''Björn'' for the patch.
-* [[Plugin:Write Riemann|Write Riemann plugin]]: A memory leak has been fixed. Thanks to ''Dave Cottlehuber'' for reporting it.
+* [[Plugin DNS|DNS plugin]]: Don't abort when PCAP returns an error.
+* [[Plugin Modbus|Modbus plugin]]: The reconnection strategy was improved, fixing a segfault in the libmodbud library. Thanks to ''Stefan Nickl'' and ''Fabien Wernli'' for their patches.
+* [[Plugin MySQL|MySQL plugin]]: The notification about a newly running MySQL slave thread has been fixed. Thanks to ''Joaquín Cuenca Abela'' for the patch.
+* [[Plugin SNMP|SNMP plugin]]: A build issue has been fixed (C99 mixed declaration). The end-of-tree check has been improved by ''Pierre-Yves Ritschard''.
+* [[Plugin Threshold|Threshold plugin]]: Handling of the <code>Interesting</code> configuration option has been fixed. Thanks to ''Björn'' for the patch.
+* [[Plugin Write Riemann|Write Riemann plugin]]: A memory leak has been fixed. Thanks to ''Dave Cottlehuber'' for reporting it.
 
 === Release 5.3.2 ===
 
@@ -50,36 +50,36 @@ Released on ''Thursday, February 26<sup>th</sup> 2015''.
 * ''collectd:'' Spelling and grammar of error messages have been fixed. Thanks to ''Katelyn Perry'' and ''Tim Laszlo''.
 * ''collectdctl:'' Fixed buffering issues which caused trouble on AIX and Solaris. Thanks to ''Yoga Ramalingam''.
 * ''Documentation:'' Details and example about multi-instance filterchain targets have been added. Thanks to [[User:Mfournier|Marc Fournier]].
-* ''Documentation:'' The <code>CollectStatistics</code> option of the [[Plugin:RRDCacheD|RRDCacheD plugin]] has been documented. Thanks to ''Micha Krause''. {{Issue|907}}
-* ''Documentation:'' The [[Plugin:Write Redis|Write Redis plugin]] has been documented. Thanks to [[User:Mfournier|Marc Fournier]].
-* ''Documentation:'' The synopsis of the [[Plugin:Threshold|Threshold plugin]] has been fixed. Thanks to ''Fabien Wernli''.
-* ''Documentation:'' The <code>GraphiteSeparateInstances</code> and <code>GraphiteAlwaysAppendDS</code> options of the [[Plugin:AMQP|AMQP plugin]] have been documented. Thanks to [[User:Mfournier|Marc Fournier]].
-* [[Plugin:Aggregation|Aggregation plugin]]: <code>utils_vl_lookup</code>: A race when creating user objects has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]]. {{Issue|535}}
-* [[Plugin:CPU|CPU plugin]]: Temperature code for Mac&nbsp;OS&nbsp;X has been removed. Thanks to [[User:Octo|Florian Forster]] and [[User:Mfournier|Marc Fournier]]. {{Issue|22}}
-* [[Plugin:CSV|CSV plugin]]: A regression which would lead to the <code>DataDir</code> option to be ignored has been fixed. Thanks to ''Manuel Luis Sanmartin Rozada''.
-* [[Plugin:cURL|cURL]], [[Plugin:cURL-JSON|cURL-JSON]], [[Plugin:cURL-XML|cURL-XML]] and [[Plugin:Write HTTP|Write HTTP]] plugins: Call <code>curl_global_init()</code> in the plugins' <code>init()</code> callback. Thanks to ''Jeremy Katz''.
-* [[Plugin:cURL|cURL]] and [[Plugin:memcachec|memcachec]] plugins: Fix calculation of gauge, average, minimum and maximum. Previously, they were calculated from the start of the daemon, which is not the documented behavior. Thanks to [[User:Octo|Florian Forster]]. {{Issue|663}}
-* [[Plugin:Exec|Exec]], [[Plugin:UnixSock|UnixSock]] plugins: Fix parsing of the <code>time</code> option of the <code>PUTNOTIF</code> command. Thanks to ''Adrian Miron''. {{Issue|477}}
-* [[Plugin:Java|Java plugin]]: Conversion from Java's time representaion to collectd's representation has been fixed. Thanks to ''Manuel Luis Sanmartín Rozada''.
-* [[Plugin:IPMI|IPMI plugin]]: A conflict with the [[Plugin:Java|Java plugin]] over the <code>SIGUSR2</code> signal has been fixed. Thanks to ''Vincent Bernat''. {{Issue|114}}
-* [[Plugin:Java|Java plugin]]: Make sure <code>cjni_thread_detach()</code> is called on all paths. Thanks to [[User:Octo|Florian Forster]].
-* [[Plugin:LogFile|LogFile]] and [[Plugin:SysLog|SysLog]] plugins: Avoid total silence in case of a misconfiguration. Thanks to [[User:Mfournier|Marc Fournier]] and ''Wilfried Goesgens''.  
-* [[Plugin:memcached|memcached plugin]]: Connecting to a UNIX socket has been fixed. Thanks to ''Jim Radford''.
-* [[Plugin:Network|Network plugin]]: Support for recent versions of ''gcrypt'' has been added. Thanks to ''Vincent Bernat''. {{Issue|632}}
-* [[Plugin:Network|Network plugin]]: Robustness of the client connecting behavior has been improved. Thanks to [[User:Octo|Florian Forster]]. {{Issue|627}}
-* [[Plugin:Python|Python plugin]]: Don't create empty meta_data_t objects. Thanks to [[User:Octo|Florian Forster]]. {{Issue|716}}
-* [[Plugin:Python|Python plugin]]: Fix Py list length check in <code>cpy_build_meta()</code>. Thanks to ''Yoga Ramalingam''.
-* [[Plugin:Python|Python plugin]]: The <code>interval</code> member was fixed to export seconds as a double. Thanks to ''Justin Burnham''.
+* ''Documentation:'' The <code>CollectStatistics</code> option of the [[Plugin RRDCacheD|RRDCacheD plugin]] has been documented. Thanks to ''Micha Krause''. {{Issue|907}}
+* ''Documentation:'' The [[Plugin Write Redis|Write Redis plugin]] has been documented. Thanks to [[User:Mfournier|Marc Fournier]].
+* ''Documentation:'' The synopsis of the [[Plugin Threshold|Threshold plugin]] has been fixed. Thanks to ''Fabien Wernli''.
+* ''Documentation:'' The <code>GraphiteSeparateInstances</code> and <code>GraphiteAlwaysAppendDS</code> options of the [[Plugin AMQP|AMQP plugin]] have been documented. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin Aggregation|Aggregation plugin]]: <code>utils_vl_lookup</code>: A race when creating user objects has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]]. {{Issue|535}}
+* [[Plugin CPU|CPU plugin]]: Temperature code for Mac&nbsp;OS&nbsp;X has been removed. Thanks to [[User:Octo|Florian Forster]] and [[User:Mfournier|Marc Fournier]]. {{Issue|22}}
+* [[Plugin CSV|CSV plugin]]: A regression which would lead to the <code>DataDir</code> option to be ignored has been fixed. Thanks to ''Manuel Luis Sanmartin Rozada''.
+* [[Plugin cURL|cURL]], [[Plugin cURL-JSON|cURL-JSON]], [[Plugin cURL-XML|cURL-XML]] and [[Plugin Write HTTP|Write HTTP]] plugins: Call <code>curl_global_init()</code> in the plugins' <code>init()</code> callback. Thanks to ''Jeremy Katz''.
+* [[Plugin cURL|cURL]] and [[Plugin memcachec|memcachec]] plugins: Fix calculation of gauge, average, minimum and maximum. Previously, they were calculated from the start of the daemon, which is not the documented behavior. Thanks to [[User:Octo|Florian Forster]]. {{Issue|663}}
+* [[Plugin Exec|Exec]], [[Plugin UnixSock|UnixSock]] plugins: Fix parsing of the <code>time</code> option of the <code>PUTNOTIF</code> command. Thanks to ''Adrian Miron''. {{Issue|477}}
+* [[Plugin Java|Java plugin]]: Conversion from Java's time representaion to collectd's representation has been fixed. Thanks to ''Manuel Luis Sanmartín Rozada''.
+* [[Plugin IPMI|IPMI plugin]]: A conflict with the [[Plugin Java|Java plugin]] over the <code>SIGUSR2</code> signal has been fixed. Thanks to ''Vincent Bernat''. {{Issue|114}}
+* [[Plugin Java|Java plugin]]: Make sure <code>cjni_thread_detach()</code> is called on all paths. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin LogFile|LogFile]] and [[Plugin SysLog|SysLog]] plugins: Avoid total silence in case of a misconfiguration. Thanks to [[User:Mfournier|Marc Fournier]] and ''Wilfried Goesgens''.  
+* [[Plugin memcached|memcached plugin]]: Connecting to a UNIX socket has been fixed. Thanks to ''Jim Radford''.
+* [[Plugin Network|Network plugin]]: Support for recent versions of ''gcrypt'' has been added. Thanks to ''Vincent Bernat''. {{Issue|632}}
+* [[Plugin Network|Network plugin]]: Robustness of the client connecting behavior has been improved. Thanks to [[User:Octo|Florian Forster]]. {{Issue|627}}
+* [[Plugin Python|Python plugin]]: Don't create empty meta_data_t objects. Thanks to [[User:Octo|Florian Forster]]. {{Issue|716}}
+* [[Plugin Python|Python plugin]]: Fix Py list length check in <code>cpy_build_meta()</code>. Thanks to ''Yoga Ramalingam''.
+* [[Plugin Python|Python plugin]]: The <code>interval</code> member was fixed to export seconds as a double. Thanks to ''Justin Burnham''.
 * [[Target:Replace|Replace]] and [[Target:Set|Set]] targets: Fix error message. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|448}}
-* [[Plugin:RRDtool|RRDtool]] and [[Plugin:RRDCacheD|RRDCacheD]] plugins: Honor the <code>DataDir</code> config option; this fixes a regression. Thanks to [[User:Octo|Florian Forster]]. {{Issue|380}}
-* [[Plugin:RRDtool|RRDtool]] and [[Plugin:RRDCacheD|RRDCacheD]] plugins: A memory leak when creating RRD files has been fixed. Thanks to ''Yves Mettier''. {{Issue|661}}
-* [[Plugin:SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [[User:Mfournier|Marc Fournier]] and ''Pierre-Yves Ritschard''. {{Issue|610}}, {{Issue|804}}
-* [[Plugin:Swap|Swap plugin]]: Fix behavior under ''OpenVZ'' by making <code>cached</code> optional. Thanks to [[User:Octo|Florian Forster]]. {{Issue|733}}
-* [[Plugin:Threshold|Threshold plugin]]: Population of the <code>time</code> field in notifications has been added. Thanks to ''Manuel Luis Sanmartín Rozada''.
-* [[Plugin:libvirt|libvirt plugin]]: Only gather stats for running domains. Thanks to ''Ruben Kerkhof''.
-* [[Plugin:Write Graphite|Write Graphite plugin]]: Escape characters not supported by Graphite. Thanks to ''Pierre-Yves Ritschard'' and [[User:Mfournier|Marc Fournier]].
-* [[Plugin:Write HTTP|Write HTTP plugin]]: Make callback names context-dependent. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|821}}
-* [[Plugin:Write Riemann|Write Riemann plugin]]: Receive acknowledge message when using TCP. Thanks to ''John-John Tedro''.
+* [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: Honor the <code>DataDir</code> config option; this fixes a regression. Thanks to [[User:Octo|Florian Forster]]. {{Issue|380}}
+* [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: A memory leak when creating RRD files has been fixed. Thanks to ''Yves Mettier''. {{Issue|661}}
+* [[Plugin SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [[User:Mfournier|Marc Fournier]] and ''Pierre-Yves Ritschard''. {{Issue|610}}, {{Issue|804}}
+* [[Plugin Swap|Swap plugin]]: Fix behavior under ''OpenVZ'' by making <code>cached</code> optional. Thanks to [[User:Octo|Florian Forster]]. {{Issue|733}}
+* [[Plugin Threshold|Threshold plugin]]: Population of the <code>time</code> field in notifications has been added. Thanks to ''Manuel Luis Sanmartín Rozada''.
+* [[Plugin libvirt|libvirt plugin]]: Only gather stats for running domains. Thanks to ''Ruben Kerkhof''.
+* [[Plugin Write Graphite|Write Graphite plugin]]: Escape characters not supported by Graphite. Thanks to ''Pierre-Yves Ritschard'' and [[User:Mfournier|Marc Fournier]].
+* [[Plugin Write HTTP|Write HTTP plugin]]: Make callback names context-dependent. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|821}}
+* [[Plugin Write Riemann|Write Riemann plugin]]: Receive acknowledge message when using TCP. Thanks to ''John-John Tedro''.
 
 === Changes to the next 5.3 release ===
 
@@ -90,17 +90,17 @@ Changes up to <code>967685af</code>.
 * ''collectd:'' The plugin loading mechanism was made resistant against libltdl versions vulnerable to CVE-2009-3736. Thanks to [[User:Tokkee|Sebastian Harl]]. {{Issue|951}}
 * ''collectd:'' A copy-paste error in an error message in <code>meta_data.c</code> has been corrected. Thanks to ''hshopeful''. {{Issue|1006}}
 * ''liboconfig'': A small memory leak was corrected. Thanks to ''Ruben Kerkhof'' and [[User:Mfournier|Marc Fournier]]. {{Issue|1025}}, {{Issue|1027}}
-* [[Plugin:AMQP|AMQP plugin]]: Support for building against librabbitmq-c 0.6.0 was added. Thanks to ''Remi Collet''. {{Issue|1008}}
-* [[Plugin:BIND|BIND plugin]]: A copy-paste mistake has been fixed. Thanks to ''Thomas Kho''. {{Issue|992}}
-* [[Plugin:cURL-XML|cURL-XML plugin]]: A regression introduced by a previous bugfix as well as some small memory leaks were fixed. Thanks to ''Fabien Wernli'' and [[User:Mfournier|Marc Fournier]]. {{Issue|935}}
-* [[Plugin:PowerDNS|PowerDNS plugin]]: An error preventing a log message from getting printed has been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|953}}
-* [[Plugin:Processes|Processes plugin]], [[Plugin:Swap|Swap plugin]]: These plugins have been fixed to work properly inside FreeBSD jails. Thanks to ''biancalana''. {{Issue|1019}}
-* [[Plugin:Processes|Processes plugin]]: The plugin was fixed to work properly on Solaris and is now enabled by default on this platform. Thanks to ''Jan Andres''. {{Issue|919}}
-* [[Plugin:DBI|DBI plugin]]: A warning mentioning the snmp plugin has been corrected. Thanks to ''Vincent Bernat''.
-* [[Plugin:Network|Network plugin]]: Setting the <code>TimeToLive</code> option has been made more reliable. Thanks to ''Tim Laszlo''. {{Issue|654}}
-* [[Plugin:OpenVPN|OpenVPN plugin]]: Avoid reporting errors when no client are connected. Thanks to [[User:Octo|Florian Forster]]. {{Issue|731}}
-* [[Plugin:Notify_Email|Notify_Email plugin]]: The plugin isn't linked against libdl at build time anymore. Thanks to [[User:Mfournier|Marc Fournier]].
-* [[Plugin:ZFS_ARC|ZFS_ARC plugin]]: Avoid reporting errors about missing values on Solaris 10. Thanks to ''Jan Andres''. {{Issue|919}}
+* [[Plugin AMQP|AMQP plugin]]: Support for building against librabbitmq-c 0.6.0 was added. Thanks to ''Remi Collet''. {{Issue|1008}}
+* [[Plugin BIND|BIND plugin]]: A copy-paste mistake has been fixed. Thanks to ''Thomas Kho''. {{Issue|992}}
+* [[Plugin cURL-XML|cURL-XML plugin]]: A regression introduced by a previous bugfix as well as some small memory leaks were fixed. Thanks to ''Fabien Wernli'' and [[User:Mfournier|Marc Fournier]]. {{Issue|935}}
+* [[Plugin PowerDNS|PowerDNS plugin]]: An error preventing a log message from getting printed has been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|953}}
+* [[Plugin Processes|Processes plugin]], [[Plugin Swap|Swap plugin]]: These plugins have been fixed to work properly inside FreeBSD jails. Thanks to ''biancalana''. {{Issue|1019}}
+* [[Plugin Processes|Processes plugin]]: The plugin was fixed to work properly on Solaris and is now enabled by default on this platform. Thanks to ''Jan Andres''. {{Issue|919}}
+* [[Plugin DBI|DBI plugin]]: A warning mentioning the snmp plugin has been corrected. Thanks to ''Vincent Bernat''.
+* [[Plugin Network|Network plugin]]: Setting the <code>TimeToLive</code> option has been made more reliable. Thanks to ''Tim Laszlo''. {{Issue|654}}
+* [[Plugin OpenVPN|OpenVPN plugin]]: Avoid reporting errors when no client are connected. Thanks to [[User:Octo|Florian Forster]]. {{Issue|731}}
+* [[Plugin Notify_Email|Notify_Email plugin]]: The plugin isn't linked against libdl at build time anymore. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin ZFS_ARC|ZFS_ARC plugin]]: Avoid reporting errors about missing values on Solaris 10. Thanks to ''Jan Andres''. {{Issue|919}}
 
 
 [[Category:Version 5.3]]

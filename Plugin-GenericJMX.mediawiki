@@ -8,14 +8,14 @@
   | License={{MIT License}}
   | Manpage={{Manpage|collectd-java|5|genericjmx_plugin}}
 }}
-The '''GenericJMX plugin''' reads ''Managed Beans'' (MBeans) from an ''MBeanServer'' using JMX. The plugin is written in Java and requires the [[Plugin:Java|Java plugin]] to function.
+The '''GenericJMX plugin''' reads ''Managed Beans'' (MBeans) from an ''MBeanServer'' using JMX. The plugin is written in Java and requires the [[Plugin Java|Java plugin]] to function.
 
 The ''Java Management Extensions'' (JMX) is a generic framework to provide and query various management information. The interface is used by the ''Java Virtual Machine'' (JVM) to provide information about the memory used, threads and so on. These basic performance values can therefore be collected for every Java process without any support in the Java process itself.
 
 Advanced Java processes can use the JMX interface to provide performance information themselves. The ''Apache Tomcat'' application server, for example, provides information on the number of requests processed, the number of bytes sent, processing time, and thread counts.
 
 == Synopsis ==
-{{See|[[Plugin:GenericJMX/Config]]}}
+{{See|[[Plugin GenericJMX/Config]]}}
 
  <Plugin "java">
    # required JVM argument is the classpath
@@ -50,7 +50,7 @@ Advanced Java processes can use the JMX interface to provide performance informa
 
 == Configuration ==
 
-The configuration of the ''GenericJMX plugin'' consists of two blocks: ''MBean'' blocks that define a mapping of MBean attributes to the ''“types”'' used by ''collectd'', and ''Connection'' blocks which define the parameters needed to connect to an ''MBeanServer'' and what data to collect. The configuration of the [[Plugin:SNMP|SNMP plugin]] is similar in nature, in case you know it.
+The configuration of the ''GenericJMX plugin'' consists of two blocks: ''MBean'' blocks that define a mapping of MBean attributes to the ''“types”'' used by ''collectd'', and ''Connection'' blocks which define the parameters needed to connect to an ''MBeanServer'' and what data to collect. The configuration of the [[Plugin SNMP|SNMP plugin]] is similar in nature, in case you know it.
 
 === MBean blocks ===
 
@@ -93,11 +93,11 @@ The following graphs have been collected using the example configuration availab
 == Dependencies ==
 
 * ''Java''
-* [[Plugin:Java|Java plugin]]
+* [[Plugin Java|Java plugin]]
 
 == See also ==
 
-* [[Plugin:GenericJMX/Config]]
+* [[Plugin GenericJMX/Config]]
 * http://java.sun.com/javase/technologies/core/mntr-mgmt/javamanagement/
 
 [[Category:Plugins]]

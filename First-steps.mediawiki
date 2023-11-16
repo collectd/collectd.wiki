@@ -56,11 +56,11 @@ For each plugin, there is a <code>LoadPlugin</code> line in the configuration. A
 
 * Lines commented out with two hash characters ("##") belong to plugins that have ''not'' been built. Commenting these lines in will result in an error, because the plugin does not exist.
 * The <code>LoadPlugin</code> lines commented out using one hash character ("#") belong to plugins that have been built. You can comment them in&nbsp;/ out as you wish.
-* By default the following plugins are ''enabled'': [[Plugin:CPU|CPU]], [[Plugin:Interface|Interface]], [[Plugin:Load|Load]], and [[Plugin:Memory|Memory]].
+* By default the following plugins are ''enabled'': [[Plugin CPU|CPU]], [[Plugin Interface|Interface]], [[Plugin Load|Load]], and [[Plugin Memory|Memory]].
  
-By default exactly one write plugin is enabled. The first plugin available will be taken in this order: [[Plugin:RRDtool|RRDtool]], [[Plugin:Network|Network]], [[Plugin:CSV|CSV]].
+By default exactly one write plugin is enabled. The first plugin available will be taken in this order: [[Plugin RRDtool|RRDtool]], [[Plugin Network|Network]], [[Plugin CSV|CSV]].
 
-Likewise only one log plugin is enabled. If available, the [[Plugin:SysLog|SysLog]] plugin will be enabled, otherwise the [[Plugin:LogFile|LogFile]] plugin is used.
+Likewise only one log plugin is enabled. If available, the [[Plugin SysLog|SysLog]] plugin will be enabled, otherwise the [[Plugin LogFile|LogFile]] plugin is used.
 
 If you installed a '''binary package''', the package vendor has hopefully enabled only a small number of standard plugins. Please see the binary package's documentation to find out which other plugins are included and can be enabled. There's a wiki page containing a [[Table of Plugins|table of all plugins]].
 
@@ -73,37 +73,37 @@ The following is a list of the very basic plugins and a short description:
       <th>Description</th>
     </tr>
     <tr>
-      <td>[[Plugin:LogFile|LogFile]]</td>
+      <td>[[Plugin LogFile|LogFile]]</td>
      <td>logging</td>
      <td>Writes log messages to a file or standard output</td>
    </tr>
   <tr>
-     <td>[[Plugin:SysLog|SysLog]]</td>
+     <td>[[Plugin SysLog|SysLog]]</td>
      <td>logging</td>
      <td>Writes debug and status information to syslog.</td>
    </tr>
    <tr>
-     <td>[[Plugin:RRDtool|RRDtool]]</td>
+     <td>[[Plugin RRDtool|RRDtool]]</td>
      <td>output</td>
      <td>Writes data to RRD files</td>
    </tr>
    <tr>
-     <td>[[Plugin:CSV|CSV]]</td>
+     <td>[[Plugin CSV|CSV]]</td>
      <td>output</td>
      <td>Writes data to CSV files</td>
    </tr>
    <tr>
-     <td>[[Plugin:CPU|CPU]]</td>
+     <td>[[Plugin CPU|CPU]]</td>
      <td>input</td>
      <td>Collects CPU usage</td>
    </tr>
    <tr>
-     <td>[[Plugin:Memory|Memory]]</td>
+     <td>[[Plugin Memory|Memory]]</td>
      <td>input</td>
      <td>Collects memory usage</td>
    </tr>
    <tr>
-     <td>[[Plugin:Interface|Interface]]</td>
+     <td>[[Plugin Interface|Interface]]</td>
      <td>input</td>
      <td>Collects traffic of network interfaces</td>
    </tr>
@@ -115,7 +115,7 @@ The [[Interval]] setting controls how often values are read. You should set this
 
 To have the daemon resolve the local ''fully qualified host-name'' (FQDN) and use this as the name of the current instance, set the [[FQDNLookup]] option to ''true''. The system's host-name must be set correctly for this to work. Using this method is recommended.
 
-Some plugins take an additional configuration. Of interest here are the [[Plugin:LogFile|LogFile]] and [[Plugin:RRDtool|RRDtool]] plugins. Before setting anything explicitly, please read the relevant part of the {{Manpage|collectd.conf|5}} manpage. There are ''no'' undocumented options. The [[Plugin:RRDtool|RRDtool]] plugin is especially prone of mis-configuration, please read the manual page especially careful when configuring this plugin.
+Some plugins take an additional configuration. Of interest here are the [[Plugin LogFile|LogFile]] and [[Plugin RRDtool|RRDtool]] plugins. Before setting anything explicitly, please read the relevant part of the {{Manpage|collectd.conf|5}} manpage. There are ''no'' undocumented options. The [[Plugin RRDtool|RRDtool]] plugin is especially prone of mis-configuration, please read the manual page especially careful when configuring this plugin.
 
 = Starting the daemon =
 

@@ -43,7 +43,7 @@ Counts the number of processes associated with a certain VServer.
 
 === System load ===
 
-System load of a guest. This is identical to the values collected by the [[Plugin:Load|Load]] plugin, but representing a guest system, not the host system.
+System load of a guest. This is identical to the values collected by the [[Plugin Load|Load]] plugin, but representing a guest system, not the host system.
 
 ==== Example graph ====
 

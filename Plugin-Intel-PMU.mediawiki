@@ -16,7 +16,7 @@ Performance counters are CPU hardware registers that count hardware events such 
 For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_intel_pmu}} manual page.
 
 == Synopsis ==
-{{See|[[Plugin:Intel_PMU/Config]]}}
+{{See|[[Plugin Intel_PMU/Config]]}}
  <Plugin intel_pmu>
     ReportHardwareCacheEvents true
     ReportKernelPMUEvents true
@@ -548,7 +548,7 @@ Instructions (counter) corresponding to perf metric PERF_COUNT_HW_INSTRUCTIONS.
 
 == See also ==
 
-* [[Plugin:Intel_PMU/tests]]
+* [[Plugin Intel_PMU/tests]]
 * [https://wiki.opnfv.org/display/fastpath/PMU PMU plugin high level design document]
 
 [[Category:Plugins]]

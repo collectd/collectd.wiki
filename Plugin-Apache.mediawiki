@@ -47,7 +47,7 @@ Details of the configuration can be found in the {{Manpage|collectd.conf|5|plugi
 
 == See also ==
 
-* [[Plugin:cURL|cURL plugin]]
+* [[Plugin cURL|cURL plugin]]
 
 == Dependencies ==
 

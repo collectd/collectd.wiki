@@ -10,9 +10,9 @@
 }}
 The '''E-Mail plugin''' opens a UNIX domain socket and starts accepting connections on that socket. Clients can connect to this socket and submit statistics about email messages. A sample plugin for [http://spamassassin.apache.org/ SpamAssassin] can be found in <code>contrib/SpamAssassin/</code>.
 
-Use of this plugin is <strong>deprecated</strong>. If you want to submit statistics to the daemon, for example about email messages, please use the [[Plugin:UnixSock|UnixSock]] plugin instead.
+Use of this plugin is <strong>deprecated</strong>. If you want to submit statistics to the daemon, for example about email messages, please use the [[Plugin UnixSock|UnixSock]] plugin instead.
 
-Unfortunately most <em>mail transfer agents</em> (MTAs, also often inaccurately called "mail servers") do not offer an interface to get some statistics out of them. You can, however, use the [[Plugin:Tail|Tail]] plugin to get statistics such as "number of rejected mails per second" out of the log files. Other information, such as the current queue length, may be acquired by the [[Plugin:FileCount|FileCount]] plugin.
+Unfortunately most <em>mail transfer agents</em> (MTAs, also often inaccurately called "mail servers") do not offer an interface to get some statistics out of them. You can, however, use the [[Plugin Tail|Tail]] plugin to get statistics such as "number of rejected mails per second" out of the log files. Other information, such as the current queue length, may be acquired by the [[Plugin FileCount|FileCount]] plugin.
 
 == Synopsis ==
 
@@ -34,7 +34,7 @@ Unfortunately most <em>mail transfer agents</em> (MTAs, also often inaccurately 
 == See also ==
 
 * [http://spamassassin.apache.org/ SpamAssassin]
-* [[Plugin:UnixSock|UnixSock plugin]]
+* [[Plugin UnixSock|UnixSock plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:E-mail}}

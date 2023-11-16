@@ -29,13 +29,13 @@ There are four built-in targets. Plugins may provide additional targets, but you
 [[Image:Chain Cache Flow.png|thumb|Illustration how values are passed through the chains and are inserted into the value cache.]]
 The two chains currently available are called <em>"pre-cache chain"</em> and <em>"post-cache chain"</em>. To understand their difference, it's crucial to know how collectd's global cache is used.
 
-There is one [[global cache]] in collectd into which, by default, all values are inserted. This cached value is used to convert counter values to a rate, for example to the <code>StoreRates</code> option of the [[Plugin:CSV|CSV]] plugin. The cache is especially important for the [[Plugin:UnixSock|UnixSock]] plugin, which uses it to handle the <code>LISTVAL</code> and <code>GETVAL</code> commands (see [[Plain text protocol]]).
+There is one [[global cache]] in collectd into which, by default, all values are inserted. This cached value is used to convert counter values to a rate, for example to the <code>StoreRates</code> option of the [[Plugin CSV|CSV]] plugin. The cache is especially important for the [[Plugin UnixSock|UnixSock]] plugin, which uses it to handle the <code>LISTVAL</code> and <code>GETVAL</code> commands (see [[Plain text protocol]]).
 
 Using this filtering mechanism, you can rename values. If you want to do this, you should do it <strong>before</strong> the values are added to the cache. Doing otherwise will result in weird behavior with plugins that use the cache.
 
 Other filters in a chain may use the cache themselves. If you put such a rule before the value has been added to the cache, the rule may end up working with the rate from the previous round.
 
-Last but not least, if you chose to ignore values, the behavior of the [[Plugin:UnixSock|UnixSock]] plugin depends on the chain you put such a rule in, too. If the ignore statement is reached in the pre-cache chain, the value will not be written to any files and also the [[Plugin:UnixSock|UnixSock]] plugin will not report it. If the statement is in the post-cache chain, the value may not be written to disk, but programs using the UNIX domain socket will still be able to use it, e.&nbsp;g. ''collectd-nagios'' ({{Manpage|collectd-nagios|1}}).
+Last but not least, if you chose to ignore values, the behavior of the [[Plugin UnixSock|UnixSock]] plugin depends on the chain you put such a rule in, too. If the ignore statement is reached in the pre-cache chain, the value will not be written to any files and also the [[Plugin UnixSock|UnixSock]] plugin will not report it. If the statement is in the post-cache chain, the value may not be written to disk, but programs using the UNIX domain socket will still be able to use it, e.&nbsp;g. ''collectd-nagios'' ({{Manpage|collectd-nagios|1}}).
 
 The actual names of the pre-cache and post-cache chains depends on the following configuration options:
 

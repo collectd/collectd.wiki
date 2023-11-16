@@ -1,4 +1,4 @@
-Now that we have a C-based [[Plugin:Redis|Redis plugin]] (it queries information about the server), how would we go about storing ''collectd'' metrics in a Redis database? A first version of a [[Plugin:Write Redis|Write Redis plugin]] is available from {{GitBranch|ff/redis}}, in case you want to try different schemata for yourself.
+Now that we have a C-based [[Plugin Redis|Redis plugin]] (it queries information about the server), how would we go about storing ''collectd'' metrics in a Redis database? A first version of a [[Plugin Write Redis|Write Redis plugin]] is available from {{GitBranch|ff/redis}}, in case you want to try different schemata for yourself.
 
 == Problem description ==
 
@@ -6,7 +6,7 @@ Now that we have a C-based [[Plugin:Redis|Redis plugin]] (it queries information
 
 For each identifier data will be received / written periodically. The standard update-interval is ten seconds, so there will be between ten and 10,000 updates per second.
 
-Usually the problem isn't the ''amount'' of data to be written (1–2&nbsp;MByte/s) but the quasi random access pattern that results from updating the appropriate files on disk. The de-facto standard method for storing data, the [[Plugin:RRDtool|RRDtool plugin]], has this problem ''a lot'', see [[Inside the RRDtool plugin]].
+Usually the problem isn't the ''amount'' of data to be written (1–2&nbsp;MByte/s) but the quasi random access pattern that results from updating the appropriate files on disk. The de-facto standard method for storing data, the [[Plugin RRDtool|RRDtool plugin]], has this problem ''a lot'', see [[Inside the RRDtool plugin]].
 
 Consumers (graphing [[front-end]]s) want to use an identifier and a time-range to query all values in that range to draw a graph of the performance in the requested interval.
 
@@ -78,7 +78,7 @@ Jason D:
 
 Would anyone else find value in supporting pub/sub? We currently use the write_http output plugin to send metrics to an aggregator service (which in turn feeds them to Graphite). Unfortunately we have performance issues with that plugin and would just as soon write out to Redis (which is also consumed by said aggregator).
 
-* Have you considered the [[Plugin:AMQP|AMQP plugin]]? It should do pubsub very efficiently and flexible. —[[User:Octo|octo]] 06:48, 10 August 2012 (UTC)
+* Have you considered the [[Plugin AMQP|AMQP plugin]]? It should do pubsub very efficiently and flexible. —[[User:Octo|octo]] 06:48, 10 August 2012 (UTC)
 
 Goran:
 

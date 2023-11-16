@@ -86,8 +86,8 @@ That makes assembling single message from multiple log lines quite easy. Utility
 == Caveats ==
 
 == See also ==
-* [[Plugin:logparser/config]]
-* [[Plugin:logparser/tests]]
+* [[Plugin logparser/config]]
+* [[Plugin logparser/tests]]
 * [https://wiki.opnfv.org/display/fastpath/Logparser+plugin+HLD Logparser high level design document]
 * [https://github.com/collectd/collectd/pull/3045 PR and discussion on github]
 

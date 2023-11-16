@@ -26,7 +26,7 @@ Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#pl
 == See also ==
 
 * [[Inside the RRDtool plugin]]
-* [[Plugin:RRDCacheD|RRDCacheD plugin]]
+* [[Plugin RRDCacheD|RRDCacheD plugin]]
 
 == Dependencies ==
 

@@ -56,7 +56,7 @@ Finally, users comfortable with compiling their own versions from scratch may wa
 
 * [http://code.google.com/p/redis/ Redis project page] on ''Google Project Hosting''.
 * [http://code.google.com/p/credis/ Credis project page] on ''Google Project Hosting''.
-* [[Plugin:exec-redis.sh]]
+* [[Plugin exec-redis.sh]]
 
 {{DEFAULTSORT:Redis}}
 [[Category:Plugins]]

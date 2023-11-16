@@ -1,6 +1,6 @@
-If you're collecting performance data for more than just one host, you probably want to have the data in one central place instead of having it spread out over potentially hundreds of servers. That's exactly what the [[Plugin:Network|Network]] plugin is there for. All the configuration options are documented in the {{Manpage|collectd.conf|5|plugin_network}} manual page.
+If you're collecting performance data for more than just one host, you probably want to have the data in one central place instead of having it spread out over potentially hundreds of servers. That's exactly what the [[Plugin Network|Network]] plugin is there for. All the configuration options are documented in the {{Manpage|collectd.conf|5|plugin_network}} manual page.
 
-collectd's [[Plugin:Network|Network]] plugin implements some very sophisticated features. We'll start with some simple examples and work our way up to the technically interesting setups. Since the statistics are collected on one host and stored on another host, the communication is unidirectional, i.&nbsp;e. one-way only. In the following we will call the process which is collecting the statistics (e.&nbsp;g. by reading a file in <code>/proc</code>) and sending them to another host the <em>"client"</em>, while the process listening on a socket, receiving and storing the values is called the <em>"server"</em>.
+collectd's [[Plugin Network|Network]] plugin implements some very sophisticated features. We'll start with some simple examples and work our way up to the technically interesting setups. Since the statistics are collected on one host and stored on another host, the communication is unidirectional, i.&nbsp;e. one-way only. In the following we will call the process which is collecting the statistics (e.&nbsp;g. by reading a file in <code>/proc</code>) and sending them to another host the <em>"client"</em>, while the process listening on a socket, receiving and storing the values is called the <em>"server"</em>.
 
 == Basic unicast setup ==
 
@@ -8,7 +8,7 @@ The most common and easiest setup is where you have one "server" and a bunch of 
 
 === The server ===
 
-On the server you need to load the <em>Network</em> plugin, a plugin to store the data somewhere (the most common plugin to do that is the [[Plugin:RRDtool|RRDtool plugin]]) and a plugin to handle log-messages, i.e. either the [[Plugin:LogFile|LogFile plugin]] or the [[Plugin:SysLog|SysLog plugin]]:
+On the server you need to load the <em>Network</em> plugin, a plugin to store the data somewhere (the most common plugin to do that is the [[Plugin RRDtool|RRDtool plugin]]) and a plugin to handle log-messages, i.e. either the [[Plugin LogFile|LogFile plugin]] or the [[Plugin SysLog|SysLog plugin]]:
 
  # Server
  LoadPlugin "logfile"
@@ -24,7 +24,7 @@ The <em>Network</em> plugin now needs to be told that it should be receiving dat
 
 === The clients ===
 
-On the clients the <em>Network</em> plugin needs to be loaded, too. The output plugin (in our example that's the <em>RRDtool</em> plugin) does not need to be loaded. But you'll need some plugins that actually collect some data. In this example we'll use the [[Plugin:CPU|CPU]] and [[Plugin:Memory|Memory]] plugins as examples for plugins which collect data.
+On the clients the <em>Network</em> plugin needs to be loaded, too. The output plugin (in our example that's the <em>RRDtool</em> plugin) does not need to be loaded. But you'll need some plugins that actually collect some data. In this example we'll use the [[Plugin CPU|CPU]] and [[Plugin Memory|Memory]] plugins as examples for plugins which collect data.
 
  # Client
  LoadPlugin "logfile"
@@ -93,7 +93,7 @@ If you need to listen on more than just one interface, or you want to subscribe 
 
 == Cryptographic setup ==
 
-Starting with [[version 4.7]] the [[Plugin:Network|Network plugin]] provides the possibility to cryptographically sign or encrypt the network traffic. This makes it (hopefully) impossible for an unauthorized person to send forged network packets and, in case of encrypted traffic, read the data being sent. The library used is GnuPG's ''libgcrypt'' which is available for many platforms.
+Starting with [[version 4.7]] the [[Plugin Network|Network plugin]] provides the possibility to cryptographically sign or encrypt the network traffic. This makes it (hopefully) impossible for an unauthorized person to send forged network packets and, in case of encrypted traffic, read the data being sent. The library used is GnuPG's ''libgcrypt'' which is available for many platforms.
 
 === Server setup ===
 
@@ -214,7 +214,7 @@ Of course, you can use the above setting to translate between IPv4 and IPv6, or 
  </Plugin>
 
 == Collectd as a transport layer ==
-Building on the idea of using a proxy, you can also write to a ''collectd'' server, and then from the server register a write plugin such as the [[Plugin:Write Redis|Write Redis plugin]] or the [[Plugin:Write MongoDB|Write MongoDB plugin]] to store the data. This gives you some access control as only the ''collectd'' ''servers'' will need database access. Furthermore, the dependencies of ''collectd'' ''client'' instances are reduced.
+Building on the idea of using a proxy, you can also write to a ''collectd'' server, and then from the server register a write plugin such as the [[Plugin Write Redis|Write Redis plugin]] or the [[Plugin Write MongoDB|Write MongoDB plugin]] to store the data. This gives you some access control as only the ''collectd'' ''servers'' will need database access. Furthermore, the dependencies of ''collectd'' ''client'' instances are reduced.
 
 [[Category:Documentation]]
 [[Category:Configuration]]

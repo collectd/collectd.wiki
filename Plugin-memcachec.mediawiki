@@ -8,7 +8,7 @@
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_memcachec}}
 }}
-The '''memcachec plugin''' connects to a ''memcached'' server, queries one or more given ''pages'' and parses the returned data according to user specification.  The ''matches'' used are similar to the matches used in the [[Plugin:cURL|cURL]] and [[Plugin:Tail|Tail]] plugins.
+The '''memcachec plugin''' connects to a ''memcached'' server, queries one or more given ''pages'' and parses the returned data according to user specification.  The ''matches'' used are similar to the matches used in the [[Plugin cURL|cURL]] and [[Plugin Tail|Tail]] plugins.
 
 == Synopsis ==
 
@@ -35,7 +35,7 @@ The '''memcachec plugin''' connects to a ''memcached'' server, queries one or mo
 
 == See also ==
 
-* [[Plugin:memcached|memcached plugin]]
+* [[Plugin memcached|memcached plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Memcachec}}

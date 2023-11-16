@@ -146,8 +146,8 @@ A common requirement is the ability to direct selected metrics toward the 'write
 == See also ==
 
 * [[Plain text protocol]]
-* [[Plugin:Exec|Exec plugin]]
-* [[Plugin:UnixSock|UnixSock plugin]]
+* [[Plugin Exec|Exec plugin]]
+* [[Plugin UnixSock|UnixSock plugin]]
 * [https://ssc-serv.com/write_http.shtml Write HTTP plugin] of [[SSC Serv]], which is compatible to collectd's implementation.
 
 [[Category:Plugins]]

@@ -8,7 +8,7 @@
   | License={{GPLv2+}}
   | Manpage=''n/a''
 }}
-The '''haproxy.rb plugin''' connects to the load balancing software ''HAproxy'' and requests status output. It parses the output and dispatches statistics (traffic, sessions) to ''collectd''. The plugin is written by ''Ryan Schlesinger'' in ''Ruby'' and is used via the [[Plugin:Exec|Exec plugin]].
+The '''haproxy.rb plugin''' connects to the load balancing software ''HAproxy'' and requests status output. It parses the output and dispatches statistics (traffic, sessions) to ''collectd''. The plugin is written by ''Ryan Schlesinger'' in ''Ruby'' and is used via the [[Plugin Exec|Exec plugin]].
 
 == Synopsis ==
 
@@ -29,7 +29,7 @@ The '''haproxy.rb plugin''' connects to the load balancing software ''HAproxy'' 
 == Dependencies ==
 
 * ''Ruby''
-* [[Plugin:Exec|Exec plugin]]
+* [[Plugin Exec|Exec plugin]]
 
 == External links ==
 

@@ -79,7 +79,7 @@ If a ''routing key'' has been configured, the data sent to the broker will alway
 * <code>collectd.example/collectd/org.cpu.0.cpu.idle</code>
 * <code>collectd.example/collectd/org.memory..memory.used</code>
 
-The routing key specified in ''Subscribe'' blocks is copied into automatically created bindings. How this ''routing key'' is evaluated depends on the type of exchange the queue is bound to. In case of a ''topic'' exchange, you can use wildcards to select only certain values. The following example requests only [[Plugin:CPU|cpu statistics]] from the exchange:
+The routing key specified in ''Subscribe'' blocks is copied into automatically created bindings. How this ''routing key'' is evaluated depends on the type of exchange the queue is bound to. In case of a ''topic'' exchange, you can use wildcards to select only certain values. The following example requests only [[Plugin CPU|cpu statistics]] from the exchange:
 * <code>collectd.*.cpu.#</code>
 
 == Dependencies ==

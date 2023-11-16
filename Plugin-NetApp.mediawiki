@@ -10,7 +10,7 @@
 }}
 The '''NetApp plugin''' is a read plugin that connects to a ''NetApp'' storage system and queries various performance values from the system. Queried values include used&nbsp;/ free disk space, read and write operations, network&nbsp;IO, and CPU utilization.
 
-The plugin uses ''libnetapp'', a library provided by ''NetApp, Inc.'', to connect to one or more filers and receive information. This way information is available that isn't provided via [[Plugin:SNMP|SNMP]], for example snapshot statistics. Due to a wide variety of available statistics, it is possible to control very fine-grained which information to collect using the configuration. Each group of statistics can be collected in a separate interval, so that free / used disk space can be collected less often than, say, CPU utilization.
+The plugin uses ''libnetapp'', a library provided by ''NetApp, Inc.'', to connect to one or more filers and receive information. This way information is available that isn't provided via [[Plugin SNMP|SNMP]], for example snapshot statistics. Due to a wide variety of available statistics, it is possible to control very fine-grained which information to collect using the configuration. Each group of statistics can be collected in a separate interval, so that free / used disk space can be collected less often than, say, CPU utilization.
 
 The plugin was written in 2009 by ''Sven Trenkel'' for the ''noris network AG'' and licensed under the ''MIT license''.
 
@@ -120,8 +120,8 @@ This is an example configuration that has to be done on the filer before collect
 
 * [http://www.netapp.com/ NetApp, Inc.]
 * [http://communities.netapp.com/docs/DOC-1110 Download and documentation for libnetapp] (NetApp community account required)
-* [[Plugin:DF|DF plugin]]
-* [[Plugin:Disk|Disk plugin]]
+* [[Plugin DF|DF plugin]]
+* [[Plugin Disk|Disk plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Netapp}}

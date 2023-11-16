@@ -45,7 +45,7 @@ done
 
 == Configuration ==
 
-Configure the [[Plugin:Exec|Exec plugin]]:
+Configure the [[Plugin Exec|Exec plugin]]:
  <Plugin exec>
  	Exec nobody "/etc/collectd/redis.sh"
  </Plugin>
@@ -62,8 +62,8 @@ Configure the [[Plugin:Exec|Exec plugin]]:
 == See also ==
 
 * http://code.google.com/p/redis/<br />Homepage of ''Redis''
-* [[Plugin:Python|Python plugin]] based implementation at {{Github | user=powdahound | repository=redis-collectd-plugin}}.
-* C-based implementation at [[Plugin:Redis]].
+* [[Plugin Python|Python plugin]] based implementation at {{Github | user=powdahound | repository=redis-collectd-plugin}}.
+* C-based implementation at [[Plugin Redis]].
 
 [[Category:Exec Plugins]]
 {{DEFAULTSORT:Exec-munin.px}}

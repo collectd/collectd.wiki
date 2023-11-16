@@ -8,15 +8,15 @@ This file is not automatically generated and may thus be out of date from time t
 
 The following features have been implemented and will be released with the next minor version. You can check out our [[Git repository]] to test these features. They can be found in {{GitBranch|master}}. Any feedback and bug reports are welcome! 
 
-=== [[Plugin:Varnish|Varnish plugin]] ===
+=== [[Plugin Varnish|Varnish plugin]] ===
 
 ''Jérôme Renard'' has implemented a plugin which reads statistics from ''Varnish'', a caching proxy server for web applications. His code is available from {{Github | user=jeromer}}. —[[User:Octo|octo]] 11:17, 9 June 2010 (UTC)
 
-=== [[Plugin:Redis|Redis plugin]] ===
+=== [[Plugin Redis|Redis plugin]] ===
 
 A new ''Redis'' plugin has been written by ''Andrés J. Díaz''. It connects to one or more ''Redis'' databases and queries statistics such as commands received, memory allocated and connected clients. The code was merged into {{GitBranch|master}} on August&nbsp;17.
 
-==== [[Plugin:Write Redis|Write Redis plugin]] ====
+==== [[Plugin Write Redis|Write Redis plugin]] ====
 
 A plugin for writing ''collectd'' data to a Redis database was written by ''[[User:Octo|Florian Forster]]''. It was merged into {{GitBranch|master}} on August&nbsp;17.
 
@@ -25,7 +25,7 @@ A plugin for writing ''collectd'' data to a Redis database was written by ''[[Us
 ''Andrés J. Díaz'' has written a patch that introduces a global <code>timeout_g</code> variable rather than the hard-coded default (two). The patch has been sent to the mailing list on ''December 17, 2009''.
 * Available in {{GitBranch|master}} since August&nbsp;25. —[[User:Octo|octo]] 00:11, 4 November 2010 (UTC)
 
-=== [[Plugin:AMQP|AMQP plugin]] ===
+=== [[Plugin AMQP|AMQP plugin]] ===
 :→ {{Github | user=spahl | repository=collectd | branch=amqp}}, http://github.com/spahl/collectd/commits/amqp
 
 ''Sebastien Pahl'' has written a write plugin which sends values via the [http://www.amqp.org/ ''Advanced Message Queuing Protocol''] (AMQP). It is using ''librabbitmq'' to do so. The code is available from the [http://github.com/spahl/collectd/commits/amqp amqp branch] on ''github''.
@@ -33,11 +33,11 @@ A plugin for writing ''collectd'' data to a Redis database was written by ''[[Us
 * I've rebase the code to the ''master'' branch and contacted ''Sebastien'' for some feedback. —[[User:Octo|octo]] 13:26, 4 August 2010 (UTC)
 * Sending and receiving data via AMQP is now possible. Possible future todos:
 ** Use the ''parsetree'' interface of ''YAJL'' to parse received ''JSON'' data. Currently, the parsetree code has not yet been merged into YAJL's master branch.
-** Possibly rename the ''AMQP plugin'' to ''Write AMQP''. For consistency's sake it might be best to rename the [[Plugin:CSV|CSV plugin]], [[Plugin:RRDtool|RRDtool plugin]] and [[Plugin:RRDCacheD|RRDCacheD plugin]], too. —[[User:Octo|octo]] 06:55, 18 August 2010 (UTC)
+** Possibly rename the ''AMQP plugin'' to ''Write AMQP''. For consistency's sake it might be best to rename the [[Plugin CSV|CSV plugin]], [[Plugin RRDtool|RRDtool plugin]] and [[Plugin RRDCacheD|RRDCacheD plugin]], too. —[[User:Octo|octo]] 06:55, 18 August 2010 (UTC)
 *** No, since the AMQP plugin can send ''and'' receive values, renaming the plugin is not appropriate. —[[User:Octo|octo]] 20:43, 4 September 2010 (UTC)
 * Merged to {{GitBranch|master}}. Parsing JSON still not possible, though. —[[User:Octo|octo]] 08:42, 6 November 2010 (UTC)
 
-=== [[Plugin:LPAR|LPAR plugin]] ===
+=== [[Plugin LPAR|LPAR plugin]] ===
 
 ''Aurélien Reynaud'' has sent a patch for an ''Logical Partitions'' ''(LPAR)'' plugin to the mailing list on ''August&nbsp;10''. It collects information about the (a?) virtualization infrastructure of AIX. —[[User:Octo|octo]] 07:23, 18 August 2010 (UTC)
 * Merged to {{GitBranch|master}}. —[[User:Octo|octo]] 08:44, 6 November 2010 (UTC)
@@ -74,7 +74,7 @@ Write a library for the binary network protocol, so that external applications h
 * Sending plain and signed network packets is now possible. The code is available from {{GitBranch|ff/netlib}}. --[[User:Octo|octo]] 06:51, 18 August 2010 (UTC)
 * Sending encrypted packages is now possible, too. —[[User:Octo|octo]] 13:37, 19 August 2010 (UTC)
 
-=== [[Plugin:FreeSWITCH|FreeSWITCH]] plugin ===
+=== [[Plugin FreeSWITCH|FreeSWITCH]] plugin ===
 :''See also:'' {{Github|user=ldr|repository=collectd-freeswitch}}
 
 Plugin which connects to FreeSWITCH, a free IP-telephony software, issues commands periodically and parses the returned output. The plugin was originally written by ''Leon de Rooij'' and is currently available from {{GitBranch|ldr/freeswitch}}.
@@ -85,47 +85,47 @@ It'd be nice to match values by the meta data attached to it and to attach or re
 
 === Event infrastructure ===
 
-Add an <code>EVENT</code> command to the [[Plugin:UnixSock|UnixSock plugin]]. This command can be used to count events, such as page loads and the like. The goal is to make it possible for applications to implement statistics collection with the minimum of overhead. [[User:powdahound|powdahound]] is looking into it.
+Add an <code>EVENT</code> command to the [[Plugin UnixSock|UnixSock plugin]]. This command can be used to count events, such as page loads and the like. The goal is to make it possible for applications to implement statistics collection with the minimum of overhead. [[User:powdahound|powdahound]] is looking into it.
 
-=== [[Plugin:NetCmd|NetCmd plugin]] ===
+=== [[Plugin NetCmd|NetCmd plugin]] ===
 
-The [[Plugin:UnixSock|UnixSock plugin]] is limited to UNIX domain sockets. It'd be great if it was possible to access this infrastructure from remote hosts, for example for receiving values. Some initial code lives in {{GitBranch|ff/netcmd}} but isn't ready yet. The idea is basically to take the [[Plugin:UnixSock|UnixSock plugin]] and make it possible to use network sockets, too. Several people have expressed interest in picking that up, but so far no progress has been made. It's safest to keep development cycles short and provide many small patches as soon as possible.
+The [[Plugin UnixSock|UnixSock plugin]] is limited to UNIX domain sockets. It'd be great if it was possible to access this infrastructure from remote hosts, for example for receiving values. Some initial code lives in {{GitBranch|ff/netcmd}} but isn't ready yet. The idea is basically to take the [[Plugin UnixSock|UnixSock plugin]] and make it possible to use network sockets, too. Several people have expressed interest in picking that up, but so far no progress has been made. It's safest to keep development cycles short and provide many small patches as soon as possible.
 
-=== [[Plugin:Erlang|Erlang plugin]] ===
+=== [[Plugin Erlang|Erlang plugin]] ===
 
 [[User:Octo|octo]] is working on an Erlang plugin. The plugin implements a ''C-node'' which can communicate with Erlang processes using message-passing. The code is available in {{GitBranch|ff/erlang}}.
 
-=== InnoDB addon to [[Plugin:MySQL|MySQL plugin]] ===
+=== InnoDB addon to [[Plugin MySQL|MySQL plugin]] ===
 
-''Morten Hanshaugen'' is working on adding InnoDB statistics to the [[Plugin:MySQL|MySQL plugin]]. Last contact was on ''January&nbsp;27<sup>th</sup>'' via email.
+''Morten Hanshaugen'' is working on adding InnoDB statistics to the [[Plugin MySQL|MySQL plugin]]. Last contact was on ''January&nbsp;27<sup>th</sup>'' via email.
 
-=== [[Plugin:SNORT|SNORT plugin]] ===
+=== [[Plugin SNORT|SNORT plugin]] ===
 
 ''Benjamin Petrin'' is working on a plugin that will gather statistics from [http://www.snort.org/ ''SNORT''], an open source network intrusion prevention and detection system.
 
-=== [[Plugin:WPAR|WPAR plugin]] ===
+=== [[Plugin WPAR|WPAR plugin]] ===
 
 ''Manuel Luis Sanmartín Rozada'' has sent patches for a ''workload partitioning'' (WPAR) plugin for AIX to the [[mailing list]] on ''July 20th''. —[[User:Octo|octo]] 13:40, 4 August 2010 (UTC)
 
 The patches are now available from the {{Github|user=octo|repository=collectd|branch=ms/wpar}} branch on ''Github''. —[[User:Octo|octo]] 14:02, 4 August 2010 (UTC)
 
-=== [[Plugin:MongoDB|MongoDB plugin]] ===
+=== [[Plugin MongoDB|MongoDB plugin]] ===
 
 There's a ''MongoDB plugin'' by ''Ryan Cox'' available from {{Github|user=ryancox|repository=collectd}}. The changes have since been rebased to the {{Github | user=octo | repository=collectd | branch=rc/mongodb}} branch on ''Github''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
 
-=== [[Plugin:Write MongoDB|Write MongoDB plugin]] ===
+=== [[Plugin Write MongoDB|Write MongoDB plugin]] ===
 
 A write plugin for ''MongoDB'' has been developed by ''Akkarit Sangpetch''. The current version is available from the {{Github | user=octo | branch=as/mongodb}} branch on ''Gibhub''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
 
-=== [[Plugin:ZeroMQ|ZeroMQ plugin]] ===
+=== [[Plugin ZeroMQ|ZeroMQ plugin]] ===
 
 ''Julien Ammous'' is working on a communication plugin which uses ''ØMQ'' (aka. ''ZeroMQ'') as transport mechanism. Apparently it works, but it'd be great if it was merged with the {{GitBranch|ff/netlib}} (see: [[#Library for binary network protocol]]) before including it in ''master''. The code lives in the [https://github.com/schmurfy/collectd/tree/zeromq zeromq] branch on ''Github''. —[[User:Octo|octo]] 08:12, 5 November 2010 (UTC)
 
-=== [[Plugin:Lua|Lua plugin]] ===
+=== [[Plugin Lua|Lua plugin]] ===
 
 ''Julien Ammous'' started writing a plugin which will eventually allow users to write plugins in the scripting language ''Lua''. The code is available from {{GitBranch|ja/lua}} and {{Github| user=schmurfy | repository=collectd | branch=lua}}. —[[User:Octo|octo]] 08:02, 26 November 2010 (UTC)
 
-=== [[Plugin:Modbus|Modbus plugin]] ===
+=== [[Plugin Modbus|Modbus plugin]] ===
 
 ''Ivo De Decker'' has implemented a grouping feature for the <code>&lt;Data&nbsp;/&gt;</code> blocks of the ''Modbus plugin''. The code is available from {{GitBranch|id/modbus}}. Last contact in a private email on January&nbsp;12th, 2011. —[[User:Octo|octo]] 10:25, 14 January 2011 (UTC)
 
@@ -141,7 +141,7 @@ It might make (some) sense to implement a gearman worker plugin which receives N
 * Combine the two approaches by defining a default data-mapping and (maybe) let other mappings "inherit" from that.
 [[User:Tokkee|tokkee]] 10:40, 9 January 2013 (UTC)
 
-=== [[Plugin:LXC|LXC plugin]] ===
+=== [[Plugin LXC|LXC plugin]] ===
 
 ''François-Xavier Bourlet'' is working on a [http://lxc.sourceforge.net/ ''LXC''] plugin. LXC is a linux-specific containers implementation (à la OpenVZ) based on kernel cgroups and namespaces. The code is available from {{Github | user=dotcloud | repository=collectd}} on ''Github''.
 
@@ -151,7 +151,7 @@ It might make (some) sense to implement a gearman worker plugin which receives N
 
 The following is a list of ideas we had but so far nobody has stepped up to implement them. Feel free to add your own “cool stuff”&nbsp;:)
 
-=== [[Plugin:RRDtool|RRDtool]] plugin: Type-specific configuration ===
+=== [[Plugin RRDtool|RRDtool]] plugin: Type-specific configuration ===
 
 This would allow to keep interesting data longer and less interesting data only for a short time. Also seasonal data could be added. It's not reasonable to add seasonal data to all RRD files, because it operates on unconsolidated primary datapoints (thus taking up a lot of disk space) and you can't specify one seasonal period that fits all kinds of data. [http://mailman.verplant.org/pipermail/collectd/2007-June/001051.html A discussion of this feature] can be found in the mailinglist's archive.
 
@@ -191,7 +191,7 @@ Being able to [[Store To RDBMS|store values in an RDBMS]] would be nice. ''Bob C
 
 :''See also: http://github.com/bcotton/collectd_dbstore/tree/master''
 
-Starting with [[Version_5.2|version 5.2]], the [[Plugin:PostgreSQL|PostgreSQL plugin]] supports storing data in PostgreSQL. This has been done using a generic approach by letting the user specify the query that is used for storing a value-list and, thus, allowing arbitrary database layouts. See the manpage for details.
+Starting with [[Version_5.2|version 5.2]], the [[Plugin PostgreSQL|PostgreSQL plugin]] supports storing data in PostgreSQL. This has been done using a generic approach by letting the user specify the query that is used for storing a value-list and, thus, allowing arbitrary database layouts. See the manpage for details.
 
 === Query wprobe ===
 ''wprobe'' is a interface to query/manage wireless links, written by the guys over at [http://openwrt.org/ OpenWrt].
@@ -201,7 +201,7 @@ Starting with [[Version_5.2|version 5.2]], the [[Plugin:PostgreSQL|PostgreSQL pl
 
 [[User:Tokkee|Sebastian]] has suggested a <em>output_text</em> plugin that can write values to arbitrarily formatted (text-)files. See also: [[#perfmon_output]]
 
-=== [[Plugin:Apache|Apache]] plugin: Per virtualhost stats ===
+=== [[Plugin Apache|Apache]] plugin: Per virtualhost stats ===
 mod_watch gives access to stats like:
  domain.com 8190 539056 20965428 4813 4813 0 14.520 0 4286618408
  domain2.com 8190 539056 20965428 4813 4813 0 14.520 0 4286618408
@@ -222,16 +222,16 @@ A couple of plugins [[:Category:Plugins requiring privileges|require special pri
 Under Linux, a solution might be to use ''capabilities(7)'' to deal with this problem: Assign the ''collectd'' binary the permission to a certain capability, for example to open a raw socket. The plugin can then active this capability if needed. For example:
  setcap cap_net_raw=p $prefix/bin/collectd
 
-For other UNIXes, this solution is not applicable. In order to drop privileges in the traditional UNIX way, plugins such as the [[Plugin:Ping|Ping plugin]] would need to live in a separate process space, since it needs to open new sockets whenever the address of a pinged hostname changes.
+For other UNIXes, this solution is not applicable. In order to drop privileges in the traditional UNIX way, plugins such as the [[Plugin Ping|Ping plugin]] would need to live in a separate process space, since it needs to open new sockets whenever the address of a pinged hostname changes.
 
 Also see the discussion in [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=680660 Debian bug #680660].
 
 === Summarize CPU information ===
 
-Implement a configuration option in the [[Plugin:CPU|CPU plugin]], which allows to dispatch the ''sum'' of all CPUs, rather than information about individual CPUs. —[[User:Octo|octo]] 06:31, 7 December 2010 (UTC)
+Implement a configuration option in the [[Plugin CPU|CPU plugin]], which allows to dispatch the ''sum'' of all CPUs, rather than information about individual CPUs. —[[User:Octo|octo]] 06:31, 7 December 2010 (UTC)
 Please see patch http://mailman.verplant.org/pipermail/collectd/2011-March/004415.html
 
-Also see the generic approach provided by the [[Plugin:Aggregation|Aggregation plugin]].
+Also see the generic approach provided by the [[Plugin Aggregation|Aggregation plugin]].
 
 === CPU percent usage ===
 
@@ -243,7 +243,7 @@ Please see patch http://mailman.verplant.org/pipermail/collectd/2011-March/00441
 
 In many cases on one server runned many apcupsd on different tcp ports. Plugin should be able to poll many apcupsd.
 
-=== [[Plugin:Swap|Swap plugin]] ===
+=== [[Plugin Swap|Swap plugin]] ===
 
 ==== Linux ====
 
@@ -266,7 +266,7 @@ Support querying multiple data-sets; apply consolidation to selected data-sets. 
 
 Also see the ideas / discussion on [[Collectd-nagios]].
 
-=== [[Plugin:NTPd|NTPd]] ===
+=== [[Plugin NTPd|NTPd]] ===
 It'd be great to be able to see only the declared peer instead of all peer (declared and candidate). 
 Actually we can't see which server is declared as peer.
 

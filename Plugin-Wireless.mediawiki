@@ -20,7 +20,7 @@ The '''Wireless plugin''' collects signal quality, signal power and signal-to-no
 
 == See also ==
 
-* [[Plugin:MadWifi|MadWifi plugin]]
+* [[Plugin MadWifi|MadWifi plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Wireless}}

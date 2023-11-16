@@ -20,7 +20,7 @@ Being an abstraction layer, <em>libdbi</em> can connect to and talk with a varie
 * PostgreSQL
 * SQLite / SQLite3
 
-The configuration syntax of the <em>DBI</em>, [[Plugin:Oracle|Oracle]], and [[Plugin:PostgreSQL|PostgreSQL]] plugins is very similar, because the configuration of those plugins is handled by the same module. Also, we tried to keep the syntax similar to that of the [[Plugin:SNMP|SNMP]] plugin. So if you use any of those plugins already, most of the following will look familiar.
+The configuration syntax of the <em>DBI</em>, [[Plugin Oracle|Oracle]], and [[Plugin PostgreSQL|PostgreSQL]] plugins is very similar, because the configuration of those plugins is handled by the same module. Also, we tried to keep the syntax similar to that of the [[Plugin SNMP|SNMP]] plugin. So if you use any of those plugins already, most of the following will look familiar.
 
 == Synopsis ==
 
@@ -81,8 +81,8 @@ The configuration syntax of the <em>DBI</em>, [[Plugin:Oracle|Oracle]], and [[Pl
 
 == See also ==
 
-* [[Plugin:Oracle|Oracle]] plugin
-* [[Plugin:PostgreSQL|PostgreSQL]] plugin
+* [[Plugin Oracle|Oracle]] plugin
+* [[Plugin PostgreSQL|PostgreSQL]] plugin
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Dbi}}

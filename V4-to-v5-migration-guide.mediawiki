@@ -6,7 +6,7 @@ If you use ''collectd'' in a client / server setup, we recommend to upgrade the 
 
 This step-by-step migration suggestion assumes you have one or more dedicated ''collectd'' servers writing [[RRD]] files. The objective is to upgrade the servers and minimizing the resulting gap in the collected data.
 * If you have only ''one server'':
-** Set up a second server identical to your production machine. You can use the <code>Forwarding</code> option of the [[Plugin:Network|Network plugin]] or a packet filter such as ''ip_tables'' to send a copy of the network traffic to your clone.
+** Set up a second server identical to your production machine. You can use the <code>Forwarding</code> option of the [[Plugin Network|Network plugin]] or a packet filter such as ''ip_tables'' to send a copy of the network traffic to your clone.
 * If you have ''two or more'' redundant servers:
 ** Enter a downtime for one server in the monitoring and remove it from the load balancing if the server is used to create graphs. Let it still receive and handle ''collectd'' traffic, though.
 * On this separate server:
@@ -34,7 +34,7 @@ This section details which changes you need to make to the configuration file.
 
 The default value for ''[[FQDNLookup]]'' has been changed. It used to be disabled by default and it's now enabled by default. You can use "<code>FQDNLookup&nbsp;false</code>" to configure the old default behavior. Enabling this option is recommended though.
 
-=== [[Plugin:Apache|Apache plugin]] ===
+=== [[Plugin Apache|Apache plugin]] ===
 
 The old configuration was suited for one webserver only. The new configuration (added in [[version 4.7]]) puts the same configuration options into <code>&lt;Instance&nbsp;/&gt;</code> blocks.
 
@@ -60,7 +60,7 @@ The string argument of the ''Instance'' blocks is used as the [[plugin instance]
 
 Versions [[Version 4.7|4.7]] through [[Version 4.10|4.10]] included backwards compatibility code for configurations without ''Instance'' blocks. This code has been removed in [[version 5.0]].
 
-=== [[Plugin:HDDTemp|HDDTemp plugin]] ===
+=== [[Plugin HDDTemp|HDDTemp plugin]] ===
 
 The ''TranslateDevicename'' configuration option has been removed.
 
@@ -98,7 +98,7 @@ The new behavior is to ''not'' translate device names, i.e. behave as if the opt
 
 If you used ''TranslateDevicename true'' or used the default behavior, you need to move the [[RRD]] files or rename the data by other means. If you used the recommended setting ''false'', you only need to remove this line from the config.
 
-=== [[Plugin:MySQL|MySQL plugin]] ===
+=== [[Plugin MySQL|MySQL plugin]] ===
 
 In order to support collecting information from multiple ''MySQL'' instances, the configuration options have been moved into <code>&lt;Database&nbsp;/&gt;</code> blocks.
 
@@ -126,17 +126,17 @@ In order to support collecting information from multiple ''MySQL'' instances, th
 
 The string argument of the ''Database'' block is used as [[plugin instance]]. The example above used an empty string ("") to mimic the old behavior.
 
-Please note that the old behavior was to use the globally configured hostname for all values submitted by the [[Plugin:MySQL|MySQL plugin]]. This changes with the ''Database'' blocks: When the hostname is not set, an empty string ("") or "localhost", the globally defined hostname will be used as before. If the option is set to any other string, it will be used in the dispatched data, too. You may need to rename existing data accordingly.
+Please note that the old behavior was to use the globally configured hostname for all values submitted by the [[Plugin MySQL|MySQL plugin]]. This changes with the ''Database'' blocks: When the hostname is not set, an empty string ("") or "localhost", the globally defined hostname will be used as before. If the option is set to any other string, it will be used in the dispatched data, too. You may need to rename existing data accordingly.
 
-=== [[Plugin:Network|Network plugin]] ===
+=== [[Plugin Network|Network plugin]] ===
 
-The default buffer size of the [[Plugin:Network|Network plugin]] has been increased from 1024&nbsp;byte to 1452&nbsp;byte. If you send data from a v5 client to a v4 server, not all data sent by the client will be received, leading to gaps in the graphs.
+The default buffer size of the [[Plugin Network|Network plugin]] has been increased from 1024&nbsp;byte to 1452&nbsp;byte. If you send data from a v5 client to a v4 server, not all data sent by the client will be received, leading to gaps in the graphs.
 
 For this and other reasons we strongly recommend to upgrade the server(s) first. If this is not an option for you, you should use the ''MaxPacketSize'' option (since [[version 4.8]]) on the server to increase the receive buffer size.
 
-=== [[Plugin:PostgreSQL|PostgreSQL plugin]] ===
+=== [[Plugin PostgreSQL|PostgreSQL plugin]] ===
 
-The ''PostgreSQL plugin'' has been changed so its configuration is as close as possible to the configuration of the [[Plugin:DBI|DBI]] and [[Plugin:Oracle|Oracle plugin]]s. The "new" configuration options are available since [[version 4.6]], so chances are you are already using them. Only legacy code has been removed.
+The ''PostgreSQL plugin'' has been changed so its configuration is as close as possible to the configuration of the [[Plugin DBI|DBI]] and [[Plugin Oracle|Oracle plugin]]s. The "new" configuration options are available since [[version 4.6]], so chances are you are already using them. Only legacy code has been removed.
 
 The changes are:
 * The ''Query'' option has been replaced by the ''Statement'' option.
@@ -288,9 +288,9 @@ The changes fall into three categories:
 :* <code>vmpage_io</code>
 : You can change the ''data source'' type using ''rrdtune(1)'':<source lang="bash">$ rrdtool tune $FILE --data-source-type value:DERIVE --minimum value:0 --maximum value:U</source>
 ; Multiple data sources have been split up
-: A few [[type]]s have multiple ''data sources'' which really don't belong in the same ''data set''. Sometimes, this seemed reasonable at first but proved to inflexible. The [[Plugin:DF|DF plugin]] for example used one type with "used" and "free" partition space, which seems okay at first sight. If you want to collect "reserved snapshot space" or "duplicate blocks", however, this seemingly simple metric becomes a lot more complicated.<br />[[Version 5.0]] corrects a couple of such mistakes. Affected plugins&nbsp;/ types are:
+: A few [[type]]s have multiple ''data sources'' which really don't belong in the same ''data set''. Sometimes, this seemed reasonable at first but proved to inflexible. The [[Plugin DF|DF plugin]] for example used one type with "used" and "free" partition space, which seems okay at first sight. If you want to collect "reserved snapshot space" or "duplicate blocks", however, this seemingly simple metric becomes a lot more complicated.<br />[[Version 5.0]] corrects a couple of such mistakes. Affected plugins&nbsp;/ types are:
 {| class="with_background" style="margin-left: 4em;"
-! colspan="3" | [[Plugin:DF|DF plugin]]
+! colspan="3" | [[Plugin DF|DF plugin]]
 |-
 | rowspan="2" style="border-right: none;" | df
 | rowspan="2" style="border-left: none;" | →
@@ -298,7 +298,7 @@ The changes fall into three categories:
 |-
 | df_complex-free
 |-
-! colspan="3" | [[Plugin:MySQL|MySQL plugin]]
+! colspan="3" | [[Plugin MySQL|MySQL plugin]]
 |-
 | rowspan="5" style="border-right: none;" | mysql_qcache
 | rowspan="5" style="border-left: none;" | →
@@ -322,7 +322,7 @@ The changes fall into three categories:
 |-
 | total_threads-created
 |-
-! colspan="3" | [[Plugin:ZFS ARC|ZFS ARC plugin]]
+! colspan="3" | [[Plugin ZFS ARC|ZFS ARC plugin]]
 |-
 | rowspan="4" style="border-right: none;" | arc_counts-''(hits/misses)''
 | rowspan="4" style="border-left: none;" | →
@@ -353,8 +353,8 @@ The changes fall into three categories:
 
 ; Plugin- / type-instance changes
 : The usage of the [[Identifier|plugin- and type-instance]] fields has not been 100&nbsp;% consequent. To clean up this misuse and avoid confusion about the concept in the future, the following plugins have been changes to stick to the recommended practice:
-:* The [[Plugin:DF|DF plugin]] used to store the mount point in the ''type instance''. It now uses the ''plugin instance'' instead.
-:* The [[Plugin:Interface|Interface plugin]] used to store the interface name in the ''type instance''. It now uses the ''plugin instance'' instead.
+:* The [[Plugin DF|DF plugin]] used to store the mount point in the ''type instance''. It now uses the ''plugin instance'' instead.
+:* The [[Plugin Interface|Interface plugin]] used to store the interface name in the ''type instance''. It now uses the ''plugin instance'' instead.
 
 === Migration script ===
 
@@ -383,11 +383,11 @@ You should use the {{GitFile|contrib/migrate-4-5.px}} script to convert [[RRD fi
 
 == Other ==
 
-=== [[Plugin:Exec|Exec plugin]] ===
+=== [[Plugin Exec|Exec plugin]] ===
 
 Since the ''Exec plugin'' was written before [[notification]]s were introduced in ''collectd'', it used to be possible to omit the [[Plain text protocol|<code>PUTVAL</code> command]] in the output generated by scripts. This backwards compatibility has been removed, i.e. you have to add "PUTVAL&nbsp;" to your script's output.
 
-=== [[Plugin:Perl|Perl plugin]] ===
+=== [[Plugin Perl|Perl plugin]] ===
 
 * The <code>plugin_flush_all</code> and <code>plugin_flush_one</code> functions have been removed. Use <code>plugin_flush</code> (available since [[version 4.5]]) instead.
 * Early versions of the ''Perl plugin'' expected the ''type'' as a separate argument to <code>plugin_dispatch_values</code>. Since [[version 4.4]] the preferred way to pass the type was inside the ''value list'' hashref. Code for the backwards compatibility has been removed.
