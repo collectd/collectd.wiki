@@ -1,4 +1,4 @@
-{{Example config|cURL-JSON}}
+This page contains some example configurations for the [[Plugin cURL-JSON|cURL-JSON plugin]]. This page is meant as a cookbook, so if you have a configuration for an aspect not handled here or a daemon not present, please feel free to add anything that's useful for you.
 
 == Cherokee webserver ==
 The ''Cherokee'' webserver exposes its statistics as [[JSON]] format which make easy to grab the values with collectd using the [[Plugin cURL-JSON|cURL-JSON plugin]].<br/>

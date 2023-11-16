@@ -1,4 +1,4 @@
-{{Example config|cURL-JSON}}
+This page contains some example configurations for the [[Plugin cURL-JSON|cURL-JSON plugin]]. This page is meant as a cookbook, so if you have a configuration for an aspect not handled here or a daemon not present, please feel free to add anything that's useful for you.
 
 You can use [[Plugin cURL-JSON|cURL-JSON plugin]] plugin to collect stats from php-fpm instances. The example of config is below.
 

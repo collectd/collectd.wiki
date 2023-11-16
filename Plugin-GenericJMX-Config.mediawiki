@@ -1,4 +1,4 @@
-{{Example config|GenericJMX}}
+This page contains some example configurations for the [[Plugin GenericJMX|GenericJMX plugin]]. This page is meant as a cookbook, so if you have a configuration for an aspect not handled here or a daemon not present, please feel free to add anything that's useful for you.
 
 These definitions are also available in the source code distribution as [https://github.com/collectd/collectd/blob/main/contrib/GenericJMX.conf contrib/GenericJMX.conf].
 

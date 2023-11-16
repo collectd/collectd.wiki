@@ -1,4 +1,4 @@
-{{Example config|Intel_PMU}}
+This page contains some example configurations for the [[Plugin Intel_PMU|Intel_PMU plugin]]. This page is meant as a cookbook, so if you have a configuration for an aspect not handled here or a daemon not present, please feel free to add anything that's useful for you.
 
 == Collect only HWCacheEvents ==
  <Plugin intel_pmu>
