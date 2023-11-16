@@ -148,6 +148,6 @@ Released on ''Saturday, November 27, 2010''.
 * [[Plugin Notify Email|Notify Email plugin]]: Concurrency problems have been fixed.
 * [[Plugin Python|Python plugin]]: Set <code>sys.argv</code>, since many scripts don't expect that it may not be set. Thanks to ''Sven Trenkel'' for the patch.
 * [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[RRD]] files.
-* {{Match|Value}}: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
+* [[Match Value|Value match]]: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
 
 [[Category:Version 4.9]]

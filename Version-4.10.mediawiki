@@ -37,7 +37,7 @@ The <code>ExcludeRegex</code> option has been implemented in the matching infras
 
 Plugin for reading values from ''Modbus'' enabled devices via Modbus/TCP. [[User:Octo|octo]] is working on it. The code lives in [https://github.com/collectd/collectd/tree/ff/modbus the <code>ff/modbus</code> branch].
 
-=== {{Match|RegEx}} ===
+=== [[Match RegEx|RegEx match]] ===
 
 The <code>Invert</code> option has been added by ''Schmurfy''.
 
@@ -76,7 +76,7 @@ Released on ''Saturday, May 01, 2010''.
 * [[Plugin Swap|Swap plugin]]: Support for Linux < 2.6 has been added. Thanks to ''Lorin Scraba'' for his patch.
 * [[Plugin Tail|Tail plugin]]: The new "ExcludeRegex" allows to easily exclude certain lines from the match. Thanks to ''Peter Warasin'' for his patch.
 * [[Plugin Write HTTP|Write HTTP plugin]]: The "StoreRates" option has been added. Thanks to ''Paul Sadauskas'' for his patch.
-* {{Match|RegEx}}: The "Invert" option has been added. Thanks to ''Julien Ammous'' for his patch.
+* [[Match RegEx|RegEx match]]: The "Invert" option has been added. Thanks to ''Julien Ammous'' for his patch.
 
 === Release 4.10.1 ===
 
@@ -109,6 +109,6 @@ Released on ''Saturday, November 27, 2010''.
 * [[Plugin Python|Python plugin]]: Set <code>sys.argv</code>, since many scripts don't expect that it may not be set. Thanks to ''Sven Trenkel'' for the patch.
 * [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[RRD]] files.
 * [[Plugin Swap|Swap plugin]]: A bug which lead to incorrect I/O values has been fixed.
-* {{Match|Value}}: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
+* [[Match Value|Value match]]: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
 
 [[Category:Version 4.10]]
