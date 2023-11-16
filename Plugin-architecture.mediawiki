@@ -86,7 +86,7 @@ For example code on how to handle the configuration tree see the source code of 
 
 === Initialization callbacks ===
 
-The init-function is used to set up a plugin. It is first called after the configuration file has been read (i.e. all calls to the config-callbacks have been made) and before any calls to the read- and write-functions. However, for historical reasons, it may be called again during the lifetime of the process and plugins need to be written in a way to handle this gracefully. {{Issue|911}} is tracking work to change this, so that init functions are called only once, as one would expect.
+The init-function is used to set up a plugin. It is first called after the configuration file has been read (i.e. all calls to the config-callbacks have been made) and before any calls to the read- and write-functions. However, for historical reasons, it may be called again during the lifetime of the process and plugins need to be written in a way to handle this gracefully. #911 is tracking work to change this, so that init functions are called only once, as one would expect.
 
 The callback function must have the following prototype:
 <source lang="c">

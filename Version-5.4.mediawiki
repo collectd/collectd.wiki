@@ -33,7 +33,7 @@ Released on ''Sunday, August 18<sup>th</sup>, 2013''.
 
 Released on ''Thursday, February 26<sup>th</sup> 2015''.
 
-* ''Build system:'' Numerous fixes. Thanks to ''Bjørn Nordbø'', ''Jim Radford'', ''KOMEDA Shinji'', ''Lauri Tirkkonen'', ''Manuel Luis Sanmartin Rozada'', [[User:Mfournier|Marc Fournier]], ''Rainer Müller'', ''Yoga Ramalingam'' and ''Yves Mettier''. {{Issue|326}}, {{Issue|373}}, {{Issue|653}}, {{Issue|828}}
+* ''Build system:'' Numerous fixes. Thanks to ''Bjørn Nordbø'', ''Jim Radford'', ''KOMEDA Shinji'', ''Lauri Tirkkonen'', ''Manuel Luis Sanmartin Rozada'', [[User:Mfournier|Marc Fournier]], ''Rainer Müller'', ''Yoga Ramalingam'' and ''Yves Mettier''. #326, #373, #653, #828
 * ''collectd:'' A use-after-free has been fixed in the <code>parse_value()</code> function. Thanks to ''Matthias Urlichs''.
 * ''collectd:'' Fix carriage return sign in types_list Thanks to [[User:Mfournier|Marc Fournier]] and ''@NsLib''.
 * ''collectd:'' Fix programming error in {{GitFile|src/configfile.c}} Thanks to ''Wilfried Goesgens''.
@@ -42,35 +42,35 @@ Released on ''Thursday, February 26<sup>th</sup> 2015''.
 * ''collectd:'' Spelling and grammar of error messages have been fixed. Thanks to ''Katelyn Perry'' and ''Tim Laszlo''.
 * ''collectdctl:'' Fixed buffering issues which caused trouble on AIX and Solaris. Thanks to ''Yoga Ramalingam''.
 * ''Documentation:'' Details and example about multi-instance filterchain targets have been added. Thanks to [[User:Mfournier|Marc Fournier]].
-* ''Documentation:'' The <code>CollectStatistics</code> option of the [[Plugin RRDCacheD|RRDCacheD plugin]] has been documented. Thanks to ''Micha Krause''. {{Issue|907}}
+* ''Documentation:'' The <code>CollectStatistics</code> option of the [[Plugin RRDCacheD|RRDCacheD plugin]] has been documented. Thanks to ''Micha Krause''. #907
 * ''Documentation:'' The [[Plugin Write Redis|Write Redis plugin]] has been documented. Thanks to [[User:Mfournier|Marc Fournier]].
 * ''Documentation:'' The <code>GraphiteSeparateInstances</code> and <code>GraphiteAlwaysAppendDS</code> options of the [[Plugin AMQP|AMQP plugin]] have been documented. Thanks to [[User:Mfournier|Marc Fournier]].
-* ''Documentation:'' Documentation of the <code>AutoLoadPlugin</code> option has been improved. Thanks to [[User:Octo|Florian Forster]]. {{Issue|715}}
-* [[Plugin Aggregation|Aggregation plugin]]: <code>utils_vl_lookup</code>: A race when creating user objects has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]]. {{Issue|535}}
-* [[Plugin CPU|CPU plugin]]: Temperature code for Mac&nbsp;OS&nbsp;X has been removed. Thanks to [[User:Octo|Florian Forster]] and [[User:Mfournier|Marc Fournier]]. {{Issue|22}}
+* ''Documentation:'' Documentation of the <code>AutoLoadPlugin</code> option has been improved. Thanks to [[User:Octo|Florian Forster]]. #715
+* [[Plugin Aggregation|Aggregation plugin]]: <code>utils_vl_lookup</code>: A race when creating user objects has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]]. #535
+* [[Plugin CPU|CPU plugin]]: Temperature code for Mac&nbsp;OS&nbsp;X has been removed. Thanks to [[User:Octo|Florian Forster]] and [[User:Mfournier|Marc Fournier]]. #22
 * [[Plugin cURL|cURL]], [[Plugin cURL-JSON|cURL-JSON]], [[Plugin cURL-XML|cURL-XML]] and [[Plugin Write HTTP|Write HTTP]] plugins: Call <code>curl_global_init()</code> in the plugins' <code>init()</code> callback. Thanks to ''Jeremy Katz''.
-* [[Plugin cURL|cURL]] and [[Plugin memcachec|memcachec]] plugins: Fix calculation of gauge, average, minimum and maximum. Previously, they were calculated from the start of the daemon, which is not the documented behavior. Thanks to [[User:Octo|Florian Forster]]. {{Issue|663}}
-* [[Plugin cURL-JSON|cURL-JSON plugin]]: A bug, which triggered when two URLs with a long common prefix were configured, was fixed. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|582}}
-* [[Plugin DBI|DBI plugin]]: Compatibility with new versions of ''libdbi'' has been restored. Thanks to [[User:Octo|Florian Forster]]. {{Issue|950}}
-* [[Plugin Exec|Exec]], [[Plugin UnixSock|UnixSock]] plugins: Fix parsing of the <code>time</code> option of the <code>PUTNOTIF</code> command. Thanks to ''Adrian Miron''. {{Issue|477}}
-* [[Plugin IPMI|IPMI plugin]]: A conflict with the [[Plugin Java|Java plugin]] over the <code>SIGUSR2</code> signal has been fixed. Thanks to ''Vincent Bernat''. {{Issue|114}}
+* [[Plugin cURL|cURL]] and [[Plugin memcachec|memcachec]] plugins: Fix calculation of gauge, average, minimum and maximum. Previously, they were calculated from the start of the daemon, which is not the documented behavior. Thanks to [[User:Octo|Florian Forster]]. #663
+* [[Plugin cURL-JSON|cURL-JSON plugin]]: A bug, which triggered when two URLs with a long common prefix were configured, was fixed. Thanks to [[User:Mfournier|Marc Fournier]]. #582
+* [[Plugin DBI|DBI plugin]]: Compatibility with new versions of ''libdbi'' has been restored. Thanks to [[User:Octo|Florian Forster]]. #950
+* [[Plugin Exec|Exec]], [[Plugin UnixSock|UnixSock]] plugins: Fix parsing of the <code>time</code> option of the <code>PUTNOTIF</code> command. Thanks to ''Adrian Miron''. #477
+* [[Plugin IPMI|IPMI plugin]]: A conflict with the [[Plugin Java|Java plugin]] over the <code>SIGUSR2</code> signal has been fixed. Thanks to ''Vincent Bernat''. #114
 * [[Plugin Java|Java plugin]]: Conversion from Java's time representation to collectd's representation has been fixed. Thanks to ''Manuel Luis Sanmartín Rozada''.
 * [[Plugin Java|Java plugin]]: Make sure <code>cjni_thread_detach()</code> is called on all paths. Thanks to [[User:Octo|Florian Forster]].
 * [[Plugin LogFile|LogFile]] and [[Plugin SysLog|SysLog]] plugins: Avoid total silence in case of a misconfiguration. Thanks to [[User:Mfournier|Marc Fournier]] and ''Wilfried Goesgens''.
-* [[Plugin Network|Network plugin]]: Support for recent versions of ''gcrypt'' has been added. Thanks to ''Vincent Bernat''. {{Issue|632}}
-* [[Plugin Network|Network plugin]]: Robustness of the client connecting behavior has been improved. Thanks to [[User:Octo|Florian Forster]]. {{Issue|627}}
-* [[Plugin Python|Python plugin]]: Don't create empty <code>meta_data_t</code> objects. Thanks to [[User:Octo|Florian Forster]]. {{Issue|716}}
+* [[Plugin Network|Network plugin]]: Support for recent versions of ''gcrypt'' has been added. Thanks to ''Vincent Bernat''. #632
+* [[Plugin Network|Network plugin]]: Robustness of the client connecting behavior has been improved. Thanks to [[User:Octo|Florian Forster]]. #627
+* [[Plugin Python|Python plugin]]: Don't create empty <code>meta_data_t</code> objects. Thanks to [[User:Octo|Florian Forster]]. #716
 * [[Plugin Python|Python plugin]]: Fix Py list length check in <code>cpy_build_meta()</code>. Thanks to ''Yoga Ramalingam''.
 * [[Plugin Python|Python plugin]]: The <code>interval</code> member was fixed to export seconds as a double. Thanks to ''Justin Burnham''.
-* [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: A memory leak when creating RRD files has been fixed. Thanks to ''Yves Mettier''. {{Issue|661}}
-* [[Plugin SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [[User:Mfournier|Marc Fournier]] and ''Pierre-Yves Ritschard''. {{Issue|610}}, {{Issue|804}}
-* [[Plugin StatsD|StatsD plugin]]: Support for samplerates in timer metrics was added. Thanks to ''John Leach''. {{Issue|461}}
-* [[Plugin Swap|Swap plugin]]: Fix behavior under ''OpenVZ'' by making <code>cached</code> optional. Thanks to [[User:Octo|Florian Forster]]. {{Issue|733}}
+* [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: A memory leak when creating RRD files has been fixed. Thanks to ''Yves Mettier''. #661
+* [[Plugin SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [[User:Mfournier|Marc Fournier]] and ''Pierre-Yves Ritschard''. #610, #804
+* [[Plugin StatsD|StatsD plugin]]: Support for samplerates in timer metrics was added. Thanks to ''John Leach''. #461
+* [[Plugin Swap|Swap plugin]]: Fix behavior under ''OpenVZ'' by making <code>cached</code> optional. Thanks to [[User:Octo|Florian Forster]]. #733
 * [[Plugin Threshold|Threshold plugin]]: Population of the <code>time</code> field in notifications has been added. Thanks to ''Manuel Luis Sanmartín Rozada''.
 * [[Plugin libvirt|libvirt plugin]]: Only gather stats for running domains. Thanks to ''Ruben Kerkhof''.
 * [[Plugin LVM|LVM plugin]]: An issue with ''Volume Groups'' (VGs) without ''Logical Volumes'' (LVs) has been fixed. Thanks to ''Jan Kundrát''.
 * [[Plugin Write Graphite|Write Graphite plugin]]: Escape characters not supported by Graphite. Thanks to ''Pierre-Yves Ritschard'' and [[User:Mfournier|Marc Fournier]].
-* [[Plugin Write HTTP|Write HTTP plugin]]: Make callback names context-dependent. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|821}}
+* [[Plugin Write HTTP|Write HTTP plugin]]: Make callback names context-dependent. Thanks to [[User:Mfournier|Marc Fournier]]. #821
 * [[Plugin Write Redis|Write Redis plugin]]: A formatting bug, which resulted in totally unusable numbers being transmitted to Redis, was fixed. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin Write Riemann|Write Riemann plugin]]: Receive acknowledge message when using TCP. Thanks to ''John-John Tedro''.
 
@@ -80,10 +80,10 @@ Released on ''Tuesday, July 26<sup>th</sup> 2016''.
 
 * ''Build system:'' A deprecation warning has been removed. Thanks to [[User:Octo|Florian Forster]].
 * ''Build system:'' An ordering issue when build the AMQP plugin was corrected. Thanks to ''Shahul Hameed''.
-* ''Build system:'' Building the gmond plugin against recent libganglia versions has been added. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1129}}
-* ''Build system:'' <code>collectd-tg</code> now builds on AIX. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|542}}
+* ''Build system:'' Building the gmond plugin against recent libganglia versions has been added. Thanks to [[User:Mfournier|Marc Fournier]]. #1129
+* ''Build system:'' <code>collectd-tg</code> now builds on AIX. Thanks to ''Manuel Luis Sanmartín Rozada''. #542
 * ''Build system:'' <code>version-gen.sh</code> portablility was improved. Thanks to [[User:Mfournier|Marc Fournier]] and ''Ruben Kerkhof''.
-* ''Build system:'' Compiling utils_dns.c on Solaris has beed fixed. Thanks to ''Yves Mettier'', ''Dagobert Michelsen'' and [[User:Octo|Florian Forster]]. {{Issue|348}}
+* ''Build system:'' Compiling utils_dns.c on Solaris has beed fixed. Thanks to ''Yves Mettier'', ''Dagobert Michelsen'' and [[User:Octo|Florian Forster]]. #348
 * ''Build system:'' Default JDK detection got improved. Thanks to ''Ruben Kerkhof'' and [[User:Mfournier|Marc Fournier]].
 * ''Build system:'' Detection and handling of ''librrd'' 1.6 and later has been fixed. Thanks to ''Ruben Kerkhof''.
 * ''Build system:'' notify_email build options got corrected to make it build on non-GNU libc systems. Thanks to [[User:Mfournier|Marc Fournier]].
@@ -91,72 +91,72 @@ Released on ''Tuesday, July 26<sup>th</sup> 2016''.
 * ''Build system:'' The <code>make distcheck</code> target was fixed to properly handle java build artifacts. Thanks to [[User:Octo|Florian Forster]].
 * ''Build system:'' The configure script got fixed to work properly when called with <code>CC="gcc -Wall -Werror"</code> . Thanks to [[User:Mfournier|Marc Fournier]].
 * ''Build system:'' The configure script will now fail if pkg-config isn't available. Thanks to ''Ruben Kerkhof''.
-* ''Build system:'' The users plugin now builds properly on Solaris when libstatgrab is available. Thanks to ''Dagobert Michelsen''. {{Issue|1061}}
+* ''Build system:'' The users plugin now builds properly on Solaris when libstatgrab is available. Thanks to ''Dagobert Michelsen''. #1061
 * ''Build system:'' Various fixes have been done to improve library detection on FreeBSD. Thanks to ''Ruben Kerkhof''.
-* ''collectd2html:'' Several perl errors have been corrected. Thanks to ''Ruud van Melick''. {{Issue|1103}}
-* ''collectd:'' A global gauge format-string is now used to avoid loss of precision. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1039}}
-* ''collectd:'' A race condition at plugin initialization time was fixed. Thanks to ''Jan Andres''. {{Issue|1316}}
-* ''collectd:'' Autoloading now properly sets plugin context, allowing plugins to determine the interval. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1069}}
-* ''collectd:'' Empty <code>Plugin</code> blocks are now supported by the configuration file parser. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|1035}}
+* ''collectd2html:'' Several perl errors have been corrected. Thanks to ''Ruud van Melick''. #1103
+* ''collectd:'' A global gauge format-string is now used to avoid loss of precision. Thanks to [[User:Octo|Florian Forster]]. #1039
+* ''collectd:'' A race condition at plugin initialization time was fixed. Thanks to ''Jan Andres''. #1316
+* ''collectd:'' Autoloading now properly sets plugin context, allowing plugins to determine the interval. Thanks to [[User:Octo|Florian Forster]]. #1069
+* ''collectd:'' Empty <code>Plugin</code> blocks are now supported by the configuration file parser. Thanks to ''Manuel Luis Sanmartín Rozada''. #1035
 * ''collectd:'' The address of the ''Free Software Foundation'' has been fixed in GPL license headers. Thanks to ''Ruben Kerkhof''.
-* ''collectd:'' Writing to a closed TCP socket is now properly handled. Thanks to ''Tamás Földesi''. {{Issue|1104}}
-* ''Documentation:'' iptables plugin: IPv6 configuration option has been added to the collectd.conf(5) manpage. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1496}}
-* [[Plugin AMQP|AMQP plugin]]: The plugin was fixed to build against librabbitmq 0.6.0. Thanks to ''Remi Collet''. {{Issue|1008}}
+* ''collectd:'' Writing to a closed TCP socket is now properly handled. Thanks to ''Tamás Földesi''. #1104
+* ''Documentation:'' iptables plugin: IPv6 configuration option has been added to the collectd.conf(5) manpage. Thanks to [[User:Mfournier|Marc Fournier]]. #1496
+* [[Plugin AMQP|AMQP plugin]]: The plugin was fixed to build against librabbitmq 0.6.0. Thanks to ''Remi Collet''. #1008
 * [[Plugin Apache|Apache plugin]]: A warning about a possible misconfiguration has been added. Thanks to [[User:Mfournier|Marc Fournier]].
-* [[Plugin Apache|Apache plugin]]: The plugin was extended to parse the whole response, required to support Apache versions greater than 2.4.17. Thanks to [[User:Mfournier|Marc Fournier]] and [[User:Octo|Florian Forster]]. {{Issue|1170}}, {{Issue|1343}}
-* [[Plugin APC UPS|APC UPS plugin]]: Log messages are now prefixed with the plugin name. Thanks to ''Sergey''. {{Issue|1329}}
-* [[Plugin Bind|Bind plugin]]: The type_instance now gets properly sanitized. Thanks to ''Thomas Kho''. {{Issue|992}}
-* [[Plugin CPU|CPU plugin]]: Error messages on MacOSX have been improved. Thanks to [[User:Octo|Florian Forster]]. {{Issue|22}}
+* [[Plugin Apache|Apache plugin]]: The plugin was extended to parse the whole response, required to support Apache versions greater than 2.4.17. Thanks to [[User:Mfournier|Marc Fournier]] and [[User:Octo|Florian Forster]]. #1170, #1343
+* [[Plugin APC UPS|APC UPS plugin]]: Log messages are now prefixed with the plugin name. Thanks to ''Sergey''. #1329
+* [[Plugin Bind|Bind plugin]]: The type_instance now gets properly sanitized. Thanks to ''Thomas Kho''. #992
+* [[Plugin CPU|CPU plugin]]: Error messages on MacOSX have been improved. Thanks to [[User:Octo|Florian Forster]]. #22
 * [[Plugin cURL|cURL plugin]]: A typo in an error message got corrected. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin cURL|cURL]], [[Plugin cURL-JSON|cURL-JSON]] and [[Plugin cURL-XML|cURL-XML]] plugins: A memory leak when allocating more memory fails has been fixed. Thanks to ''Brandon Arp''.
-* [[Plugin DF|DF plugin]]: An bug preventing filesystems which don't report inodes such as btrfs has been corrected. Thanks to ''Marek Becka''. {{Issue|1096}}
-* [[Plugin DF|DF plugin]]: Duplicate entries are no longer reported twice. Thanks to ''Stefan Brüns'' and [[User:Octo|Florian Forster]]. {{Issue|1402}}
-* [[Plugin DF|DF plugin]]: Legacy code for skipping "rootfs" mount points has been removed. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1402}}
+* [[Plugin DF|DF plugin]]: An bug preventing filesystems which don't report inodes such as btrfs has been corrected. Thanks to ''Marek Becka''. #1096
+* [[Plugin DF|DF plugin]]: Duplicate entries are no longer reported twice. Thanks to ''Stefan Brüns'' and [[User:Octo|Florian Forster]]. #1402
+* [[Plugin DF|DF plugin]]: Legacy code for skipping "rootfs" mount points has been removed. Thanks to [[User:Mfournier|Marc Fournier]]. #1402
 * [[Plugin DF|DF plugin]]: Legacy references to the <code>ReportReserved</code> option have been removed. Thanks to [[User:Mfournier|Marc Fournier]].
-* [[Plugin DF|DF plugin]]: Reading the mtab now uses a reentrant function when possible. Thanks to ''Ruben Kerkhof''. {{Issue|1163}}
-* [[Plugin Ethstat|Ethstat plugin]]: Code to strip leading whitespace from device names. This works around an issue in the ''VMXNet3'' driver. Thanks to ''Thomas Guthmann''. {{Issue|1059}}
-* [[Plugin Exec|Exec plugin]]: A file descriptor leak when the plugin is configured to run as a non-existing user was corrected. Thanks to ''Gautam BT'' and [[User:Mfournier|Marc Fournier]]. {{Issue|762}}
+* [[Plugin DF|DF plugin]]: Reading the mtab now uses a reentrant function when possible. Thanks to ''Ruben Kerkhof''. #1163
+* [[Plugin Ethstat|Ethstat plugin]]: Code to strip leading whitespace from device names. This works around an issue in the ''VMXNet3'' driver. Thanks to ''Thomas Guthmann''. #1059
+* [[Plugin Exec|Exec plugin]]: A file descriptor leak when the plugin is configured to run as a non-existing user was corrected. Thanks to ''Gautam BT'' and [[User:Mfournier|Marc Fournier]]. #762
 * [[Plugin Exec|Exec plugin]]: A problem in the error handling of an ''fdopen()'' failure has been fixed. Thanks to @ciomaire.
 * [[Plugin Interface|Interface plugin]]: Documentation about regular expressions in the ignore list has been added. Thanks to ''Jakub Jankowski''.
-* [[Plugin IRQ|IRQ plugin]]: The <code>FIQ</code> line is now skipped as it doesn't contain any counter. Thanks to ''Ruben Kerkhof''. {{Issue|971}}
+* [[Plugin IRQ|IRQ plugin]]: The <code>FIQ</code> line is now skipped as it doesn't contain any counter. Thanks to ''Ruben Kerkhof''. #971
 * [[Plugin Modbus|Modbus plugin]]: The debug output has been disabled by default. It is now only enabled when building with <code>--enable-debug</code>. Thanks to ''Eric Sandeen'' and [[User:Mfournier|Marc Fournier]].
-* [[Plugin MongoDB|MongoDB plugin]]: A memory leak has been fixed and some adaptations to the current API of the ''mongo-c-driver'' have been made. Thanks to [[User:Octo|Florian Forster]]. {{Issue|956}}
-* [[Plugin Network|Network plugin]]: A check for the initialization of secure memory has been added. Previously, failure to initialize this memory was ignored. Thanks to @yujokang. {{Issue|1665}}
+* [[Plugin MongoDB|MongoDB plugin]]: A memory leak has been fixed and some adaptations to the current API of the ''mongo-c-driver'' have been made. Thanks to [[User:Octo|Florian Forster]]. #956
+* [[Plugin Network|Network plugin]]: A check for the initialization of secure memory has been added. Previously, failure to initialize this memory was ignored. Thanks to @yujokang. #1665
 * [[Plugin Network|Network plugin]]: A heap overflow has been fixed in the server code. This issue can be triggered remotely and is potentially exploitable. Thanks to ''Emilien Gaspar''. CVE-2016-6254
-* [[Plugin Network|Network plugin]]: The TimeToLive option handling was made more robust. Thanks to ''Tim Laszlo''. {{Issue|654}}
+* [[Plugin Network|Network plugin]]: The TimeToLive option handling was made more robust. Thanks to ''Tim Laszlo''. #654
 * [[Plugin NTPd|NTPd plugin]]: Documentation about the required "mode&nbsp;7" has been added. Thanks to ''Jakub Jankowski''.
-* [[Plugin NTPd|NTPd plugin]]: Reporting of <code>time_offset-loop</code> was corrected to match the values from ntpq/ntpdc. Thanks to ''Pierre Fersing'' and [[User:Octo|Florian Forster]]. {{Issue|1300}}
-* [[Plugin OpenVPN|OpenVPN plugin]]: The plugin was fixe to avoid signaling an error when no clients were connected. Thanks to [[User:Octo|Florian Forster]]. {{Issue|731}}
-* [[Plugin Perl|Perl plugin]]: Init callbacks have been changed to run essentially single-threaded to avoid race conditions by init functions which create additional threads. Thanks to ''Pavel Rochnyack''. {{Issue|1706}}
+* [[Plugin NTPd|NTPd plugin]]: Reporting of <code>time_offset-loop</code> was corrected to match the values from ntpq/ntpdc. Thanks to ''Pierre Fersing'' and [[User:Octo|Florian Forster]]. #1300
+* [[Plugin OpenVPN|OpenVPN plugin]]: The plugin was fixe to avoid signaling an error when no clients were connected. Thanks to [[User:Octo|Florian Forster]]. #731
+* [[Plugin Perl|Perl plugin]]: Init callbacks have been changed to run essentially single-threaded to avoid race conditions by init functions which create additional threads. Thanks to ''Pavel Rochnyack''. #1706
 * [[Plugin PF|PF plugin]] and [[Plugin DNS|DNS plugin]]: These plugins have been fixed to build properly on OpenBSD again. Thanks to ''Ruben Kerkhof''.
 * [[Plugin Processes|Processes plugin]]: A compilation error on systems without <code>regex.h</code> has been fixed. Thanks to ''Corey Kosak''.
 * [[Plugin Processes|Processes plugin]]: A memory leak on Solaris has been fixed. Thanks to ''Jim Quinn''.
-* [[Plugin Processes|Processes plugin]] and [[Plugin Swap|Swap plugin]]: These plugins have been corrected to also work inside FreeBSD jails. Thanks to ''biancalana''. {{Issue|1019}}
-* [[Plugin Processes|Processes plugin]]: A warning about too long process names has been added. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1284}}
-* [[Plugin Processes|Processes plugin]]: Process counting on the FreeBSD and OpenBSD platforms has been fixed. Thanks to ''Herve COMMOWICK''. {{Issue|1298}}
-* [[Plugin Processes|Processes plugin]]: The plugin was fixed to work properly on Solaris. Thanks to ''Jan Andres''. {{Issue|919}}
-* [[Plugin Python|Python plugin]]: A double-free bug got fixed. Thanks to ''Sven Trenkel''. {{Issue|1285}}
-* [[Plugin RRDtool|RRDtool plugin]]: A race condition leading to corrupt RRD file creation has been fixed. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|1031}}
-* [[Plugin SNMP|SNMP plugin]]: The <code>Gauge32</code> signedness was corrected to match RFC1902. Thanks to ''Nathan Ward''. {{Issue|1325}}
-* [[Plugin StatsD|StatsD plugin]]: A deadlock on plugin shutdown has been fixed. Thanks to ''Pavel Rochnyack'' {{Issue|1703}}
-* [[Plugin StatsD|StatsD plugin]]: A memory leak was corrected. Thanks to [[User:Octo|Florian Forster]]. {{Issue|997}}
+* [[Plugin Processes|Processes plugin]] and [[Plugin Swap|Swap plugin]]: These plugins have been corrected to also work inside FreeBSD jails. Thanks to ''biancalana''. #1019
+* [[Plugin Processes|Processes plugin]]: A warning about too long process names has been added. Thanks to [[User:Mfournier|Marc Fournier]]. #1284
+* [[Plugin Processes|Processes plugin]]: Process counting on the FreeBSD and OpenBSD platforms has been fixed. Thanks to ''Herve COMMOWICK''. #1298
+* [[Plugin Processes|Processes plugin]]: The plugin was fixed to work properly on Solaris. Thanks to ''Jan Andres''. #919
+* [[Plugin Python|Python plugin]]: A double-free bug got fixed. Thanks to ''Sven Trenkel''. #1285
+* [[Plugin RRDtool|RRDtool plugin]]: A race condition leading to corrupt RRD file creation has been fixed. Thanks to ''Manuel Luis Sanmartín Rozada''. #1031
+* [[Plugin SNMP|SNMP plugin]]: The <code>Gauge32</code> signedness was corrected to match RFC1902. Thanks to ''Nathan Ward''. #1325
+* [[Plugin StatsD|StatsD plugin]]: A deadlock on plugin shutdown has been fixed. Thanks to ''Pavel Rochnyack'' #1703
+* [[Plugin StatsD|StatsD plugin]]: A memory leak was corrected. Thanks to [[User:Octo|Florian Forster]]. #997
 * [[Plugin StatsD|StatsD plugin]]: A symbol lookup error was fixed by properly linking the plugin against libm. Thanks to [[User:Octo|Florian Forster]].
-* [[Plugin StatsD|StatsD plugin]]: <code>utils_latency</code>: Support for including values above 1000 in percentile calculation has been added. Thanks to ''Yoga Ramalingam''. {{Issue|401}}
-* [[Plugin StatsD|StatsD plugin]]: <code>utils_latency</code>: Two division by zero error conditions have been corrected. Thanks to ''Wilfried Goesgens''. {{Issue|655}}
-* [[Plugin StatsD|StatsD plugin]]: Counters absolute counts are now also reported. Thanks to ''Pierre-Yves Ritschard''. {{Issue|1311}}
-* [[Plugin StatsD|StatsD plugin]]: The plugin now emits NaN values when no timer event is recorded. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1038}},  {{Issue|1039}}
-* [[Plugin StatsD|StatsD plugin]]: The plugin was corrected to avoid crashing when negative timer values are submitted. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1131}}
-* [[Plugin Tail CSV|Tail CSV plugin]]: The plugin was fixed to work properly with multiple <code>Collect</code> options and a bug got fixed when no <code>TimeFrom</code> is specified. Thanks to ''Manuel Luis Sanmartín Rozada'' and [[User:Octo|Florian Forster]]. {{Issue|1032}}
-* [[Plugin TCPConns|TCPConns plugin]]: A memory leak was fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1074}}
-* [[Plugin TCPConns|TCPConns plugin]]: An bug causing collectd to enter an inifinite loop on OpenBSD was fixed. Thanks to ''Landry Breuil''. {{Issue|1094}}
-* [[Plugin Threshold|Threshold plugin]]: Threshold configuration blocks can now be defined in different files. Thanks to ''Michael Salmon''. {{Issue|551}}
-* [[Plugin vmem|vmem plugin]]: Support for pgsteal in recent Linux kernels has been added. Thanks to ''Jakub Jankowski''. {{Issue|1307}}
-* [[Plugin vmem|vmem plugin]]: The DSType for nr_dirtied and nr_written was corrected to report a derive. Thanks to ''Marek Becka''. {{Issue|1072}}
-* [[Plugin Write Graphite|Write Graphite plugin]]: Error handling when submitting metrics to the server is now more robust. Thanks to ''Sam Pointer''. {{Issue|1364}}
+* [[Plugin StatsD|StatsD plugin]]: <code>utils_latency</code>: Support for including values above 1000 in percentile calculation has been added. Thanks to ''Yoga Ramalingam''. #401
+* [[Plugin StatsD|StatsD plugin]]: <code>utils_latency</code>: Two division by zero error conditions have been corrected. Thanks to ''Wilfried Goesgens''. #655
+* [[Plugin StatsD|StatsD plugin]]: Counters absolute counts are now also reported. Thanks to ''Pierre-Yves Ritschard''. #1311
+* [[Plugin StatsD|StatsD plugin]]: The plugin now emits NaN values when no timer event is recorded. Thanks to [[User:Octo|Florian Forster]]. #1038,  #1039
+* [[Plugin StatsD|StatsD plugin]]: The plugin was corrected to avoid crashing when negative timer values are submitted. Thanks to [[User:Octo|Florian Forster]]. #1131
+* [[Plugin Tail CSV|Tail CSV plugin]]: The plugin was fixed to work properly with multiple <code>Collect</code> options and a bug got fixed when no <code>TimeFrom</code> is specified. Thanks to ''Manuel Luis Sanmartín Rozada'' and [[User:Octo|Florian Forster]]. #1032
+* [[Plugin TCPConns|TCPConns plugin]]: A memory leak was fixed. Thanks to [[User:Octo|Florian Forster]]. #1074
+* [[Plugin TCPConns|TCPConns plugin]]: An bug causing collectd to enter an inifinite loop on OpenBSD was fixed. Thanks to ''Landry Breuil''. #1094
+* [[Plugin Threshold|Threshold plugin]]: Threshold configuration blocks can now be defined in different files. Thanks to ''Michael Salmon''. #551
+* [[Plugin vmem|vmem plugin]]: Support for pgsteal in recent Linux kernels has been added. Thanks to ''Jakub Jankowski''. #1307
+* [[Plugin vmem|vmem plugin]]: The DSType for nr_dirtied and nr_written was corrected to report a derive. Thanks to ''Marek Becka''. #1072
+* [[Plugin Write Graphite|Write Graphite plugin]]: Error handling when submitting metrics to the server is now more robust. Thanks to ''Sam Pointer''. #1364
 * [[Plugin Write HTTP|Write HTTP plugin]]: Freeing of memory holding HTTP headers during shutdown has been fixed. Thanks to ''Tolga Ceylan''.
-* [[Plugin Write Redis|Write Redis plugin]]: Multi-Valued key was made easier to parse by adding a <code>|</code> character as a delimiter. Thanks to ''brianpkelly'' and [[User:Octo|Florian Forster]]. {{Issue|1070}}
+* [[Plugin Write Redis|Write Redis plugin]]: Multi-Valued key was made easier to parse by adding a <code>|</code> character as a delimiter. Thanks to ''brianpkelly'' and [[User:Octo|Florian Forster]]. #1070
 * [[Plugin Write Redis|Write Redis plugin]]: The timestamp format was corrected. Thanks to [[User:Octo|Florian Forster]].
-* [[Plugin ZFS ARC|ZFS ARC plugin]]: The plugin was will not emit warning about missing "l2_size" stats anymore. Thanks to ''Jan Andres''. {{Issue|919}}
+* [[Plugin ZFS ARC|ZFS ARC plugin]]: The plugin was will not emit warning about missing "l2_size" stats anymore. Thanks to ''Jan Andres''. #919
 * 152 patches have been applied to numerous plugins and core components, fixing various programming errors which were reported by scan-build, libasan, FBInfer, coverity-scan, clang and gcc-6: Thanks to ''Ruben Kerkhof'', [[User:Octo|Florian Forster]], [[User:Mfournier|Marc Fournier]], ''Corey Kosak'', ''Laurent'', ''Claudius Zingerli'' and ''Fabien Wernli''.
 
 [[Category:Version 5.4]]

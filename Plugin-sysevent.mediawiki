@@ -72,7 +72,7 @@ message matches this filter, it will be published.
 == See also ==
 
 * [https://wiki.opnfv.org/display/fastpath/Sysevent  High level design doc]
-* Pull request: {{Issue|2624}}
+* Pull request: #2624
 
 [[Category:Plugins]]
 {{DEFAULTSORT:procevent}}

@@ -60,7 +60,7 @@ In the case of either a matching process start or exit (in the listening thread)
 == See also ==
 
 * [https://wiki.opnfv.org/display/fastpath/Procevent  High level design doc]
-* Pull request: {{Issue|2623}}
+* Pull request: #2623
 
 [[Category:Plugins]]
 {{DEFAULTSORT:procevent}}
