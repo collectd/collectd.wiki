@@ -10,7 +10,7 @@ This version is currently supported.
 
 Released on ''Sunday, September 11<sup>th</sup> 2016''.
 
-* ''Build system:'' An option to to avoid building the {{Plugin|DF}} against XFS has been added. Thanks to ''Ruben Kerkhof''. {{Issue|1878}}
+* ''Build system:'' An option to to avoid building the [[Plugin:DF|DF plugin]] against XFS has been added. Thanks to ''Ruben Kerkhof''. {{Issue|1878}}
 * ''Build system:'' Autoconf ≥ 2.60, a C99-capable compiler and ''pkg-config'' are now required. Thanks to ''Ruben Kerkhof''.
 * ''Build system:'' Building with <code>-Werror</code> is now optional. Thanks to ''Ruben Kerkhof''. {{Issue|1222}}
 * ''Build system:'' Many compilation issues on non-Linux platforms have been fixed, leading to wider plugin support. Thanks to ''Ruben Kerkhof'', ''Dagobert Michelsen'', ''Havard Eidnes'' and ''Robert Viduya''.
@@ -22,79 +22,79 @@ Released on ''Sunday, September 11<sup>th</sup> 2016''.
 * ''collectd:'' The <code>-T</code> command line switch now reports more errors. Thanks to ''Corey Kosak''. {{Issue|1642}}
 * ''collectd:'' The max size of value list elements (<code>DATA_MAX_NAME_LEN</code>) has been doubled and is now configurable at build time. Thanks to ''Amy Lin'', [[User:Octo|Florian Forster]] and ''Radu Brumariu''. {{Issue|1120}}
 * ''Set target:'' The <code>MetaData</code> option has been added. Thanks to ''Yves Mettier'' and ''Kevin Bowling''. {{Issue|1106}}, {{Issue|1656}}, {{Issue|1913}}
-* {{Plugin|AMQP}}, {{Plugin|Write_HTTP}}, {{Plugin|Write_Kafka}}: Support for libyajl < 2 has been added. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|APC UPS}}: Parsing of end markers has been fixed. Thanks to [[User:Octo|Florian Forster]] {{Issue|617}}
-* {{Plugin|APC UPS}}: The <code>PersistentConnection</code> option has been added. Thanks to [[User:Octo|Florian Forster]] {{Issue|617}}
-* {{Plugin|Ceph}}, {{Plugin|DNS}}, {{Plugin|Exec}}, {{Plugin|IPTables}}, {{Plugin|Ping}}, {{Plugin|turbostat}}: When running unprivileged, these plugins will now warn about insuffiscient permissions or ''capabilities(7)''. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1530}}
-* {{Plugin|Chrony}}: This new plugin collects NTP data from the ''chrony'' NTP server. Thanks to ''Claudius Zingerli''. {{Issue|1548}}
-* {{Plugin|cpusleep}}: This new plugin measures time spent by CPU in deep sleep mode. Thanks to ''Rinigus''. {{Issue|1826}}
-* {{Plugin|CPU}}: The <code>ReportNumCpu</code> option has been added. Thanks to ''Fabien Wernli''.
-* {{Plugin|cURL}}, {{Plugin|cURL-JSON}}, {{Plugin|cURL-XML}}: The new <code>Statistics</code> reports various per-HTTP connection timers. Thanks to [[User:Tokkee|Sebastian Harl]]. {{Issue|1004}}
-* {{Plugin|DBI}}: The <code>Interval</code> option has been added to <code>Database</code> blocks. Thanks to ''Michal Bebjak''.
-* {{Plugin|Disk}}: Support for ''FreeBSD'' has been added. Thanks to ''Xin Li'', ''Brad Davis'', ''Ruben Kerfhof'' and ''Kevin Bowling''.
+* [[Plugin:AMQP|AMQP plugin]], [[Plugin:Write_HTTP|Write_HTTP plugin]], [[Plugin:Write_Kafka|Write_Kafka plugin]]: Support for libyajl < 2 has been added. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:APC UPS|APC UPS plugin]]: Parsing of end markers has been fixed. Thanks to [[User:Octo|Florian Forster]] {{Issue|617}}
+* [[Plugin:APC UPS|APC UPS plugin]]: The <code>PersistentConnection</code> option has been added. Thanks to [[User:Octo|Florian Forster]] {{Issue|617}}
+* [[Plugin:Ceph|Ceph plugin]], [[Plugin:DNS|DNS plugin]], [[Plugin:Exec|Exec plugin]], [[Plugin:IPTables|IPTables plugin]], [[Plugin:Ping|Ping plugin]], [[Plugin:turbostat|turbostat plugin]]: When running unprivileged, these plugins will now warn about insuffiscient permissions or ''capabilities(7)''. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1530}}
+* [[Plugin:Chrony|Chrony plugin]]: This new plugin collects NTP data from the ''chrony'' NTP server. Thanks to ''Claudius Zingerli''. {{Issue|1548}}
+* [[Plugin:cpusleep|cpusleep plugin]]: This new plugin measures time spent by CPU in deep sleep mode. Thanks to ''Rinigus''. {{Issue|1826}}
+* [[Plugin:CPU|CPU plugin]]: The <code>ReportNumCpu</code> option has been added. Thanks to ''Fabien Wernli''.
+* [[Plugin:cURL|cURL plugin]], [[Plugin:cURL-JSON|cURL-JSON plugin]], [[Plugin:cURL-XML|cURL-XML plugin]]: The new <code>Statistics</code> reports various per-HTTP connection timers. Thanks to [[User:Tokkee|Sebastian Harl]]. {{Issue|1004}}
+* [[Plugin:DBI|DBI plugin]]: The <code>Interval</code> option has been added to <code>Database</code> blocks. Thanks to ''Michal Bebjak''.
+* [[Plugin:Disk|Disk plugin]]: Support for ''FreeBSD'' has been added. Thanks to ''Xin Li'', ''Brad Davis'', ''Ruben Kerfhof'' and ''Kevin Bowling''.
 * [[Match:Empty Counter|Empty Counter match]]: Support for derives has been implemented. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1813}}
-* {{Plugin|GenericJMX}}: Support for TabularData and the <code>PluginName</code> option have been added. Thanks to ''David Crane''. {{Issue|1290}}, {{Issue|1291}}
-* {{Plugin|GPS}}: This new plugin reports the number of sattelites seen by and precision of a GPS receiver. Thanks to ''Nicolas Jourden''. {{Issue|1346}}
-* {{Plugin|gRPC}}: This new client and server plugin allows sending and receiving metrics using the gRPC protocol. Comparable to the {{Plugin|UnixSock}}, but using TCP and TLS. Thanks to [[User:Tokkee|Sebastian Harl]] and [[User:Octo|Florian Forster]].
-* {{Plugin|Interface}}: Reporting dropped packets has been added. Thanks to ''Marc Falzon''. {{Issue|1555}}
-* {{Plugin|Interface}}: The <code>ReportInactive</code> has been added, letting users skip inactive network interfaces. Thanks to ''Rinigus''. {{Issue|1791}}
-* {{Plugin|Interface}}: The new, Solaris-only <code>UniqueName</code> option has been added. Thanks to ''Yoga Ramalingam''. {{Issue|1416}}
-* {{Plugin|Lua}}: This new language binding allows writing plugins using the Lua programming language. Thanks to ''Julien Ammous'', [[User:Octo|Florian Forster]] and ''Ruben Kerkhof''.
-* {{Plugin|Memory}}: Reporting of ARC memory on Solaris has been added. Thanks to ''Brian ONeill''.
-* {{Plugin|MQTT}}: This new plugin sends metrics to and/or receives metrics from an MQTT broker. Thanks to ''Marc Falzon'', ''Jan-Piet Mens'', ''Nicholas Humfrey'' and [[User:Octo|Florian Forster]]. {{Issue|805}}, {{Issue|1124}}
-* {{Plugin|MySQL}}: Connection to the database server can now be done over SSL. Thanks to ''Brian Lalor''. {{Issue|1256}}
-* {{Plugin|MySQL}}: Monitoring slow queries has been added. Thanks to ''skob''. {{Issue|1773}}
-* {{Plugin|MySQL}}: ''mysql_bpool_pages-flushed'' has been renamed to ''mysql_bpool_counters-pages_flushed'' because the value is cumulative. Thanks to ''Marek Becka''.
-* {{Plugin|MySQL}}: Support for Galera statistics has been added. Thanks to ''Rachid Zarouali''. {{Issue|1849}}
-* {{Plugin|MySQL}}: Support for InnoDB metrics was improved. Thanks to ''Aman Gupta''. {{Issue|1111}}
-* {{Plugin|MySQL}}: The <code>mysql_sort</code> type has been split into 3 different types. Thanks to ''Pavel Rochnyack''. {{Issue|1592}}
-* {{Plugin|Network}}: Decryption error logging has been improved. Thanks to ''Pavel Rochnyack''. {{Issue|1735}}
-* {{Plugin|Notify Nagios}}: This new plugin sends notifications to ''Nagios'' as a passive check result. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|NTPd}}: The plugin now detects if the ntp daemon reports nanoseconds instead of microseconds. Thanks to ''Matwey V. Kornilov''. {{Issue|1783}}
-* {{Plugin|OpenLDAP}}: Several connection-related improvements have been made. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1308}}
-* {{Plugin|OpenLDAP}}: Support for "simple authentication" has been added. Thanks to ''Marek Becka''. {{Issue|1087}}
-* {{Plugin|Ping}}: The <code>Size</code> option has been added, allowing the ICMP data payload size to be configured. Thanks to ''Witold Baryluk''. {{Issue|1395}}
-* {{Plugin|PostgreSQL}}, {{Plugin|DBI}}, {{Plugin|Oracle}}: The new <code>PluginInstanceFrom</code> option has been added. Thanks to ''Pavel Rochnyack''. {{Issue|1707}}
-* {{Plugin|PowerDNS}}: The recursor metrics have been updated to 3.7.3 and missing rr types have been added. Thanks to ''Ruben Kerkhof''.
-* {{Plugin|Processes}}: Counting of context switches was added for Linux. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|1036}}
-* {{Plugin|Processes}}: Improve reliability of thread counts on Linux. Thanks to ''Manuel Luis Sanmartín Rozada''.
-* {{Plugin|Python}}: Minimal Python version requirement has been bumped to 2.6. ''Thanks to Ruben Kerkhof''. {{Issue|1864}}
-* {{Plugin|Redis}}: Several additional metrics are now collected. Thanks to ''Marc Falzon'' and ''Matteo Contrini''. {{Issue|1807}}, {{Issue|1483}}
-* {{Plugin|Sensors}}: The <code>UseLabels</code> option has been added. Thanks to ''Christian Fetzer''.
-* {{Plugin|SMART}}: The new <code>IgnoreSleepMode</code> option has been added. Thanks to ''Scott Talbert''. {{Issue|1770}}
-* {{Plugin|SMART}}: The new <code>UseSerial</code> option allows identifying devices in a stable way. Thanks to ''Scott Talbert''. {{Issue|1794}}
-* {{Plugin|SNMP}}: The <code>IpAddress</code> can now be used for instances. Thanks to ''Vincent Bernat''. {{Issue|1397}}
-* {{Plugin|StatsD}}: Latency calculation histogram is now able to shrink automatically to optimal size. Thanks to ''Pavel Rochnyack''. {{Issue|1622}}
-* {{Plugin|StatsD}}: The <code>CounterSum</code> option has been added. Thanks to [[User:Octo|Florian Forster]]. {{Issue|929}}, {{Issue|1282}}, {{Issue|1311}}
-* {{Plugin|UUID}}: The plugin now also looks in in smbios system table and <code>/sys/class/dmi</code>. Thanks to ''Ruben Kerkhof''. {{Issue|1490}}
-* {{Plugin|virt}}: The <code>PluginInstanceFormat</code> option has been added. Thanks to ''Ruben Kerkhof''. {{Issue|1100}}
-* {{Plugin|Write Graphite}}: The <code>ReconnectInterval</code> option has been added. Thanks to ''Toni Moreno'' and [[User:Octo|Florian Forster]].
-* {{Plugin|Write HTTP}}: A KairosDB formatter has been added. Thanks to ''Aurélien Rougemont''. {{Issue|1809}}
-* {{Plugin|Write HTTP}}: Notifications are now handled by this plugin. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|Write HTTP}}: The <code>LogHttpError</code> option has been added. Thanks to ''vzubko''.
-* {{Plugin|Write HTTP}}: The new <code>Headers</code> option allows setting custom HTTP headers in outgoing requests. Thanks to ''Brandon Arp''. {{Issue|1634}}
-* {{Plugin|Write Kafka}}: Key handling has been made more comprehensive and reliable. Thanks to [[User:Octo|Florian Forster]], ''Pierre-Yves Ritschard'' and ''Vincent Bernat''. {{Issue|1765}}, {{Issue|1695}}, {{Issue|1393}}
-* {{Plugin|Write Redis}}: The <code>Database</code>, <code>MaxSetSize</code>, <code>Prefix</code> and <code>StoreRates</code> options have been added. Thanks to ''Brian Kelly'' and ''Sebastian Pfahl''.
-* {{Plugin|Write Riemann}}: The new <code>BatchFlushTimeout</code> and <code>Timeout</code> option have been added. Thanks to ''Pierre-Yves Ritschard'' and ''Gergely Nagy''.
-* {{Plugin|Write Riemann}}: This plugin now requires the riemann-c-client library, version 1.6.0+. This adds support for submitting values to Riemann over TLS. Thanks to ''Gergely Nagy''. {{Issue|986}}
-* {{Plugin|Write TSDB}}, {{Plugin|Write Sensu}}, {{Plugin|Write Riemann}}, {{Plugin|Write Graphite}}, {{Plugin|Write TSDB}}: TCP keepalive is now enabled, helping graceful recovery from unclean network disconnections. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1549}}
-* {{Plugin|xencpu}}: This new plugin collects XEN Hypervisor CPU stats. Thanks to ''Pavel Rochnyack''. {{Issue|1608}}
-* {{Plugin|ZFS ARC}}: Several new statistics have been added and a couple of obsolete ones removed. Thanks to ''Brad Davis'', ''Brian ONeill'' and ''Ruben Kerkhof''.
-* {{Plugin|Zone}}: This new plugin reads per-zone CPU usage on ''Solaris''. Thanks to ''Mathijs Mohlmann'' and ''Dagobert Michelsen''.
+* [[Plugin:GenericJMX|GenericJMX plugin]]: Support for TabularData and the <code>PluginName</code> option have been added. Thanks to ''David Crane''. {{Issue|1290}}, {{Issue|1291}}
+* [[Plugin:GPS|GPS plugin]]: This new plugin reports the number of sattelites seen by and precision of a GPS receiver. Thanks to ''Nicolas Jourden''. {{Issue|1346}}
+* [[Plugin:gRPC|gRPC plugin]]: This new client and server plugin allows sending and receiving metrics using the gRPC protocol. Comparable to the [[Plugin:UnixSock|UnixSock plugin]], but using TCP and TLS. Thanks to [[User:Tokkee|Sebastian Harl]] and [[User:Octo|Florian Forster]].
+* [[Plugin:Interface|Interface plugin]]: Reporting dropped packets has been added. Thanks to ''Marc Falzon''. {{Issue|1555}}
+* [[Plugin:Interface|Interface plugin]]: The <code>ReportInactive</code> has been added, letting users skip inactive network interfaces. Thanks to ''Rinigus''. {{Issue|1791}}
+* [[Plugin:Interface|Interface plugin]]: The new, Solaris-only <code>UniqueName</code> option has been added. Thanks to ''Yoga Ramalingam''. {{Issue|1416}}
+* [[Plugin:Lua|Lua plugin]]: This new language binding allows writing plugins using the Lua programming language. Thanks to ''Julien Ammous'', [[User:Octo|Florian Forster]] and ''Ruben Kerkhof''.
+* [[Plugin:Memory|Memory plugin]]: Reporting of ARC memory on Solaris has been added. Thanks to ''Brian ONeill''.
+* [[Plugin:MQTT|MQTT plugin]]: This new plugin sends metrics to and/or receives metrics from an MQTT broker. Thanks to ''Marc Falzon'', ''Jan-Piet Mens'', ''Nicholas Humfrey'' and [[User:Octo|Florian Forster]]. {{Issue|805}}, {{Issue|1124}}
+* [[Plugin:MySQL|MySQL plugin]]: Connection to the database server can now be done over SSL. Thanks to ''Brian Lalor''. {{Issue|1256}}
+* [[Plugin:MySQL|MySQL plugin]]: Monitoring slow queries has been added. Thanks to ''skob''. {{Issue|1773}}
+* [[Plugin:MySQL|MySQL plugin]]: ''mysql_bpool_pages-flushed'' has been renamed to ''mysql_bpool_counters-pages_flushed'' because the value is cumulative. Thanks to ''Marek Becka''.
+* [[Plugin:MySQL|MySQL plugin]]: Support for Galera statistics has been added. Thanks to ''Rachid Zarouali''. {{Issue|1849}}
+* [[Plugin:MySQL|MySQL plugin]]: Support for InnoDB metrics was improved. Thanks to ''Aman Gupta''. {{Issue|1111}}
+* [[Plugin:MySQL|MySQL plugin]]: The <code>mysql_sort</code> type has been split into 3 different types. Thanks to ''Pavel Rochnyack''. {{Issue|1592}}
+* [[Plugin:Network|Network plugin]]: Decryption error logging has been improved. Thanks to ''Pavel Rochnyack''. {{Issue|1735}}
+* [[Plugin:Notify Nagios|Notify Nagios plugin]]: This new plugin sends notifications to ''Nagios'' as a passive check result. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:NTPd|NTPd plugin]]: The plugin now detects if the ntp daemon reports nanoseconds instead of microseconds. Thanks to ''Matwey V. Kornilov''. {{Issue|1783}}
+* [[Plugin:OpenLDAP|OpenLDAP plugin]]: Several connection-related improvements have been made. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1308}}
+* [[Plugin:OpenLDAP|OpenLDAP plugin]]: Support for "simple authentication" has been added. Thanks to ''Marek Becka''. {{Issue|1087}}
+* [[Plugin:Ping|Ping plugin]]: The <code>Size</code> option has been added, allowing the ICMP data payload size to be configured. Thanks to ''Witold Baryluk''. {{Issue|1395}}
+* [[Plugin:PostgreSQL|PostgreSQL plugin]], [[Plugin:DBI|DBI plugin]], [[Plugin:Oracle|Oracle plugin]]: The new <code>PluginInstanceFrom</code> option has been added. Thanks to ''Pavel Rochnyack''. {{Issue|1707}}
+* [[Plugin:PowerDNS|PowerDNS plugin]]: The recursor metrics have been updated to 3.7.3 and missing rr types have been added. Thanks to ''Ruben Kerkhof''.
+* [[Plugin:Processes|Processes plugin]]: Counting of context switches was added for Linux. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|1036}}
+* [[Plugin:Processes|Processes plugin]]: Improve reliability of thread counts on Linux. Thanks to ''Manuel Luis Sanmartín Rozada''.
+* [[Plugin:Python|Python plugin]]: Minimal Python version requirement has been bumped to 2.6. ''Thanks to Ruben Kerkhof''. {{Issue|1864}}
+* [[Plugin:Redis|Redis plugin]]: Several additional metrics are now collected. Thanks to ''Marc Falzon'' and ''Matteo Contrini''. {{Issue|1807}}, {{Issue|1483}}
+* [[Plugin:Sensors|Sensors plugin]]: The <code>UseLabels</code> option has been added. Thanks to ''Christian Fetzer''.
+* [[Plugin:SMART|SMART plugin]]: The new <code>IgnoreSleepMode</code> option has been added. Thanks to ''Scott Talbert''. {{Issue|1770}}
+* [[Plugin:SMART|SMART plugin]]: The new <code>UseSerial</code> option allows identifying devices in a stable way. Thanks to ''Scott Talbert''. {{Issue|1794}}
+* [[Plugin:SNMP|SNMP plugin]]: The <code>IpAddress</code> can now be used for instances. Thanks to ''Vincent Bernat''. {{Issue|1397}}
+* [[Plugin:StatsD|StatsD plugin]]: Latency calculation histogram is now able to shrink automatically to optimal size. Thanks to ''Pavel Rochnyack''. {{Issue|1622}}
+* [[Plugin:StatsD|StatsD plugin]]: The <code>CounterSum</code> option has been added. Thanks to [[User:Octo|Florian Forster]]. {{Issue|929}}, {{Issue|1282}}, {{Issue|1311}}
+* [[Plugin:UUID|UUID plugin]]: The plugin now also looks in in smbios system table and <code>/sys/class/dmi</code>. Thanks to ''Ruben Kerkhof''. {{Issue|1490}}
+* [[Plugin:virt|virt plugin]]: The <code>PluginInstanceFormat</code> option has been added. Thanks to ''Ruben Kerkhof''. {{Issue|1100}}
+* [[Plugin:Write Graphite|Write Graphite plugin]]: The <code>ReconnectInterval</code> option has been added. Thanks to ''Toni Moreno'' and [[User:Octo|Florian Forster]].
+* [[Plugin:Write HTTP|Write HTTP plugin]]: A KairosDB formatter has been added. Thanks to ''Aurélien Rougemont''. {{Issue|1809}}
+* [[Plugin:Write HTTP|Write HTTP plugin]]: Notifications are now handled by this plugin. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:Write HTTP|Write HTTP plugin]]: The <code>LogHttpError</code> option has been added. Thanks to ''vzubko''.
+* [[Plugin:Write HTTP|Write HTTP plugin]]: The new <code>Headers</code> option allows setting custom HTTP headers in outgoing requests. Thanks to ''Brandon Arp''. {{Issue|1634}}
+* [[Plugin:Write Kafka|Write Kafka plugin]]: Key handling has been made more comprehensive and reliable. Thanks to [[User:Octo|Florian Forster]], ''Pierre-Yves Ritschard'' and ''Vincent Bernat''. {{Issue|1765}}, {{Issue|1695}}, {{Issue|1393}}
+* [[Plugin:Write Redis|Write Redis plugin]]: The <code>Database</code>, <code>MaxSetSize</code>, <code>Prefix</code> and <code>StoreRates</code> options have been added. Thanks to ''Brian Kelly'' and ''Sebastian Pfahl''.
+* [[Plugin:Write Riemann|Write Riemann plugin]]: The new <code>BatchFlushTimeout</code> and <code>Timeout</code> option have been added. Thanks to ''Pierre-Yves Ritschard'' and ''Gergely Nagy''.
+* [[Plugin:Write Riemann|Write Riemann plugin]]: This plugin now requires the riemann-c-client library, version 1.6.0+. This adds support for submitting values to Riemann over TLS. Thanks to ''Gergely Nagy''. {{Issue|986}}
+* [[Plugin:Write TSDB|Write TSDB plugin]], [[Plugin:Write Sensu|Write Sensu plugin]], [[Plugin:Write Riemann|Write Riemann plugin]], [[Plugin:Write Graphite|Write Graphite plugin]], [[Plugin:Write TSDB|Write TSDB plugin]]: TCP keepalive is now enabled, helping graceful recovery from unclean network disconnections. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1549}}
+* [[Plugin:xencpu|xencpu plugin]]: This new plugin collects XEN Hypervisor CPU stats. Thanks to ''Pavel Rochnyack''. {{Issue|1608}}
+* [[Plugin:ZFS ARC|ZFS ARC plugin]]: Several new statistics have been added and a couple of obsolete ones removed. Thanks to ''Brad Davis'', ''Brian ONeill'' and ''Ruben Kerkhof''.
+* [[Plugin:Zone|Zone plugin]]: This new plugin reads per-zone CPU usage on ''Solaris''. Thanks to ''Mathijs Mohlmann'' and ''Dagobert Michelsen''.
 
 === Release 5.6.1 ===
 
 Released on ''Friday, October 7<sup>th</sup> 2016''.
 
-* ''Build system:'' Unnecessary linking of the {{Plugin|Write Graphite}} with ''libyajl'' has been removed. Thanks to [[User:Mfournier|Marc Fournier]]. [https://bugs.debian.org/839771 Debian#839771], {{Issue|1976}}
-* ''collectd:'' A bug in the <code>FlushInterval</code> option that caused a segmentation fault in the {{Plugin|Write HTTP}} has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1954}}
-* {{Plugin|Apache}}: A syntax error has been fixed. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|cURL-JSON}}: A segmentation fault that occurred when handling JSON with unexpected structure has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1896}}
-* {{Plugin|PostgreSQL}}: Handling of <code>NULL</code> values in the <code>query_plans</code> and <code>query_plans_by_table</code> queries has been fixed. Thanks to ''Bernd Zeimetz''. {{Issue|1905}}
-* {{Plugin|RRDCacheD}}: Reconnection behavior has been added. Thanks to [[User:Tokkee|Sebastian Harl]]. [https://bugs.debian.org/657877 Debian#657877]
-* {{Plugin|VServer}}: Use of a deprecated API (<code>readdir_r()</code>) has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]].
-* {{Plugin|Write Graphite}}: Make default values configurable at compile time again. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1953}}
-* {{Plugin|Write HTTP}}: A bug has been fixed that lead to ''flush'' callbacks being registered twice. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1955}}
+* ''Build system:'' Unnecessary linking of the [[Plugin:Write Graphite|Write Graphite plugin]] with ''libyajl'' has been removed. Thanks to [[User:Mfournier|Marc Fournier]]. [https://bugs.debian.org/839771 Debian#839771], {{Issue|1976}}
+* ''collectd:'' A bug in the <code>FlushInterval</code> option that caused a segmentation fault in the [[Plugin:Write HTTP|Write HTTP plugin]] has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1954}}
+* [[Plugin:Apache|Apache plugin]]: A syntax error has been fixed. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: A segmentation fault that occurred when handling JSON with unexpected structure has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1896}}
+* [[Plugin:PostgreSQL|PostgreSQL plugin]]: Handling of <code>NULL</code> values in the <code>query_plans</code> and <code>query_plans_by_table</code> queries has been fixed. Thanks to ''Bernd Zeimetz''. {{Issue|1905}}
+* [[Plugin:RRDCacheD|RRDCacheD plugin]]: Reconnection behavior has been added. Thanks to [[User:Tokkee|Sebastian Harl]]. [https://bugs.debian.org/657877 Debian#657877]
+* [[Plugin:VServer|VServer plugin]]: Use of a deprecated API (<code>readdir_r()</code>) has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]].
+* [[Plugin:Write Graphite|Write Graphite plugin]]: Make default values configurable at compile time again. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1953}}
+* [[Plugin:Write HTTP|Write HTTP plugin]]: A bug has been fixed that lead to ''flush'' callbacks being registered twice. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1955}}
 
 === Release 5.6.2 ===
 
@@ -106,16 +106,16 @@ Released on ''Wednesday, November 30<sup>th</sup> 2016''.
 * ''collectd-tg:'' Incorrect usage of <code>nanosleep()</code> has been fixed which caused the tool to sleep (almost) indefinitely. Thanks to [[User:Octo|Florian Forster]].
 * ''Build system:'' Detection of the Java environment has been made deterministic to allow for reproducible builds. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1523}} 
 * ''Build system:'' Detection of the Lua headers has been improved. Thanks to ''Ruben Kerkhof''.
-* {{Plugin|APC UPS}}: Unavailable metrics are now skipped instead of reported as 0 (zero). Thanks to [[User:Octo|Florian Forster]]. {{Issue|2025}}
-* {{Plugin|Modbus}}: Build issues on FreeBSD have been fixed. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|OpenVPN}}: Gracefully handle empty configurations. Thanks to ''Pavel Rochnyack''. {{Issue|1932}}
-* {{Plugin|PowerDNS}}: The "recursor command" has been fixed so PowerDNS can correctly parse all requested fields. Thanks to ''Ruben Kerkhof''.
+* [[Plugin:APC UPS|APC UPS plugin]]: Unavailable metrics are now skipped instead of reported as 0 (zero). Thanks to [[User:Octo|Florian Forster]]. {{Issue|2025}}
+* [[Plugin:Modbus|Modbus plugin]]: Build issues on FreeBSD have been fixed. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:OpenVPN|OpenVPN plugin]]: Gracefully handle empty configurations. Thanks to ''Pavel Rochnyack''. {{Issue|1932}}
+* [[Plugin:PowerDNS|PowerDNS plugin]]: The "recursor command" has been fixed so PowerDNS can correctly parse all requested fields. Thanks to ''Ruben Kerkhof''.
 * [[Plugin:Write Graphite|Write Graphite]] and [[Plugin:AMQP|AMQP]] plugins: A bug that could lead to a missing null-termination has been fixed. Thanks to ''Markus Linnala''.
-* {{Plugin|Write HTTP}}: A logic error when checking the correctness of the ''data set'' has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|1996}}
-* {{Plugin|Write Kafka}}: The <code>Key Random</code> config option has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1977}}
-* {{Plugin|Write Kafka}}: Support for ''librdkafka'' 0.9.0 has been added. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|Write Riemann}}: Build issues on Solaris have been fixed. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|ZFS ARC}}: A duplicate metric has been removed. Thanks to ''Ruben Kerkhof''. {{Issue|1963}}
+* [[Plugin:Write HTTP|Write HTTP plugin]]: A logic error when checking the correctness of the ''data set'' has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|1996}}
+* [[Plugin:Write Kafka|Write Kafka plugin]]: The <code>Key Random</code> config option has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1977}}
+* [[Plugin:Write Kafka|Write Kafka plugin]]: Support for ''librdkafka'' 0.9.0 has been added. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:Write Riemann|Write Riemann plugin]]: Build issues on Solaris have been fixed. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:ZFS ARC|ZFS ARC plugin]]: A duplicate metric has been removed. Thanks to ''Ruben Kerkhof''. {{Issue|1963}}
 
 === Release 5.6.3 ===
 
@@ -124,32 +124,32 @@ Released on ''Friday, October 6<sup>th</sup> 2017''.
 * ''collectd:'' support for boolean string config values has been reintroduced. Thanks to [[User:Tokkee|Sebastian Harl]]. {{Issue|2083}}, {{Issue|2098}}
 * ''collectd:'' The capability checking has been changed to use <code>cap_get_proc()</code>. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|2151}}
 * ''Documentation:'' A section documenting ''ignore lists'' has been added to ''collectd.conf(5)''. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|AMQP}}: The <code>ExchangeType</code> option is now also valid for publishers. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2286}}
+* [[Plugin:AMQP|AMQP plugin]]: The <code>ExchangeType</code> option is now also valid for publishers. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2286}}
 * [[Plugin:Apache|Apache]], [[Plugin:Ascent|Ascent]], [[Plugin:BIND|BIND]], [[Plugin:cURL|cURL]], [[Plugin:cURL-JSON|cURL-JSON]], [[Plugin:cURL-XML|cURL-XML]], [[Plugin:nginx|nginx]], [[Plugin:Write HTTP|Write HTTP]] plugins: Handling of URLs that redirect elsewhere has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2328}}
-* {{Plugin|BIND}}: Fix parsing of the sample time provided by BIND. Previously, the time was assumed to be in the local time zone when in fact it was in UTC. Thanks to ''Ed Ravin''. {{Issue|1268}}
-* {{Plugin|BIND}}: Memory leaks have been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|2303}}
-* {{Plugin|Chrony}}: Build flags have been fixed. Thanks to ''Thomas Jost'' and [[User:Mfournier|Marc Fournier]]. {{Issue|2133}}
-* {{Plugin|cURL-JSON}}: The timeout value has been changed to default to the collection interval. This fixes a regression. Thanks to [[User:Mfournier|Marc Fournier]].
-* {{Plugin|cURL-JSON}}: Handling of arrays has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2266}}
-* {{Plugin|DBI}}: Memory leaks at shutdown have been fixes. Thanks to ''Pavel Rochnyack'' and [[User:Octo|Florian Forster]].
+* [[Plugin:BIND|BIND plugin]]: Fix parsing of the sample time provided by BIND. Previously, the time was assumed to be in the local time zone when in fact it was in UTC. Thanks to ''Ed Ravin''. {{Issue|1268}}
+* [[Plugin:BIND|BIND plugin]]: Memory leaks have been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|2303}}
+* [[Plugin:Chrony|Chrony plugin]]: Build flags have been fixed. Thanks to ''Thomas Jost'' and [[User:Mfournier|Marc Fournier]]. {{Issue|2133}}
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: The timeout value has been changed to default to the collection interval. This fixes a regression. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: Handling of arrays has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2266}}
+* [[Plugin:DBI|DBI plugin]]: Memory leaks at shutdown have been fixes. Thanks to ''Pavel Rochnyack'' and [[User:Octo|Florian Forster]].
 * [[Plugin:E-Mail|E-Mail]], [[Plugin:Exec|Exec]], [[Plugin:UnixSock|UnixSock]] plugins: Group ID lookup on systems with many groups has been fixed. Thanks to ''Ruben Kerkhof'' and [[User:Octo|Florian Forster]]. {{Issue|2208}}
-* {{Plugin|IPC}}: A compilation error on AIX has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2305}}
-* {{Plugin|LogFile}}: If writing to the file fails, print log messages on <code>STDERR</code> instead. Thanks to [[User:Mfournier|Marc Fournier]].
-* {{Plugin|Log Logstash}}: If writing the log entry fails, print it to <code>STDERR</code> instead. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin:IPC|IPC plugin]]: A compilation error on AIX has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2305}}
+* [[Plugin:LogFile|LogFile plugin]]: If writing to the file fails, print log messages on <code>STDERR</code> instead. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin:Log Logstash|Log Logstash plugin]]: If writing the log entry fails, print it to <code>STDERR</code> instead. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin:memcachec|memcachec]], [[Plugin:Tail|Tail]] plugins: A resource leak in the matching infrastructure has been fixed. Thanks to ''Krzysztof Matczak''. {{Issue|2192}}
-* {{Plugin|MQTT}}: Invalid symbols in topic names are now replaced and a resource leak has been fixed. Thanks to ''Denys Fedoryshchenko''. {{Issue|2123}}
-* {{Plugin|Network}}: A potential endless-loop has been fixed. This can be triggered remotely by sending a signed network packet to a server which is not set up to check signatures. Thanks to ''Marcin Kozlowski'' and ''Pavel Rochnyack''. {{Issue|2174}}, {{Issue|2233}}, [https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-7401 CVE-2017-7401]
-* {{Plugin|Network}}: A use-after-free has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2375}}
-* {{Plugin|Notify Email}}: The plugin is no longer explicitly linked against ''libssl'' and ''libcrypto'', relies on ''libesmtp'' being linked correctly. Thanks to [[User:Mfournier|Marc Fournier]]. [https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=852924 Debian#852924]
-* {{Plugin|NTPd}}: Calculation of loop offset and error has been fixed. Thanks to ''Neil Wilson''. {{Issue|2188}}
-* {{Plugin|OpenLDAP}}: An incorrect use of the ''ldap'' library, leading to a crash, has been fixed. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|2331}}
-* {{Plugin|Perl}}: A potential double-free has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2278}}
-* {{Plugin|Perl}}: Print an error when an incorrect configuration is encountered. Thanks to ''Pavel Rochnyack''. {{Issue|927}}
-* {{Plugin|RRDtool}}: Incorrect handling of the flushes ''timeout'' option has been fixed. Handling of the <code>RandomTimeout</code> has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2363}}
-* {{Plugin|SMART}}: Some warning messages have been removed and the code has been cleaned up. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2062}}
-* {{Plugin|SMART}}: A check for the <code>CAP_SYS_RAWIO</code> capability has been added. Thanks to [[User:Mfournier|Marc Fournier]].
-* {{Plugin|SNMP}}: A double free has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2291}}
-* {{Plugin|Write Graphite}}: Error handling in the case that calculating a metric's rate fails has been improved. Previously, the raw counter values were sent to Graphite. Thanks to ''Iain Buclaw''. {{Issue|2209}}
-* {{Plugin|Write Kafka}}: A 32 bit random number is now used when formatting a random key. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2074}}
+* [[Plugin:MQTT|MQTT plugin]]: Invalid symbols in topic names are now replaced and a resource leak has been fixed. Thanks to ''Denys Fedoryshchenko''. {{Issue|2123}}
+* [[Plugin:Network|Network plugin]]: A potential endless-loop has been fixed. This can be triggered remotely by sending a signed network packet to a server which is not set up to check signatures. Thanks to ''Marcin Kozlowski'' and ''Pavel Rochnyack''. {{Issue|2174}}, {{Issue|2233}}, [https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-7401 CVE-2017-7401]
+* [[Plugin:Network|Network plugin]]: A use-after-free has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2375}}
+* [[Plugin:Notify Email|Notify Email plugin]]: The plugin is no longer explicitly linked against ''libssl'' and ''libcrypto'', relies on ''libesmtp'' being linked correctly. Thanks to [[User:Mfournier|Marc Fournier]]. [https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=852924 Debian#852924]
+* [[Plugin:NTPd|NTPd plugin]]: Calculation of loop offset and error has been fixed. Thanks to ''Neil Wilson''. {{Issue|2188}}
+* [[Plugin:OpenLDAP|OpenLDAP plugin]]: An incorrect use of the ''ldap'' library, leading to a crash, has been fixed. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|2331}}
+* [[Plugin:Perl|Perl plugin]]: A potential double-free has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2278}}
+* [[Plugin:Perl|Perl plugin]]: Print an error when an incorrect configuration is encountered. Thanks to ''Pavel Rochnyack''. {{Issue|927}}
+* [[Plugin:RRDtool|RRDtool plugin]]: Incorrect handling of the flushes ''timeout'' option has been fixed. Handling of the <code>RandomTimeout</code> has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2363}}
+* [[Plugin:SMART|SMART plugin]]: Some warning messages have been removed and the code has been cleaned up. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2062}}
+* [[Plugin:SMART|SMART plugin]]: A check for the <code>CAP_SYS_RAWIO</code> capability has been added. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin:SNMP|SNMP plugin]]: A double free has been fixed. Thanks to ''Pavel Rochnyack''. {{Issue|2291}}
+* [[Plugin:Write Graphite|Write Graphite plugin]]: Error handling in the case that calculating a metric's rate fails has been improved. Previously, the raw counter values were sent to Graphite. Thanks to ''Iain Buclaw''. {{Issue|2209}}
+* [[Plugin:Write Kafka|Write Kafka plugin]]: A 32 bit random number is now used when formatting a random key. Thanks to [[User:Octo|Florian Forster]]. {{Issue|2074}}
 
 [[Category:Version 5.6]]

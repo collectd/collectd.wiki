@@ -68,8 +68,8 @@ The configuration syntax of the <em>PostgreSQL</em>, [[Plugin:DBI|DBI]], and [[P
 
 == See also ==
 
-* {{Plugin|DBI}}
-* {{Plugin|Oracle}}
+* [[Plugin:DBI|DBI plugin]]
+* [[Plugin:Oracle|Oracle plugin]]
 
 {{DEFAULTSORT:Postgresql}}
 [[Category:Plugins]]

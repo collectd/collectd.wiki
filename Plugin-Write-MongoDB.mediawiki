@@ -55,7 +55,7 @@ Data is added to the ''collectd.${plugin}'' "collection". They currently have th
 == See also ==
 
 * [http://www.mongodb.org/ MongoDB project site]
-* {{Plugin|MongoDB}}
-* {{Plugin|Write Redis}}
+* [[Plugin:MongoDB|MongoDB plugin]]
+* [[Plugin:Write Redis|Write Redis plugin]]
 
 {{DEFAULTSORT:Write mongodb}}

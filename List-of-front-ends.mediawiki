@@ -132,6 +132,6 @@ The following is a '''list of front-ends''' to the data collected by ''collectd'
 ; Engine
 : Program or library used for drawing graphs from the available data.
 ; Flush
-: Whether or not the front-end is able to send a [[FLUSH]] command to the daemon before querying the data for the graph. This is interesting when the ''CacheTimeout'' option of the {{Plugin|RRDtool}} has been set to a high value.
+: Whether or not the front-end is able to send a [[FLUSH]] command to the daemon before querying the data for the graph. This is interesting when the ''CacheTimeout'' option of the [[Plugin:RRDtool|RRDtool plugin]] has been set to a high value.
 
 [[Category:Front-end|Front-ends]]

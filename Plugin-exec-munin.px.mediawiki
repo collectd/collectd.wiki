@@ -8,7 +8,7 @@
   | License={{GPLv2}}
   | Manpage=''perldoc exec-munin.px''
 }}
-The '''exec-munin.px plugin''' allows to use plugins that were written for ''Munin'' with ''collectd’s'' {{Plugin|Exec}}. Since the data models of ''Munin'' and ''collectd'' are quite different rewriting the plugins should be preferred over using this transition layer. Having more than one [[data source]] for one [[data set]] doesn’t work with this script, for example.
+The '''exec-munin.px plugin''' allows to use plugins that were written for ''Munin'' with ''collectd’s'' [[Plugin:Exec|Exec plugin]]. Since the data models of ''Munin'' and ''collectd'' are quite different rewriting the plugins should be preferred over using this transition layer. Having more than one [[data source]] for one [[data set]] doesn’t work with this script, for example.
 
 This script is included in the source code distribution as {{GitFile|contrib/exec-munin.px}}.
 
@@ -35,7 +35,7 @@ This script is included in the source code distribution as {{GitFile|contrib/exe
 == Dependencies ==
 
 * ''Perl''
-* {{Plugin|Exec}}
+* [[Plugin:Exec|Exec plugin]]
 
 == See also ==
 

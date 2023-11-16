@@ -1,6 +1,6 @@
 {{Example config|cURL-JSON}}
 
-You can use {{Plugin|cURL-JSON}} plugin to collect stats from php-fpm instances. The example of config is below.
+You can use [[Plugin:cURL-JSON|cURL-JSON plugin]] plugin to collect stats from php-fpm instances. The example of config is below.
 
 == Config ==
  LoadPlugin curl_json

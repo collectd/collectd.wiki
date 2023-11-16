@@ -1,7 +1,7 @@
 {{Example config|cURL-JSON}}
 
 == ArangoDB database ==
-The ''ArangoDB'' database server exposes statistics in its Aardvark webinterface; We will use collecd to aggregate these values using the {{Plugin|cURL-JSON}}.<br/>
+The ''ArangoDB'' database server exposes statistics in its Aardvark webinterface; We will use collecd to aggregate these values using the [[Plugin:cURL-JSON|cURL-JSON plugin]].<br/>
 
 
 Add the following configuration to your ''collectd.conf''.

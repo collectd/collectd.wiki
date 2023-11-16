@@ -278,5 +278,5 @@ These tests are specified by the high level design guide in Barometer. They are 
 |}
 
 == See also ==
-* {{Plugin|DCPMM}}
+* [[Plugin:DCPMM|DCPMM plugin]]
 * [https://wiki.opnfv.org/display/fastpath/Collectd+DCPMM+Plugin+Executed+Tests OPNFV Barometer tests]

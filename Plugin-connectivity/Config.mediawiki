@@ -27,4 +27,4 @@ This example shows the ''connectivity plugin'' monitoring all interfaces except 
 
 == See also ==
 
-* {{Plugin|connectivity}}
+* [[Plugin:connectivity|connectivity plugin]]

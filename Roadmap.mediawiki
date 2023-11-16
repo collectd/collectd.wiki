@@ -8,15 +8,15 @@ This file is not automatically generated and may thus be out of date from time t
 
 The following features have been implemented and will be released with the next minor version. You can check out our [[Git repository]] to test these features. They can be found in {{GitBranch|master}}. Any feedback and bug reports are welcome! 
 
-=== {{Plugin|Varnish}} ===
+=== [[Plugin:Varnish|Varnish plugin]] ===
 
 ''Jérôme Renard'' has implemented a plugin which reads statistics from ''Varnish'', a caching proxy server for web applications. His code is available from {{Github | user=jeromer}}. —[[User:Octo|octo]] 11:17, 9 June 2010 (UTC)
 
-=== {{Plugin|Redis}} ===
+=== [[Plugin:Redis|Redis plugin]] ===
 
 A new ''Redis'' plugin has been written by ''Andrés J. Díaz''. It connects to one or more ''Redis'' databases and queries statistics such as commands received, memory allocated and connected clients. The code was merged into {{GitBranch|master}} on August&nbsp;17.
 
-==== {{Plugin|Write Redis}} ====
+==== [[Plugin:Write Redis|Write Redis plugin]] ====
 
 A plugin for writing ''collectd'' data to a Redis database was written by ''[[User:Octo|Florian Forster]]''. It was merged into {{GitBranch|master}} on August&nbsp;17.
 
@@ -25,7 +25,7 @@ A plugin for writing ''collectd'' data to a Redis database was written by ''[[Us
 ''Andrés J. Díaz'' has written a patch that introduces a global <code>timeout_g</code> variable rather than the hard-coded default (two). The patch has been sent to the mailing list on ''December 17, 2009''.
 * Available in {{GitBranch|master}} since August&nbsp;25. —[[User:Octo|octo]] 00:11, 4 November 2010 (UTC)
 
-=== {{Plugin|AMQP}} ===
+=== [[Plugin:AMQP|AMQP plugin]] ===
 :→ {{Github | user=spahl | repository=collectd | branch=amqp}}, http://github.com/spahl/collectd/commits/amqp
 
 ''Sebastien Pahl'' has written a write plugin which sends values via the [http://www.amqp.org/ ''Advanced Message Queuing Protocol''] (AMQP). It is using ''librabbitmq'' to do so. The code is available from the [http://github.com/spahl/collectd/commits/amqp amqp branch] on ''github''.
@@ -33,11 +33,11 @@ A plugin for writing ''collectd'' data to a Redis database was written by ''[[Us
 * I've rebase the code to the ''master'' branch and contacted ''Sebastien'' for some feedback. —[[User:Octo|octo]] 13:26, 4 August 2010 (UTC)
 * Sending and receiving data via AMQP is now possible. Possible future todos:
 ** Use the ''parsetree'' interface of ''YAJL'' to parse received ''JSON'' data. Currently, the parsetree code has not yet been merged into YAJL's master branch.
-** Possibly rename the ''AMQP plugin'' to ''Write AMQP''. For consistency's sake it might be best to rename the {{Plugin|CSV}}, {{Plugin|RRDtool}} and {{Plugin|RRDCacheD}}, too. —[[User:Octo|octo]] 06:55, 18 August 2010 (UTC)
+** Possibly rename the ''AMQP plugin'' to ''Write AMQP''. For consistency's sake it might be best to rename the [[Plugin:CSV|CSV plugin]], [[Plugin:RRDtool|RRDtool plugin]] and [[Plugin:RRDCacheD|RRDCacheD plugin]], too. —[[User:Octo|octo]] 06:55, 18 August 2010 (UTC)
 *** No, since the AMQP plugin can send ''and'' receive values, renaming the plugin is not appropriate. —[[User:Octo|octo]] 20:43, 4 September 2010 (UTC)
 * Merged to {{GitBranch|master}}. Parsing JSON still not possible, though. —[[User:Octo|octo]] 08:42, 6 November 2010 (UTC)
 
-=== {{Plugin|LPAR}} ===
+=== [[Plugin:LPAR|LPAR plugin]] ===
 
 ''Aurélien Reynaud'' has sent a patch for an ''Logical Partitions'' ''(LPAR)'' plugin to the mailing list on ''August&nbsp;10''. It collects information about the (a?) virtualization infrastructure of AIX. —[[User:Octo|octo]] 07:23, 18 August 2010 (UTC)
 * Merged to {{GitBranch|master}}. —[[User:Octo|octo]] 08:44, 6 November 2010 (UTC)
@@ -95,37 +95,37 @@ The [[Plugin:UnixSock|UnixSock plugin]] is limited to UNIX domain sockets. It'd 
 
 [[User:Octo|octo]] is working on an Erlang plugin. The plugin implements a ''C-node'' which can communicate with Erlang processes using message-passing. The code is available in {{GitBranch|ff/erlang}}.
 
-=== InnoDB addon to {{Plugin|MySQL}} ===
+=== InnoDB addon to [[Plugin:MySQL|MySQL plugin]] ===
 
-''Morten Hanshaugen'' is working on adding InnoDB statistics to the {{Plugin|MySQL}}. Last contact was on ''January&nbsp;27<sup>th</sup>'' via email.
+''Morten Hanshaugen'' is working on adding InnoDB statistics to the [[Plugin:MySQL|MySQL plugin]]. Last contact was on ''January&nbsp;27<sup>th</sup>'' via email.
 
-=== {{Plugin|SNORT}} ===
+=== [[Plugin:SNORT|SNORT plugin]] ===
 
 ''Benjamin Petrin'' is working on a plugin that will gather statistics from [http://www.snort.org/ ''SNORT''], an open source network intrusion prevention and detection system.
 
-=== {{Plugin|WPAR}} ===
+=== [[Plugin:WPAR|WPAR plugin]] ===
 
 ''Manuel Luis Sanmartín Rozada'' has sent patches for a ''workload partitioning'' (WPAR) plugin for AIX to the [[mailing list]] on ''July 20th''. —[[User:Octo|octo]] 13:40, 4 August 2010 (UTC)
 
 The patches are now available from the {{Github|user=octo|repository=collectd|branch=ms/wpar}} branch on ''Github''. —[[User:Octo|octo]] 14:02, 4 August 2010 (UTC)
 
-=== {{Plugin|MongoDB}} ===
+=== [[Plugin:MongoDB|MongoDB plugin]] ===
 
 There's a ''MongoDB plugin'' by ''Ryan Cox'' available from {{Github|user=ryancox|repository=collectd}}. The changes have since been rebased to the {{Github | user=octo | repository=collectd | branch=rc/mongodb}} branch on ''Github''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
 
-=== {{Plugin|Write MongoDB}} ===
+=== [[Plugin:Write MongoDB|Write MongoDB plugin]] ===
 
 A write plugin for ''MongoDB'' has been developed by ''Akkarit Sangpetch''. The current version is available from the {{Github | user=octo | branch=as/mongodb}} branch on ''Gibhub''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
 
-=== {{Plugin|ZeroMQ}} ===
+=== [[Plugin:ZeroMQ|ZeroMQ plugin]] ===
 
 ''Julien Ammous'' is working on a communication plugin which uses ''ØMQ'' (aka. ''ZeroMQ'') as transport mechanism. Apparently it works, but it'd be great if it was merged with the {{GitBranch|ff/netlib}} (see: [[#Library for binary network protocol]]) before including it in ''master''. The code lives in the [https://github.com/schmurfy/collectd/tree/zeromq zeromq] branch on ''Github''. —[[User:Octo|octo]] 08:12, 5 November 2010 (UTC)
 
-=== {{Plugin|Lua}} ===
+=== [[Plugin:Lua|Lua plugin]] ===
 
 ''Julien Ammous'' started writing a plugin which will eventually allow users to write plugins in the scripting language ''Lua''. The code is available from {{GitBranch|ja/lua}} and {{Github| user=schmurfy | repository=collectd | branch=lua}}. —[[User:Octo|octo]] 08:02, 26 November 2010 (UTC)
 
-=== {{Plugin|Modbus}} ===
+=== [[Plugin:Modbus|Modbus plugin]] ===
 
 ''Ivo De Decker'' has implemented a grouping feature for the <code>&lt;Data&nbsp;/&gt;</code> blocks of the ''Modbus plugin''. The code is available from {{GitBranch|id/modbus}}. Last contact in a private email on January&nbsp;12th, 2011. —[[User:Octo|octo]] 10:25, 14 January 2011 (UTC)
 
@@ -141,7 +141,7 @@ It might make (some) sense to implement a gearman worker plugin which receives N
 * Combine the two approaches by defining a default data-mapping and (maybe) let other mappings "inherit" from that.
 [[User:Tokkee|tokkee]] 10:40, 9 January 2013 (UTC)
 
-=== {{Plugin|LXC}} ===
+=== [[Plugin:LXC|LXC plugin]] ===
 
 ''François-Xavier Bourlet'' is working on a [http://lxc.sourceforge.net/ ''LXC''] plugin. LXC is a linux-specific containers implementation (à la OpenVZ) based on kernel cgroups and namespaces. The code is available from {{Github | user=dotcloud | repository=collectd}} on ''Github''.
 
@@ -222,13 +222,13 @@ A couple of plugins [[:Category:Plugins requiring privileges|require special pri
 Under Linux, a solution might be to use ''capabilities(7)'' to deal with this problem: Assign the ''collectd'' binary the permission to a certain capability, for example to open a raw socket. The plugin can then active this capability if needed. For example:
  setcap cap_net_raw=p $prefix/bin/collectd
 
-For other UNIXes, this solution is not applicable. In order to drop privileges in the traditional UNIX way, plugins such as the {{Plugin|Ping}} would need to live in a separate process space, since it needs to open new sockets whenever the address of a pinged hostname changes.
+For other UNIXes, this solution is not applicable. In order to drop privileges in the traditional UNIX way, plugins such as the [[Plugin:Ping|Ping plugin]] would need to live in a separate process space, since it needs to open new sockets whenever the address of a pinged hostname changes.
 
 Also see the discussion in [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=680660 Debian bug #680660].
 
 === Summarize CPU information ===
 
-Implement a configuration option in the {{Plugin|CPU}}, which allows to dispatch the ''sum'' of all CPUs, rather than information about individual CPUs. —[[User:Octo|octo]] 06:31, 7 December 2010 (UTC)
+Implement a configuration option in the [[Plugin:CPU|CPU plugin]], which allows to dispatch the ''sum'' of all CPUs, rather than information about individual CPUs. —[[User:Octo|octo]] 06:31, 7 December 2010 (UTC)
 Please see patch http://mailman.verplant.org/pipermail/collectd/2011-March/004415.html
 
 Also see the generic approach provided by the [[Plugin:Aggregation|Aggregation plugin]].
@@ -243,7 +243,7 @@ Please see patch http://mailman.verplant.org/pipermail/collectd/2011-March/00441
 
 In many cases on one server runned many apcupsd on different tcp ports. Plugin should be able to poll many apcupsd.
 
-=== {{Plugin|Swap}} ===
+=== [[Plugin:Swap|Swap plugin]] ===
 
 ==== Linux ====
 

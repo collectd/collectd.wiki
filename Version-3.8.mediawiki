@@ -5,7 +5,7 @@
 
 Released on ''Thursday, March 09, 2006''.
 
-* The {{Plugin|Ping}} no longer uses ''libping'' but a self written library named [http://verplant.org/liboping/ liboping]. With this library it's possible to ping multiple IPv4 and IPv6 addresses and hostnames – in parallel.
+* The [[Plugin:Ping|Ping plugin]] no longer uses ''libping'' but a self written library named [http://verplant.org/liboping/ liboping]. With this library it's possible to ping multiple IPv4 and IPv6 addresses and hostnames – in parallel.
 
 === Release 3.8.1 ===
 
@@ -24,18 +24,18 @@ Released on ''Tuesday, March 14, 2006''.
 
 Released on ''Sunday, April 02, 2006''.
 
-* Applied a patch by ''James Byers'': The {{Plugin|MySQL}} was not working with ''MySQL'' 5.0.2 or later.
+* Applied a patch by ''James Byers'': The [[Plugin:MySQL|MySQL plugin]] was not working with ''MySQL'' 5.0.2 or later.
 
 === Release 3.8.4 ===
 
 Released on ''Sunday, April 09, 2006''.
 
-* Applied patch by ''Vincent Stehlé'' which improves the disk-name resolution in the {{Plugin|HDDTemp}} for Linux systems.
+* Applied patch by ''Vincent Stehlé'' which improves the disk-name resolution in the [[Plugin:HDDTemp|HDDTemp plugin]] for Linux systems.
 
 === Release 3.8.5 ===
 
 Released on ''Tuesday, May 09, 2006''.
 
-* Applied a patch to the ''liboping'' library. Due to a bug in the sequence checking the {{Plugin|Ping}} stopped working after approximately 7.6 days.
+* Applied a patch to the ''liboping'' library. Due to a bug in the sequence checking the [[Plugin:Ping|Ping plugin]] stopped working after approximately 7.6 days.
 
 [[Category:Version 3.8]]

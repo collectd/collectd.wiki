@@ -39,7 +39,7 @@ The '''Tail CSV''' plugin "follows" (tails) and parses CSV files.
 
 == See also ==
 
-* {{Plugin|Tail}}
+* [[Plugin:Tail|Tail plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Tail CSV}}

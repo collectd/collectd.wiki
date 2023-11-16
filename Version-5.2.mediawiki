@@ -12,22 +12,22 @@ Released on ''Saturday, November 17<sup>th</sup>, 2012''.
 * ''collectd:'' The possibility to configure the collection interval on a per-plugin basis has been added. Huge thanks to ''[[User:Tokkee|Sebastian Harl]]'' for his work.
 * ''collectd-tg:'' This new binary allows to generate random but real looking collectd network traffic. This can be used to load-test new plugin, for example.
 * ''libcollectdclient:'' Code for constructing and sending network packets in the binary format has been added.
-* {{Plugin|Aggregation}}: This new plugin allows to aggregate multiple value lists into one.
+* [[Plugin:Aggregation|Aggregation plugin]]: This new plugin allows to aggregate multiple value lists into one.
 * [[Plugin:AMQP|AMQP]] and [[Plugin:Write HTTP|Write HTTP]] plugins: Meta data is now included in the [[JSON]] output format. Thanks to ''Mark Wong'' for the patch.
-* {{Plugin|AMQP}}: Support for "Graphite" output has been added. Thanks to ''Thomas Meson'' for the patch.
-* {{Plugin|ContextSwitch}}: Support for AIX has been added. Thanks to ''Manuel Rozada'' for his patch.
-* {{Plugin|Disk}}: The "UseBSDName" config option has been added to the Mac OS&nbsp;X version.
-* {{Plugin|GenericJMX}}: Automatically determine the host name if it isn't configured.
-* {{Plugin|libvirt}}: The "number" interface format has been added. Thanks to ''Davide Guerri'' for the patch.
-* {{Plugin|memcached}}: Support for multiple connections has been added. Thanks to ''Nicolas Szalay'' for the patch.
-* {{Plugin|NTPd}}: The "IncludeUnitID" config option has been added. The behavior when a peer is unreachable has been improved. Thanks to ''Johan Kiviniemi'' for the patches.
-* {{Plugin|Oracle}}: The "Host" config option has been added.
-* {{Plugin|PF}}: This new plugin allows to collect statistics from BSD's packet filter "pf". Thanks to ''Pierre-Yves Ritschard'' and ''Stefan Rinkes'' for their work.
-* {{Plugin|PostgreSQL}}: The "Instance" config option has been added. Support for writing values to a PostgreSQL database has been added. Thanks to ''[[User:Tokkee|Sebastian Harl]]'' for the patches.
-* {{Plugin|Processes}}: Support for Solaris has been added. Thanks to ''Cosmin Ioiart'' for the patch.
-* {{Plugin|Redis}}: Support for authenticating via password has been added. Thanks to ''biancalana'' for the patch.
-* {{Plugin|RRDCacheD}}: The "HeartBeat", "RRARows", "RRATimespan", "StepSize" and "XFF" config options have been added.
-* {{Plugin|Swap}}: The "ReportBytes" config option has been added. The AIX version now also exports "reserved" pages and swap-in / swap-out "traffic". Thanks to ''Manuel Rozada'' for the patch.
+* [[Plugin:AMQP|AMQP plugin]]: Support for "Graphite" output has been added. Thanks to ''Thomas Meson'' for the patch.
+* [[Plugin:ContextSwitch|ContextSwitch plugin]]: Support for AIX has been added. Thanks to ''Manuel Rozada'' for his patch.
+* [[Plugin:Disk|Disk plugin]]: The "UseBSDName" config option has been added to the Mac OS&nbsp;X version.
+* [[Plugin:GenericJMX|GenericJMX plugin]]: Automatically determine the host name if it isn't configured.
+* [[Plugin:libvirt|libvirt plugin]]: The "number" interface format has been added. Thanks to ''Davide Guerri'' for the patch.
+* [[Plugin:memcached|memcached plugin]]: Support for multiple connections has been added. Thanks to ''Nicolas Szalay'' for the patch.
+* [[Plugin:NTPd|NTPd plugin]]: The "IncludeUnitID" config option has been added. The behavior when a peer is unreachable has been improved. Thanks to ''Johan Kiviniemi'' for the patches.
+* [[Plugin:Oracle|Oracle plugin]]: The "Host" config option has been added.
+* [[Plugin:PF|PF plugin]]: This new plugin allows to collect statistics from BSD's packet filter "pf". Thanks to ''Pierre-Yves Ritschard'' and ''Stefan Rinkes'' for their work.
+* [[Plugin:PostgreSQL|PostgreSQL plugin]]: The "Instance" config option has been added. Support for writing values to a PostgreSQL database has been added. Thanks to ''[[User:Tokkee|Sebastian Harl]]'' for the patches.
+* [[Plugin:Processes|Processes plugin]]: Support for Solaris has been added. Thanks to ''Cosmin Ioiart'' for the patch.
+* [[Plugin:Redis|Redis plugin]]: Support for authenticating via password has been added. Thanks to ''biancalana'' for the patch.
+* [[Plugin:RRDCacheD|RRDCacheD plugin]]: The "HeartBeat", "RRARows", "RRATimespan", "StepSize" and "XFF" config options have been added.
+* [[Plugin:Swap|Swap plugin]]: The "ReportBytes" config option has been added. The AIX version now also exports "reserved" pages and swap-in / swap-out "traffic". Thanks to ''Manuel Rozada'' for the patch.
 
 === Release 5.2.1 ===
 
@@ -36,10 +36,10 @@ Released on ''Sunday, January 27<sup>th</sup>, 2013''.
 * ''Build system'': <code>make distcheck</code> has been fixed. Build fixes Solaris and systems without gcrypt. Thanks to ''Yves Mettier'' for his patches.
 * ''collectd'': The complaint mechanism was fixed. It reported messages more frequently than intended.
 * [[collectd-tg]]: A manual page has been added.
-* {{Plugin|DNS}}: Build issues on FreeBSD have been fixed. Thanks to ''Ed Schouten'' for his patch.
-* {{Plugin|Ethstat}}: Fix the ''Map'' config option. An incorrectly used character pointer may lead to a segmentation fault.
-* {{Plugin|Network}}: Build issues on FreeBSD have been fixed. Thanks to ''Ed Schouten'' for his patch.
-* {{Plugin|PostgreSQL}}: A memory leak in the writing code has been fixed. A use-after-free issue that happened when more than one database was configured was fixed. Thanks to ''Sebastian Harl'' for fixing these problems.
-* {{Plugin|Redis}}: A build failure has been fixed. Thanks to ''Pierre-Yves Ritschard'' for his patch.
-* {{Plugin|Varnish}}: Fix a problem with instances without name.
-* {{Plugin|Write Graphite}}: A regression which rendered the ''SeparateInstances'' and ''AlwaysAppendDS'' options unusable has been fixed. A failed assertion when using types with many data sources has been fixed. Improve reporting of connection errors to not spam log files too much. Thanks to ''Pierre-Yves Ritschard'' for reporting the logging problem.
+* [[Plugin:DNS|DNS plugin]]: Build issues on FreeBSD have been fixed. Thanks to ''Ed Schouten'' for his patch.
+* [[Plugin:Ethstat|Ethstat plugin]]: Fix the ''Map'' config option. An incorrectly used character pointer may lead to a segmentation fault.
+* [[Plugin:Network|Network plugin]]: Build issues on FreeBSD have been fixed. Thanks to ''Ed Schouten'' for his patch.
+* [[Plugin:PostgreSQL|PostgreSQL plugin]]: A memory leak in the writing code has been fixed. A use-after-free issue that happened when more than one database was configured was fixed. Thanks to ''Sebastian Harl'' for fixing these problems.
+* [[Plugin:Redis|Redis plugin]]: A build failure has been fixed. Thanks to ''Pierre-Yves Ritschard'' for his patch.
+* [[Plugin:Varnish|Varnish plugin]]: Fix a problem with instances without name.
+* [[Plugin:Write Graphite|Write Graphite plugin]]: A regression which rendered the ''SeparateInstances'' and ''AlwaysAppendDS'' options unusable has been fixed. A failed assertion when using types with many data sources has been fixed. Improve reporting of connection errors to not spam log files too much. Thanks to ''Pierre-Yves Ritschard'' for reporting the logging problem.

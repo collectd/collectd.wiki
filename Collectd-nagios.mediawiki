@@ -1,4 +1,4 @@
-'''collectd-nagios''' is a small tool to interact with the monitoring suite ''Nagios''. It reads values from collectd using the {{Plugin|UnixSock}} and compares them with the specified ranges. ''collectd-nagios'' then terminates with an exit code according to the Nagios plugin development guidelines.
+'''collectd-nagios''' is a small tool to interact with the monitoring suite ''Nagios''. It reads values from collectd using the [[Plugin:UnixSock|UnixSock plugin]] and compares them with the specified ranges. ''collectd-nagios'' then terminates with an exit code according to the Nagios plugin development guidelines.
 
 == Suggested improvements ==
 

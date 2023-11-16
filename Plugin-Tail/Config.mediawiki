@@ -433,7 +433,7 @@ Nginx config:
   ... other servers ...
   }
 
-The <code>log_format</code> setting changes formatting to add <code>$upstream_response_time</code> as a second field to the logged line. This value is then picked up by the regex at in the {{Plugin|Tail}} configuration. In the ''nginx'' config above, requests to backend separated from requests to static files, so the regex ".*" at instance "requests" is acceptable. Two <code>access_log</code> directives are used to get a complete access log (with static and dynamic requests both). 
+The <code>log_format</code> setting changes formatting to add <code>$upstream_response_time</code> as a second field to the logged line. This value is then picked up by the regex at in the [[Plugin:Tail|Tail plugin]] configuration. In the ''nginx'' config above, requests to backend separated from requests to static files, so the regex ".*" at instance "requests" is acceptable. Two <code>access_log</code> directives are used to get a complete access log (with static and dynamic requests both). 
 
 Unfortunately, this example does not support requests which processed by several backends (step by step, by using nginx internal redirects, error handlers, etc). In that case, <code>$upstream_response_time</code> has several values, separated by commas and colons, which is not supported by the regular expression in this example.
 
@@ -441,4 +441,4 @@ You can tune this example for your needs, to get charts for <code>$upstream_resp
 
 == See also ==
 
-* {{Plugin|Tail}}
+* [[Plugin:Tail|Tail plugin]]

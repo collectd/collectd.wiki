@@ -88,10 +88,10 @@ Released on ''Thursday, January 14, 2010''.
 
 * ''Documentation:'' Some manpage fixes.
 * ''Default config:'' Added sample configuration for missing plugins.
-* {{Plugin|Apache}}: Fix a segmentation fault in the config handling of ''VerifyPeer''&nbsp;/ ''VerifyHost''. Thanks to ''"plazmus"'' for his or her patch.
-* {{Plugin|Processes}}: Fix handling of derive data sources.
-* {{Plugin|RRDtool}}: Fix a bug with random write timeouts. Due to an incorrect initialization some files may be suspended basically indefinitely. After flushing the files they were written regularly again.
-* {{Plugin|RouterOS}}: Use the node name for the "host" field.
+* [[Plugin:Apache|Apache plugin]]: Fix a segmentation fault in the config handling of ''VerifyPeer''&nbsp;/ ''VerifyHost''. Thanks to ''"plazmus"'' for his or her patch.
+* [[Plugin:Processes|Processes plugin]]: Fix handling of derive data sources.
+* [[Plugin:RRDtool|RRDtool plugin]]: Fix a bug with random write timeouts. Due to an incorrect initialization some files may be suspended basically indefinitely. After flushing the files they were written regularly again.
+* [[Plugin:RouterOS|RouterOS plugin]]: Use the node name for the "host" field.
 * [[Plugin:Monitorus|Monitorus.pm]]: Put the plugin into the <code>Collectd::Plugins</code> namespace.
 * ''Perl bindings:'' Fix a warning that was printed when building debugging output.
 
@@ -105,17 +105,17 @@ Released on ''Thursday, April 22, 2010''.
 * ''collectd:'' Serialization of NANs in JSON format has been fixed. Thanks to ''Chris Buben'' for pointing out the resulting syntax error.
 * ''collectd:'' Checks whether a "sleep" returned early have been added; the cases are now handled correctly. Thanks to ''Michael Stapelberg'' for the patch.
 * ''collectd:'' Continue reading files in a directory when parsing one file fails.
-* {{Plugin|Apache}}: Collection of the number of active connections has been fixed for Apache 2.*.
-* {{Plugin|ContextSwitch}}: Handle large counter/derive values correctly. Thanks to ''Martin Merkel'' for reporting the bug.
-* {{Plugin|Exec}}: Error messages have been improved. The "running" flag is now cleared correctly when forking a child fails.
-* {{Plugin|IPTables}}: Fix a violation of aliasing rules. This resolves a warning / error with new GCC versions. Thanks to ''Jan Engelhardt'' for the work-around.
-* {{Plugin|Java}}: The Java API files are now packaged into a .jar file. Thanks to ''Amit Gupta'' for his patch.
-* {{Plugin|Network}}: Fix a segmentation fault when receiving packets with an unknown data source type.
-* {{Plugin|Network}}: A memory leak when receiving encrypted network packets has been fixed.
-* {{Plugin|OpenVPN}}: Fix naming schema when reading "MULTI1" type status files.
-* {{Plugin|Oracle}}: Fix checking for lost connections and reconnect in this case. Thanks to ''Sven Trenkel'' for pointing out the problem.
-* {{Plugin|UnixSock}}: A memory leak in the [[LISTVAL]] command has been fixed. Thanks to ''Peter Warasin'' for pointing it out.
-* {{Plugin|Write HTTP}}: Use the "any" authentication schema. This used to be "digest". Thanks to ''Paul Sadauskas'' for the patch.
+* [[Plugin:Apache|Apache plugin]]: Collection of the number of active connections has been fixed for Apache 2.*.
+* [[Plugin:ContextSwitch|ContextSwitch plugin]]: Handle large counter/derive values correctly. Thanks to ''Martin Merkel'' for reporting the bug.
+* [[Plugin:Exec|Exec plugin]]: Error messages have been improved. The "running" flag is now cleared correctly when forking a child fails.
+* [[Plugin:IPTables|IPTables plugin]]: Fix a violation of aliasing rules. This resolves a warning / error with new GCC versions. Thanks to ''Jan Engelhardt'' for the work-around.
+* [[Plugin:Java|Java plugin]]: The Java API files are now packaged into a .jar file. Thanks to ''Amit Gupta'' for his patch.
+* [[Plugin:Network|Network plugin]]: Fix a segmentation fault when receiving packets with an unknown data source type.
+* [[Plugin:Network|Network plugin]]: A memory leak when receiving encrypted network packets has been fixed.
+* [[Plugin:OpenVPN|OpenVPN plugin]]: Fix naming schema when reading "MULTI1" type status files.
+* [[Plugin:Oracle|Oracle plugin]]: Fix checking for lost connections and reconnect in this case. Thanks to ''Sven Trenkel'' for pointing out the problem.
+* [[Plugin:UnixSock|UnixSock plugin]]: A memory leak in the [[LISTVAL]] command has been fixed. Thanks to ''Peter Warasin'' for pointing it out.
+* [[Plugin:Write HTTP|Write HTTP plugin]]: Use the "any" authentication schema. This used to be "digest". Thanks to ''Paul Sadauskas'' for the patch.
 
 === Release 4.9.3 ===
 
@@ -126,12 +126,12 @@ Released on ''Friday, July 09, 2010''.
 * ''collectd:'' The shutdown speed when terminating the read threads has been improved.
 * ''collectd-nagios:'' The format of the performance data has been fixed.
 * ''libcollectdclient:'' A format error in the [[PUTVAL]] command has been removed. Thanks to ''Johan Van den Brande'' for fixing this.
-* {{Plugin|DF}}: An error message shown when "cu_mount_getlist" fails has been added.
-* {{Plugin|Processes}}: Missing initialization code for IO members of a struct has been added. Thanks to ''Aurélien Reynaud'' for fixing this.
-* {{Plugin|Python}}: Memory leaks in the write and notification callbacks have been fixed. A possible crash when the plugin was loaded but not configured has been fixed. Thanks to ''Sven Trenkel'' for his patches.
-* {{Plugin|RRDCacheD}}: A build issue has been resolved. Thanks to ''Thorsten von Eicken'' for the patch.
-* {{Plugin|SNMP}}: Verbosity with regard to unknown ASN types has been increased. A build problem on PowerPC and ARM processors has been fixed by ''Aurélien Reynaud''; thanks!
-* {{Plugin|PowerDNS}}: Compatibility changes for PowerDNS&nbsp;2.9.22 and above have been applied. Thanks to ''Luke Heberling'' for his changes.
+* [[Plugin:DF|DF plugin]]: An error message shown when "cu_mount_getlist" fails has been added.
+* [[Plugin:Processes|Processes plugin]]: Missing initialization code for IO members of a struct has been added. Thanks to ''Aurélien Reynaud'' for fixing this.
+* [[Plugin:Python|Python plugin]]: Memory leaks in the write and notification callbacks have been fixed. A possible crash when the plugin was loaded but not configured has been fixed. Thanks to ''Sven Trenkel'' for his patches.
+* [[Plugin:RRDCacheD|RRDCacheD plugin]]: A build issue has been resolved. Thanks to ''Thorsten von Eicken'' for the patch.
+* [[Plugin:SNMP|SNMP plugin]]: Verbosity with regard to unknown ASN types has been increased. A build problem on PowerPC and ARM processors has been fixed by ''Aurélien Reynaud''; thanks!
+* [[Plugin:PowerDNS|PowerDNS plugin]]: Compatibility changes for PowerDNS&nbsp;2.9.22 and above have been applied. Thanks to ''Luke Heberling'' for his changes.
 
 === Release 4.9.4 ===
 
@@ -142,11 +142,11 @@ Released on ''Saturday, November 27, 2010''.
 * ''collectd:'' Fix a bug in the read function scheduling. In rare cases read functions may not have been called as often as requested.
 * ''collectd:'' Concurrency issues with <code>errno(3)</code> under ''AIX'' have been fixed: A thread-safe version of errno has to be requested under AIX. Thanks to ''Aurélien Reynaud'' for his patch.
 * [[Plugin:cURL|cURL]], [[Plugin:memcachec|memcachec]], [[Plugin:Tail|Tail]] plugins: Fix handling of <code>DERIVE</code> [[data source]]s. Matching the end of a string has been improved; thanks to [[User:Tokkee|Sebastian Harl]] for the patch.
-* {{Plugin|cURL-JSON}}: Fix a problem when parsing 64bit integers. Reading JSON data from non-HTTP sources has been fixed.
-* {{Plugin|NetApp}}: Pass the interval setting to the dispatch function. Restore compatibility to ''NetApp'' Release&nbsp;7.3. Thanks to ''Sven Trenkel'' for the patch.
-* {{Plugin|Network}}: Be less verbose about unchecked signatures, in order to prevent spamming the logs.
-* {{Plugin|Notify Email}}: Concurrency problems have been fixed.
-* {{Plugin|Python}}: Set <code>sys.argv</code>, since many scripts don't expect that it may not be set. Thanks to ''Sven Trenkel'' for the patch.
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: Fix a problem when parsing 64bit integers. Reading JSON data from non-HTTP sources has been fixed.
+* [[Plugin:NetApp|NetApp plugin]]: Pass the interval setting to the dispatch function. Restore compatibility to ''NetApp'' Release&nbsp;7.3. Thanks to ''Sven Trenkel'' for the patch.
+* [[Plugin:Network|Network plugin]]: Be less verbose about unchecked signatures, in order to prevent spamming the logs.
+* [[Plugin:Notify Email|Notify Email plugin]]: Concurrency problems have been fixed.
+* [[Plugin:Python|Python plugin]]: Set <code>sys.argv</code>, since many scripts don't expect that it may not be set. Thanks to ''Sven Trenkel'' for the patch.
 * [[Plugin:RRDtool|RRDtool]], [[Plugin:RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[RRD]] files.
 * {{Match|Value}}: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
 

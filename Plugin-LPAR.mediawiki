@@ -16,7 +16,7 @@ Each ''shared'' partition is ''entitled'' to a certain amount of processing powe
 
 If a shared partition is ''uncapped'', it may consume surplus processing power beyond its entitlement. ''Capped'' partitions may not consume more processing power than they are entitled to, even if there idle processors available in the pool.
 
-''Dedicated'' partitions have physical CPUs statically assigned to them. They are a lot less interesting from the point of view of the plugin, because you can use the {{Plugin|CPU}} in those partitions. It is possible to activate some sort of "CPU sharing" on those partitions, too. This ''donating'' and ''stealing'' is reported by the plugin, of course.
+''Dedicated'' partitions have physical CPUs statically assigned to them. They are a lot less interesting from the point of view of the plugin, because you can use the [[Plugin:CPU|CPU plugin]] in those partitions. It is possible to activate some sort of "CPU sharing" on those partitions, too. This ''donating'' and ''stealing'' is reported by the plugin, of course.
 
 == Synopsis ==
 
@@ -36,7 +36,7 @@ If a shared partition is ''uncapped'', it may consume surplus processing power b
 
 == See also ==
 
-* {{Plugin|WPAR}}
+* [[Plugin:WPAR|WPAR plugin]]
 
 {{DEFAULTSORT:Lpar}}
 [[Category:Plugins]]

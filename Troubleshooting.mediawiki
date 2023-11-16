@@ -2,7 +2,7 @@ It's not working. This page tries to help with the most common pitfalls:
 
 == No data appears on the server ==
 
-I'm trying to use the {{Plugin|Network}} to send data from one instance of ''collectd'' to another and the {{Plugin|RRDtool}} to store the data on the server. It doesn't work, though.
+I'm trying to use the [[Plugin:Network|Network plugin]] to send data from one instance of ''collectd'' to another and the [[Plugin:RRDtool|RRDtool plugin]] to store the data on the server. It doesn't work, though.
 
 * Are RRD-files created on the server at all?
 ** If so, the data was successfully received by the server at least once. You should probably continue with [[#Graphs are empty]] below.
@@ -20,13 +20,13 @@ I'm trying to use the {{Plugin|Network}} to send data from one instance of ''col
 
 == Graphs are empty ==
 
-I'm using the {{Plugin|RRDtool}} to record incoming data in RRD-files on the server side. The files are created by the daemon but when I create graphs from the files they are empty.
+I'm using the [[Plugin:RRDtool|RRDtool plugin]] to record incoming data in RRD-files on the server side. The files are created by the daemon but when I create graphs from the files they are empty.
 * Is the ''last modification timestamp'' (mtime) of the RRD-files changing?
 *: <code>watch -n 10 'ls -l $RRD_FILE'</code>
 * Are the files re-created if you delete or rename the files?
 * Is the ''last update'' field in the RRD-file changing?
 *: <code>while sleep 10; do rrdtool info $RRD_FILE | grep last_update; done</code>
-* If the RRD-files are getting modified and (re)created correctly, check your {{Manpage|types.db|5}} file. If it is inconsistent between clients and server – especially if the [[data source]] type differs – then the server may not record any data. The {{Plugin|Network}} uses the ''types.db'' to parse network traffic.
+* If the RRD-files are getting modified and (re)created correctly, check your {{Manpage|types.db|5}} file. If it is inconsistent between clients and server – especially if the [[data source]] type differs – then the server may not record any data. The [[Plugin:Network|Network plugin]] uses the ''types.db'' to parse network traffic.
 * The interval of received packets might be too big, causing the server side graph software to consider the node offline. Check UDP packet loss and/or graph software settings - for testing, set the client ''interval'' configuration option to a small value (e.g., two seconds).
 * Make sure that only ''one'' client sends data for any given RRD file. The most common cause for two clients updating the same file is that they are using the same host name. In all likelihood this is a very bad idea.
 
@@ -56,7 +56,7 @@ The above uses ''rrdtune(1)'' to set the new maximum rate of 1234. Then the offe
 
 == "Value is too old" errors using perl via EXEC plugin ==
 
-You may get a lot of "value is too old" errors when using perl script via {{Plugin|Exec}}, if script is proving values via ''PUTVAL'' method.<br> 
+You may get a lot of "value is too old" errors when using perl script via [[Plugin:Exec|Exec plugin]], if script is proving values via ''PUTVAL'' method.<br> 
 The issues turned out to be output buffering.<br>
 This one line in the beginning of the perl script fixes the issue:<br>
 <source lang="perl">

@@ -89,7 +89,7 @@ Released on ''Sunday, October 04, 2009''.
 
 Released on ''Friday, December 18, 2009''.
 
-* ''Build system'', {{Plugin|Java}}: Don't use “find -L” to search for Java headers, because it's a GNU extension.
+* ''Build system'', [[Plugin:Java|Java plugin]]: Don't use “find -L” to search for Java headers, because it's a GNU extension.
 * ''Build system:'' Support for parallel builds has been improved. Thanks ''Sebastian Harl'' and ''Stefan Völkel'' for looking into this.
 * ''collectd:'' Print error messages to <code>STDERR</code> if no log plugin has been loaded.
 * [[Plugin:GenericJMX|GenericJMX plugin]]: Close and re-open the connection upon I/O-errors.
@@ -106,6 +106,6 @@ Released on ''Friday, December 18, 2009''.
 Released on ''Thursday, January 14, 2010''.
 
 * ''Documentation:'' Some manpage fixes.
-* {{Plugin|RRDtool}}: Fix a bug with random write timeouts. Due to an incorrect initialization some files may be suspended basically indefinitely. After flushing the files they were written regularly again.
+* [[Plugin:RRDtool|RRDtool plugin]]: Fix a bug with random write timeouts. Due to an incorrect initialization some files may be suspended basically indefinitely. After flushing the files they were written regularly again.
 
 [[Category:Version 4.8]]

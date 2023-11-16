@@ -6,7 +6,7 @@
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|available_targets}}
 }}
-The '''Write target''' is a built-in target of ''collectd's'' [[Chains|filter subsystem]]. It is used to send [[value list]]s to one or all write plugins, for example the {{Plugin|RRDtool}}.
+The '''Write target''' is a built-in target of ''collectd's'' [[Chains|filter subsystem]]. It is used to send [[value list]]s to one or all write plugins, for example the [[Plugin:RRDtool|RRDtool plugin]].
 
 == Synopsis ==
 
@@ -17,7 +17,7 @@ The '''Write target''' is a built-in target of ''collectd's'' [[Chains|filter su
 == Common info messages ==
 
 ;<nowiki>Filter subsystem: Built-in target `write': Dispatching value to all write plugins failed with status&nbsp;2.</nowiki>
-:The function <code>plugin_write</code>, which is used to actually send the [[value list]]s to the appropriate plugins, returned the status <code>ENOENT</code> which, on many (GNU libc based) systems, has the numeric value&nbsp;2.<br />This info message most likely means that you forgot to load a write plugin. Load the {{Plugin|RRDtool}}, configure the {{Plugin|Network}} to send values (→&nbsp;[[Networking introduction|howto]]) or pick any other plugin registering a [[write callback]].<br />This error code is also returned if the <code>[[data_set_t]]</code> cannot be found. This is ''very'' unlikely though because this is checked earlier in the processing.
+:The function <code>plugin_write</code>, which is used to actually send the [[value list]]s to the appropriate plugins, returned the status <code>ENOENT</code> which, on many (GNU libc based) systems, has the numeric value&nbsp;2.<br />This info message most likely means that you forgot to load a write plugin. Load the [[Plugin:RRDtool|RRDtool plugin]], configure the [[Plugin:Network|Network plugin]] to send values (→&nbsp;[[Networking introduction|howto]]) or pick any other plugin registering a [[write callback]].<br />This error code is also returned if the <code>[[data_set_t]]</code> cannot be found. This is ''very'' unlikely though because this is checked earlier in the processing.
 
 == See also ==
 

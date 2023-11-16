@@ -29,7 +29,7 @@ Welcome to the Wiki of [http://collectd.org/ collectd], the system statistics co
 | style="width: 50%; vertical-align: top;" | <h2>[[File:Icon New.png]]&nbsp;Featured plugin</h2>
 <div class="box_body">
 [[Image:Java memory eden space.png|120px|right]]
-The '''{{Plugin|GenericJMX}}''' reads ''Managed Beans'' (MBeans) from an ''MBeanServer'' using JMX. The plugin is written in Java and requires the {{Plugin|Java}} to function.<br />
+The '''[[Plugin:GenericJMX|GenericJMX plugin]]''' reads ''Managed Beans'' (MBeans) from an ''MBeanServer'' using JMX. The plugin is written in Java and requires the [[Plugin:Java|Java plugin]] to function.<br />
 <br />
 The ''Java Management Extensions'' (JMX) is a generic framework to provide and query various management information. The interface is used by the ''Java Virtual Machine'' (JVM) to provide information about the memory used, threads and so on. These basic performance values can therefore be collected for every Java process without any support in the Java process itself.<br />
 <br />

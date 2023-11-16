@@ -44,9 +44,9 @@ The '''cURL plugin''' uses [http://curl.haxx.se/libcurl/ libcurl] to read files 
 == See also ==
 
 * [[Plugin:cURL/Config|Example configurations]]
-* {{Plugin|cURL-JSON}}
-* {{Plugin|cURL-XML}}
-* {{Plugin|Apache}}
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]
+* [[Plugin:cURL-XML|cURL-XML plugin]]
+* [[Plugin:Apache|Apache plugin]]
 
 [[Category:Version 4.9]]
 {{DEFAULTSORT:Curl}}

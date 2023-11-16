@@ -8,7 +8,7 @@
   | License={{GPLv2}}
   | Manpage={{Manpage|collectd.conf|5|plugin_zeromq}}
 }}
-The '''ZeroMQ plugin''' transmits or receives values collected by ''collectd'' via the ''ØMQ'' ''(Zero Message Queue)'' messaging library. The data is encoded in the [[binary protocol]] used by the {{Plugin|Network}}, too. Depending on its configuration, the ''ZeroMQ plugin'' can operate in a number of messaging modes.
+The '''ZeroMQ plugin''' transmits or receives values collected by ''collectd'' via the ''ØMQ'' ''(Zero Message Queue)'' messaging library. The data is encoded in the [[binary protocol]] used by the [[Plugin:Network|Network plugin]], too. Depending on its configuration, the ''ZeroMQ plugin'' can operate in a number of messaging modes.
 
 Currently, the plugin can be configured to use the ''PUSH'', ''PULL'', ''PUBLISH'', and ''SUBSCRIBE'' patterns.
 
@@ -34,8 +34,8 @@ Currently, the plugin can be configured to use the ''PUSH'', ''PULL'', ''PUBLISH
 == See also ==
 
 * [http://www.zeromq.org/ Official ØMQ website]
-* {{Plugin|AMQP}}
-* {{Plugin|Network}}
+* [[Plugin:AMQP|AMQP plugin]]
+* [[Plugin:Network|Network plugin]]
 * [https://github.com/jedi4ever/collectd-zmq Collectd Listener that pushes the metrics onto zeromq pub/sub mechanism]
 
 {{DEFAULTSORT:Zeromq}}

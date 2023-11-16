@@ -5,27 +5,27 @@
 
 This is a list of new features in ''Version 4.10'', imported from the [[Roadmap]] page.
 
-=== {{Plugin|FileCount}}: IncludeHidden option ===
+=== [[Plugin:FileCount|FileCount plugin]]: IncludeHidden option ===
 
 An option to the ''FileCount'' plugin to include hidden files and directories has been implemented by ''Vaclav Malek'' (''scippio'' on IRC). It has been merged to the ''master branch'' on ''December&nbsp;25<sup>th</sup>, 2009''.
 
-=== {{Plugin|Python}}: Support for Python 3 ===
+=== [[Plugin:Python|Python plugin]]: Support for Python 3 ===
 
 ''Sven'' has implemented support for Python&nbsp;3. The code has been merged to {{GitBranch|master}} on ''January&nbsp;5<sup>th</sup>, 2010''.
 
-=== {{Plugin|cURL-XML}} ===
+=== [[Plugin:cURL-XML|cURL-XML plugin]] ===
 
-Similar to {{Plugin|cURL-JSON}} but with XML as container format. A patch has been sent to the [[mailing list]] by ''Amit Gupta'' on ''November&nbsp;16<sup>th</sup>''. After some changes, the plugin has been merged to {{GitBranch|master}} on ''January&nbsp;13<sup>th</sup>''.
+Similar to [[Plugin:cURL-JSON|cURL-JSON plugin]] but with XML as container format. A patch has been sent to the [[mailing list]] by ''Amit Gupta'' on ''November&nbsp;16<sup>th</sup>''. After some changes, the plugin has been merged to {{GitBranch|master}} on ''January&nbsp;13<sup>th</sup>''.
 
-=== {{Plugin|Swap}} ===
+=== [[Plugin:Swap|Swap plugin]] ===
 
 Support for Linux 2.4 ("&lt;2.6") has been added by ''Lorin Scraba''.
 
-=== {{Plugin|Apache}} ===
+=== [[Plugin:Apache|Apache plugin]] ===
 
 Support for the ''IdleServers'' / ''IdleWorkers'' value has been added. Thanks to ''Gary'' (bug&nbsp;#15).
 
-=== {{Plugin|Write HTTP}} ===
+=== [[Plugin:Write HTTP|Write HTTP plugin]] ===
 
 The ''StoreRates'' option has been added by ''Paul Sadauskas''.
 
@@ -33,7 +33,7 @@ The ''StoreRates'' option has been added by ''Paul Sadauskas''.
 
 The <code>ExcludeRegex</code> option has been implemented in the matching infrastructure and added to the above plugins. Initial code by ''Peter Warasin''.
 
-=== {{Plugin|Modbus}} ===
+=== [[Plugin:Modbus|Modbus plugin]] ===
 
 Plugin for reading values from ''Modbus'' enabled devices via Modbus/TCP. [[User:Octo|octo]] is working on it. The code lives in {{GitBranch|ff/modbus}}.
 
@@ -41,11 +41,11 @@ Plugin for reading values from ''Modbus'' enabled devices via Modbus/TCP. [[User
 
 The <code>Invert</code> option has been added by ''Schmurfy''.
 
-=== {{Plugin|Network}} ===
+=== [[Plugin:Network|Network plugin]] ===
 
 ''Max Henkel'' has written patches to select the interface to use manually. (Updated) Patches have been sent to the mailing list on April&nbsp;2nd.
 
-=== Integrate {{Plugin|Pinba}} ===
+=== Integrate [[Plugin:Pinba|Pinba plugin]] ===
 
 ''Kayo Ayanami'' has written a plugin for ''collectd'' which receives UDP traffic from [http://pinba.org/ Pinba], a profiling extension for PHP. The [http://sourceforge.net/projects/collectd-pinba/ collectd-pinba] plugin is currently available from ''sourceforge.net''. Kayo has expressed willingness to re-license his code to a GPLv2-compatible license (currently it's GPLv3 or later) so we can integrate the plugin into the main ''collectd'' package. Last contact on ''January&nbsp;22<sup>nd</sup>, 2010''.
 : Asked for a status update on ''April&nbsp;5<sup>th</sup>, 2010'' via email. —[[User:Octo|octo]] 13:24, 5 April 2010 (UTC)
@@ -58,24 +58,24 @@ Released on ''Saturday, May 01, 2010''.
 
 * ''collectd:'' JSON output now includes the "dstypes" and "dsnames" fields. This makes it easier for external applications to interpret the data. Thanks to ''Chris Buben'' for his work.
 * ''collectd:'' The new "Timeout" option can be used to specify a "timeout" for missing values. This is used in the threshold checking code to detect missing values. Thanks to ''Andrés J. Díaz'' for the patch.
-* {{Plugin|Apache}}: Support for "IdleWorkers" (Apache 1.*: "IdleServers") has been added.
-* {{Plugin|cURL}}: The new "ExcludeRegex" allows to easily exclude certain lines from the match.
-* {{Plugin|cURL-XML}}: This new plugin allows to read XML files using cURL and extract metrics included in the files. Thanks to ''Amit Gupta'' for his work.
-* {{Plugin|FileCount}}: The new "IncludeHidden" option allows to include "hidden" files and directories in the statistics. Thanks to ''Vaclav Malek'' for the patch.
-* {{Plugin|LogFile}}: The new "PrintSeverity" option allows to include the severity of a message in the output. Thanks to ''Clément Stenac'' for his patch.
-* {{Plugin|memcachec}}: The new "ExcludeRegex" allows to easily exclude certain lines from the match.
-* {{Plugin|Modbus}}: This new plugin allows to read registers from Modbus-TCP enabled devices.
-* {{Plugin|Network}}: The new "Interface" option allows to set the interface to be used for multicast and, if supported, unicast traffic. Thanks to ''Max Henkel'' for his work.
-* {{Plugin|OpenVPN}}: The "CollectUserCount" and "CollectIndividualUsers" options allow more detailed control over how to report sessions of multiple users. Thanks to ''Fabian Schuh'' for his work.
-* {{Plugin|Pinba}}: This new plugin receives timing information from the Pinba PHP extension, which can be used for profiling PHP code and webserver performance. Thanks to ''Phoenix Kayo'' for his work.
-* {{Plugin|Ping}}: The new "MaxMissed" allows to re-resolve a hosts address when it doesn't reply to a number of ping requests. Thanks to ''Stefan Völkel'' for the patch.
-* {{Plugin|PostgreSQL}}: The "Interval" config option has been added. The plugin has been relicensed under the 2-clause BSD license. Thanks to ''Sebastian Harl'' for his work.
-* {{Plugin|Processes}}: Support for "code" and "data" virtual memory sizes has been added. Thanks to ''Clément Stenac'' for his patch.
-* {{Plugin|Python}}: Support for Python 3 has been implemented. Thanks to ''Sven Trenkel'' for his work.
-* {{Plugin|RouterOS}}: Support for collecting CPU load, memory usage, used and free disk space, sectors written and number of bad blocks from MikroTik devices has been added.
-* {{Plugin|Swap}}: Support for Linux < 2.6 has been added. Thanks to ''Lorin Scraba'' for his patch.
-* {{Plugin|Tail}}: The new "ExcludeRegex" allows to easily exclude certain lines from the match. Thanks to ''Peter Warasin'' for his patch.
-* {{Plugin|Write HTTP}}: The "StoreRates" option has been added. Thanks to ''Paul Sadauskas'' for his patch.
+* [[Plugin:Apache|Apache plugin]]: Support for "IdleWorkers" (Apache 1.*: "IdleServers") has been added.
+* [[Plugin:cURL|cURL plugin]]: The new "ExcludeRegex" allows to easily exclude certain lines from the match.
+* [[Plugin:cURL-XML|cURL-XML plugin]]: This new plugin allows to read XML files using cURL and extract metrics included in the files. Thanks to ''Amit Gupta'' for his work.
+* [[Plugin:FileCount|FileCount plugin]]: The new "IncludeHidden" option allows to include "hidden" files and directories in the statistics. Thanks to ''Vaclav Malek'' for the patch.
+* [[Plugin:LogFile|LogFile plugin]]: The new "PrintSeverity" option allows to include the severity of a message in the output. Thanks to ''Clément Stenac'' for his patch.
+* [[Plugin:memcachec|memcachec plugin]]: The new "ExcludeRegex" allows to easily exclude certain lines from the match.
+* [[Plugin:Modbus|Modbus plugin]]: This new plugin allows to read registers from Modbus-TCP enabled devices.
+* [[Plugin:Network|Network plugin]]: The new "Interface" option allows to set the interface to be used for multicast and, if supported, unicast traffic. Thanks to ''Max Henkel'' for his work.
+* [[Plugin:OpenVPN|OpenVPN plugin]]: The "CollectUserCount" and "CollectIndividualUsers" options allow more detailed control over how to report sessions of multiple users. Thanks to ''Fabian Schuh'' for his work.
+* [[Plugin:Pinba|Pinba plugin]]: This new plugin receives timing information from the Pinba PHP extension, which can be used for profiling PHP code and webserver performance. Thanks to ''Phoenix Kayo'' for his work.
+* [[Plugin:Ping|Ping plugin]]: The new "MaxMissed" allows to re-resolve a hosts address when it doesn't reply to a number of ping requests. Thanks to ''Stefan Völkel'' for the patch.
+* [[Plugin:PostgreSQL|PostgreSQL plugin]]: The "Interval" config option has been added. The plugin has been relicensed under the 2-clause BSD license. Thanks to ''Sebastian Harl'' for his work.
+* [[Plugin:Processes|Processes plugin]]: Support for "code" and "data" virtual memory sizes has been added. Thanks to ''Clément Stenac'' for his patch.
+* [[Plugin:Python|Python plugin]]: Support for Python 3 has been implemented. Thanks to ''Sven Trenkel'' for his work.
+* [[Plugin:RouterOS|RouterOS plugin]]: Support for collecting CPU load, memory usage, used and free disk space, sectors written and number of bad blocks from MikroTik devices has been added.
+* [[Plugin:Swap|Swap plugin]]: Support for Linux < 2.6 has been added. Thanks to ''Lorin Scraba'' for his patch.
+* [[Plugin:Tail|Tail plugin]]: The new "ExcludeRegex" allows to easily exclude certain lines from the match. Thanks to ''Peter Warasin'' for his patch.
+* [[Plugin:Write HTTP|Write HTTP plugin]]: The "StoreRates" option has been added. Thanks to ''Paul Sadauskas'' for his patch.
 * {{Match|RegEx}}: The "Invert" option has been added. Thanks to ''Julien Ammous'' for his patch.
 
 === Release 4.10.1 ===
@@ -86,11 +86,11 @@ Released on ''Friday, July 09, 2010''.
 * ''Portability:'' Fixes for Solaris&nbsp;8 have been applied. Thanks to ''Alexander Wuerstlein'' for his patch.
 * ''collectd:'' The shutdown speed when terminating the read threads has been improved.
 * ''libcollectdclient:'' A format error in the [[PUTVAL]] command has been removed. Thanks to ''Johan Van den Brande'' for fixing this.
-* {{Plugin|DF}}: An error message shown when <code>cu_mount_getlist</code> fails has been added.
-* {{Plugin|Processes}}: Missing initialization code for IO members of a struct has been added. Thanks to ''Aurélien Reynaud'' for fixing this.
-* {{Plugin|Python}}: Memory leaks in the write and notification callbacks have been fixed. A possible crash when the plugin was loaded but not configured has been fixed. Thanks to ''Sven Trenkel'' for his patches.
-* {{Plugin|SNMP}}: Verbosity with regard to unknown ASN types has been increased. A build problem on PowerPC and ARM processors has been fixed by ''Aurélien Reynaud''; thanks!
-* {{Plugin|PowerDNS}}: Compatibility changes for PowerDNS 2.9.22 and above have been applied. Thanks to ''Luke Heberling'' for his changes.
+* [[Plugin:DF|DF plugin]]: An error message shown when <code>cu_mount_getlist</code> fails has been added.
+* [[Plugin:Processes|Processes plugin]]: Missing initialization code for IO members of a struct has been added. Thanks to ''Aurélien Reynaud'' for fixing this.
+* [[Plugin:Python|Python plugin]]: Memory leaks in the write and notification callbacks have been fixed. A possible crash when the plugin was loaded but not configured has been fixed. Thanks to ''Sven Trenkel'' for his patches.
+* [[Plugin:SNMP|SNMP plugin]]: Verbosity with regard to unknown ASN types has been increased. A build problem on PowerPC and ARM processors has been fixed by ''Aurélien Reynaud''; thanks!
+* [[Plugin:PowerDNS|PowerDNS plugin]]: Compatibility changes for PowerDNS 2.9.22 and above have been applied. Thanks to ''Luke Heberling'' for his changes.
 
 === Release 4.10.2 ===
 
@@ -102,13 +102,13 @@ Released on ''Saturday, November 27, 2010''.
 * ''collectd:'' Concurrency issues with <code>errno(3)</code> under ''AIX'' have been fixed: A thread-safe version of errno has to be requested under AIX. Thanks to ''Aurélien Reynaud'' for his patch.
 * ''collectd:'' A left-over hard-coded 2 has been replaced by the configurable timeout value.
 * [[Plugin:cURL|cURL]], [[Plugin:memcachec|memcachec]], [[Plugin:Tail|Tail]] plugins: Fix handling of <code>DERIVE</code> [[data source]]s. Matching the end of a string has been improved; thanks to [[User:Tokkee|Sebastian Harl]] for the patch.
-* {{Plugin|cURL-JSON}}: Fix a problem when parsing 64bit integers. Reading JSON data from non-HTTP sources has been fixed.
-* {{Plugin|NetApp}}: Pass the interval setting to the dispatch function. Restore compatibility to ''NetApp'' Release&nbsp;7.3. Thanks to ''Sven Trenkel'' for the patch.
-* {{Plugin|Network}}: Be less verbose about unchecked signatures, in order to prevent spamming the logs.
-* {{Plugin|Notify Email}}: Concurrency problems have been fixed.
-* {{Plugin|Python}}: Set <code>sys.argv</code>, since many scripts don't expect that it may not be set. Thanks to ''Sven Trenkel'' for the patch.
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: Fix a problem when parsing 64bit integers. Reading JSON data from non-HTTP sources has been fixed.
+* [[Plugin:NetApp|NetApp plugin]]: Pass the interval setting to the dispatch function. Restore compatibility to ''NetApp'' Release&nbsp;7.3. Thanks to ''Sven Trenkel'' for the patch.
+* [[Plugin:Network|Network plugin]]: Be less verbose about unchecked signatures, in order to prevent spamming the logs.
+* [[Plugin:Notify Email|Notify Email plugin]]: Concurrency problems have been fixed.
+* [[Plugin:Python|Python plugin]]: Set <code>sys.argv</code>, since many scripts don't expect that it may not be set. Thanks to ''Sven Trenkel'' for the patch.
 * [[Plugin:RRDtool|RRDtool]], [[Plugin:RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[RRD]] files.
-* {{Plugin|Swap}}: A bug which lead to incorrect I/O values has been fixed.
+* [[Plugin:Swap|Swap plugin]]: A bug which lead to incorrect I/O values has been fixed.
 * {{Match|Value}}: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
 
 [[Category:Version 4.10]]

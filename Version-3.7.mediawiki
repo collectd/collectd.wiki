@@ -5,11 +5,11 @@
 
 Released on ''Monday, January 30, 2006''.
 
-* The {{Plugin|Battery}} has been added. It collects information about laptop batteries..
-* The {{Plugin|MySQL}} has been improved: It now writes two more RRD files, `mysql_qcache.rrd' and `mysql_threads.rrd'.
-* The {{Plugin|CPUFreq}} now reads another file since the file it did read so far causes much overhead in the kernel. Also, you need root to read the old file, but not to read the new one.
-* The {{Plugin|HDDTemp}} plugin can now be configured to connect to another address and/or port than ''localhost''.
-* The {{Plugin|DF}} now prefers ''statvfs'' over ''statfs''.
+* The [[Plugin:Battery|Battery plugin]] has been added. It collects information about laptop batteries..
+* The [[Plugin:MySQL|MySQL plugin]] has been improved: It now writes two more RRD files, `mysql_qcache.rrd' and `mysql_threads.rrd'.
+* The [[Plugin:CPUFreq|CPUFreq plugin]] now reads another file since the file it did read so far causes much overhead in the kernel. Also, you need root to read the old file, but not to read the new one.
+* The [[Plugin:HDDTemp|HDDTemp plugin]] plugin can now be configured to connect to another address and/or port than ''localhost''.
+* The [[Plugin:DF|DF plugin]] now prefers ''statvfs'' over ''statfs''.
 * The [[Plugin:Network|network]] code has been rewritten. collectd now supports unicast and multicast, and IPv4 and IPv6. Also, the TTL of sent packages can be set in the configfile.
 
 === Release 3.7.1 ===
@@ -23,7 +23,7 @@ Released on ''Saturday, February 04, 2006''.
 
 Released on ''Saturday, February 18, 2006''.
 
-* A simple bug in the {{Plugin|Battery}} has been fixed. It should now work with ACPI based batteries as well. Thanks to ''Sebastian'' for fixing this.
+* A simple bug in the [[Plugin:Battery|Battery plugin]] has been fixed. It should now work with ACPI based batteries as well. Thanks to ''Sebastian'' for fixing this.
 * Fixing a bug that prevented ''collectd'' to be built without ''librrd''. Thanks to ''Werner Heuser'' for reporting it.
 
 [[Category:Version 3.7]]

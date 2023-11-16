@@ -181,5 +181,5 @@
 | Respective Warnings are raised in collectd log file
 |}
 == See also ==
-* {{Plugin|capabilities}}
+* [[Plugin:capabilities|capabilities plugin]]
 * [https://wiki.opnfv.org/display/fastpath/Capabilities+Executed+Tests OPNFV Barometer tests]

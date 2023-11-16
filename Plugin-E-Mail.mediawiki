@@ -34,7 +34,7 @@ Unfortunately most <em>mail transfer agents</em> (MTAs, also often inaccurately 
 == See also ==
 
 * [http://spamassassin.apache.org/ SpamAssassin]
-* {{Plugin|UnixSock}}
+* [[Plugin:UnixSock|UnixSock plugin]]
 
 [[Category:Plugins]]
 {{DEFAULTSORT:E-mail}}

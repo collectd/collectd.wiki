@@ -34,4 +34,4 @@ A single value or comma separated list of values should be used for <code>HWSpec
 
 == See also ==
 * [https://wiki.opnfv.org/display/fastpath/PMU Intel PMU plugin high level design document]
-* {{Plugin|Intel_PMU}}
+* [[Plugin:Intel_PMU|Intel_PMU plugin]]

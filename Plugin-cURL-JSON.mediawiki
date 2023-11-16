@@ -65,8 +65,8 @@ The '''cURL-JSON plugin''' queries ''JavaScript Object Notation'' ([[JSON]]) dat
 
 == See also ==
 
-* {{Plugin|cURL}}
-* {{Plugin|cURL-XML}}
+* [[Plugin:cURL|cURL plugin]]
+* [[Plugin:cURL-XML|cURL-XML plugin]]
 
 {{DEFAULTSORT:Curl-json}}
 [[Category:Plugins]]

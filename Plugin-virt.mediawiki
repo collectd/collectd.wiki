@@ -12,7 +12,7 @@ The '''virt plugin''' uses the virtualization API [http://libvirt.org/ libvirt],
 
 The used ''libvirt'' library provides abstracted access to a number of virtualization techniques. At the moment (April 2010), the ''Xen'', ''Qemu'' and ''KVM'' backends are able to provide the collected statistics.
 
-Other statistics than the ones listed above can not be collected through this plugin. For more detailed statistics you will need to install ''collectd'' on each guest and use the {{Plugin|Network}} to transmit the statistics.
+Other statistics than the ones listed above can not be collected through this plugin. For more detailed statistics you will need to install ''collectd'' on each guest and use the [[Plugin:Network|Network plugin]] to transmit the statistics.
 
 The plugin can be configured to only collect specific domains, block devices or interfaces. For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_virt}} manual page.
 

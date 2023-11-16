@@ -111,4 +111,4 @@ etAddonInfos xmlns:u=\"urn:schemas-upnp-org:service:WANCommonInterfaceConfig:1\"
 
 == See also ==
 
-* {{Plugin|cURL-XML}}
+* [[Plugin:cURL-XML|cURL-XML plugin]]

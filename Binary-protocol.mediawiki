@@ -1,6 +1,6 @@
-The '''binary protocol''' is the protocol implemented by the {{Plugin|Network}} and some external implementations to exchange data collected by ''collectd'' or to send data to an instance of ''collectd''.
+The '''binary protocol''' is the protocol implemented by the [[Plugin:Network|Network plugin]] and some external implementations to exchange data collected by ''collectd'' or to send data to an instance of ''collectd''.
 
-Until the {{Plugin|Network}} has been factorized out into a library, it is useful to have some documentation to reimplement it.
+Until the [[Plugin:Network|Network plugin]] has been factorized out into a library, it is useful to have some documentation to reimplement it.
 
 ==Well-known numbers==
 ;Default UDP port
@@ -182,7 +182,7 @@ The following numeric types are currently used to identify the type of a “part
 * [http://people.igalia.com/aperez/files/collectd.py Python script] by ''Adrian Perez''
 * [http://packages.python.org/collectd/ ''collectd'' Python module] by ''Eli Courtwright''.
 * [http://github.com/hyperic/jcollectd/blob/master/src/main/java/org/collectd/protocol/PacketWriter.java PacketWriter.java] of [[jcollectd]]
-* Of course the {{Plugin|Network}} ({{GitFile|src/network.c}}) of ''collectd'' itself
+* Of course the [[Plugin:Network|Network plugin]] ({{GitFile|src/network.c}}) of ''collectd'' itself
 * [http://github.com/astro/ruby-collectd/blob/master/lib/collectd/pkt.rb Ruby implementation] by [[User:Astro|Astro]].
 * [[erlang-collectd]], an Erlang implementation by [[User:Astro|Astro]]
 * [https://github.com/Aviogram/CollectD Aviogram/CollectD], a PHP server implementation.

@@ -33,7 +33,7 @@ This plugin is in development. The code currently lives at {{Github|user=octo|re
 == See also ==
 
 * [http://www.mongodb.org/ MongoDB project site]
-* {{Plugin|Write MongoDB}}
-* {{Plugin|Redis}}
+* [[Plugin:Write MongoDB|Write MongoDB plugin]]
+* [[Plugin:Redis|Redis plugin]]
 
 {{DEFAULTSORT:Mongodb}}

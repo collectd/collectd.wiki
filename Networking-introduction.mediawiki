@@ -8,7 +8,7 @@ The most common and easiest setup is where you have one "server" and a bunch of 
 
 === The server ===
 
-On the server you need to load the <em>Network</em> plugin, a plugin to store the data somewhere (the most common plugin to do that is the {{Plugin|RRDtool}}) and a plugin to handle log-messages, i.e. either the {{Plugin|LogFile}} or the {{Plugin|SysLog}}:
+On the server you need to load the <em>Network</em> plugin, a plugin to store the data somewhere (the most common plugin to do that is the [[Plugin:RRDtool|RRDtool plugin]]) and a plugin to handle log-messages, i.e. either the [[Plugin:LogFile|LogFile plugin]] or the [[Plugin:SysLog|SysLog plugin]]:
 
  # Server
  LoadPlugin "logfile"
@@ -214,7 +214,7 @@ Of course, you can use the above setting to translate between IPv4 and IPv6, or 
  </Plugin>
 
 == Collectd as a transport layer ==
-Building on the idea of using a proxy, you can also write to a ''collectd'' server, and then from the server register a write plugin such as the {{Plugin|Write Redis}} or the {{Plugin|Write MongoDB}} to store the data. This gives you some access control as only the ''collectd'' ''servers'' will need database access. Furthermore, the dependencies of ''collectd'' ''client'' instances are reduced.
+Building on the idea of using a proxy, you can also write to a ''collectd'' server, and then from the server register a write plugin such as the [[Plugin:Write Redis|Write Redis plugin]] or the [[Plugin:Write MongoDB|Write MongoDB plugin]] to store the data. This gives you some access control as only the ''collectd'' ''servers'' will need database access. Furthermore, the dependencies of ''collectd'' ''client'' instances are reduced.
 
 [[Category:Documentation]]
 [[Category:Configuration]]

@@ -33,96 +33,96 @@ Released on ''Wednesday, May 27<sup>th</sup> 2015''.
 * ''Tests:'' A test suite has been added. Thanks to [[User:Octo|Florian Forster]].
 * ''Threshold:'' The hysteresis calculation has been made more reliable. Thanks to ''Jan Kundrát''. {{Issue|581}}
 * ''Threshold:'' Various fixes and improvements have been made. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|649}}, {{Issue|644}}
-* {{Plugin|AMQP}}: The <code>ConnectionRetryDelay</code> option has been added, allowing to delay reconnection. Thanks to ''Yoga Ramalingam'' and [[User:Mfournier|Marc Fournier]]. {{Issue|833}}
-* {{Plugin|AMQP}}: The <code>QueueDurable</code> and <code>QueueAutoDelete</code> options have been added, giving control over queue creation and deletion. Thanks to ''David Blundell'' and [[User:Mfournier|Marc Fournier]]. {{Issue|623}}
+* [[Plugin:AMQP|AMQP plugin]]: The <code>ConnectionRetryDelay</code> option has been added, allowing to delay reconnection. Thanks to ''Yoga Ramalingam'' and [[User:Mfournier|Marc Fournier]]. {{Issue|833}}
+* [[Plugin:AMQP|AMQP plugin]]: The <code>QueueDurable</code> and <code>QueueAutoDelete</code> options have been added, giving control over queue creation and deletion. Thanks to ''David Blundell'' and [[User:Mfournier|Marc Fournier]]. {{Issue|623}}
 * [[Plugin:Apache|Apache]], [[Plugin:Ascent|Ascent]], [[Plugin:BIND|BIND]], [[Plugin:cURL|cURL]], [[Plugin:cURL-JSON|cURL-JSON]], [[Plugin:cURL-XML|cURL-XML]], [[Plugin:nginx|nginx]] and [[Plugin:Write HTTP|Write HTTP]] plugins: Customizing the <code>User-Agent</code> field is now possible at compile-time. Thanks to ''Jeremy Katz''. {{Issue|440}}
 * [[Plugin:Apache|Apache]], [[Plugin:Ascent|Ascent]], [[Plugin:BIND|BIND]], [[Plugin:cURL|cURL]], [[Plugin:cURL-JSON|cURL-JSON]], [[Plugin:cURL-XML|cURL-XML]], [[Plugin:nginx|nginx]] plugins: The connection will be reset if it hasn't completed within the configured <code>Interval</code>. The new <code>Timeout</code> option gives control over this behavior. Thanks to ''Jan Kundrát'' and [[User:Mfournier|Marc Fournier]]. {{Issue|982}}, {{Issue|983}}, {{Issue|993}}
 * [[Plugin:Apache|Apache]], [[Plugin:Ascent|Ascent]], [[Plugin:cURL|cURL]], [[Plugin:cURL-JSON|cURL-JSON]], [[Plugin:cURL-XML|cURL-XML]], [[Plugin:nginx|nginx]], [[Plugin:Write HTTP|Write HTTP]] plugins: Allow usernames and passwords to contain colons if built against libcurl ≧ 7.19.1. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|695}}, {{Issue|947}}
-* {{Plugin|Apache}}: The <code>SSLCiphers</code> option gives control over the encryption algorithms to use with TLS connections. Thanks to ''Toni Moreno''. {{Issue|946}}
-* {{Plugin|Barometer}}: This new plugin reads sensor data from various Freescale and Bosch digital barometers. Thanks to ''Tomas Menzl''. {{Issue|69}}, {{Issue|693}}
-* {{Plugin|Battery}}: Reporting values as percentages and reporting degraded batteries has been added. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|Battery}}: Support for reading values from ''sysfs'' on Linux has been added. Thanks to ''Andy Parkins'', ''Nicholas Humfrey'', ''Peter Wu'' and [[User:Octo|Florian Forster]]. {{Issue|725}}, {{Issue|810}}, {{Issue|998}}
-* {{Plugin|Battery}}: The value for ''current'' is no longer supplied unless the battery provides this information. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|BIND}}: Bind's XML v3 API is now supported; Thanks to ''Victor Berger'', ''Bruno Prémont'' and ''Michal Humpula''. {{Issue|742}}, {{Issue|847}}
-* {{Plugin|Ceph}}: This new plugin collects statistics from the ''Ceph'' distributed storage system. Thanks to ''Dan Ryder'', ''Dennis Zou'', ''Colin McCabe'', ''Sage Weil''. {{Issue|522}}, {{Issue|598}}
-* {{Plugin|ConnTrack}}: Support for reporting values as percentages as well as legacy ''conntrack'' files in <code>/proc</code> has been added. Thanks to ''Pierre-Yves Ritschard''. {{Issue|497}}, {{Issue|680}}
-* {{Plugin|CPU}}: The plugin is now able to report values as percentages and aggregate values per-state and per-CPU. Thanks to ''Pierre-Yves Ritschard'', [[User:Octo|Florian Forster]], ''Fabien Wernli'', ''Nicholas Humfrey'' and ''Wilfried Goesgens''. {{Issue|499}}, {{Issue|516}}, {{Issue|639}} {{Issue|734}}, {{Issue|812}}, {{Issue|802}}
-* {{Plugin|cURL-JSON}}: Extracting values from complex JSON structures has been enhanced. Thanks to ''Jim Radford''. {{Issue|408}}, {{Issue|411}}
-* {{Plugin|cURL-JSON}}: Intervals can now be configured on a per-URL basis. Thanks to ''Stan Sawa''. {{Issue|685}}
+* [[Plugin:Apache|Apache plugin]]: The <code>SSLCiphers</code> option gives control over the encryption algorithms to use with TLS connections. Thanks to ''Toni Moreno''. {{Issue|946}}
+* [[Plugin:Barometer|Barometer plugin]]: This new plugin reads sensor data from various Freescale and Bosch digital barometers. Thanks to ''Tomas Menzl''. {{Issue|69}}, {{Issue|693}}
+* [[Plugin:Battery|Battery plugin]]: Reporting values as percentages and reporting degraded batteries has been added. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:Battery|Battery plugin]]: Support for reading values from ''sysfs'' on Linux has been added. Thanks to ''Andy Parkins'', ''Nicholas Humfrey'', ''Peter Wu'' and [[User:Octo|Florian Forster]]. {{Issue|725}}, {{Issue|810}}, {{Issue|998}}
+* [[Plugin:Battery|Battery plugin]]: The value for ''current'' is no longer supplied unless the battery provides this information. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:BIND|BIND plugin]]: Bind's XML v3 API is now supported; Thanks to ''Victor Berger'', ''Bruno Prémont'' and ''Michal Humpula''. {{Issue|742}}, {{Issue|847}}
+* [[Plugin:Ceph|Ceph plugin]]: This new plugin collects statistics from the ''Ceph'' distributed storage system. Thanks to ''Dan Ryder'', ''Dennis Zou'', ''Colin McCabe'', ''Sage Weil''. {{Issue|522}}, {{Issue|598}}
+* [[Plugin:ConnTrack|ConnTrack plugin]]: Support for reporting values as percentages as well as legacy ''conntrack'' files in <code>/proc</code> has been added. Thanks to ''Pierre-Yves Ritschard''. {{Issue|497}}, {{Issue|680}}
+* [[Plugin:CPU|CPU plugin]]: The plugin is now able to report values as percentages and aggregate values per-state and per-CPU. Thanks to ''Pierre-Yves Ritschard'', [[User:Octo|Florian Forster]], ''Fabien Wernli'', ''Nicholas Humfrey'' and ''Wilfried Goesgens''. {{Issue|499}}, {{Issue|516}}, {{Issue|639}} {{Issue|734}}, {{Issue|812}}, {{Issue|802}}
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: Extracting values from complex JSON structures has been enhanced. Thanks to ''Jim Radford''. {{Issue|408}}, {{Issue|411}}
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: Intervals can now be configured on a per-URL basis. Thanks to ''Stan Sawa''. {{Issue|685}}
 * [[Plugin:cURL-JSON|cURL-JSON]], [[Plugin:cURL-XML|cURL-XML]], [[Plugin:Write HTTP|Write HTTP]] plugins: These plugins now also follow HTTP redirects. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin:cURL|cURL]], [[Plugin:cURL-JSON|cURL-JSON]], [[Plugin:cURL-XML|cURL-XML]] plugins: HTTP Digest authentication has been implemented. Thanks to ''Frank Cornelis''. {{Issue|482}}
 * [[Plugin:DBI|DBI]], [[Plugin:Oracle|Oracle]], [[Plugin:PostgreSQL|PostgreSQL]] plugins: A <code>MetadataFrom</code> parameter has been added which allows to set metadata from database columns. Thanks to ''Mark Wong''. {{Issue|317}}, {{Issue|321}}
-* {{Plugin|DBI}}: Querying several databases in parallel is now possible. Thanks to ''Vincent Bernat''. {{Issue|453}}
-* {{Plugin|Disk}}: On the Linux platform, disk names can now get looked up in udev with the <code>UdevNameAttr</code> option. Thanks to ''Patrick Mooney''. {{Issue|537}}
-* {{Plugin|Disk}}: This plugin now collects several additional I/O-related metrics on the Linux platform. Thanks to [[User:Octo|Florian Forster]] and ''Michael Schenck''. {{Issue|705}}, {{Issue|759}}
-* {{Plugin|DRBD}}: This new plugin reads Linux's ''Distributed Replicated Block Device'' (DRBD) statistics. Thanks to ''Tim Laszlo''. {{Issue|566}}, {{Issue|700}}
+* [[Plugin:DBI|DBI plugin]]: Querying several databases in parallel is now possible. Thanks to ''Vincent Bernat''. {{Issue|453}}
+* [[Plugin:Disk|Disk plugin]]: On the Linux platform, disk names can now get looked up in udev with the <code>UdevNameAttr</code> option. Thanks to ''Patrick Mooney''. {{Issue|537}}
+* [[Plugin:Disk|Disk plugin]]: This plugin now collects several additional I/O-related metrics on the Linux platform. Thanks to [[User:Octo|Florian Forster]] and ''Michael Schenck''. {{Issue|705}}, {{Issue|759}}
+* [[Plugin:DRBD|DRBD plugin]]: This new plugin reads Linux's ''Distributed Replicated Block Device'' (DRBD) statistics. Thanks to ''Tim Laszlo''. {{Issue|566}}, {{Issue|700}}
 * [[Plugin:Exec|Exec]], [[Plugin:UnixSock|UnixSock]] plugins: The <code>PUTNOTIF</code> command now allows to set metadata on notifications. Thanks to ''John-John Tedro''. {{Issue|416}}
-* {{Plugin|fhcount}}: This new plugin reports the number of used file handles. Thanks to ''Jiri Tyr''. {{Issue|1009}}
-* {{Plugin|GenericJMX}}: A Class Loader for <code>JMXConnectorFactory</code> has been added, allowing the plugin to work with JBOSS &gt; 7. Thanks to ''Alexandre Moutot''. {{Issue|452}}
-* {{Plugin|IPC}}: This new plugin collects information related to shared memory. Thanks to ''Andrés J. Díaz''. {{Issue|925}}
-* {{Plugin|Java}}: Now uses the hostname defined in the configuration file. Thanks to ''Pierre-Yves Ritschard''. {{Issue|530}}, {{Issue|681}}
-* {{Plugin|Load}}: The plugin is now able to report values as percentages. Thanks to ''Vedran Bartonicek'' and ''Pierre-Yves Ritschard''. {{Issue|344}}, {{Issue|498}}
-* {{Plugin|Log Logstash}}: This new plugin writes collectd logs and events as ''Logstash'' JSON formatted events. Thanks to ''Pierre-Yves Ritschard''. {{Issue|360}}
-* {{Plugin|LVM}}: The plugin collects thin pool data volumes size, and no longer reports virtual volumes. Thanks to ''Benjamin Gilbert''. {{Issue|603}}
-* {{Plugin|memcached}}: <code>listen_disabled_num</code> are now also reported. Thanks to ''Matt Cottingham''. {{Issue|622}}
-* {{Plugin|Memory}}: Slab memory reporting on the Linux platform has been added. Thanks to ''Manuel CISSÉ'' and [[User:Mfournier|Marc Fournier]]. {{Issue|560}}, {{Issue|697}}
-* {{Plugin|Memory}}: The plugin is now able to report values as percentages. Thanks to ''Jeremy Katz'', [[User:Octo|Florian Forster]] and ''Manuel CISSÉ''. {{Issue|501}}, {{Issue|511}}, {{Issue|559}}
-* {{Plugin|Modbus}}: Selecting between holding and input registers is now possible. Thanks to ''Jan Vitek''. {{Issue|338}}
-* {{Plugin|Modbus}}: Support for accessing devices through an RS-485 serial port has been added. Thanks to ''Eric Sandeen''.
-* {{Plugin|Multimeter}}: This plugin isn't built by default on the AIX platform anymore. Thanks to ''Manuel Luis Sanmartin Rozada''. {{Issue|549}}, {{Issue|684}}
+* [[Plugin:fhcount|fhcount plugin]]: This new plugin reports the number of used file handles. Thanks to ''Jiri Tyr''. {{Issue|1009}}
+* [[Plugin:GenericJMX|GenericJMX plugin]]: A Class Loader for <code>JMXConnectorFactory</code> has been added, allowing the plugin to work with JBOSS &gt; 7. Thanks to ''Alexandre Moutot''. {{Issue|452}}
+* [[Plugin:IPC|IPC plugin]]: This new plugin collects information related to shared memory. Thanks to ''Andrés J. Díaz''. {{Issue|925}}
+* [[Plugin:Java|Java plugin]]: Now uses the hostname defined in the configuration file. Thanks to ''Pierre-Yves Ritschard''. {{Issue|530}}, {{Issue|681}}
+* [[Plugin:Load|Load plugin]]: The plugin is now able to report values as percentages. Thanks to ''Vedran Bartonicek'' and ''Pierre-Yves Ritschard''. {{Issue|344}}, {{Issue|498}}
+* [[Plugin:Log Logstash|Log Logstash plugin]]: This new plugin writes collectd logs and events as ''Logstash'' JSON formatted events. Thanks to ''Pierre-Yves Ritschard''. {{Issue|360}}
+* [[Plugin:LVM|LVM plugin]]: The plugin collects thin pool data volumes size, and no longer reports virtual volumes. Thanks to ''Benjamin Gilbert''. {{Issue|603}}
+* [[Plugin:memcached|memcached plugin]]: <code>listen_disabled_num</code> are now also reported. Thanks to ''Matt Cottingham''. {{Issue|622}}
+* [[Plugin:Memory|Memory plugin]]: Slab memory reporting on the Linux platform has been added. Thanks to ''Manuel CISSÉ'' and [[User:Mfournier|Marc Fournier]]. {{Issue|560}}, {{Issue|697}}
+* [[Plugin:Memory|Memory plugin]]: The plugin is now able to report values as percentages. Thanks to ''Jeremy Katz'', [[User:Octo|Florian Forster]] and ''Manuel CISSÉ''. {{Issue|501}}, {{Issue|511}}, {{Issue|559}}
+* [[Plugin:Modbus|Modbus plugin]]: Selecting between holding and input registers is now possible. Thanks to ''Jan Vitek''. {{Issue|338}}
+* [[Plugin:Modbus|Modbus plugin]]: Support for accessing devices through an RS-485 serial port has been added. Thanks to ''Eric Sandeen''.
+* [[Plugin:Multimeter|Multimeter plugin]]: This plugin isn't built by default on the AIX platform anymore. Thanks to ''Manuel Luis Sanmartin Rozada''. {{Issue|549}}, {{Issue|684}}
 * [[Plugin:MySQL|MySQL]] and [[Plugin:PostgreSQL|PostgreSQL]] plugins: Passing <code>127.0.0.1</code> as a host will now result in the global Hostname being used in metric names. Thanks to ''Jeremy Katz''. {{Issue|441}}
-* {{Plugin|MySQL}}: InnoDB, Select and Sort statistics collection has been added. Thanks to ''Wilson Felipe'', ''Marek Becka'' and ''Pierre-Yves Ritschard''. {{Issue|248}}, {{Issue|621}}, {{Issue|699}}, {{Issue|824}}
-* {{Plugin|MySQL}}: The <code>Alias</code> and <code>ConnectTimeout</code> options have been added. Thanks to ''William Tisäter''.
-* {{Plugin|Netlink}}: Support for 64bit netlink counters has been added. Thanks to ''Marek Becka''. {{Issue|435}}
-* {{Plugin|Network}}: The <code>ReconnectInterval</code> configuration option has been added. Thanks to ''John Ferlito''. {{Issue|732}}
-* {{Plugin|NFS}}: Support for NFSv4.0 has been implemented. Thanks to ''Marek Becka''. {{Issue|550}}
-* {{Plugin|OneWire}}: Support for more temperature-providing sensor families has been added. Thanks to ''Tomasz Torcz''. {{Issue|672}}
-* {{Plugin|OneWire}}: Support for full OWFS path and more device families has been implemented. Thanks to ''Tomas Menzl''. {{Issue|68}}
-* {{Plugin|OpenLDAP}}: This new plugin reads monitoring information from OpenLDAP's <code>cn=Monitor</code> subtree. Thanks to ''Kimo Rosenbaum'', [[User:Mfournier|Marc Fournier]] and ''Nicholas Humfrey''. {{Issue|719}}
-* {{Plugin|OpenVPN}}: Support for OpenVPN 2.3.0 has been implemented. Thanks to ''Ed Okerson''. {{Issue|252}}
-* {{Plugin|OpenVZ}}: Various improvements have been made, making the plugin report values like the other collectd plugins do. Thanks to ''Chris Lundquist''. {{Issue|264}}
-* {{Plugin|Perl}}: A new <code>listval_filter</code> method has been added, various internal cleanups and improvements have been made and a test suite has been added. Thanks to ''Matthias Bethke''. {{Issue|728}}
-* {{Plugin|PostgreSQL}}: The new <code>ExpireDelay</code> option allows skipping older values pending write when the database slows down. Thanks to ''Stephen O'Dor''. {{Issue|593}}
-* {{Plugin|PowerDNS}}: The plugin was updated for stats from pdns 3.4.3. Thanks to ''Ruben Kerkhof''. {{Issue|965}}
-* {{Plugin|Processes}}: A memory-usage related optimization for low-profile systems has been added. Thanks to [[User:Octo|Florian Forster]]. {{Issue|652}}
-* {{Plugin|Python}}: Support for Python3 has been improved, <code>ModulePath</code> is now prepended to <code>sys.path</code>, and the <code>get_dataset()</code> function has been added to the Python API. Thanks to ''Sven Trenkel'' and ''Patrick Browne''. {{Issue|890}}, {{Issue|751}}, {{Issue|771}}
+* [[Plugin:MySQL|MySQL plugin]]: InnoDB, Select and Sort statistics collection has been added. Thanks to ''Wilson Felipe'', ''Marek Becka'' and ''Pierre-Yves Ritschard''. {{Issue|248}}, {{Issue|621}}, {{Issue|699}}, {{Issue|824}}
+* [[Plugin:MySQL|MySQL plugin]]: The <code>Alias</code> and <code>ConnectTimeout</code> options have been added. Thanks to ''William Tisäter''.
+* [[Plugin:Netlink|Netlink plugin]]: Support for 64bit netlink counters has been added. Thanks to ''Marek Becka''. {{Issue|435}}
+* [[Plugin:Network|Network plugin]]: The <code>ReconnectInterval</code> configuration option has been added. Thanks to ''John Ferlito''. {{Issue|732}}
+* [[Plugin:NFS|NFS plugin]]: Support for NFSv4.0 has been implemented. Thanks to ''Marek Becka''. {{Issue|550}}
+* [[Plugin:OneWire|OneWire plugin]]: Support for more temperature-providing sensor families has been added. Thanks to ''Tomasz Torcz''. {{Issue|672}}
+* [[Plugin:OneWire|OneWire plugin]]: Support for full OWFS path and more device families has been implemented. Thanks to ''Tomas Menzl''. {{Issue|68}}
+* [[Plugin:OpenLDAP|OpenLDAP plugin]]: This new plugin reads monitoring information from OpenLDAP's <code>cn=Monitor</code> subtree. Thanks to ''Kimo Rosenbaum'', [[User:Mfournier|Marc Fournier]] and ''Nicholas Humfrey''. {{Issue|719}}
+* [[Plugin:OpenVPN|OpenVPN plugin]]: Support for OpenVPN 2.3.0 has been implemented. Thanks to ''Ed Okerson''. {{Issue|252}}
+* [[Plugin:OpenVZ|OpenVZ plugin]]: Various improvements have been made, making the plugin report values like the other collectd plugins do. Thanks to ''Chris Lundquist''. {{Issue|264}}
+* [[Plugin:Perl|Perl plugin]]: A new <code>listval_filter</code> method has been added, various internal cleanups and improvements have been made and a test suite has been added. Thanks to ''Matthias Bethke''. {{Issue|728}}
+* [[Plugin:PostgreSQL|PostgreSQL plugin]]: The new <code>ExpireDelay</code> option allows skipping older values pending write when the database slows down. Thanks to ''Stephen O'Dor''. {{Issue|593}}
+* [[Plugin:PowerDNS|PowerDNS plugin]]: The plugin was updated for stats from pdns 3.4.3. Thanks to ''Ruben Kerkhof''. {{Issue|965}}
+* [[Plugin:Processes|Processes plugin]]: A memory-usage related optimization for low-profile systems has been added. Thanks to [[User:Octo|Florian Forster]]. {{Issue|652}}
+* [[Plugin:Python|Python plugin]]: Support for Python3 has been improved, <code>ModulePath</code> is now prepended to <code>sys.path</code>, and the <code>get_dataset()</code> function has been added to the Python API. Thanks to ''Sven Trenkel'' and ''Patrick Browne''. {{Issue|890}}, {{Issue|751}}, {{Issue|771}}
 * [[Plugin:Redis|Redis]] and [[Plugin:Write_Redis|Write_Redis]] plugins: The support library has been switched from ''credis'' to ''hiredis''. Thanks to ''Andrés J. Díaz'', ''Victor Seva'', [[User:Mfournier|Marc Fournier]], ''Johan Bergström'', ''Michael Spiegle'' and ''brianpkelly''. {{Issue|296}}, {{Issue|464}}, {{Issue|475}}, {{Issue|799}}, {{Issue|1030}}
-* {{Plugin|Redis}}: Custom commands can now be used to fetch values stored in Redis. Thanks to ''Pierre-Yves Ritschard''. {{Issue|816}}
-* {{Plugin|Redis}}: Support for passwords up to 512 characters long has been added. Thanks to ''Jeremy Katz''. {{Issue|532}}
-* {{Plugin|Sensors}}: Support for lm_sensors' ''power'' sensors has been added. Thanks to ''Jan Kundrát''. {{Issue|571}}
-* {{Plugin|SMART}}: This new plugin collects SMART statistics from disk drives. Thanks to ''Vincent Bernat''. {{Issue|797}}
-* {{Plugin|SNMP}}: A blacklist/whitelist feature can now be used to filter which OIDs to collect. Thanks to ''Christophe Courtaut''. {{Issue|414}}
-* {{Plugin|SNMP}}: SNMPv3 authentication and encryption support has been implemented. Thanks to ''Michael Pilat''. {{Issue|362}}
-* {{Plugin|SNMP}}: Two error messages have been disambiguated. Thanks to ''Sergey''. {{Issue|939}}, {{Issue|952}}
-* {{Plugin|Swap}}: The plugin is now able to report values as percentages. Thanks to ''Jeremy Katz'' and [[User:Octo|Florian Forster]]. {{Issue|500}}, {{Issue|510}}
-* {{Plugin|Swap}}: The plugin no longer fails on Linux systems where <code>SwapCached</code> isn't exposed by the kernel. Thanks to [[User:Octo|Florian Forster]]. {{Issue|733}}
-* {{Plugin|Tail}}: <code>GaugeInc</code> and <code>GaugeAdd</code> options have been implemented. Thanks to ''Andre Ferraz''. {{Issue|673}}
-* {{Plugin|Tail}}: Intervals can now be configured on a per-File basis. Thanks to ''Tom Leaman''. {{Issue|446}}
-* {{Plugin|TCPConns}}: The <code>AllPortsSummary</code> option, allowing to summarize all connections, has been added. Thanks to ''Marek Becka''. {{Issue|488}}
-* {{Plugin|TCPConns}}: Three metrics were renamed on the AIX platform, for the sake of consistency. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|546}}
-* {{Plugin|turbostat}}: This new plugin reads CPU frequency and C-state residency on modern Intel turbo-capable processors. Thanks to ''Vincent Brillault'', ''Jean Delvare'' and ''Nicolas Iooss''. {{Issue|651}}
-* {{Plugin|UnixSock}}: The <code>GETTHRESHOLD</code> command has been re-added. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|674}}
-* {{Plugin|Varnish}}: Varnish 4 support has been added, as well as as monitoring metrics only available in Varnish 4. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|618}}, {{Issue|783}}
-* {{Plugin|virt}}: Guests memory usage is now also collected. Thanks to ''Tiago Carvalho'', ''jazzmes'' and ''Zollner Robert''.
-* {{Plugin|virt}}: It is now possible to chose between using guests' name or UUID as ''plugin_instance''. Thanks to ''Remi Ferrand''. {{Issue|385}}
-* {{Plugin|virt}}: The ''libvirt'' plugin has been renamed to ''virt''. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|Write Graphite}}: When the connection to graphite fails, reconnection attempts are now limited to once per second. Thanks to [[User:Octo|Florian Forster]]. {{Issue|625}}
-* {{Plugin|Write HTTP}}: Multi-instance support of this plugin has been improved. The <code>&lt;URL "url"&gt;</code> block has been deprecated in favor of <code>&lt;Node "identifier"&gt;</code>. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|902}}
-* {{Plugin|Write HTTP}}: Several TLS-related configuration options have been added. Thanks to ''Ingmar Runge''. {{Issue|666}}
-* {{Plugin|Write HTTP}}: The <code>LowSpeedLimit</code> and <code>Timeout</code> options allow to reset slow/stalled network connections. Thanks to ''loginator17'' and [[User:Mfournier|Marc Fournier]]. {{Issue|752}}, {{Issue|985}}
-* {{Plugin|Write HTTP}}: The size of the payload posted to the HTTP server can now be controlled with the <code>BufferSize</code> option. Thanks to [[User:Octo|Florian Forster]]. {{Issue|722}}
-* {{Plugin|Write Kafka}}: This new plugin sends data to ''Apache Kafka'', a distributed messaging queue. Thanks to ''Pierre-Yves Ritschard'', ''ciomaire'', ''Vincent Bernat'', [[User:Mfournier|Marc Fournier]]. {{Issue|670}}, {{Issue|694}}, {{Issue|794}}, {{Issue|853}}, {{Issue|014}}
-* {{Plugin|Write Log}}: This new plugin dispatches collected values to the configured log destination(s). Thanks to ''Pierre-Yves Ritschard''. {{Issue|886}}
-* {{Plugin|Write Riemann}}: Extra meta strings are now added as attributes in notifications. Thanks to ''John-John Tedro''. {{Issue|417}}
-* {{Plugin|Write Riemann}}: Notification message are now sent to the Riemann server via the description field. Thanks to ''Adrian Miron''. {{Issue|575}}
-* {{Plugin|Write Riemann}}: Support for custom attributes has been added. Thanks to ''Pierre-Yves Ritschard''. {{Issue|459}}
-* {{Plugin|Write Riemann}}: Support had been implemented for sending events to Riemann in batches (when using TCP), and is enabled by default. Thanks to ''Pierre-Yves Ritschard''. {{Issue|800}}
-* {{Plugin|Write Riemann}}: The <code>EventServicePrefix</code> option has been added, which adds a prefix to event service names. Thanks to ''Moshe Zada''. {{Issue|706}}
-* {{Plugin|Write Riemann}}: Threshold checks can now be passed down to the Riemann server. Thanks to ''Pierre-Yves Ritschard''. {{Issue|518}}
-* {{Plugin|Write Sensu}}: This new plugin submits values to ''Sensu'', a stream processing and monitoring system. Thanks to ''Fabrice A. Marie'' and [[User:Mfournier|Marc Fournier]]. {{Issue|912}}, {{Issue|1001}}, {{Issue|1016}}
-* {{Plugin|Write TSDB}}: This new plugin sends data to ''OpenTSDB'', a scalable time series database. Thanks to ''Kevin Bowling'', [[User:Octo|Florian Forster]], ''Dallin Young'', ''Michael Schenck'' and ''Pierre-Yves Ritschard''. {{Issue|703}}, {{Issue|772}}, {{Issue|945}}
-* {{Plugin|ZFS ARC}}: Support for ZFS-on-Linux has been added. Thanks to [[User:Mfournier|Marc Fournier]] and ''Wilfried Goesgens''. {{Issue|552}}
-* {{Plugin|Zookeeper}}: This new plugin reads data from the ''Apache Zookeeper'' <code>MNTR</code> command. Thanks to ''Jeremy Katz''. {{Issue|826}}
+* [[Plugin:Redis|Redis plugin]]: Custom commands can now be used to fetch values stored in Redis. Thanks to ''Pierre-Yves Ritschard''. {{Issue|816}}
+* [[Plugin:Redis|Redis plugin]]: Support for passwords up to 512 characters long has been added. Thanks to ''Jeremy Katz''. {{Issue|532}}
+* [[Plugin:Sensors|Sensors plugin]]: Support for lm_sensors' ''power'' sensors has been added. Thanks to ''Jan Kundrát''. {{Issue|571}}
+* [[Plugin:SMART|SMART plugin]]: This new plugin collects SMART statistics from disk drives. Thanks to ''Vincent Bernat''. {{Issue|797}}
+* [[Plugin:SNMP|SNMP plugin]]: A blacklist/whitelist feature can now be used to filter which OIDs to collect. Thanks to ''Christophe Courtaut''. {{Issue|414}}
+* [[Plugin:SNMP|SNMP plugin]]: SNMPv3 authentication and encryption support has been implemented. Thanks to ''Michael Pilat''. {{Issue|362}}
+* [[Plugin:SNMP|SNMP plugin]]: Two error messages have been disambiguated. Thanks to ''Sergey''. {{Issue|939}}, {{Issue|952}}
+* [[Plugin:Swap|Swap plugin]]: The plugin is now able to report values as percentages. Thanks to ''Jeremy Katz'' and [[User:Octo|Florian Forster]]. {{Issue|500}}, {{Issue|510}}
+* [[Plugin:Swap|Swap plugin]]: The plugin no longer fails on Linux systems where <code>SwapCached</code> isn't exposed by the kernel. Thanks to [[User:Octo|Florian Forster]]. {{Issue|733}}
+* [[Plugin:Tail|Tail plugin]]: <code>GaugeInc</code> and <code>GaugeAdd</code> options have been implemented. Thanks to ''Andre Ferraz''. {{Issue|673}}
+* [[Plugin:Tail|Tail plugin]]: Intervals can now be configured on a per-File basis. Thanks to ''Tom Leaman''. {{Issue|446}}
+* [[Plugin:TCPConns|TCPConns plugin]]: The <code>AllPortsSummary</code> option, allowing to summarize all connections, has been added. Thanks to ''Marek Becka''. {{Issue|488}}
+* [[Plugin:TCPConns|TCPConns plugin]]: Three metrics were renamed on the AIX platform, for the sake of consistency. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|546}}
+* [[Plugin:turbostat|turbostat plugin]]: This new plugin reads CPU frequency and C-state residency on modern Intel turbo-capable processors. Thanks to ''Vincent Brillault'', ''Jean Delvare'' and ''Nicolas Iooss''. {{Issue|651}}
+* [[Plugin:UnixSock|UnixSock plugin]]: The <code>GETTHRESHOLD</code> command has been re-added. Thanks to ''Manuel Luis Sanmartín Rozada''. {{Issue|674}}
+* [[Plugin:Varnish|Varnish plugin]]: Varnish 4 support has been added, as well as as monitoring metrics only available in Varnish 4. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|618}}, {{Issue|783}}
+* [[Plugin:virt|virt plugin]]: Guests memory usage is now also collected. Thanks to ''Tiago Carvalho'', ''jazzmes'' and ''Zollner Robert''.
+* [[Plugin:virt|virt plugin]]: It is now possible to chose between using guests' name or UUID as ''plugin_instance''. Thanks to ''Remi Ferrand''. {{Issue|385}}
+* [[Plugin:virt|virt plugin]]: The ''libvirt'' plugin has been renamed to ''virt''. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:Write Graphite|Write Graphite plugin]]: When the connection to graphite fails, reconnection attempts are now limited to once per second. Thanks to [[User:Octo|Florian Forster]]. {{Issue|625}}
+* [[Plugin:Write HTTP|Write HTTP plugin]]: Multi-instance support of this plugin has been improved. The <code>&lt;URL "url"&gt;</code> block has been deprecated in favor of <code>&lt;Node "identifier"&gt;</code>. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|902}}
+* [[Plugin:Write HTTP|Write HTTP plugin]]: Several TLS-related configuration options have been added. Thanks to ''Ingmar Runge''. {{Issue|666}}
+* [[Plugin:Write HTTP|Write HTTP plugin]]: The <code>LowSpeedLimit</code> and <code>Timeout</code> options allow to reset slow/stalled network connections. Thanks to ''loginator17'' and [[User:Mfournier|Marc Fournier]]. {{Issue|752}}, {{Issue|985}}
+* [[Plugin:Write HTTP|Write HTTP plugin]]: The size of the payload posted to the HTTP server can now be controlled with the <code>BufferSize</code> option. Thanks to [[User:Octo|Florian Forster]]. {{Issue|722}}
+* [[Plugin:Write Kafka|Write Kafka plugin]]: This new plugin sends data to ''Apache Kafka'', a distributed messaging queue. Thanks to ''Pierre-Yves Ritschard'', ''ciomaire'', ''Vincent Bernat'', [[User:Mfournier|Marc Fournier]]. {{Issue|670}}, {{Issue|694}}, {{Issue|794}}, {{Issue|853}}, {{Issue|014}}
+* [[Plugin:Write Log|Write Log plugin]]: This new plugin dispatches collected values to the configured log destination(s). Thanks to ''Pierre-Yves Ritschard''. {{Issue|886}}
+* [[Plugin:Write Riemann|Write Riemann plugin]]: Extra meta strings are now added as attributes in notifications. Thanks to ''John-John Tedro''. {{Issue|417}}
+* [[Plugin:Write Riemann|Write Riemann plugin]]: Notification message are now sent to the Riemann server via the description field. Thanks to ''Adrian Miron''. {{Issue|575}}
+* [[Plugin:Write Riemann|Write Riemann plugin]]: Support for custom attributes has been added. Thanks to ''Pierre-Yves Ritschard''. {{Issue|459}}
+* [[Plugin:Write Riemann|Write Riemann plugin]]: Support had been implemented for sending events to Riemann in batches (when using TCP), and is enabled by default. Thanks to ''Pierre-Yves Ritschard''. {{Issue|800}}
+* [[Plugin:Write Riemann|Write Riemann plugin]]: The <code>EventServicePrefix</code> option has been added, which adds a prefix to event service names. Thanks to ''Moshe Zada''. {{Issue|706}}
+* [[Plugin:Write Riemann|Write Riemann plugin]]: Threshold checks can now be passed down to the Riemann server. Thanks to ''Pierre-Yves Ritschard''. {{Issue|518}}
+* [[Plugin:Write Sensu|Write Sensu plugin]]: This new plugin submits values to ''Sensu'', a stream processing and monitoring system. Thanks to ''Fabrice A. Marie'' and [[User:Mfournier|Marc Fournier]]. {{Issue|912}}, {{Issue|1001}}, {{Issue|1016}}
+* [[Plugin:Write TSDB|Write TSDB plugin]]: This new plugin sends data to ''OpenTSDB'', a scalable time series database. Thanks to ''Kevin Bowling'', [[User:Octo|Florian Forster]], ''Dallin Young'', ''Michael Schenck'' and ''Pierre-Yves Ritschard''. {{Issue|703}}, {{Issue|772}}, {{Issue|945}}
+* [[Plugin:ZFS ARC|ZFS ARC plugin]]: Support for ZFS-on-Linux has been added. Thanks to [[User:Mfournier|Marc Fournier]] and ''Wilfried Goesgens''. {{Issue|552}}
+* [[Plugin:Zookeeper|Zookeeper plugin]]: This new plugin reads data from the ''Apache Zookeeper'' <code>MNTR</code> command. Thanks to ''Jeremy Katz''. {{Issue|826}}
 
 
 === Release 5.5.1 ===
@@ -133,30 +133,30 @@ Released on ''Friday, January 22<sup>nd</sup> 2016''.
 * ''Build system:'' Dependency ordering was fixed to ensure parallel builds work reliably. Thanks to ''Gustavo Zacarias''. {{Issue|1125}}
 * ''Build system'': Error messages have been improved and building the unit tests has been fixed on Solaris. Thanks to [[User:Octo|Florian Forster]] and ''Dagobert Michelsen''. {{Issue|1077}}
 * ''Build system:'' The move of the <code>utils_ignorelist</code> functions has been reverted. This fixes build issues of numerous plugins. Thanks to ''Benjamin Drung;''. {{Issue|1323}}
-* ''Build system:'' The {{Plugin|fhcount}} has been restricted to Linux. Thanks to ''Ruben Kerkhof''. {{Issue|1195}}
-* ''Build system:'' Detection of header files for the {{Plugin|turbostat}} has been fixed. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1075}}
+* ''Build system:'' The [[Plugin:fhcount|fhcount plugin]] has been restricted to Linux. Thanks to ''Ruben Kerkhof''. {{Issue|1195}}
+* ''Build system:'' Detection of header files for the [[Plugin:turbostat|turbostat plugin]] has been fixed. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1075}}
 * ''collectd:'' The <code>LC_NUMERIC</code> locale is now forced, to prevent issues with some plugins on environments using a comma as decimal separator. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1237}}
 * ''Documentation:'' Some precisions related to the virt plugin have beed added. Thanks to ''Wojtek Bocer'' and ''Ruben Kerkhof''.
 * ''Documentation:'' The CollectdInternalStats documentation has been improved. Thanks to ''Yves Mettier'' and [[User:Octo|Florian Forster]].
-* {{Plugin|Battery}}: A missing [[Type]] has been added. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1338}}
-* {{Plugin|Bind}}: An off-by-one error has been fixed: an index was checked against a wrong variable, which may lead to an out-of-bounds read. Thanks to ''Michal Humpula''. {{Issue|1123}}
-* {{Plugin|Ceph}}: JSON parsing has been refactored to support ceph 10.0.0 and fixes several buffer overflows. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1350}}
-* {{Plugin|CPU}}: A Mac OS&nbsp;X specific bug has been fixed: the plugin expected an incorrect number of CPU states, resulting in failing read callbacks. This regression was introduced in 5.5.0. Thanks to ''Robert Viduya''.
-* {{Plugin|Disk}}: Support for Mac OS&nbsp;X 10.10 has been added. Thanks to ''Robert Viduya''. {{Issue|1065}}
-* {{Plugin|IPC}}: Support for building with musl-libc has been added. Thanks to ''Natanael Copa''. {{Issue|1147}}
-* {{Plugin|Log Logstash}}: A segfault when using ''libyajl'', version&nbsp;1 was fixed. Thanks to ''Vincent Bernat''. {{Issue|1190}}
-* {{Plugin|Log Logstash}}: The timestamp is now ISO&nbsp;8601 compliant. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1132}}
-* {{Plugin|memcached}}: The [[Type]] of the ''listen-disabled'' metric was fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1356}}
-* {{Plugin|MySQL}}: The [[Type]] used by ''Innodb_buffer_pool_pages_flushed'' was fixed. Thanks to ''Marek Becka''. {{Issue|1085}}
-* {{Plugin|OpenLDAP}}: A crash when using LDAPI (LDAP-over-IPC) got fixed. Thanks to ''Marek Becka''. {{Issue|1080}}
-* {{Plugin|OpenLDAP}}: Support for Mac OS&nbsp;X has been added. Thanks to ''Ruben Kerkhof''. {{Issue|1489}}
-* {{Plugin|SMART}}: A memory leak has been fixed. Thanks to ''Florian Schüller'' and ''Pierre-Yves Ritschard''. {{Issue|1076}}
-* {{Plugin|Swap}}: A regression that would lead to swap usage being reported in kilobytes (instead of bytes) has been fixed. Thanks to ''Marek Becka''. {{Issue|1071}}
-* {{Plugin|Varnish}}: Support for FreeBSD has been added. Thanks to ''Ruben Kerkhof''. {{Issue|1182}}
-* {{Plugin|Varnish}}: Support for versions&nbsp;3 and&nbsp;4 has been made more tolerant to minor changes in Varnish point releases. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1302}}
-* {{Plugin|virt}}: A copy-and-paste mistake in an error message has been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|1101}}
-* {{Plugin|Write Kafka}}: Support for Solaris has been added. Thanks to ''Shahul Hameed''. {{Issue|1171}}
-* {{Plugin|Write Redis}}: Dead code has been removed. Thanks to ''Brian Kelly''. {{Issue|1143}}
+* [[Plugin:Battery|Battery plugin]]: A missing [[Type]] has been added. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1338}}
+* [[Plugin:Bind|Bind plugin]]: An off-by-one error has been fixed: an index was checked against a wrong variable, which may lead to an out-of-bounds read. Thanks to ''Michal Humpula''. {{Issue|1123}}
+* [[Plugin:Ceph|Ceph plugin]]: JSON parsing has been refactored to support ceph 10.0.0 and fixes several buffer overflows. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1350}}
+* [[Plugin:CPU|CPU plugin]]: A Mac OS&nbsp;X specific bug has been fixed: the plugin expected an incorrect number of CPU states, resulting in failing read callbacks. This regression was introduced in 5.5.0. Thanks to ''Robert Viduya''.
+* [[Plugin:Disk|Disk plugin]]: Support for Mac OS&nbsp;X 10.10 has been added. Thanks to ''Robert Viduya''. {{Issue|1065}}
+* [[Plugin:IPC|IPC plugin]]: Support for building with musl-libc has been added. Thanks to ''Natanael Copa''. {{Issue|1147}}
+* [[Plugin:Log Logstash|Log Logstash plugin]]: A segfault when using ''libyajl'', version&nbsp;1 was fixed. Thanks to ''Vincent Bernat''. {{Issue|1190}}
+* [[Plugin:Log Logstash|Log Logstash plugin]]: The timestamp is now ISO&nbsp;8601 compliant. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1132}}
+* [[Plugin:memcached|memcached plugin]]: The [[Type]] of the ''listen-disabled'' metric was fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1356}}
+* [[Plugin:MySQL|MySQL plugin]]: The [[Type]] used by ''Innodb_buffer_pool_pages_flushed'' was fixed. Thanks to ''Marek Becka''. {{Issue|1085}}
+* [[Plugin:OpenLDAP|OpenLDAP plugin]]: A crash when using LDAPI (LDAP-over-IPC) got fixed. Thanks to ''Marek Becka''. {{Issue|1080}}
+* [[Plugin:OpenLDAP|OpenLDAP plugin]]: Support for Mac OS&nbsp;X has been added. Thanks to ''Ruben Kerkhof''. {{Issue|1489}}
+* [[Plugin:SMART|SMART plugin]]: A memory leak has been fixed. Thanks to ''Florian Schüller'' and ''Pierre-Yves Ritschard''. {{Issue|1076}}
+* [[Plugin:Swap|Swap plugin]]: A regression that would lead to swap usage being reported in kilobytes (instead of bytes) has been fixed. Thanks to ''Marek Becka''. {{Issue|1071}}
+* [[Plugin:Varnish|Varnish plugin]]: Support for FreeBSD has been added. Thanks to ''Ruben Kerkhof''. {{Issue|1182}}
+* [[Plugin:Varnish|Varnish plugin]]: Support for versions&nbsp;3 and&nbsp;4 has been made more tolerant to minor changes in Varnish point releases. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1302}}
+* [[Plugin:virt|virt plugin]]: A copy-and-paste mistake in an error message has been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|1101}}
+* [[Plugin:Write Kafka|Write Kafka plugin]]: Support for Solaris has been added. Thanks to ''Shahul Hameed''. {{Issue|1171}}
+* [[Plugin:Write Redis|Write Redis plugin]]: Dead code has been removed. Thanks to ''Brian Kelly''. {{Issue|1143}}
 * 27 patches have been applied to numerous plugins and core components, fixing various programming errors which were reported by scan-build, libasan, FBInfer, coverity-scan and clang: Thanks to ''Ruben Kerkhof'', [[User:Octo|Florian Forster]]  and ''Marek Becka''.
 * ''Collectd::Unixsock:'' A Perl error got corrected. Thanks to ''Ciaran Mac An Iomaire''. {{Issue|1295}}
 
@@ -167,25 +167,25 @@ Released on ''Tuesday, July 26<sup>th</sup> 2016''.
 * ''collectd:'' A division by zero has been fixed in the <code>plugin_dispatch_multivalue()</code> function. Thanks to ''Corey Kosak''.
 * ''collectd:'' The address of the ''Free Software Foundation'' has been fixed in GPL license headers. Thanks to ''Ruben Kerkhof''.
 * ''Build system:'' Detection and handling of ''librrd'' 1.6 and later has been fixed. Thanks to ''Ruben Kerkhof''.
-* {{Plugin|Apache}}: A warning about a possible misconfiguration has been added. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin:Apache|Apache plugin]]: A warning about a possible misconfiguration has been added. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin:cURL|cURL]], [[Plugin:cURL-JSON|cURL-JSON]] and [[Plugin:cURL-XML|cURL-XML]] plugins: A memory leak when allocating more memory fails has been fixed. Thanks to ''Brandon Arp''.
-* {{Plugin|DF}}: A build issue on DragonFlyBSD has been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|1575}}
-* {{Plugin|Ethstat}}: Code to strip leading whitespace from device names. This works around an issue in the ''VMXNet3'' driver. Thanks to ''Thomas Guthmann''. {{Issue|1059}}
-* {{Plugin|Exec}}: A problem in the error handling of an ''fdopen()'' failure has been fixed. Thanks to @ciomaire.
-* {{Plugin|Modbus}}: The debug output has been disabled by default. It is now only enabled when building with <code>--enable-debug</code>. Thanks to ''Eric Sandeen'' and [[User:Mfournier|Marc Fournier]].
-* {{Plugin|Network}}: A check for the initialization of secure memory has been added. Previously, failure to initialize this memory was ignored. Thanks to @yujokang. {{Issue|1665}}
-* {{Plugin|Network}}: A heap overflow has been fixed in the server code. This issue can be triggered remotely and is potentially exploitable. Thanks to ''Emilien Gaspar''. CVE-2016-6254
-* {{Plugin|Perl}}: Init callbacks have been changed to run essentially single-threaded to avoid race conditions by init functions which create additional threads. Thanks to ''Pavel Rochnyack''. {{Issue|1706}}
-* {{Plugin|Processes}}: A compilation error on systems without <code>regex.h</code> has been fixed. Thanks to ''Corey Kosak''.
-* {{Plugin|Processes}}: A memory leak on Solaris has been fixed. Thanks to ''Jim Quinn''.
-* {{Plugin|Processes}}: A warning about too long process names has been added. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1284}}
-* {{Plugin|Redis}}: A memory leak in an error handling code path has been fixed. Thanks to ''Andrés J. Díaz''.
-* {{Plugin|Redis}}: The data source type of the ''expired_keys'' metric has been corrected to <code>DERIVE</code>. Thanks to ''Marc Falzon'' and [[User:Mfournier|Marc Fournier]]. {{Issue|1483}}.
-* {{Plugin|SMART}}: A build dependency on ''libudev'' has been added. Thanks to ''Pavel Rochnyack''. {{Issue|1724}}
-* {{Plugin|StatsD}}: A deadlock on plugin shutdown has been fixed. Thanks to ''Pavel Rochnyack'' {{Issue|1703}}
-* {{Plugin|Write HTTP}}: Freeing of memory holding HTTP headers during shutdown has been fixed. Thanks to ''Tolga Ceylan''.
-* {{Plugin|Write Sensu}}: A segfault when the ''Tag'' was unset has been fixed. Thanks to [[User:Mfournier|Marc Fournier]].
-* {{Plugin|ZFS ARC}}: The ''cache_operation-stolen'' metric has been removed for FreeBSD 10.2 and later. Thanks to ''Ruben Kerkhof''. {{Issue|1580}}
+* [[Plugin:DF|DF plugin]]: A build issue on DragonFlyBSD has been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|1575}}
+* [[Plugin:Ethstat|Ethstat plugin]]: Code to strip leading whitespace from device names. This works around an issue in the ''VMXNet3'' driver. Thanks to ''Thomas Guthmann''. {{Issue|1059}}
+* [[Plugin:Exec|Exec plugin]]: A problem in the error handling of an ''fdopen()'' failure has been fixed. Thanks to @ciomaire.
+* [[Plugin:Modbus|Modbus plugin]]: The debug output has been disabled by default. It is now only enabled when building with <code>--enable-debug</code>. Thanks to ''Eric Sandeen'' and [[User:Mfournier|Marc Fournier]].
+* [[Plugin:Network|Network plugin]]: A check for the initialization of secure memory has been added. Previously, failure to initialize this memory was ignored. Thanks to @yujokang. {{Issue|1665}}
+* [[Plugin:Network|Network plugin]]: A heap overflow has been fixed in the server code. This issue can be triggered remotely and is potentially exploitable. Thanks to ''Emilien Gaspar''. CVE-2016-6254
+* [[Plugin:Perl|Perl plugin]]: Init callbacks have been changed to run essentially single-threaded to avoid race conditions by init functions which create additional threads. Thanks to ''Pavel Rochnyack''. {{Issue|1706}}
+* [[Plugin:Processes|Processes plugin]]: A compilation error on systems without <code>regex.h</code> has been fixed. Thanks to ''Corey Kosak''.
+* [[Plugin:Processes|Processes plugin]]: A memory leak on Solaris has been fixed. Thanks to ''Jim Quinn''.
+* [[Plugin:Processes|Processes plugin]]: A warning about too long process names has been added. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1284}}
+* [[Plugin:Redis|Redis plugin]]: A memory leak in an error handling code path has been fixed. Thanks to ''Andrés J. Díaz''.
+* [[Plugin:Redis|Redis plugin]]: The data source type of the ''expired_keys'' metric has been corrected to <code>DERIVE</code>. Thanks to ''Marc Falzon'' and [[User:Mfournier|Marc Fournier]]. {{Issue|1483}}.
+* [[Plugin:SMART|SMART plugin]]: A build dependency on ''libudev'' has been added. Thanks to ''Pavel Rochnyack''. {{Issue|1724}}
+* [[Plugin:StatsD|StatsD plugin]]: A deadlock on plugin shutdown has been fixed. Thanks to ''Pavel Rochnyack'' {{Issue|1703}}
+* [[Plugin:Write HTTP|Write HTTP plugin]]: Freeing of memory holding HTTP headers during shutdown has been fixed. Thanks to ''Tolga Ceylan''.
+* [[Plugin:Write Sensu|Write Sensu plugin]]: A segfault when the ''Tag'' was unset has been fixed. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin:ZFS ARC|ZFS ARC plugin]]: The ''cache_operation-stolen'' metric has been removed for FreeBSD 10.2 and later. Thanks to ''Ruben Kerkhof''. {{Issue|1580}}
 
 === Release 5.5.3 ===
 
@@ -196,23 +196,23 @@ Released on ''Monday, November 28<sup>th</sup> 2016''.
 * ''libcollectdclient:'' Lines printed to <code>STDERR</code> are now guarded by the environment variable <code>COLLECTD_TRACE</code>. Thanks to [[User:Octo|Florian Forster]]. {{Issue|105}}
 * ''collectd.conf(5):'' Various typos have been fixed. Thanks to [[User:Mfournier|Marc Fournier]].
 * ''Build system:'' Detection of the Java environment has been made deterministic to allow for reproducible builds. Thanks to [[User:Mfournier|Marc Fournier]]. {{Issue|1523}} 
-* {{Plugin|APC UPS}}: Unavailable metrics are now skipped instead of reported as 0 (zero). Thanks to [[User:Octo|Florian Forster]]. {{Issue|2025}}
-* {{Plugin|Battery}}: The minimum value has been removed from the ''power'' type to allow the plugin to report discharging batteries as negative power. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:APC UPS|APC UPS plugin]]: Unavailable metrics are now skipped instead of reported as 0 (zero). Thanks to [[User:Octo|Florian Forster]]. {{Issue|2025}}
+* [[Plugin:Battery|Battery plugin]]: The minimum value has been removed from the ''power'' type to allow the plugin to report discharging batteries as negative power. Thanks to [[User:Octo|Florian Forster]].
 * [[Plugin:DBI|DBI]], [[Plugin:Oracle|Oracle]] and [[Plugin:PostgreSQL|PostgreSQL]] plugins: An error message when the ''type instance'' is truncated has been added. Thanks to [[User:Octo|Florian Forster]]. {{Issue|4}}
-* {{Plugin|cURL-JSON}}: A possible segmentation fault when parsing unexpected JSON has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1896}}
-* {{Plugin|DF}}: Compilation with ''xfsprogs'' ≥ 4.7.0 has been fixed. Thanks to ''Thomas Deutschmann''. {{Issue|1877}}
-* {{Plugin|Modbus}}: Build issues on FreeBSD have been fixed. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|Network}}: An error message has been corrected. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|Network}}: Handling of errors form secure memory initialization has been improved: the plugin fails gracefully now instead of calling <code>abort()</code>. Thanks to [[User:Tokkee|Sebastian Harl]].
-* {{Plugin|Network}}: The ''gcrypt'' library is only initialized when it is actually required due to the ''network plugin's'' configuration. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1902}}
-* {{Plugin|Ping}}: The init callback has been changed to be idempotent, fixing errors being reported on Solaris. Thanks to [[User:Octo|Florian Forster]]. {{Issue|869}}
-* {{Plugin|PostgreSQL}}: The ''query_plans'' and ''query_plans_by_table'' queries have been improved to return 0 (zero) instead of <code>NULL</code> when not available. Thanks to ''Bernd Zeimetz''. {{Issue|1905}}
-* {{Plugin|PowerDNS}}: The "recursor command" has been fixed so PowerDNS can correctly parse all requested fields. Thanks to ''Ruben Kerkhof''.
-* {{Plugin|Python}}: Handling of [[data set]]s with multiple ''data sources'' of different type has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]].
-* {{Plugin|RRDCacheD}}: Reconnection behavior after failed operations has been added. Thanks to [[User:Tokkee|Sebastian Harl]]. ''Debian#657877''
+* [[Plugin:cURL-JSON|cURL-JSON plugin]]: A possible segmentation fault when parsing unexpected JSON has been fixed. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1896}}
+* [[Plugin:DF|DF plugin]]: Compilation with ''xfsprogs'' ≥ 4.7.0 has been fixed. Thanks to ''Thomas Deutschmann''. {{Issue|1877}}
+* [[Plugin:Modbus|Modbus plugin]]: Build issues on FreeBSD have been fixed. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:Network|Network plugin]]: An error message has been corrected. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:Network|Network plugin]]: Handling of errors form secure memory initialization has been improved: the plugin fails gracefully now instead of calling <code>abort()</code>. Thanks to [[User:Tokkee|Sebastian Harl]].
+* [[Plugin:Network|Network plugin]]: The ''gcrypt'' library is only initialized when it is actually required due to the ''network plugin's'' configuration. Thanks to [[User:Octo|Florian Forster]]. {{Issue|1902}}
+* [[Plugin:Ping|Ping plugin]]: The init callback has been changed to be idempotent, fixing errors being reported on Solaris. Thanks to [[User:Octo|Florian Forster]]. {{Issue|869}}
+* [[Plugin:PostgreSQL|PostgreSQL plugin]]: The ''query_plans'' and ''query_plans_by_table'' queries have been improved to return 0 (zero) instead of <code>NULL</code> when not available. Thanks to ''Bernd Zeimetz''. {{Issue|1905}}
+* [[Plugin:PowerDNS|PowerDNS plugin]]: The "recursor command" has been fixed so PowerDNS can correctly parse all requested fields. Thanks to ''Ruben Kerkhof''.
+* [[Plugin:Python|Python plugin]]: Handling of [[data set]]s with multiple ''data sources'' of different type has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]].
+* [[Plugin:RRDCacheD|RRDCacheD plugin]]: Reconnection behavior after failed operations has been added. Thanks to [[User:Tokkee|Sebastian Harl]]. ''Debian#657877''
 * [[Plugin:Write Graphite|Write Graphite]] and [[Plugin:AMQP|AMQP]] plugins: A bug that could lead to a missing null-termination has been fixed. Thanks to ''Markus Linnala''.
-* {{Plugin|Write Kafka}}: Support for ''librdkafka'' 0.9.0 has been added. Thanks to [[User:Octo|Florian Forster]].
-* {{Plugin|Write Riemann}}: Build issues on Solaris have been fixed. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:Write Kafka|Write Kafka plugin]]: Support for ''librdkafka'' 0.9.0 has been added. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin:Write Riemann|Write Riemann plugin]]: Build issues on Solaris have been fixed. Thanks to [[User:Octo|Florian Forster]].
 
 
 [[Category:Version 5.5]]

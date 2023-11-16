@@ -23,7 +23,7 @@ The '''exec-ksm.sh plugin''' reads information about ''Kernel Samepage Merging''
 == Dependencies ==
 
 * ''Bash''
-* {{Plugin|Exec}}
+* [[Plugin:Exec|Exec plugin]]
 
 == See also ==
 

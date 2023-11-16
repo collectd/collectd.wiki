@@ -10,7 +10,7 @@
 }}
 
 
-'''haproxy-stat.sh''' is a shell script which reads performance statistics from ''HAProxy'', a free open-source load-balancing software for HTTP and TCP. The script requires the {{Plugin|Exec}} to run and was written by ''Oleg Blednov''.
+'''haproxy-stat.sh''' is a shell script which reads performance statistics from ''HAProxy'', a free open-source load-balancing software for HTTP and TCP. The script requires the [[Plugin:Exec|Exec plugin]] to run and was written by ''Oleg Blednov''.
 
 == Code ==
 
@@ -45,7 +45,7 @@ You can use any combination of HAProxy parameters (see ''read'' command in inner
 
 == Synopsis ==
 
-To use this script add the following line to the configuration of the {{Plugin|Exec}}:
+To use this script add the following line to the configuration of the [[Plugin:Exec|Exec plugin]]:
 
  Exec "haproxy:haproxy" "/etc/collectd/haproxy-stat.sh" \
       "-s" "/var/run/haproxy-stat" "-h" "localhost" "-p" "10"

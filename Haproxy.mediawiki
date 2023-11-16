@@ -1,5 +1,5 @@
 {{Disambiguation}}
-There are five plugins collecting usage information from '''HAProxy''', a free open-source load-balancing software for HTTP and TCP. The first two use the {{Plugin|Exec}} to run, the third one is a C Plugin and the last two are Python Plugins.
+There are five plugins collecting usage information from '''HAProxy''', a free open-source load-balancing software for HTTP and TCP. The first two use the [[Plugin:Exec|Exec plugin]] to run, the third one is a C Plugin and the last two are Python Plugins.
 
 * [[Plugin:haproxy.rb]]
 * [[Plugin:haproxy-stat.sh]]
@@ -9,5 +9,5 @@ There are five plugins collecting usage information from '''HAProxy''', a free o
 
 == See also ==
 
-* {{Plugin|Exec}}
+* [[Plugin:Exec|Exec plugin]]
 * [http://haproxy.1wt.eu/ HAProxy homepage]

@@ -8,7 +8,7 @@
   | License={{MIT License}}
   | Manpage={{Manpage|collectd.conf|5|plugin_rrdcached}}
 }}
-The '''RRDCacheD plugin''' connects to the “RRD caching daemon”, ''rrdcached'' and submits updates for ''RRD'' files to that daemon. ''rrdcached'' is based on the {{Plugin|RRDtool}} of ''collectd'' and basically uses the same principles that are described in “[[Inside the RRDtool plugin]]”.
+The '''RRDCacheD plugin''' connects to the “RRD caching daemon”, ''rrdcached'' and submits updates for ''RRD'' files to that daemon. ''rrdcached'' is based on the [[Plugin:RRDtool|RRDtool plugin]] of ''collectd'' and basically uses the same principles that are described in “[[Inside the RRDtool plugin]]”.
 
 Having the cache in a separate process is some more work to set up, but has nice benefits, especially for big setups: You can restart ''collectd'' without flushing the cache, have the cache on a remote server and, of course, applications other than ''collectd'' can make use of it.
 

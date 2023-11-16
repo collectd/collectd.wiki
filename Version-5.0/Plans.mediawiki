@@ -9,8 +9,8 @@ The following is a list of changes which are backwards-incompatible and therefor
 === Rename plugins ===
 
 * The type of the plugin should be included in the plugin names somehow. I.e. similar to the <code>notify_*</code> plugins.
-** Renaming all plugins is probably not worth it, but it would be systematic to at least rename the write plugins. Affected are the [[Plugin:CSV|CSV]], [[Plugin:RRDCacheD|RRDCacheD]] and [[Plugin:RRDtool|RRDtool]] plugins. Other plugins, such as the {{Plugin|Network}}, are I/O plugins rather than write plugins. —[[User:Octo|octo]] 06:52, 7 January 2011 (UTC)
-** The {{Plugin|libvirt}} causes trouble because some parts of the ''autotools'' assume it's a library. Maybe it should be renamed to "virt". —[[User:Octo|octo]] 08:53, 8 January 2011 (UTC)
+** Renaming all plugins is probably not worth it, but it would be systematic to at least rename the write plugins. Affected are the [[Plugin:CSV|CSV]], [[Plugin:RRDCacheD|RRDCacheD]] and [[Plugin:RRDtool|RRDtool]] plugins. Other plugins, such as the [[Plugin:Network|Network plugin]], are I/O plugins rather than write plugins. —[[User:Octo|octo]] 06:52, 7 January 2011 (UTC)
+** The [[Plugin:libvirt|libvirt plugin]] causes trouble because some parts of the ''autotools'' assume it's a library. Maybe it should be renamed to "virt". —[[User:Octo|octo]] 08:53, 8 January 2011 (UTC)
 
 == Done ==
 
@@ -47,7 +47,7 @@ The following is a list of changes which are backwards-incompatible and therefor
 *: ☑ The ''mysql_qcache'' and ''mysql_threads'' types have been broken up. Code is in {{GitBranch|master}}. —[[User:Octo|octo]] 09:16, 5 July 2010 (UTC)
 *: ☑ The types themselves have also been removed from the {{Manpage|types.db|5}}. —[[User:Octo|octo]] 07:42, 29 August 2010 (UTC)
 
-=== {{Plugin|Network}} ===
+=== [[Plugin:Network|Network plugin]] ===
 
 * Increase the default buffer size to ''1452 bytes'' (one ethernet frame minus IPv6 and UDP headers). The networking code in {{GitBranch|ff/netlib}} already uses this default. —[[User:Octo|octo]] 20:48, 4 September 2010 (UTC)
 *: ☑ Committed to {{GitBranch|master}}. —[[User:Octo|octo]] 06:40, 30 September 2010 (UTC)
@@ -63,7 +63,7 @@ The following is a list of changes which are backwards-incompatible and therefor
 * <code>src/utils_db_query.c</code> includes compatibility code for early versions of the [[Plugin:PostgreSQL|PostgreSQL]] plugin. This code should be removed.
 *: ☑ Commited to {{GitBranch|master}}. —[[User:Octo|octo]] 13:58, 11 August 2010 (UTC)
 
-=== {{Plugin|ZFS ARC}} ===
+=== [[Plugin:ZFS ARC|ZFS ARC plugin]] ===
 
 *The [[type]]s used by this plugin should be split up. Especially <code>arc_counts</code> and <code>arc_size</code> which have four [[data source]]s each and are not extensible. —[[User:Octo|octo]] 07:27, 30 September 2010 (UTC)
 *: ☑ This has been changed in {{GitBranch|master}} and the [[Target:v5 upgrade|v5 upgrade target]] has been extended to take care of this change. —[[User:Octo|octo]] 14:57, 11 November 2010 (UTC)
@@ -71,17 +71,17 @@ The following is a list of changes which are backwards-incompatible and therefor
 === Sub-second timestamps ===
 
 *Would be really good to support the sub-second timestamps <strike>that I believe rrdtool now supports</strike>.
-** Some work has been put into this. The result can be found in {{GitBranch|ff/subsecond}}. There are only few known places left to adapt, for example the {{Plugin|Python}}, so any problem encountered should be reported as error. —[[User:Octo|octo]] 08:58, 11 November 2010 (UTC)
+** Some work has been put into this. The result can be found in {{GitBranch|ff/subsecond}}. There are only few known places left to adapt, for example the [[Plugin:Python|Python plugin]], so any problem encountered should be reported as error. —[[User:Octo|octo]] 08:58, 11 November 2010 (UTC)
 ** Sven has fixed the ''Python plugin''. —[[User:Octo|octo]] 14:57, 11 November 2010 (UTC)
-** The {{Plugin|Network}} has been changed to emit new high-resolution parts. —[[User:Octo|octo]] 09:04, 16 November 2010 (UTC)
+** The [[Plugin:Network|Network plugin]] has been changed to emit new high-resolution parts. —[[User:Octo|octo]] 09:04, 16 November 2010 (UTC)
 * The new time format has been documented at ''[[High resolution time format]]''.
 * ☑ Merged to {{GitBranch|master}}. —[[User:Octo|octo]] 14:25, 17 November 2010 (UTC)
 
-=== {{Plugin|Swap}} ===
+=== [[Plugin:Swap|Swap plugin]] ===
 
 * ''Aurélien Reynaud'' has provided a patch to change the ''Swap plugin'' to using <code>swapctl()</code> rather than ''kstat(3)''. This provides the actual space used on-disk but changes the behavior of the plugin. The original kstat-based implementation may be interesting for the virtual memory subsystem stuff. Feedback is very welcome. The patch has been sent to the mailing list on ''May&nbsp;4th,&nbsp;2010''.
 ** ☑ Commited to {{GitBranch|master}}. —[[User:Octo|octo]] 10:14, 6 December 2010 (UTC)
-* The ''kstat(3)'' based code has been removed from the ''Swap plugin'' with the intention to reintroducing it into the {{Plugin|vmem}}. This hasn't been done yet, though. —[[User:Octo|octo]] 07:53, 2 January 2011 (UTC)
+* The ''kstat(3)'' based code has been removed from the ''Swap plugin'' with the intention to reintroducing it into the [[Plugin:vmem|vmem plugin]]. This hasn't been done yet, though. —[[User:Octo|octo]] 07:53, 2 January 2011 (UTC)
 
 === Rename [[data source]]s ===
 

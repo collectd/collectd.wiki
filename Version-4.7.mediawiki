@@ -145,14 +145,14 @@ Released on ''Saturday, October 03, 2009''.
 
 Released on ''Friday, December 18, 2009''.
 
-* ''Build system'', {{Plugin|Java}}: Don't use “find -L” to search for Java headers, because it's a GNU extension.
+* ''Build system'', [[Plugin:Java|Java plugin]]: Don't use “find -L” to search for Java headers, because it's a GNU extension.
 * ''Build system:'' Support for parallel builds has been improved. Thanks ''Sebastian Harl'' and ''Stefan Völkel'' for looking into this.
 * ''collectd:'' Print error messages to <code>STDERR</code> if no log plugin has been loaded.
-* {{Plugin|Memory}}: Handling of >4 Gbyte of memory under Mac OS&nbsp;X has been fixed.
-* {{Plugin|Network}}: The license has been changed to LGPL&nbsp;2.1.
-* {{Plugin|Oracle}}: Reconnect to the database if the connection dies.
-* {{Plugin|RRDCacheD}}: Work-around for a bug in RRDtool&nbsp;1.4rc2 has been added.
-* {{Plugin|SNMP}}: Handling of negative values has been fixed. Strings containing control characters are now interpreted as hex-strings.
-* {{Plugin|UnixSock}}: A memory leak in the <code>LISTVAL</code> command has been fixed. Thanks to ''Ben Knight'' for his patch.
+* [[Plugin:Memory|Memory plugin]]: Handling of >4 Gbyte of memory under Mac OS&nbsp;X has been fixed.
+* [[Plugin:Network|Network plugin]]: The license has been changed to LGPL&nbsp;2.1.
+* [[Plugin:Oracle|Oracle plugin]]: Reconnect to the database if the connection dies.
+* [[Plugin:RRDCacheD|RRDCacheD plugin]]: Work-around for a bug in RRDtool&nbsp;1.4rc2 has been added.
+* [[Plugin:SNMP|SNMP plugin]]: Handling of negative values has been fixed. Strings containing control characters are now interpreted as hex-strings.
+* [[Plugin:UnixSock|UnixSock plugin]]: A memory leak in the <code>LISTVAL</code> command has been fixed. Thanks to ''Ben Knight'' for his patch.
 
 [[Category:Version 4.7]]

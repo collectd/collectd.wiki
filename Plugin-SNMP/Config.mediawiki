@@ -208,7 +208,7 @@ Unfortunately not all vendors interpret the UPS-MIB correctly. The following are
  </Data>
 
 == NetApp ==
-{{See|{{Plugin|NetApp}}}}
+{{See|[[Plugin:NetApp|NetApp plugin]]}}
 Information about storage systems by ''NetApp, Inc.''.
 
  <Data "netapp_cpu_system">
@@ -231,7 +231,7 @@ Information about storage systems by ''NetApp, Inc.''.
  </Data>
 
 == MikroTik RouterOS ==
-{{See|{{Plugin|RouterOS}}}}
+{{See|[[Plugin:RouterOS|RouterOS plugin]]}}
 Information about devices running ''RouterOS'' by ''MikroTik''.
 
  <Data "mikrotik_wl_sta_bitrate_tx">
@@ -302,5 +302,5 @@ Information about devices running ''RouterOS'' by ''MikroTik''.
 
 == See also ==
 
-* {{Plugin|SNMP}}
+* [[Plugin:SNMP|SNMP plugin]]
 * https://github.com/vitkabele/dsm-snmp-collectd
