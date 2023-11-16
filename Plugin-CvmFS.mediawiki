@@ -50,7 +50,7 @@ In addition the extended attribute values that CvmFS reports can be reported.
  </Plugin>
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

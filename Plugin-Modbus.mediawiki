@@ -60,7 +60,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
  </Plugin>
 
 == Example Graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

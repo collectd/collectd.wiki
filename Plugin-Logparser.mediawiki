@@ -96,7 +96,7 @@ That makes assembling single message from multiple log lines quite easy. Utility
 
 
 == Example graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

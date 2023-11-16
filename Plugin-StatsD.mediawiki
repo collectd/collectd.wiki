@@ -47,7 +47,7 @@ It also supports "multi metric packets", i.e. packets containing multiple metric
 
 == Example graph ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

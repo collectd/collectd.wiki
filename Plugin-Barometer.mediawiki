@@ -51,7 +51,7 @@ The reduction or normalization to mean sea level pressure requires (depending on
   </Plugin>
 
 == Example Graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

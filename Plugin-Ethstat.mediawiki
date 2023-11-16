@@ -38,7 +38,7 @@ The '''Ethstat plugin''' reads performance statistics directly from ethernet car
  </Plugin>
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 [[Category:Plugins]]
 [[Category:Needs Info]]

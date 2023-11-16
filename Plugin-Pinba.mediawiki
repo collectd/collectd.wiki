@@ -68,7 +68,7 @@ The above example assumes that you have website ''www.example.com'' which is ser
 
 == Example graph ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

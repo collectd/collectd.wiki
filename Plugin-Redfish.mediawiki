@@ -128,7 +128,7 @@ The following configuration options are supported by Redfish collectd plugin:
 |}
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Metrics ==
 

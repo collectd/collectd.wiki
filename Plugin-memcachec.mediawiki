@@ -44,7 +44,7 @@ The '''memcachec plugin''' connects to a ''memcached'' server, queries one or mo
 
 == Example graph ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

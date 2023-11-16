@@ -40,7 +40,7 @@ The '''OpenVZ plugin''' emulates several of the standard plugins available for '
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Caveats ==
 

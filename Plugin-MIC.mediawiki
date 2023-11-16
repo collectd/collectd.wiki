@@ -41,7 +41,7 @@ The '''MIC plugin''' collects statistics about Intel ''Many Integrated Core'' (M
 
 == Example graph ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

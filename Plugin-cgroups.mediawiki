@@ -30,7 +30,7 @@ This plugin collects CPU accounting information for processes in a cgroup.
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

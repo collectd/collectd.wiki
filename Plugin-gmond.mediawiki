@@ -59,7 +59,7 @@ To map data collected by <em>Ganglia</em> to <em>collectd's</em> “types”, so
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

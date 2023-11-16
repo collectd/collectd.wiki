@@ -28,7 +28,7 @@
 The '''Serial plugin''' collects the traffic on serial interfaces.
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

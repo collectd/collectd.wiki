@@ -35,7 +35,7 @@ The '''exec-ksm.sh plugin''' reads information about ''Kernel Samepage Merging''
  </Plugin>
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

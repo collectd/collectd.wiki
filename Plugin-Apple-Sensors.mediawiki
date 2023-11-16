@@ -29,7 +29,7 @@ The '''Apple Sensors plugin''' reads system temperatures and fan speeds from App
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

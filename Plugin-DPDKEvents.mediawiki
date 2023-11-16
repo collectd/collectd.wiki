@@ -55,7 +55,7 @@ For a full description of available options please refer to the [http://collectd
  </Plugin>
 
 == Example Graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

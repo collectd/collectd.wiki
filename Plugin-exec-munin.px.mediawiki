@@ -47,7 +47,7 @@ This script is included in the source code distribution as [https://github.com/c
  </Plugin>
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

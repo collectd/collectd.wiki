@@ -62,7 +62,7 @@ In the case of either a matching process start or exit (in the listening thread)
 |}
 
 == Example Graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

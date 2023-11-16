@@ -42,7 +42,7 @@ Unfortunately most <em>mail transfer agents</em> (MTAs, also often inaccurately 
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

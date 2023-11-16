@@ -28,7 +28,7 @@
 The '''Tape plugin''' collects the amount of data read from&nbsp;/ written to a tape drive.
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

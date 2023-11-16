@@ -41,7 +41,7 @@ The '''MadWifi plugin''' collects information about Atheros wireless LAN chipset
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Available statistics ==
 

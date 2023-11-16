@@ -37,7 +37,7 @@ The '''TokyoTyrant plugin''' reads the number of records and file size from a ru
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

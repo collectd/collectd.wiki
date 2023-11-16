@@ -31,7 +31,7 @@ The multimeter used for development was a <em>Metex M-4650CR</em>.
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

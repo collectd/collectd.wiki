@@ -32,7 +32,7 @@ This plugin reads various metrics, e.g. fan speeds and temperatures, from Aquaer
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

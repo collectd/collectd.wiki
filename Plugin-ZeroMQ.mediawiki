@@ -42,7 +42,7 @@ Currently, the plugin can be configured to use the ''PUSH'', ''PULL'', ''PUBLISH
  </Plugin>
 
 == Example Graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

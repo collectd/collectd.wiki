@@ -41,7 +41,7 @@ This plugin is in development. The code currently lives at <code>[http://github.
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

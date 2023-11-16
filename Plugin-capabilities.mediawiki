@@ -39,7 +39,7 @@ The '''capabilities plugin''' collects platform capabilities decoded from hardwa
 '''Port''' - Port the embedded webserver should listen on. Defaults to 9104.
 
 == Example graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

@@ -36,7 +36,7 @@ The '''thermal plugin''' reads ACPI thermal zone information from the <code>sysf
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

@@ -48,7 +48,7 @@ DPDK 16.04 or later is required.
  </Plugin>
 
 == Example Graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

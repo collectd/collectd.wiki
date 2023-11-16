@@ -154,7 +154,7 @@ The Health information metrics are the following:
 |}
 
 == Example Graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

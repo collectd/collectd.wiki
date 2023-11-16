@@ -531,7 +531,7 @@ Plugin configuration:
 
 
 == Example graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

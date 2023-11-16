@@ -34,7 +34,7 @@ The '''Ascent plugin''' reads and parses the statistics page of ''Ascent'', a fr
  </Plugin>
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

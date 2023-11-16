@@ -60,7 +60,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 For more information on the configuration parameters, see [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_snmp_agent collectd.conf(5)].
 
 == Example graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 * [http://www.net-snmp.org/ libnetsnmp]

@@ -30,7 +30,7 @@ The '''Monitorus plugin''' queries monitoring information from ''mon.itor.us'', 
 The plugin is written in ''Perl'' and requires the [[Plugin Perl|Perl plugin]] to operate. It uses the Perl module ''LWP::UserAgent'' to fetch web pages from ''mon.itor.us''.
 
 == Example Graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

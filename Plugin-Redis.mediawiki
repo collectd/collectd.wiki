@@ -39,7 +39,7 @@ The '''Redis plugin''' connects to one or more instances of ''Redis'', a key-val
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

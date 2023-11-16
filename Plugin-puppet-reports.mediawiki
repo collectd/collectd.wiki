@@ -43,7 +43,7 @@ metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in 
  </Plugin>
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

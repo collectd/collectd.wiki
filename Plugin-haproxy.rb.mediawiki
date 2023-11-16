@@ -41,7 +41,7 @@ The '''haproxy.rb plugin''' connects to the load balancing software ''HAproxy'' 
  </Plugin>
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

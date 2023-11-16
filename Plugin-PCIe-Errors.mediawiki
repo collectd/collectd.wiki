@@ -426,7 +426,7 @@ needs to be added
 |}
 
 == Example Graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

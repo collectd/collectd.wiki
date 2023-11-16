@@ -249,7 +249,7 @@ None yet
 |}
 
 == Example Graph ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

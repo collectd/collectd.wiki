@@ -44,7 +44,7 @@ The plugin listens to interfaces enumerated within the plugin configuration (see
 interface(s) to monitor connect to. 
 
 == Example graphs ==
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 * libmnl

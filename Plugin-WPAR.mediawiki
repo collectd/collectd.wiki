@@ -31,7 +31,7 @@ Currently, the plugin collectd the ''system load'', ''CPU utilization'' and ''me
 
 == Example graph ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 

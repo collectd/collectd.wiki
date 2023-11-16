@@ -41,7 +41,7 @@ Because the available information is usually far too much to be useful, the inte
 
 == Example graphs ==
 
-{{No Example Graph}}
+''None yet. Add one now!''
 
 == Dependencies ==
 
