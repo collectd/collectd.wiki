@@ -45,7 +45,7 @@
 * [[Plugin Exec|Exec plugin]]: Dynamic allocation of grname buffer has been added. Thanks to ''sreedi'', ''Florian Forster''. #2937
 * [[Plugin GPU Nvidia|GPU Nvidia plugin]]: New plugin to collect NVIDIA GPU stats. Thanks to ''Evgeny Naumov''. #2923
 * [[Plugin gRPC|gRPC plugin]]: The <code>VerifyPeer</code> option for servers has been added. Thanks to ''Florian Forster''. #2593
-* [[Plugin Intel RDT|Intel RDT plugin]]: Support for groups of PIDs has been added. Thanks to ''Wojciech Andralojc'', ''Mateusz Starzyk'', ''Michal Aleksinski''. #2891
+* [[Plugin IntelRDT|Intel RDT plugin]]: Support for groups of PIDs has been added. Thanks to ''Wojciech Andralojc'', ''Mateusz Starzyk'', ''Michal Aleksinski''. #2891
 * [[Plugin IPMI|IPMI plugin]]: Config options <code>SELSensor</code> and <code>SELIgnoreSelected</code> have been added. Thanks to ''Mariusz Szafranski''. #2796
 * [[Plugin Modbus|Modbus plugin]]: Support for 64 bit vals has been added, support for CDAB endian 32-bit modbus polls has been added. Thanks to ''Anthony Vickers'', ''PJ Bostley''. #2670, #2660
 * [[Plugin Modbus|Modbus plugin]]: The <code>Scale</code> and <code>Shift</code> metrics have been added. Thanks to ''cekstam''. #2729
@@ -105,7 +105,7 @@
 * [[Plugin DPDKEvents|DPDK Events]], [[Plugin DPDKStat|DPDK Stats]] plugins: Buffer size for parsing lcores has been increased, a deprecation warning has been fixed, runtime config file path has been fixed. Thanks to ''Kevin Laatz''. #2722, #2840, #2924
 * [[Plugin DPDKStat|DPDKStat plugin]]: A compilation issue has been fixed. Thanks to ''Volodymyr Mytnyk''. #2524
 * [[Plugin GPS|GPS plugin]]: Build with gpsd version 3.18 has been fixed. Thanks to ''Baruch Siach''. #2947
-* [[Plugin Intel RDT|Intel RDT plugin]]: Compiler warnings have been fixed. Thanks to ''Ruben Kerkhof''. #3104
+* [[Plugin IntelRDT|Intel RDT plugin]]: Compiler warnings have been fixed. Thanks to ''Ruben Kerkhof''. #3104
 * [[Plugin Log Logstash|Log Logstash plugin]]: Non-portable struct initialization with <code>{}</code> has been fixed. Thanks to ''Florian Forster''. #2988
 * [[Plugin Lua|Lua plugin]]: A memory leak has been fixed. Thanks to ''Ruben Kerkhof''. #3090
 * [[Plugin MySQL|MySQL plugin]]: Properly cleanup dropped MySQL connections. Thanks to ''Dhrupad Bhardwaj''. #2704
@@ -125,7 +125,7 @@
 * [[Plugin RRDCacheD|RRDCacheD plugin]]: Cleanup rrdcached plugin a bit. Thanks to ''Pavel Rochnyak''. #3080
 * [[Plugin RRDtool|RRDtool plugin]]: Error reporting has been extended. Thanks to ''Pavel Rochnyak''. #2825
 * [[Plugin Sensors|Sensors plugin]]: Support for humidity sensors has been added. Thanks to ''Sarah Fischmann''. #2913
-* [[Plugin Write Sensu|Sensu]], [[Plugin OVS Stats|OVS Stats]], [[Plugin turbostat|Turbostat]], [[Plugin virt|virt]], [[Plugin OAuth|OAuth]], [[Plugin Write Prometheus|Write Prometheus]], [[Plugin Intel RDT|Intel RDT]] plugins: Compiler warnings have been fixed. Thanks to ''Ruben Kerkhof''. #3093, #3098, #3099, #3100, #3102, #3103, #3104
+* [[Plugin Write Sensu|Sensu]], [[Plugin OVS Stats|OVS Stats]], [[Plugin turbostat|Turbostat]], [[Plugin virt|virt]], [[Plugin OAuth|OAuth]], [[Plugin Write Prometheus|Write Prometheus]], [[Plugin IntelRDT|Intel RDT]] plugins: Compiler warnings have been fixed. Thanks to ''Ruben Kerkhof''. #3093, #3098, #3099, #3100, #3102, #3103, #3104
 * [[Plugin virt|virt plugin]]: Code <code>do {} while(0)</code> around macro has been removed. Thanks to ''Florian Forster''. #2579
 * [[Plugin virt|virt plugin]]: Compiler warnings, a segfault in libvirt, typo in error messages have been fixed. Thanks to ''Antoine Naud'', ''Ruben Kerkhof'', ''sarah niuxu18''. #2808, #2919, #2957
 * [[Plugin virt|virt plugin]]: Optional <code>virDomainGetCPUStats()</code> has been removed from main flow, cleanup. Thanks to ''Pavel Rochnyak''. #2972, #2978
@@ -171,7 +171,7 @@
 ==== Bugfixes ====
 * [[Plugin SysLog|SysLog plugin]]: Don't fail if syslog loglevel doesn't match. Thanks to ''Fabien Wernli''. #3236 #3238
 * collectd: Fix ssnprintf wrapper. Thanks to ''Fabien Wernli''. #3237
-* [[Plugin Intel RDT|Intel RDT plugin]]: Fix compile time issues. Thanks to ''Matthias Runge''. #3245
+* [[Plugin IntelRDT|Intel RDT plugin]]: Fix compile time issues. Thanks to ''Matthias Runge''. #3245
 
 
 

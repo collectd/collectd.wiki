@@ -21,7 +21,7 @@
 
 Released on ''Saturday, November 17<sup>th</sup>, 2012''.
 
-* ''collectd:'' The performance of the <code>[[LISTVAL]]</code> command has been improved. Thanks to ''Yves Mettier'' for the patch.
+* ''collectd:'' The performance of the <code>[[Plain text protocol|LISTVAL]]</code> command has been improved. Thanks to ''Yves Mettier'' for the patch.
 * ''collectd:'' The possibility to configure the collection interval on a per-plugin basis has been added. Huge thanks to ''[[User:Tokkee|Sebastian Harl]]'' for his work.
 * ''collectd-tg:'' This new binary allows to generate random but real looking collectd network traffic. This can be used to load-test new plugin, for example.
 * ''libcollectdclient:'' Code for constructing and sending network packets in the binary format has been added.
@@ -31,7 +31,7 @@ Released on ''Saturday, November 17<sup>th</sup>, 2012''.
 * [[Plugin ContextSwitch|ContextSwitch plugin]]: Support for AIX has been added. Thanks to ''Manuel Rozada'' for his patch.
 * [[Plugin Disk|Disk plugin]]: The "UseBSDName" config option has been added to the Mac OS&nbsp;X version.
 * [[Plugin GenericJMX|GenericJMX plugin]]: Automatically determine the host name if it isn't configured.
-* [[Plugin libvirt|libvirt plugin]]: The "number" interface format has been added. Thanks to ''Davide Guerri'' for the patch.
+* [[Plugin virt|libvirt plugin]]: The "number" interface format has been added. Thanks to ''Davide Guerri'' for the patch.
 * [[Plugin memcached|memcached plugin]]: Support for multiple connections has been added. Thanks to ''Nicolas Szalay'' for the patch.
 * [[Plugin NTPd|NTPd plugin]]: The "IncludeUnitID" config option has been added. The behavior when a peer is unreachable has been improved. Thanks to ''Johan Kiviniemi'' for the patches.
 * [[Plugin Oracle|Oracle plugin]]: The "Host" config option has been added.

@@ -6,7 +6,7 @@ The following information is stored in this structure:
 * A ''type'' (a name), by which this struct is uniquely identified.
 * One of more [[data source]]s, where each data source contains:
 ** The name of the data source. If there is only one data source, this name is usually “value”.
-** The type of the data source, i.&nbsp;e. one of <code>[[Counter|DS_TYPE_COUNTER]]</code>, <code>[[Gauge|DS_TYPE_GAUGE]]</code>, <code>[[Derive|DS_TYPE_DERIVE]]</code>, and <code>[[Absolute|DS_TYPE_ABSOLUTE]]</code>.
+** The type of the data source, i.&nbsp;e. one of <code>[[Data source|DS_TYPE_COUNTER]]</code>, <code>[[Data source|DS_TYPE_GAUGE]]</code>, <code>[[Data source|DS_TYPE_DERIVE]]</code>, and <code>[[Data source|DS_TYPE_ABSOLUTE]]</code>.
 ** A minimum and a maximum value, both of which may be ''NaN'' (not a number).
 
 == Definition of the struct ==

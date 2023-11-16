@@ -8,7 +8,7 @@
   | Author     = Kenneth Belitzky
   | URL        = http://collectdweb.appspot.com
 }}
-'''Collectd-web''' is a web-based [[front-end]] for [[RRD]] data collected by ''collectd''. It is based on [https://github.com/collectd/collectd/blob/main/contrib/collection.cgi contrib/collection.cgi], a demo CGI script included in ''collectd''.
+'''Collectd-web''' is a web-based [[front-end]] for [[Plugin RRDtool|RRD]] data collected by ''collectd''. It is based on [https://github.com/collectd/collectd/blob/main/contrib/collection.cgi contrib/collection.cgi], a demo CGI script included in ''collectd''.
 
 With strong emphasis on the usage of Jquery and JqueryUI, Collectd-Web manages to give sysadmins a nice yet functional interface.
 

@@ -30,7 +30,7 @@ Released on ''Monday, February 18, 2008''.
 * [[Plugin NTPd|NTPd plugin]]: The new `ReverseLookups' can be used to disable reverse domain name lookups in this plugin.
 * [[Plugin Perl|Perl plugin]]: Many internal changes added support for handling multiple threads making the plugin reasonably usable inside collectd. The API has been extended to support notifications and export global variables to Perl plugins; callbacks now have to be identified by name rather than a pointer to a subroutine. The plugin is no longer experimental.
 * [[Plugin UUID|UUID plugin]]: The new UUID plugin sets the hostname to an unique identifier for this host. This is meant for setups where each client may migrate to another physical host, possibly going through one or more name changes in the process. Thanks to Richard Jones from Red Hat's Emerging Technology group for this plugin.
-* [[Plugin libvirt|libvirt plugin]]: The new libvirt plugin uses the `libvirt' library to query CPU, disk and network statistics about guest systems on the same physical server. Thanks to Richard Jones from Red Hat's Emerging Technology group for this plugin.
+* [[Plugin virt|libvirt plugin]]: The new libvirt plugin uses the `libvirt' library to query CPU, disk and network statistics about guest systems on the same physical server. Thanks to Richard Jones from Red Hat's Emerging Technology group for this plugin.
 
 === Release 4.3.1 ===
 

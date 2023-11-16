@@ -30,7 +30,7 @@
 |}
 == Description ==
 
-The '''TimeDiff match''' compares the time of values against the time it considers to be “now” and matches those values where the times differ more than a given threshold. It is intended to be used on server instances to filter out values from machines with a wrong time setting. Since the timestamp in [[RRD|RRD file]]s must be ever increasing, inserting only one value with a timestamp far in the future causes big problems. The purpose of this match is to prevent exactly this problem.
+The '''TimeDiff match''' compares the time of values against the time it considers to be “now” and matches those values where the times differ more than a given threshold. It is intended to be used on server instances to filter out values from machines with a wrong time setting. Since the timestamp in [[Plugin RRDtool|RRD file]]s must be ever increasing, inserting only one value with a timestamp far in the future causes big problems. The purpose of this match is to prevent exactly this problem.
 
 == Synopsis ==
 

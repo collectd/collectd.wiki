@@ -126,7 +126,7 @@ Released on ''Thursday, April 22, 2010''.
 * [[Plugin Network|Network plugin]]: A memory leak when receiving encrypted network packets has been fixed.
 * [[Plugin OpenVPN|OpenVPN plugin]]: Fix naming schema when reading "MULTI1" type status files.
 * [[Plugin Oracle|Oracle plugin]]: Fix checking for lost connections and reconnect in this case. Thanks to ''Sven Trenkel'' for pointing out the problem.
-* [[Plugin UnixSock|UnixSock plugin]]: A memory leak in the [[LISTVAL]] command has been fixed. Thanks to ''Peter Warasin'' for pointing it out.
+* [[Plugin UnixSock|UnixSock plugin]]: A memory leak in the [[Plain text protocol|LISTVAL]] command has been fixed. Thanks to ''Peter Warasin'' for pointing it out.
 * [[Plugin Write HTTP|Write HTTP plugin]]: Use the "any" authentication schema. This used to be "digest". Thanks to ''Paul Sadauskas'' for the patch.
 
 === Release 4.9.3 ===
@@ -137,7 +137,7 @@ Released on ''Friday, July 09, 2010''.
 * ''Portability:'' Fixes for Solaris&nbsp;8 have been applied. Thanks to ''Aurélien Reynaud'' and ''Alexander Wuerstlein'' for their patches.
 * ''collectd:'' The shutdown speed when terminating the read threads has been improved.
 * ''collectd-nagios:'' The format of the performance data has been fixed.
-* ''libcollectdclient:'' A format error in the [[PUTVAL]] command has been removed. Thanks to ''Johan Van den Brande'' for fixing this.
+* ''libcollectdclient:'' A format error in the [[Plain text protocol|PUTVAL]] command has been removed. Thanks to ''Johan Van den Brande'' for fixing this.
 * [[Plugin DF|DF plugin]]: An error message shown when "cu_mount_getlist" fails has been added.
 * [[Plugin Processes|Processes plugin]]: Missing initialization code for IO members of a struct has been added. Thanks to ''Aurélien Reynaud'' for fixing this.
 * [[Plugin Python|Python plugin]]: Memory leaks in the write and notification callbacks have been fixed. A possible crash when the plugin was loaded but not configured has been fixed. Thanks to ''Sven Trenkel'' for his patches.
@@ -159,7 +159,7 @@ Released on ''Saturday, November 27, 2010''.
 * [[Plugin Network|Network plugin]]: Be less verbose about unchecked signatures, in order to prevent spamming the logs.
 * [[Plugin Notify Email|Notify Email plugin]]: Concurrency problems have been fixed.
 * [[Plugin Python|Python plugin]]: Set <code>sys.argv</code>, since many scripts don't expect that it may not be set. Thanks to ''Sven Trenkel'' for the patch.
-* [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[RRD]] files.
+* [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[Plugin RRDtool|RRD]] files.
 * [[Match Value|Value match]]: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
 
 [[Category:Version 4.9]]

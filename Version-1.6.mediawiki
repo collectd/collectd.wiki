@@ -4,7 +4,7 @@
 
 Released on ''Sunday, August 21, 2005''.
 
-* ''Basic support for Solaris:'' System [[load]] and [[CPU]]-usage can be collected under Solaris, too. Other stats will follow later.
+* ''Basic support for Solaris:'' System [[load]] and [[Plugin CPU|CPU]]-usage can be collected under Solaris, too. Other stats will follow later.
 * Many fixes in the autoconf-script
 * Collection/Museum scripts have been added under contrib/museum
 * ''collectd'' may now be started in unprivileged mode, though [[ping]] statistics will not work.

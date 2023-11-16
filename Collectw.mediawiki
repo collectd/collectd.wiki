@@ -7,7 +7,7 @@
   | Author     = Kayo Ayanami
   | URL        = http://sf.net/projects/collectw/
 }}
-'''collectw''' is web-based [[front-end]] for ''collectd''. It allows you to monitor ''collectd's'' statistics (optionally any [[RRD]] data) through your browser in a modern way. Data from RRD is passed as [[JSON]] to the web-browser and ECMAScript draws charts through it.
+'''collectw''' is web-based [[front-end]] for ''collectd''. It allows you to monitor ''collectd's'' statistics (optionally any [[Plugin RRDtool|RRD]] data) through your browser in a modern way. Data from RRD is passed as [[JSON]] to the web-browser and ECMAScript draws charts through it.
 
 == See also ==
 

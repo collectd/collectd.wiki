@@ -43,7 +43,7 @@ This version is currently supported.
 * [[Plugin gRPC|gRPC plugin]]: Support for meta data has been added. Thanks to ''Taylor Cramer''. #2378
 * [[Plugin IPC|IPC plugin]]: Fixed failed compilation on AIX. Thanks to ''Pavel Rochnyack''. #2357
 * [[Plugin Intel PMU|Intel PMU plugin]]: This new plugin collects CPU performance metrics using Intel's ''Performance Monitoring Unit'' (PMU). Scaling information added to metadata. Thanks to ''Serhiy Pshyk'' and ''Roman Korynkevych''. #2276, #2398, #2374
-* [[Plugin Intel RDT|Intel RDT plugin]]: Support for collectd's logging infrastructure has been added. PQoS monitoring groups are being reset on start-up to fix potential previous unclean shutdowns. Thanks to ''Roman Korynkevych''. #2089.
+* [[Plugin IntelRDT|Intel RDT plugin]]: Support for collectd's logging infrastructure has been added. PQoS monitoring groups are being reset on start-up to fix potential previous unclean shutdowns. Thanks to ''Roman Korynkevych''. #2089.
 * [[Plugin IPMI|IPMI plugin]]: Support for ''System Event Log'' (SEL) has been added. Thanks to ''Roman Korynkevych''. #2091
 * [[Plugin IPMI|IPMI plugin]]: Support for remote IPMI controllers has been added. Thanks to ''Pavel Rochnyack''. #2024
 * [[Plugin LVM|LVM plugin]]: A check for the <code>CAP_SYS_ADMIN</code> capability has been added. This will give users an informative warning when the process is not running with the required privileges for this plugin. Thanks to [[User:Octo|Florian Forster]]. #2426, #2499

@@ -33,7 +33,7 @@ Please note, what full request message must be limited to 1024 bytes, otherwise 
 
 ==== Description ====
 
-If the value identified by ''[[Identifier]]'' is found the complete <em>value-list</em> is returned. If the <em>Identifier</em> contains any spaces, it <em>must</em> be enclosed in double quotes. The response is a list of name-value-pairs, each pair on its own line (the number of lines is indicated by the status line — see above). Each name-value-pair is of the form <code>name=value</code>. Counter-values are converted to a rate, e.&nbsp;g. bytes per second. Undefined values are returned as "NaN".
+If the value identified by ''[[Naming schema|Identifier]]'' is found the complete <em>value-list</em> is returned. If the <em>Identifier</em> contains any spaces, it <em>must</em> be enclosed in double quotes. The response is a list of name-value-pairs, each pair on its own line (the number of lines is indicated by the status line — see above). Each name-value-pair is of the form <code>name=value</code>. Counter-values are converted to a rate, e.&nbsp;g. bytes per second. Undefined values are returned as "NaN".
 
 ==== Example ====
 

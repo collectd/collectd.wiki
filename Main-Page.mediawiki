@@ -39,7 +39,7 @@ Advanced Java processes can use the JMX interface to provide performance informa
 |-
 | style="width: 50%; vertical-align: top;" | <h2>[[File:Icon Users.png]]&nbsp;Get involved</h2>
 * [[:Category:No Example Graph|Add missing example graphs]]
-* [[Wishlist|Add features]]
+* [[Roadmap|Add features]]
 * [[Community_calls|Community calls bi-weekly]]
 * [[:Category:Documentation|Improve documentation]]
 * [[:Special:WantedPages|Add missing documents to the wiki]]

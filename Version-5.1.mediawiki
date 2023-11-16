@@ -21,7 +21,7 @@
 
 Released on ''Monday, April 2, 2012''.
 
-* Build system, [[Plugin IP-Tables|IP-Tables plugin]]: The shipped version of ''libiptc'' has been removed.
+* Build system, [[Plugin IPTables|IP-Tables plugin]]: The shipped version of ''libiptc'' has been removed.
 * collectd-nagios: A list of value lists can now be queried using <code>-n&nbsp;LIST</code>. Thanks to [[User:Tokkee|Sebastian Harl]] for his patches.
 * [[Plugin BIND|BIND plugin]]: The ''ParseTime'' option has been added. It allows to use the system time rather than the time reported by BIND.
 * [[Plugin cURL|cURL]], [[Plugin memcachec|memcachec]], [[Plugin Tail|tail]] plugins: The ''ExcludeRegexp'' option has been added. Thanks to ''Peter Warasin'' for his initial patch.
@@ -33,12 +33,12 @@ Released on ''Monday, April 2, 2012''.
 * [[Plugin NFS|NFS plugin]]: Support for Solaris has been added. Thanks to ''Cosmin Ioiart'' for his patch.
 * [[Plugin numa|numa plugin]]: The new "numa" plugin reports statistics of the ''Non-Uniform Memory Access'' (NUMA) subsystem of Linux.
 * [[Plugin Processes|Processes plugin]]: Various fixes for the FreeBSD implementation.  Thanks to ''Phil Kulin'' for his patch.
-* [[Plugin RRDCacheD|RRDCacheD plugin]]: Passing [[FLUSH]]es to the caching daemon has been added.
+* [[Plugin RRDCacheD|RRDCacheD plugin]]: Passing [[Plain text protocol|FLUSH]]es to the caching daemon has been added.
 * [[Plugin Sensors|Sensors plugin]]: The initialization code has been improved. Thanks to ''Henrique de Moraes Holschuh'' for his patch.
 * [[Plugin Swap|Swap plugin]]: The ''ReportByDevice'' option has been added.
 * [[Plugin SysLog|SysLog plugin]]: Support for writing notifications has been added.  Thanks to ''Fabien Wernli'' for his patch.
 * [[Plugin TCPConns|TCPConns plugin]]: Support for AIX has been added. Thanks to ''Manuel Luis Sanmartín Rozada'' for his patch.
-* [[Plugin Threshold|Threshold plugin]]: The ''PersistOK'' option has been added. Thanks to ''Aaron Brady'' for his patch.
+* [[Notifications and thresholds|Threshold plugin]]: The ''PersistOK'' option has been added. Thanks to ''Aaron Brady'' for his patch.
 * [[Plugin Varnish|Varnish plugin]]: Support for Varnish 3.0 has been added. Thanks to [[User:Jerome|Jérôme Renard]] for his patches.
 * [[Plugin Write MongoDB|Write MongoDB plugin]]: The new "write_mongodb" plugin writes value lists to ''MongoDB'', a shema-less database. Thanks to ''Akkarit Sangpetch'' and ''Chris Lundquist'' for their work.
 * [[Plugin Write Graphite|Write Graphite plugin]]: The new "write_graphite" plugin writes value lists to Carbon, the storage layer of the Graphite time-series database. Thanks to ''Scott Sanders'' and [[User:Pyr|Pierre-Yves Ritschard]] for their work.

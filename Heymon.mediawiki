@@ -7,7 +7,7 @@
   | Author     = [http://dotspots.com/ DotSpots]<br />Brian Long
   | URL        = http://github.com/newobj/heymon
 }}
-'''Heymon''' is a web [[front-end]] to [[RRD]] files created by ''collectd''. It has been developed as an internal project at ''DotSpots'' and was released under the MIT License in February&nbsp;2010.
+'''Heymon''' is a web [[front-end]] to [[Plugin RRDtool|RRD]] files created by ''collectd''. It has been developed as an internal project at ''DotSpots'' and was released under the MIT License in February&nbsp;2010.
 
 ''Heymon'' must reside on the same box as ''collectd's'' RRD files, and you need to configure ''Heymon'' to point to the ''collectd'' installation.
 

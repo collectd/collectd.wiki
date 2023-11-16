@@ -72,7 +72,7 @@ The data transmitted to the web-server has the following form:
 
 == RestMQ ==
 
-You can use ''RestMQ'' with the ''collectd'' "entry point" to consume the data sent by the ''Write HTTP'' plugin. ''RestMQ'' is a ''message queue'' based on [[Redis]] which provides a RESTful interface. It includes a special "entry point" which parses the [[PUTVAL]] command data and emits the data in a specialized [[JSON]] format, it also accepts the JSON produced by the collectd daemon.
+You can use ''RestMQ'' with the ''collectd'' "entry point" to consume the data sent by the ''Write HTTP'' plugin. ''RestMQ'' is a ''message queue'' based on [[Redis]] which provides a RESTful interface. It includes a special "entry point" which parses the [[Plain text protocol|PUTVAL]] command data and emits the data in a specialized [[JSON]] format, it also accepts the JSON produced by the collectd daemon.
 
 === Plain Text Protocol Example ===
 You need to set the ''Format'' option to "Command" (the default) in order to work with this module:

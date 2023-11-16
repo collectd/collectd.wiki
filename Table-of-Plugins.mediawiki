@@ -707,7 +707,7 @@ Plugins currently available:
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_thermal collectd.conf(5)]
 | [[Version 4.5|4.5]]
 |-
-| [[Plugin threshold|threshold plugin]]
+| [[Notifications and thresholds|threshold plugin]]
 | Other
 | [http://collectd.org/documentation/manpages/collectd-threshold.5.shtml collectd-threshold(5)]
 | [[Version 5.0|5.0]]

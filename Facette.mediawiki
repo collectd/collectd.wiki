@@ -7,7 +7,7 @@
   | Author     = Vincent Batoufflet<br />Marc Falzon
   | URL        = http://facette.io/
 }}
-'''Facette''' is a web-based [[front-end]] to data collected by ''collectd'', reading data from [[RRD|RRD files]], [[Graphite]] or InfluxDB.
+'''Facette''' is a web-based [[front-end]] to data collected by ''collectd'', reading data from [[Plugin RRDtool|RRD files]], [[Plugin Write Graphite|Graphite]] or InfluxDB.
 
 == Features ==
 

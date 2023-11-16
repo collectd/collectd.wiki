@@ -17,7 +17,7 @@ The two main goals of ''c4'' are ''performance'' and ''versatility'': The applic
 
 === Roadmap / Wishlist ===
 
-* Sending a <code>[[FLUSH]]</code> command to the daemon using ''libcollectdclient'' is mandatory.
+* Sending a <code>[[Plain text protocol|FLUSH]]</code> command to the daemon using ''libcollectdclient'' is mandatory.
 * Currently the code base is cluttered with functions trying to figure out the arguments required for <code>rrdtool graph</code> ''(rrdgraph(1))''. These functions will be moved to a separate place or removed entirely. ''RRDtool'' doesn't allow to separate the ''fetch'' and ''create graph'' phases and therefore doesn't fit the design of c4.
 * Much work has been spent on internal design and optimizations. The HTML printed by the program is very crude and basically a proof of concept. While this will hopefully improve over time, the goal is to make it possible to create nice front-ends on top of c4 using the data is exports as [[JSON]].
 * Make it possible for an ''ident'' to match multiple [[value list]]s. One way to do this is to use ''regular expressions'' in the selectors of the ''graph'' and the ''def''.

@@ -7,11 +7,11 @@
   | Author     = [[User:Octo|Florian "octo" Forster]]
   | URL        = http://git.verplant.org/?p=collectd.git;a=tree;f=contrib/collection3
 }}
-'''Collection 3''' is a web-based [[front-end]] to [[RRD]] files created by ''collectd''. It is written as a CGI script in Perl.
+'''Collection 3''' is a web-based [[front-end]] to [[Plugin RRDtool|RRD]] files created by ''collectd''. It is written as a CGI script in Perl.
 
 == Features ==
 
-* [[FLUSH]] support
+* [[Plain text protocol|FLUSH]] support
 * [[Data set|Data-set]]-aware graphs
 
 == Requirements ==

@@ -79,8 +79,8 @@ Released on ''Thursday, February 26<sup>th</sup> 2015''.
 * [[Plugin SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [[User:Mfournier|Marc Fournier]] and ''Pierre-Yves Ritschard''. #610, #804
 * [[Plugin StatsD|StatsD plugin]]: Support for samplerates in timer metrics was added. Thanks to ''John Leach''. #461
 * [[Plugin Swap|Swap plugin]]: Fix behavior under ''OpenVZ'' by making <code>cached</code> optional. Thanks to [[User:Octo|Florian Forster]]. #733
-* [[Plugin Threshold|Threshold plugin]]: Population of the <code>time</code> field in notifications has been added. Thanks to ''Manuel Luis Sanmartín Rozada''.
-* [[Plugin libvirt|libvirt plugin]]: Only gather stats for running domains. Thanks to ''Ruben Kerkhof''.
+* [[Notifications and thresholds|Threshold plugin]]: Population of the <code>time</code> field in notifications has been added. Thanks to ''Manuel Luis Sanmartín Rozada''.
+* [[Plugin virt|libvirt plugin]]: Only gather stats for running domains. Thanks to ''Ruben Kerkhof''.
 * [[Plugin LVM|LVM plugin]]: An issue with ''Volume Groups'' (VGs) without ''Logical Volumes'' (LVs) has been fixed. Thanks to ''Jan Kundrát''.
 * [[Plugin Write Graphite|Write Graphite plugin]]: Escape characters not supported by Graphite. Thanks to ''Pierre-Yves Ritschard'' and [[User:Mfournier|Marc Fournier]].
 * [[Plugin Write HTTP|Write HTTP plugin]]: Make callback names context-dependent. Thanks to [[User:Mfournier|Marc Fournier]]. #821
@@ -118,7 +118,7 @@ Released on ''Tuesday, July 26<sup>th</sup> 2016''.
 * [[Plugin Apache|Apache plugin]]: A warning about a possible misconfiguration has been added. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin Apache|Apache plugin]]: The plugin was extended to parse the whole response, required to support Apache versions greater than 2.4.17. Thanks to [[User:Mfournier|Marc Fournier]] and [[User:Octo|Florian Forster]]. #1170, #1343
 * [[Plugin APC UPS|APC UPS plugin]]: Log messages are now prefixed with the plugin name. Thanks to ''Sergey''. #1329
-* [[Plugin Bind|Bind plugin]]: The type_instance now gets properly sanitized. Thanks to ''Thomas Kho''. #992
+* [[Plugin BIND|Bind plugin]]: The type_instance now gets properly sanitized. Thanks to ''Thomas Kho''. #992
 * [[Plugin CPU|CPU plugin]]: Error messages on MacOSX have been improved. Thanks to [[User:Octo|Florian Forster]]. #22
 * [[Plugin cURL|cURL plugin]]: A typo in an error message got corrected. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin cURL|cURL]], [[Plugin cURL-JSON|cURL-JSON]] and [[Plugin cURL-XML|cURL-XML]] plugins: A memory leak when allocating more memory fails has been fixed. Thanks to ''Brandon Arp''.
@@ -162,7 +162,7 @@ Released on ''Tuesday, July 26<sup>th</sup> 2016''.
 * [[Plugin Tail CSV|Tail CSV plugin]]: The plugin was fixed to work properly with multiple <code>Collect</code> options and a bug got fixed when no <code>TimeFrom</code> is specified. Thanks to ''Manuel Luis Sanmartín Rozada'' and [[User:Octo|Florian Forster]]. #1032
 * [[Plugin TCPConns|TCPConns plugin]]: A memory leak was fixed. Thanks to [[User:Octo|Florian Forster]]. #1074
 * [[Plugin TCPConns|TCPConns plugin]]: An bug causing collectd to enter an inifinite loop on OpenBSD was fixed. Thanks to ''Landry Breuil''. #1094
-* [[Plugin Threshold|Threshold plugin]]: Threshold configuration blocks can now be defined in different files. Thanks to ''Michael Salmon''. #551
+* [[Notifications and thresholds|Threshold plugin]]: Threshold configuration blocks can now be defined in different files. Thanks to ''Michael Salmon''. #551
 * [[Plugin vmem|vmem plugin]]: Support for pgsteal in recent Linux kernels has been added. Thanks to ''Jakub Jankowski''. #1307
 * [[Plugin vmem|vmem plugin]]: The DSType for nr_dirtied and nr_written was corrected to report a derive. Thanks to ''Marek Becka''. #1072
 * [[Plugin Write Graphite|Write Graphite plugin]]: Error handling when submitting metrics to the server is now more robust. Thanks to ''Sam Pointer''. #1364

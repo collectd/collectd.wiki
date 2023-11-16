@@ -2,11 +2,11 @@ Working on a feature or bug fix? Great! This page tells you all you need to know
 
 == Git ==
 
-First of all, these days development of ''collectd'' is organized on [[Github]]. If you don't have an account there already, we recomend you create one. It's free :-)
+First of all, these days development of ''collectd'' is organized on [[Repository|Github]]. If you don't have an account there already, we recomend you create one. It's free :-)
 
 === From a Github repository ===
 
-Of course the first step is "cloning" ''collectd's'' [[Git repository]]: Go to https://github.com/collectd/collectd and click on the "Fork" button. You then pull this repository to your workstation:
+Of course the first step is "cloning" ''collectd's'' [[Repository|Git repository]]: Go to https://github.com/collectd/collectd and click on the "Fork" button. You then pull this repository to your workstation:
 
  git clone git@github.com/<span style="color: navy;">{your_user}</span>/collectd.git
 

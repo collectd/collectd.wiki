@@ -2,7 +2,7 @@ This page contains some example configurations for the [[Match Hashed|Hashed mat
 
 == Multiple Graphite servers ==
 
-This exmaple assumed that you have multiple [[Graphite]] servers and you want to distribute the load evenly over these. The instance of ''collectd'' should receive metrics via the [[Plugin Network|Network plugin]] and write them with [[Plugin Write Graphite|Write Graphite plugin]]. It is meant as a complete example to show ''all'' that is necessary to use this match successfully.
+This exmaple assumed that you have multiple [[Plugin Write Graphite|Graphite]] servers and you want to distribute the load evenly over these. The instance of ''collectd'' should receive metrics via the [[Plugin Network|Network plugin]] and write them with [[Plugin Write Graphite|Write Graphite plugin]]. It is meant as a complete example to show ''all'' that is necessary to use this match successfully.
 
  # Configure logging. This should always be done first.
  LoadPlugin logfile

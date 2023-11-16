@@ -97,7 +97,7 @@ Released on ''Friday, July 09, 2010''.
 * ''Build system:'' Checking for ''strtok_r(3)'' under Solaris has been fixed.
 * ''Portability:'' Fixes for Solaris&nbsp;8 have been applied. Thanks to ''Alexander Wuerstlein'' for his patch.
 * ''collectd:'' The shutdown speed when terminating the read threads has been improved.
-* ''libcollectdclient:'' A format error in the [[PUTVAL]] command has been removed. Thanks to ''Johan Van den Brande'' for fixing this.
+* ''libcollectdclient:'' A format error in the [[Plain text protocol|PUTVAL]] command has been removed. Thanks to ''Johan Van den Brande'' for fixing this.
 * [[Plugin DF|DF plugin]]: An error message shown when <code>cu_mount_getlist</code> fails has been added.
 * [[Plugin Processes|Processes plugin]]: Missing initialization code for IO members of a struct has been added. Thanks to ''Aurélien Reynaud'' for fixing this.
 * [[Plugin Python|Python plugin]]: Memory leaks in the write and notification callbacks have been fixed. A possible crash when the plugin was loaded but not configured has been fixed. Thanks to ''Sven Trenkel'' for his patches.
@@ -119,7 +119,7 @@ Released on ''Saturday, November 27, 2010''.
 * [[Plugin Network|Network plugin]]: Be less verbose about unchecked signatures, in order to prevent spamming the logs.
 * [[Plugin Notify Email|Notify Email plugin]]: Concurrency problems have been fixed.
 * [[Plugin Python|Python plugin]]: Set <code>sys.argv</code>, since many scripts don't expect that it may not be set. Thanks to ''Sven Trenkel'' for the patch.
-* [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[RRD]] files.
+* [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[Plugin RRDtool|RRD]] files.
 * [[Plugin Swap|Swap plugin]]: A bug which lead to incorrect I/O values has been fixed.
 * [[Match Value|Value match]]: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
 

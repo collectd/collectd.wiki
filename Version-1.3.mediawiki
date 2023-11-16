@@ -4,6 +4,6 @@
 
 Released on ''Friday, July 08, 2005''.
 
-* Collecting [[CPU]] statistics now
+* Collecting [[Plugin CPU|CPU]] statistics now
 
 [[Category:Version 1.3]]

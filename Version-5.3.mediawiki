@@ -29,7 +29,7 @@ Released on ''Tuesday, April 9<sup>th</sup> 2013''.
 * [[Plugin cURL-XML|cURL-XML plugin]]: Support for XML namespaces has been added. Thanks to ''Dan Fandrich'' for his patch.
 * [[Plugin DBI|DBI plugin]]: Support for numeric options has been added. The <code>Host</code> option has been added. Thanks to ''Daniel Hilst'' for his patch.
 * [[Plugin Disk|Disk plugin]]: Support for systems with &gt;256 disks has been fixed. Thanks to ''Greg Mason'' for his patch.
-* [[Plugin libvirt|libvirt plugin]]: Support for memory allocation has been added. Thanks to ''Johan Wirén'' for his patch.
+* [[Plugin virt|libvirt plugin]]: Support for memory allocation has been added. Thanks to ''Johan Wirén'' for his patch.
 * [[Plugin NetApp|NetApp plugin]]: Support for <code>SnapVault</code>, <code>VFiler</code> and deduplication / compression and quota metrics. Thanks to [[User:Tokkee|Sebastian Harl]] for his patches and ''teamix GmbH'' for sponsoring this work.
 * [[Plugin PostgreSQL|PostgreSQL plugin]]: The reconnection logic has been improved. Thanks to [[User:Tokkee|Sebastian Harl]] for his patches.
 * [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: The <code>CreateFilesAsync</code> option has been implemented. When enabled, new RRD files will be created asynchronously, which improved throughput of server instances. Many thanks to Yves Mettier for all his input and code.
@@ -47,7 +47,7 @@ Released on ''Saturday, July 13<sup>th</sup> 2013''.
 * [[Plugin Modbus|Modbus plugin]]: The reconnection strategy was improved, fixing a segfault in the libmodbud library. Thanks to ''Stefan Nickl'' and ''Fabien Wernli'' for their patches.
 * [[Plugin MySQL|MySQL plugin]]: The notification about a newly running MySQL slave thread has been fixed. Thanks to ''Joaquín Cuenca Abela'' for the patch.
 * [[Plugin SNMP|SNMP plugin]]: A build issue has been fixed (C99 mixed declaration). The end-of-tree check has been improved by ''Pierre-Yves Ritschard''.
-* [[Plugin Threshold|Threshold plugin]]: Handling of the <code>Interesting</code> configuration option has been fixed. Thanks to ''Björn'' for the patch.
+* [[Notifications and thresholds|Threshold plugin]]: Handling of the <code>Interesting</code> configuration option has been fixed. Thanks to ''Björn'' for the patch.
 * [[Plugin Write Riemann|Write Riemann plugin]]: A memory leak has been fixed. Thanks to ''Dave Cottlehuber'' for reporting it.
 
 === Release 5.3.2 ===
@@ -65,7 +65,7 @@ Released on ''Thursday, February 26<sup>th</sup> 2015''.
 * ''Documentation:'' Details and example about multi-instance filterchain targets have been added. Thanks to [[User:Mfournier|Marc Fournier]].
 * ''Documentation:'' The <code>CollectStatistics</code> option of the [[Plugin RRDCacheD|RRDCacheD plugin]] has been documented. Thanks to ''Micha Krause''. #907
 * ''Documentation:'' The [[Plugin Write Redis|Write Redis plugin]] has been documented. Thanks to [[User:Mfournier|Marc Fournier]].
-* ''Documentation:'' The synopsis of the [[Plugin Threshold|Threshold plugin]] has been fixed. Thanks to ''Fabien Wernli''.
+* ''Documentation:'' The synopsis of the [[Notifications and thresholds|Threshold plugin]] has been fixed. Thanks to ''Fabien Wernli''.
 * ''Documentation:'' The <code>GraphiteSeparateInstances</code> and <code>GraphiteAlwaysAppendDS</code> options of the [[Plugin AMQP|AMQP plugin]] have been documented. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin Aggregation|Aggregation plugin]]: <code>utils_vl_lookup</code>: A race when creating user objects has been fixed. Thanks to [[User:Tokkee|Sebastian Harl]]. #535
 * [[Plugin CPU|CPU plugin]]: Temperature code for Mac&nbsp;OS&nbsp;X has been removed. Thanks to [[User:Octo|Florian Forster]] and [[User:Mfournier|Marc Fournier]]. #22
@@ -88,8 +88,8 @@ Released on ''Thursday, February 26<sup>th</sup> 2015''.
 * [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: A memory leak when creating RRD files has been fixed. Thanks to ''Yves Mettier''. #661
 * [[Plugin SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [[User:Mfournier|Marc Fournier]] and ''Pierre-Yves Ritschard''. #610, #804
 * [[Plugin Swap|Swap plugin]]: Fix behavior under ''OpenVZ'' by making <code>cached</code> optional. Thanks to [[User:Octo|Florian Forster]]. #733
-* [[Plugin Threshold|Threshold plugin]]: Population of the <code>time</code> field in notifications has been added. Thanks to ''Manuel Luis Sanmartín Rozada''.
-* [[Plugin libvirt|libvirt plugin]]: Only gather stats for running domains. Thanks to ''Ruben Kerkhof''.
+* [[Notifications and thresholds|Threshold plugin]]: Population of the <code>time</code> field in notifications has been added. Thanks to ''Manuel Luis Sanmartín Rozada''.
+* [[Plugin virt|libvirt plugin]]: Only gather stats for running domains. Thanks to ''Ruben Kerkhof''.
 * [[Plugin Write Graphite|Write Graphite plugin]]: Escape characters not supported by Graphite. Thanks to ''Pierre-Yves Ritschard'' and [[User:Mfournier|Marc Fournier]].
 * [[Plugin Write HTTP|Write HTTP plugin]]: Make callback names context-dependent. Thanks to [[User:Mfournier|Marc Fournier]]. #821
 * [[Plugin Write Riemann|Write Riemann plugin]]: Receive acknowledge message when using TCP. Thanks to ''John-John Tedro''.

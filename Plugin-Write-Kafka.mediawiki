@@ -30,9 +30,9 @@ The '''Write Kafka plugin''' sends metrics to ''Apache Kafka'', a distributed me
 
 The data sent can be formatted in three different ways:
 
-* [[PUTVAL]] commands, one line per metric.
+* [[Plain text protocol|PUTVAL]] commands, one line per metric.
 * ''collectd's'' standard [[JSON]] format.
-* [[Graphite]]'s ASCII format.
+* [[Plugin Write Graphite|Graphite]]'s ASCII format.
 
 == Synopsis ==
 

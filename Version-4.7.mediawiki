@@ -70,7 +70,7 @@ Implemented using [http://www.gnu.org/software/libgcrypt/ libgcrypt], see http:/
 
 Make it possible to configure multiple servers in the <em>Apache</em> plugin. The patch has been provided by <em>Amit Gupta</em>.
 
-=== IPv6 support in the [[Plugin IP-Tables|IP-Tables plugin]] ===
+=== IPv6 support in the [[Plugin IPTables|IP-Tables plugin]] ===
 
 IPv6 support has been added to the [[Plugin IPTables|IP-Tables plugin]]. Thanks to ''Marco Chiappero'' for the patch.
 
@@ -139,7 +139,7 @@ Released on ''Sunday, September 13, 2009''.
 * [[Plugin DF|DF plugin]]: Check the ignorelist before stating the file system, possibly reducing the number of stats considerably. Thanks to ''Joey Hess'' for reporting this bug.
 * [[Plugin IPTables|IPTables plugin]]: Support for the new ''libiptc'' API has been added. Thanks to ''Sebastian Harl'' for the patch. The build system has been updated to the plugin only includes the shipped header files when it is linked with the shipped library, too.
 * [[Plugin Java|Java plugin]]: Delay creating the JVM until after the daemon has forked. The JVM internally creates threads that are lost when forking. This means that Java-based plugins are now configured during the init-phase, i.&nbsp;e. later than other plugins.
-* [[Plugin libvirt|libvirt plugin]]: Re-connect to ''libvirtd'' if connecting fails. Thanks to ''Alan Pevec'' for the patch.
+* [[Plugin virt|libvirt plugin]]: Re-connect to ''libvirtd'' if connecting fails. Thanks to ''Alan Pevec'' for the patch.
 * [[Plugin Network|Network plugin]]: Fix the handling of the “CacheFlush” option: The value was assigned to a wrong variable. The initialization of the ''gcrypt'' library, which is used for signing / encrypting traffic, has been fixed. Thanks to ''Luke Heberling'' for the patch.
 * [[Plugin PowerDNS|PowerDNS plugin]]: Set a timeout when reading data from the datagram socket. Handling of the “LocalSocket” option has been fixed.  An incorrectly used “type” has been corrected. Thanks to ''Luke Heberling'' for his patches.
 

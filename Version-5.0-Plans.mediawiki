@@ -10,7 +10,7 @@ The following is a list of changes which are backwards-incompatible and therefor
 
 * The type of the plugin should be included in the plugin names somehow. I.e. similar to the <code>notify_*</code> plugins.
 ** Renaming all plugins is probably not worth it, but it would be systematic to at least rename the write plugins. Affected are the [[Plugin CSV|CSV]], [[Plugin RRDCacheD|RRDCacheD]] and [[Plugin RRDtool|RRDtool]] plugins. Other plugins, such as the [[Plugin Network|Network plugin]], are I/O plugins rather than write plugins. —[[User:Octo|octo]] 06:52, 7 January 2011 (UTC)
-** The [[Plugin libvirt|libvirt plugin]] causes trouble because some parts of the ''autotools'' assume it's a library. Maybe it should be renamed to "virt". —[[User:Octo|octo]] 08:53, 8 January 2011 (UTC)
+** The [[Plugin virt|libvirt plugin]] causes trouble because some parts of the ''autotools'' assume it's a library. Maybe it should be renamed to "virt". —[[User:Octo|octo]] 08:53, 8 January 2011 (UTC)
 
 == Done ==
 

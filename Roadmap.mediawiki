@@ -6,7 +6,7 @@ This file is not automatically generated and may thus be out of date from time t
 
 == Implemented features ==
 
-The following features have been implemented and will be released with the next minor version. You can check out our [[Git repository]] to test these features. They can be found in [https://github.com/collectd/collectd/tree/master the <code>master</code> branch]. Any feedback and bug reports are welcome! 
+The following features have been implemented and will be released with the next minor version. You can check out our [[Repository|Git repository]] to test these features. They can be found in [https://github.com/collectd/collectd/tree/master the <code>master</code> branch]. Any feedback and bug reports are welcome! 
 
 === [[Plugin Varnish|Varnish plugin]] ===
 
@@ -60,7 +60,7 @@ A plugin for writing ''collectd'' data to a Redis database was written by ''[[Us
 
 The following features are actively being worked upon. They are in various stages of completion and may or may not make it into the next release. They should have a contact (name) associated with them, so people who are interested can contact the person working on a feature. Please don't add email addresses of other people without their permission. If you want to contact a person below, please look for the email address using the mailing list archives.
 
-=== [[Plans for 5.0]] ===
+=== [[Version 5.0/Plans|Plans for 5.0]] ===
 
 Backwards incompatible changes have been collected on the ''[[Version 5.0 Plans]]'' page. Make sure every point raised there has either been addressed or has actively been dismissed (i.e. not forgotten about).
 

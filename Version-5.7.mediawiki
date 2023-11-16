@@ -33,7 +33,7 @@ This version is currently supported.
 * [[Plugin gRPC|gRPC plugin]]: The <code>DispatchValues</code> option has been renamed to <code>PutValues</code>. Thanks to [[User:Octo|Florian Forster]].
 * [[Plugin HDDTemp|HDDTemp plugin]]: The 32 devices limit has been removed. Thanks to ''Benjamin Gilbert''. #631
 * [[Plugin Hugepages|Hugepages plugin]]: This new plugin reports the number of used and free hugepages on Linux. Thanks to ''Jaroslav Safka'', ''Maryam Tahhan'', ''Kim Jones'' and  [[User:Octo|Florian Forster]]. #1799
-* [[Plugin Intel RDT|Intel RDT plugin]]: This new plugin collects statistics exposed by Intel's Resource Director Technology . Thanks to ''SerhiyX''. #1970
+* [[Plugin IntelRDT|Intel RDT plugin]]: This new plugin collects statistics exposed by Intel's Resource Director Technology . Thanks to ''SerhiyX''. #1970
 * [[Plugin memcached|memcached plugin]]: The new <code>Address</code> option allows connecting to a different server than specified by the <code>Host</code> option. Thanks to ''Pavel Rochnyack''. #1975
 * [[Plugin nginx|nginx plugin]]: Support for reporting failed connections has been added. Thanks to ''Pavel Rochnyack''. #1609
 * [[Plugin Perl|Perl plugin]]: Significant internal reworking has been made. The new <code>RegisterLegacyFlush</code> option has been added. Thanks to ''Pavel Rochnyack''. #1731
@@ -60,7 +60,7 @@ Released on ''Monday, January 23<sup>rd</sup> 2017''.
 * ''collectd, various plugins:'' Bugs and issues reported by ''scan-build'' and ''coverity-scan'' have been fixed. Thanks to ''Ruben Kerkhof'' and [[User:Octo|Florian Forster]].
 * ''Build system:'' Parallel build have been fixed. Thanks to ''Ruben Kerkhof''. #2110
 * [[Plugin DPDKStat|DPDKStat plugin]]: Portability issues and a double-close bug have been fixed. Thanks to ''Ruben Kerkhof'' and [[User:Mfournier|Marc Fournier]].
-* [[Plugin Intel RDT|Intel RDT plugin]]: A check for the ''libpqos'' library version has been added. Thanks to ''Serhiy Pshyk''.
+* [[Plugin IntelRDT|Intel RDT plugin]]: A check for the ''libpqos'' library version has been added. Thanks to ''Serhiy Pshyk''.
 * [[Plugin NetApp|NetApp plugin]]: Compilation problems have been corrected. Thanks to [[User:Octo|Florian Forster]]. #2120
 * [[Plugin Write Prometheus|Write Prometheus plugin]]: A memory leak has been fixed. Thanks to ''Ruben Kerkhof''.
 
@@ -70,14 +70,14 @@ Released on ''Monday, January 23<sup>rd</sup> 2017''.
 
 * ''Build system:'' The [[Plugin Notify Email|Notify Email plugin]] is no longer linked with indirect dependencies. Thanks to [[User:Mfournier|Marc Fournier]].
 * ''collectd:'' A race condition when calculating a metric's rate has been fixed. Thanks to [[User:Octo|Florian Forster]]. #1193
-* [[Plugin AMQP|AMQP]], [[Plugin Exec|Exec]], [[Plugin UnixSock|UnixSock]], [[Plugin Write Kafka|Write Kafka]] plugins: Parsing of the [[PUTVAL]] command with multiple values has been fixed. Thanks to [[User:Octo|Florian Forster]]. #2274
+* [[Plugin AMQP|AMQP]], [[Plugin Exec|Exec]], [[Plugin UnixSock|UnixSock]], [[Plugin Write Kafka|Write Kafka]] plugins: Parsing of the [[Plain text protocol|PUTVAL]] command with multiple values has been fixed. Thanks to [[User:Octo|Florian Forster]]. #2274
 * [[Plugin AMQP|AMQP plugin]]: The <code>ExchangeType</code> option is now also valid for publishers. Thanks to [[User:Octo|Florian Forster]]. #2286
 * [[Plugin BIND|BIND plugin]]: Fix parsing of the sample time provided by BIND. Previously, the time was assumed to be in the local timezone when in fact it was in UTC. Thanks to ''Ed Ravin''. #1268
 * [[Plugin BIND|BIND plugin]]: Memory leaks have been fixed. Thanks to ''Ruben Kerkhof''. #2303
 * [[Plugin cURL-JSON|cURL-JSON plugin]]: Handling of arrays has been fixed. Thanks to [[User:Octo|Florian Forster]]. #2266
 * [[Plugin DPDKStat|DPDKStat plugin]]: Error handling during initialization has been improved. Thanks to ''Ruben Kerkhof''.
 * [[Plugin DPDKStat|DPDKStat plugin]]: Handling of a number of metrics has been improved, for example <code>rx_q0bytes</code>. Thanks to ''Przemyslaw Szczerbik''. #2167
-* [[Plugin Intel RDT|Intel RDT plugin]]: Configuration handling has been changed to be more graceful. Thanks to ''Maryam Tahhan''. #2165
+* [[Plugin IntelRDT|Intel RDT plugin]]: Configuration handling has been changed to be more graceful. Thanks to ''Maryam Tahhan''. #2165
 * [[Plugin Log Logstash|Log Logstash plugin]]: If writing the log entry fails, print it to <code>STDERR</code> instead. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin LogFile|LogFile plugin]]: If writing to the file fails, print log messages on <code>STDERR</code> instead. Thanks to [[User:Mfournier|Marc Fournier]].
 * [[Plugin memcachec|memcachec]], [[Plugin Tail|Tail]] plugins: A resource leak in the matching infrastructure has been fixed. Thanks to ''Krzysztof Matczak''. #2192

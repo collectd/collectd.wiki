@@ -9,11 +9,11 @@
   | URL        = http://pommi.nethuis.nl/category/cgp/
 }}
 
-'''Collectd Graph Panel''' ''(CGP)'' is a web-based [[front-end]] for [[RRD]] data collected by ''collectd''.
+'''Collectd Graph Panel''' ''(CGP)'' is a web-based [[front-end]] for [[Plugin RRDtool|RRD]] data collected by ''collectd''.
 
 == Features == 
 
-* [[FLUSH]] support
+* [[Plain text protocol|FLUSH]] support
 * [[Data set|Data-set]]-aware graphs
 
 == Requirements ==

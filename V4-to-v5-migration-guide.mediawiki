@@ -4,7 +4,7 @@ Since ''version 5.*'' is a different ''major version'' than ''version 4.*'', som
 
 If you use ''collectd'' in a client / server setup, we recommend to upgrade the server instance(s) first. This allows you to use the [[Target v5 upgrade|v5 upgrade target]] which transforms data sent by v4 clients to the new v5 layout. Once the server is running v5 and the ''v5&nbsp;upgrade target'' you can easily upgrade the clients one by one.
 
-This step-by-step migration suggestion assumes you have one or more dedicated ''collectd'' servers writing [[RRD]] files. The objective is to upgrade the servers and minimizing the resulting gap in the collected data.
+This step-by-step migration suggestion assumes you have one or more dedicated ''collectd'' servers writing [[Plugin RRDtool|RRD]] files. The objective is to upgrade the servers and minimizing the resulting gap in the collected data.
 * If you have only ''one server'':
 ** Set up a second server identical to your production machine. You can use the <code>Forwarding</code> option of the [[Plugin Network|Network plugin]] or a packet filter such as ''ip_tables'' to send a copy of the network traffic to your clone.
 * If you have ''two or more'' redundant servers:
@@ -96,7 +96,7 @@ The new behavior is to ''not'' translate device names, i.e. behave as if the opt
 +Rename RRD files!
 |}
 
-If you used ''TranslateDevicename true'' or used the default behavior, you need to move the [[RRD]] files or rename the data by other means. If you used the recommended setting ''false'', you only need to remove this line from the config.
+If you used ''TranslateDevicename true'' or used the default behavior, you need to move the [[Plugin RRDtool|RRD]] files or rename the data by other means. If you used the recommended setting ''false'', you only need to remove this line from the config.
 
 === [[Plugin MySQL|MySQL plugin]] ===
 
@@ -173,7 +173,7 @@ The changes are:
 
 == Migrating existing RRD files ==
 
-The definition and use of a couple of [[type]]s has been changed, which means that the appropriate [[RRD file]]s need to be converted.
+The definition and use of a couple of [[type]]s has been changed, which means that the appropriate [[Plugin RRDtool|RRD file]]s need to be converted.
 
 This section lists all the changes that have been made to RRD files for reference. It is, however, ''not'' recommended that you migrate the RRD files “by hand”. Use the [https://github.com/collectd/collectd/blob/main/contrib/migrate-4-5.px contrib/migrate-4-5.px] script instead. For details see [[#Migration script]] below
 
@@ -352,13 +352,13 @@ The changes fall into three categories:
 |}
 
 ; Plugin- / type-instance changes
-: The usage of the [[Identifier|plugin- and type-instance]] fields has not been 100&nbsp;% consequent. To clean up this misuse and avoid confusion about the concept in the future, the following plugins have been changes to stick to the recommended practice:
+: The usage of the [[Naming schema|plugin- and type-instance]] fields has not been 100&nbsp;% consequent. To clean up this misuse and avoid confusion about the concept in the future, the following plugins have been changes to stick to the recommended practice:
 :* The [[Plugin DF|DF plugin]] used to store the mount point in the ''type instance''. It now uses the ''plugin instance'' instead.
 :* The [[Plugin Interface|Interface plugin]] used to store the interface name in the ''type instance''. It now uses the ''plugin instance'' instead.
 
 === Migration script ===
 
-You should use the [https://github.com/collectd/collectd/blob/main/contrib/migrate-4-5.px contrib/migrate-4-5.px] script to convert [[RRD file]]s to the new layout. It takes a two-stepped approach in order to let you control every aspect of the conversion:
+You should use the [https://github.com/collectd/collectd/blob/main/contrib/migrate-4-5.px contrib/migrate-4-5.px] script to convert [[Plugin RRDtool|RRD file]]s to the new layout. It takes a two-stepped approach in order to let you control every aspect of the conversion:
 
 <source lang="bash">
  # The migration script will scan your RRD directory and create

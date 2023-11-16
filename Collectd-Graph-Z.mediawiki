@@ -7,11 +7,11 @@
   | Author     = Poil
   | URL        = https://github.com/Poil/CGraphz
 }}
-'''Collectd Graph Z''' ''(CGraphz)'' is a web-based [[front-end]] for [[RRD]] data collected by ''collectd''.
+'''Collectd Graph Z''' ''(CGraphz)'' is a web-based [[front-end]] for [[Plugin RRDtool|RRD]] data collected by ''collectd''.
 
 == Features == 
 
-* [[FLUSH]] support (multi data-directories)
+* [[Plain text protocol|FLUSH]] support (multi data-directories)
 * [[Data set|Data-set]]-aware graphs.
 * Simulate Sub-Type for Generic plugins (GenericJMX/Perl/Python ...)
 * Responsive Design

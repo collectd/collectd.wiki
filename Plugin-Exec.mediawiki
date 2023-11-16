@@ -78,7 +78,7 @@ While the syntax required by the ''Exec'' plugin is documented in detail on the 
 * [[Plugin haproxy.rb|haproxy.rb plugin]]
 * [[Plugin haproxy-stat.sh|haproxy-stat.sh plugin]]
 * [[Plugin exec-redis.sh|exec-redis.sh plugin]]
-* [[Plugin exec-solusvm-bandwidth|exec-solusvm-bandwidth plugin]]
+* [[Plugin exec-solusvm-bandwidth.sh|exec-solusvm-bandwidth plugin]]
 * The “[[:Category:Exec Plugins|Exec Plugins]]” category.
 
 == Dependencies ==

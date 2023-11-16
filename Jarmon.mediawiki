@@ -7,7 +7,7 @@
   | Author   = Richard Wall
   | URL      = http://launchpad.net/jarmon
 }}
-'''Jarmon''' is a web-based [[front-end]] to [[RRD]] files created by ''collectd''. It downloads binary RRD files using AJAX, parses the files with the ''JavaScriptRRD'' library and renders the data using Flot&nbsp;/ HTML5 canvas.
+'''Jarmon''' is a web-based [[front-end]] to [[Plugin RRDtool|RRD]] files created by ''collectd''. It downloads binary RRD files using AJAX, parses the files with the ''JavaScriptRRD'' library and renders the data using Flot&nbsp;/ HTML5 canvas.
 
 == Dependencies ==
 * [http://javascriptrrd.sourceforge.net/ JavascriptRRD]
