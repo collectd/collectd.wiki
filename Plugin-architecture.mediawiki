@@ -30,7 +30,7 @@ There are the following types of callback functions, that can be registered. Of 
 
 === Configuration callbacks ===
 
-If a plugin needs configuration it must provide a configuration callback. There are actually two types of configuration callbacks: ''“simple”'' and ''“complex”''. Both register functions are declared in {{GitFile|src/plugin.h}}.
+If a plugin needs configuration it must provide a configuration callback. There are actually two types of configuration callbacks: ''“simple”'' and ''“complex”''. Both register functions are declared in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h].
 
 ==== Simple configuration callbacks ====
 
@@ -82,7 +82,7 @@ To register the callback use the <code>plugin_register_complex_config</code> fun
  }
 </source>
 
-For example code on how to handle the configuration tree see the source code of the [[Plugin SNMP|SNMP plugin]], {{GitFile|src/snmp.c}}.
+For example code on how to handle the configuration tree see the source code of the [[Plugin SNMP|SNMP plugin]], [https://github.com/collectd/collectd/blob/main/src/snmp.c src/snmp.c].
 
 === Initialization callbacks ===
 
@@ -208,7 +208,7 @@ Use the <code>plugin_register_shutdown</code> function to register the callback 
 === Log callbacks ===
 
 Plugins that implement ''logging'' may register a log-function.
-The severity constants <code>LOG_ERR</code>, <code>LOG_WARNING</code>, <code>LOG_NOTICE</code>, <code>LOG_INFO</code>, <code>LOG_DEBUG</code> are defined in {{GitFile|src/plugin.h}}.
+The severity constants <code>LOG_ERR</code>, <code>LOG_WARNING</code>, <code>LOG_NOTICE</code>, <code>LOG_INFO</code>, <code>LOG_DEBUG</code> are defined in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h].
 The last argument is an optional pointer to state information, see [[user_data_t]] for the data-type description.
 Please note that log-function needs to be ''reentrant-safe''!
 
@@ -231,7 +231,7 @@ Use the <code>plugin_register_log()</code> function to register the callback lik
 
 == Data types ==
 
-There are two complex data types that plugins may encounter. The first one, <code>[[value_list_t]]</code>, is used when passing values from the plugin to the <code>plugin_dispatch_values</code> function from the plugin interface. The second one, <code>[[data_set_t]]</code> occurs in the prototype of write-functions and may come up when dynamically loading data-set-definitions. The declarations can be found in {{GitFile|src/plugin.h}}.
+There are two complex data types that plugins may encounter. The first one, <code>[[value_list_t]]</code>, is used when passing values from the plugin to the <code>plugin_dispatch_values</code> function from the plugin interface. The second one, <code>[[data_set_t]]</code> occurs in the prototype of write-functions and may come up when dynamically loading data-set-definitions. The declarations can be found in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h].
 
 == The interface's stability ==
 

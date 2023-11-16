@@ -8,7 +8,7 @@ The information stored within such a structure is organized in a key-value fashi
 
 == Headers ==
 
-All declarations are in the {{GitFile|src/meta_data.h}} header file.
+All declarations are in the [https://github.com/collectd/collectd/blob/main/src/meta_data.h src/meta_data.h] header file.
 
 <source lang="c">
  #include "meta_data.h"

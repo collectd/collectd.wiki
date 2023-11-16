@@ -4,7 +4,7 @@ Starting with [[Version 4.1]] the dependency checking is done in the ''configure
 
 == autoconf ==
 
-The first step to include your plugin in the build process is to add it to the ''configure'' script. To do so, edit the {{GitFile|configure.ac}} file. You'll need to add a line with the <code>AC_PLUGIN</code> macro that will add:
+The first step to include your plugin in the build process is to add it to the ''configure'' script. To do so, edit the [https://github.com/collectd/collectd/blob/main/configure.ac configure.ac] file. You'll need to add a line with the <code>AC_PLUGIN</code> macro that will add:
 
 * the <code>--enable-plugin</code> argument to the ''configure'' script,
 * the <code>BUILD_PLUGIN_PLUGIN</code> conditional to the Makefile, and
@@ -20,7 +20,7 @@ It's probably a good idea to just search for the macro and copy one of the exist
 
 == automake ==
 
-The <code>AC_PLUGIN</code> macro (see above) sets a conditional to be used in {{GitFile|src/Makefile.am}}, the input files for ''automake''. There are multiple Makefile.am's, one in each directory. If you want to add your own plugin to src/, the on in that directory is the one you need to edit. The conditionals are named <code>BUILD_PLUGIN_''PLUGIN''</code>. Conditionals are similar to <code>#ifdef</code> preprocessor statements in C: They surround the block that defines the plugin so that it's only build if the conditional is true. A typical block looks like this:
+The <code>AC_PLUGIN</code> macro (see above) sets a conditional to be used in [https://github.com/collectd/collectd/blob/main/src/Makefile.am src/Makefile.am], the input files for ''automake''. There are multiple Makefile.am's, one in each directory. If you want to add your own plugin to src/, the on in that directory is the one you need to edit. The conditionals are named <code>BUILD_PLUGIN_''PLUGIN''</code>. Conditionals are similar to <code>#ifdef</code> preprocessor statements in C: They surround the block that defines the plugin so that it's only build if the conditional is true. A typical block looks like this:
  if BUILD_PLUGIN_FOOBAR
  pkglib_LTLIBRARIES += foobar.la
  foobar_la_SOURCES = foobar.c
@@ -33,6 +33,6 @@ Again, your best bet is to copy an existing block and adapt it to your needs.
 
 == Generating configure and Makefile.in ==
 
-After you have made your changes you need to generate the configure-script and some Makefile.in's. This can be done by simply typing make if you already have a configure script (the generated Makefile will check if it needs to re-generate the auto{conf,make} stuff) or by running the {{GitFile|build.sh}} script from the [[Git repository]]. After that you should be ready to go.
+After you have made your changes you need to generate the configure-script and some Makefile.in's. This can be done by simply typing make if you already have a configure script (the generated Makefile will check if it needs to re-generate the auto{conf,make} stuff) or by running the [https://github.com/collectd/collectd/blob/main/build.sh build.sh] script from the [[Git repository]]. After that you should be ready to go.
 
 [[Category:Development]]

@@ -48,15 +48,15 @@ Starting with [[version 4.9]] the Exec plugin sets the <code>COLLECTD_INTERVAL</
 
 [[Image:Plugin-exec-temperature-3ware.png]]
 
-(Data for this graph was collected using the {{GitFile|contrib/exec-smartctl}} script which can be found in <code>contrib/</code>.)
+(Data for this graph was collected using the [https://github.com/collectd/collectd/blob/main/contrib/exec-smartctl contrib/exec-smartctl] script which can be found in <code>contrib/</code>.)
 
 == Example scripts ==
 
 While the syntax required by the ''Exec'' plugin is documented in detail on the [[Plain text protocol]] page, example scripts are usually much easier to understand. The following scripts might be of interest for you:
 
 * [[Plugin exec-munin.px|exec-munin.px plugin]]
-* {{GitFile|contrib/exec-nagios.px}}
-* {{GitFile|contrib/exec-smartctl}}
+* [https://github.com/collectd/collectd/blob/main/contrib/exec-nagios.px contrib/exec-nagios.px]
+* [https://github.com/collectd/collectd/blob/main/contrib/exec-smartctl contrib/exec-smartctl]
 * [[Plugin haproxy.rb|haproxy.rb plugin]]
 * [[Plugin haproxy-stat.sh|haproxy-stat.sh plugin]]
 * [[Plugin exec-redis.sh|exec-redis.sh plugin]]

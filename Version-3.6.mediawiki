@@ -14,7 +14,7 @@ Released on ''Tuesday, January 17, 2006''.
 
 Released on ''Friday, January 20, 2006''.
 
-* Due to a bug in {{GitFile|configure.in}} all modules and the binary were linked against ''libmysqlclient''. This issue is solved by this release.
+* Due to a bug in [https://github.com/collectd/collectd/blob/main/configure.in configure.in] all modules and the binary were linked against ''libmysqlclient''. This issue is solved by this release.
 
 === Release 3.6.2 ===
 

@@ -96,7 +96,7 @@ If you're using ''vim'', you can configure it to run ''clang-format'' on each sa
 
 There are a couple of templates that make it easy to point to stuff in the repository.
 
-* [[Template:GitFile|GitFile]]<br />Adds a link to a file in the repository. For example, <code><nowiki>{{GitFile|README}}</nowiki></code> yields: {{GitFile|README}}
+* [[Template:GitFile|GitFile]]<br />Adds a link to a file in the repository. For example, <code><nowiki>[https://github.com/collectd/collectd/blob/main/README README]</nowiki></code> yields: [https://github.com/collectd/collectd/blob/main/README README]
 * [[Template:GitBranch|GitBranch]]<br />Adds a link to a Git branch. For example, <code><nowiki>{{GitBranch|master}}</nowiki></code> yields: {{GitBranch|master}}
 
 [[Category:Development]]

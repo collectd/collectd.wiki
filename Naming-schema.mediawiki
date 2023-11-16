@@ -2,7 +2,7 @@
 
 == Terminology ==
 
-Unfortunately it's necessary to get some terminology sorted out first: The main data type ''collectd'' handles when passing performance data around is a ''[[value list]]'' which we usually call ''“value”'' for short. The data type is called <code>[[value_list_t]]</code> and is defined in {{GitFile|src/plugin.h}}. The name ''value list'' is no mistake: It may consist of more than one actual data points. So keep in mind that we talk about a ''value'' but usually mean a group of values.
+Unfortunately it's necessary to get some terminology sorted out first: The main data type ''collectd'' handles when passing performance data around is a ''[[value list]]'' which we usually call ''“value”'' for short. The data type is called <code>[[value_list_t]]</code> and is defined in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h]. The name ''value list'' is no mistake: It may consist of more than one actual data points. So keep in mind that we talk about a ''value'' but usually mean a group of values.
 
 == Identifier ==
 
@@ -23,9 +23,9 @@ Each field is basically a free-text field, though certain limitations apply:
 The serialized form of the identifier is:
  host "/" plugin ["-" plugin instance] "/" type ["-" type instance]
 
-You can use the <code>format_name</code> function and the <code>FORMAT_VL</code> macro (both declared in {{GitFile|src/common.h}}) to serialize an identifier.
+You can use the <code>format_name</code> function and the <code>FORMAT_VL</code> macro (both declared in [https://github.com/collectd/collectd/blob/main/src/common.h src/common.h]) to serialize an identifier.
 
-Because no field may contain the slash character and the ''plugin'' and ''type'' fields may not contain the dash character, parsing the serialized form is easily possible. You can use the <code>parse_identifier</code> function (declared in {{GitFile|src/common.h}}) to do this.
+Because no field may contain the slash character and the ''plugin'' and ''type'' fields may not contain the dash character, parsing the serialized form is easily possible. You can use the <code>parse_identifier</code> function (declared in [https://github.com/collectd/collectd/blob/main/src/common.h src/common.h]) to do this.
 
 === Examples ===
 

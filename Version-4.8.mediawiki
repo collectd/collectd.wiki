@@ -28,7 +28,7 @@ This simple match can be used to match counters with a counter reading of zero. 
 
 === Meta data ===
 
-[[Meta Data Interface|Meta data]] has been added to the <code>[[value_list_t]]</code> structure in {{GitFile|src/plugin.h}} and the <code>[[cache_entry_t]]</code> structure in {{GitFile|src/utils_cache.c}}. This allows to attach meta data to a specific value list as it is passed around the daemon as well as attaching data to the identifier using the [[global cache]].
+[[Meta Data Interface|Meta data]] has been added to the <code>[[value_list_t]]</code> structure in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h] and the <code>[[cache_entry_t]]</code> structure in [https://github.com/collectd/collectd/blob/main/src/utils_cache.c src/utils_cache.c]. This allows to attach meta data to a specific value list as it is passed around the daemon as well as attaching data to the identifier using the [[global cache]].
 
 === [[Plugin MadWifi|MadWifi]] plugin ===
 
@@ -38,7 +38,7 @@ The plugin has been commited to {{GitBranch|master}} on August 11<sup>th</sup>.
 
 === [[Plugin GenericJMX|GenericJMX]] plugin ===
 
-A [[Plugin Java|Java-based]] plugin to read values from the ''Java Management Extensions'' (JMX). JMX is a generic framework to provide and query various management information. The interface is used by Java processes to provide internal statistics as well as by the ''Java Virtual Machine'' (JVM) to provide information about the memory used, threads and so on. The configuration is demonstrated in the {{GitFile|contrib/GenericJMX.conf}} file. Written by [[User:Octo|octo]], tested (also) by [http://mspo.com Matthew Sporleder].
+A [[Plugin Java|Java-based]] plugin to read values from the ''Java Management Extensions'' (JMX). JMX is a generic framework to provide and query various management information. The interface is used by Java processes to provide internal statistics as well as by the ''Java Virtual Machine'' (JVM) to provide information about the memory used, threads and so on. The configuration is demonstrated in the [https://github.com/collectd/collectd/blob/main/contrib/GenericJMX.conf contrib/GenericJMX.conf] file. Written by [[User:Octo|octo]], tested (also) by [http://mspo.com Matthew Sporleder].
 
 === [[Plugin RRDtool|RRDtool plugin]]: Random timeouts ===
 

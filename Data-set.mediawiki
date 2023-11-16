@@ -11,7 +11,7 @@ The following information is stored in this structure:
 
 == Definition of the struct ==
 
-The structure is defined in {{GitFile|src/plugin.h}} as follows:
+The structure is defined in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h] as follows:
 
 <source lang="c">
  struct data_source_s
@@ -38,6 +38,6 @@ Types are defined in a configuration file called ''types.db''. See the [http://c
 
 == Look-up ==
 
-The data set can be queried from the daemon using the <code>plugin_get_ds</code> function declared in {{GitFile|src/plugin.h}}. The ''type'' member of a [[value_list_t]] can be used for this.
+The data set can be queried from the daemon using the <code>plugin_get_ds</code> function declared in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h]. The ''type'' member of a [[value_list_t]] can be used for this.
 
 [[Category:Development]]

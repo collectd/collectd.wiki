@@ -175,7 +175,7 @@ The changes are:
 
 The definition and use of a couple of [[type]]s has been changed, which means that the appropriate [[RRD file]]s need to be converted.
 
-This section lists all the changes that have been made to RRD files for reference. It is, however, ''not'' recommended that you migrate the RRD files “by hand”. Use the {{GitFile|contrib/migrate-4-5.px}} script instead. For details see [[#Migration script]] below
+This section lists all the changes that have been made to RRD files for reference. It is, however, ''not'' recommended that you migrate the RRD files “by hand”. Use the [https://github.com/collectd/collectd/blob/main/contrib/migrate-4-5.px contrib/migrate-4-5.px] script instead. For details see [[#Migration script]] below
 
 The changes fall into three categories:
 
@@ -358,7 +358,7 @@ The changes fall into three categories:
 
 === Migration script ===
 
-You should use the {{GitFile|contrib/migrate-4-5.px}} script to convert [[RRD file]]s to the new layout. It takes a two-stepped approach in order to let you control every aspect of the conversion:
+You should use the [https://github.com/collectd/collectd/blob/main/contrib/migrate-4-5.px contrib/migrate-4-5.px] script to convert [[RRD file]]s to the new layout. It takes a two-stepped approach in order to let you control every aspect of the conversion:
 
 <source lang="bash">
  # The migration script will scan your RRD directory and create

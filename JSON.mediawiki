@@ -18,7 +18,7 @@ A sample <code>[[value_list_t]]</code> converted to ''JSON'' would look like thi
  ]
 </source>
 
-You can use the header {{GitFile|src/utils_format_json.h}} for an interface to conversion functions.
+You can use the header [https://github.com/collectd/collectd/blob/main/src/utils_format_json.h src/utils_format_json.h] for an interface to conversion functions.
 
 == See also ==
 

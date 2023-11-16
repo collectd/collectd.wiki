@@ -1,6 +1,6 @@
 {{Example config|GenericJMX}}
 
-These definitions are also available in the source code distribution as {{GitFile|contrib/GenericJMX.conf}}.
+These definitions are also available in the source code distribution as [https://github.com/collectd/collectd/blob/main/contrib/GenericJMX.conf contrib/GenericJMX.conf].
 
 == Generic ==
 

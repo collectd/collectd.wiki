@@ -1,6 +1,6 @@
 {{Example config|SNMP}}
 
-These definitions are also available in the source code distribution as {{GitFile|contrib/snmp-data.conf}}.
+These definitions are also available in the source code distribution as [https://github.com/collectd/collectd/blob/main/contrib/snmp-data.conf contrib/snmp-data.conf].
 
 == Interfaces (IF-MIB) ==
 

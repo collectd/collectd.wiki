@@ -10,10 +10,10 @@
 }}
 The '''exec-munin.px plugin''' allows to use plugins that were written for ''Munin'' with ''collectd’s'' [[Plugin Exec|Exec plugin]]. Since the data models of ''Munin'' and ''collectd'' are quite different rewriting the plugins should be preferred over using this transition layer. Having more than one [[data source]] for one [[data set]] doesn’t work with this script, for example.
 
-This script is included in the source code distribution as {{GitFile|contrib/exec-munin.px}}.
+This script is included in the source code distribution as [https://github.com/collectd/collectd/blob/main/contrib/exec-munin.px contrib/exec-munin.px].
 
 == Synopsis ==
-:''→ See: {{GitFile|contrib/exec-munin.conf''}}
+:''→ See: [https://github.com/collectd/collectd/blob/main/contrib/exec-munin.conf'' contrib/exec-munin.conf'']
 
  # /etc/exec-munin.conf
  AddType temperature temperature
@@ -40,7 +40,7 @@ This script is included in the source code distribution as {{GitFile|contrib/exe
 == See also ==
 
 * [http://munin.projects.linpro.no/ Munin homepage]
-* {{GitFile|contrib/exec-munin.conf}}
+* [https://github.com/collectd/collectd/blob/main/contrib/exec-munin.conf contrib/exec-munin.conf]
 
 [[Category:Plugins]]
 [[Category:Exec Plugins]]

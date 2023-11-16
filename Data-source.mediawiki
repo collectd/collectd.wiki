@@ -11,7 +11,7 @@ If a ''data set'' has only one ''data source'', its name is usually simply “va
 
 == Definition ==
 
-The ''data source'' structure, <code>data_source_t</code>, is defined in {{GitFile|src/daemon/plugin.h}} as follows:
+The ''data source'' structure, <code>data_source_t</code>, is defined in [https://github.com/collectd/collectd/blob/main/src/daemon/plugin.h src/daemon/plugin.h] as follows:
 
 <source lang="c">
  struct data_source_s

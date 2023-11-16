@@ -1,8 +1,8 @@
 The '''high resolution time format''' is a representation of time used internally to store the time at which a value was collected and the [[interval]] in which it is collected. The format allows statistics to be collected at arbitrary intervals instead of forcing one second steps. It was introduced in [[Version 5.0]].
 
-The time is stored using the type <code>cdtime_t</code> which is defined in {{GitFile|src/collectd.h}}. Macros for converting to and from this type are available from {{GitFile|src/utils_time.h}}, as well as a function returning the current wall-clock time, <code>cdtime()</code>.
+The time is stored using the type <code>cdtime_t</code> which is defined in [https://github.com/collectd/collectd/blob/main/src/collectd.h src/collectd.h]. Macros for converting to and from this type are available from [https://github.com/collectd/collectd/blob/main/src/utils_time.h src/utils_time.h], as well as a function returning the current wall-clock time, <code>cdtime()</code>.
 
-The type <code>cdtime_t</code> is a 64-bit unsigned integer. The time is stored in ''2<sup>–30</sup>'' seconds, i.e. in ''0.00000000093132257461'' second steps. This means that you can convert seconds (i.e. <code>time_t</code>) to <code>cdtime_t</code> using a 30-bit left shift. You can convert back using a 30-bit right shift. Please use the conversion macros defined in {{GitFile|src/utils_time.h}} though, for example <code>TIME_T_TO_CDTIME_T()</code>.
+The type <code>cdtime_t</code> is a 64-bit unsigned integer. The time is stored in ''2<sup>–30</sup>'' seconds, i.e. in ''0.00000000093132257461'' second steps. This means that you can convert seconds (i.e. <code>time_t</code>) to <code>cdtime_t</code> using a 30-bit left shift. You can convert back using a 30-bit right shift. Please use the conversion macros defined in [https://github.com/collectd/collectd/blob/main/src/utils_time.h src/utils_time.h] though, for example <code>TIME_T_TO_CDTIME_T()</code>.
 
 At first glance, the maximum resolution may seem unusual. It was chosen for two reasons:
 
@@ -23,7 +23,7 @@ The preferred method of printing a <code>cdtime_t</code> value is by converting 
 
 == Configuration ==
 
-When reading a time value from the configuration, please use the <code>cf_util_get_cdtime()</code> function from {{GitFile|src/configfile.h}}. For example:
+When reading a time value from the configuration, please use the <code>cf_util_get_cdtime()</code> function from [https://github.com/collectd/collectd/blob/main/src/configfile.h src/configfile.h]. For example:
 <source lang="c">
  /* const oconfig_item_t *ci; */
  cdtime_t tmp = 0;

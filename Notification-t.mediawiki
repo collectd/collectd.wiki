@@ -8,7 +8,7 @@ The '''<code>notification_t</code>''' data structure is used to represent [[noti
 
 == Definition of the struct ==
 
-The structure is defined in {{GitFile|src/plugin.h}} as follows:
+The structure is defined in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h] as follows:
 
 <source lang="c">
  typedef struct notification_s

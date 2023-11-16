@@ -25,5 +25,5 @@
 
 == See also ==
 
-* File {{GitFile|contrib/collection3/README}}
+* File [https://github.com/collectd/collectd/blob/main/contrib/collection3/README contrib/collection3/README]
 * Category [[:Category:Graphs by Collection 3|Graphs by Collection 3]]

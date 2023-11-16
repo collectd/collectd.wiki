@@ -43,7 +43,7 @@ This will register a writer with the name <code>write_riemann/example</code>.
 
 == Example data ==
 
-Data is sent as <code>Msg</code> objects, encoded in a ''protobuf''. You can find the definition of the message types in {{GitFile|src/riemann.proto}}.
+Data is sent as <code>Msg</code> objects, encoded in a ''protobuf''. You can find the definition of the message types in [https://github.com/collectd/collectd/blob/main/src/riemann.proto src/riemann.proto].
 
  events {
    time: 1358875608

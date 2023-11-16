@@ -33,7 +33,7 @@ The [http://collectd.org/documentation/javadoc/ ''JavaDoc'' documentation of the
 
 * [http://collectd.org/documentation/javadoc/ ''JavaDoc'' documentation of the API]
 * [[Plugin GenericJMX|GenericJMX plugin]]
-* {{GitFile|bindings/java/org/collectd/java/JMXMemory.java}} – sample file to query memory usage via ''JMX''
+* [https://github.com/collectd/collectd/blob/main/bindings/java/org/collectd/java/JMXMemory.java bindings/java/org/collectd/java/JMXMemory.java] – sample file to query memory usage via ''JMX''
 * [[jcollectd]]
 
 [[Category:Plugins]]

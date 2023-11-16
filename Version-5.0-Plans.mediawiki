@@ -94,8 +94,8 @@ The following is a list of changes which are backwards-incompatible and therefor
 
 === Migration script ===
 
-* We still need a migration script to assist the user in migrating existing RRD files, similar to the v3–v4 script {{GitFile|contrib/migrate-3-4.px}}.
-** An initial version is available as {{GitFile|contrib/migrate-4-5.px}}. —[[User:Octo|octo]] 07:47, 2 January 2011 (UTC)
+* We still need a migration script to assist the user in migrating existing RRD files, similar to the v3–v4 script [https://github.com/collectd/collectd/blob/main/contrib/migrate-3-4.px contrib/migrate-3-4.px].
+** An initial version is available as [https://github.com/collectd/collectd/blob/main/contrib/migrate-4-5.px contrib/migrate-4-5.px]. —[[User:Octo|octo]] 07:47, 2 January 2011 (UTC)
 ** Options parsing has been committed to the repository. —[[User:Octo|octo]] 09:16, 5 January 2011 (UTC)
 
 === [[Plugin Apache|Apache]] plugin ===

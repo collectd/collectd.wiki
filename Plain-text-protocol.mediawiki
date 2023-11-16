@@ -203,7 +203,7 @@ There are currently three libraries available which implement this protocol and 
 
 === libcollectdclient ===
 
-The <em>collectdclient</em> library was added in [[version 4.6]] and is installed automatically. It provides access to the daemon via this plain text protocol for C and C++ programs. Its main header file is {{GitFile|src/libcollectdclient/client.h}} (installed to the package include directory), which is hopefully straight forward.
+The <em>collectdclient</em> library was added in [[version 4.6]] and is installed automatically. It provides access to the daemon via this plain text protocol for C and C++ programs. Its main header file is [https://github.com/collectd/collectd/blob/main/src/libcollectdclient/client.h src/libcollectdclient/client.h] (installed to the package include directory), which is hopefully straight forward.
 
 === go-collectd ===
 
@@ -239,6 +239,6 @@ This <em>Perl</em> module provides a pure-Perl implementation of the above proto
 
 === collectd-unixsock.py ===
 
-This <em>Python</em> module provides a pure-Python interface for the <code>LISTVAL</code> and <code>GETVAL</code> commands. The other commands should be easy to add to this module, too. This file can be found at {{GitFile|contrib/collectd-unixsock.py}}.
+This <em>Python</em> module provides a pure-Python interface for the <code>LISTVAL</code> and <code>GETVAL</code> commands. The other commands should be easy to add to this module, too. This file can be found at [https://github.com/collectd/collectd/blob/main/contrib/collectd-unixsock.py contrib/collectd-unixsock.py].
 
 [[Category:Development]]

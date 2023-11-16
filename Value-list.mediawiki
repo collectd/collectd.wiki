@@ -9,11 +9,11 @@ The following information is included in the data structure:
 * The [[interval]] in which new values are to be expected.
 * A pointer to a [[Meta Data Interface|meta data]] structure.
 
-The structure is defined in {{GitFile|src/plugin.h}}. It should be initialized using <code>VALUE_LIST_INIT</code> or <code>VALUE_LIST_STATIC</code>.
+The structure is defined in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h]. It should be initialized using <code>VALUE_LIST_INIT</code> or <code>VALUE_LIST_STATIC</code>.
 
 == Definition of the struct ==
 
-The structure is defined in {{GitFile|src/plugin.h}} as follows:
+The structure is defined in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h] as follows:
 
 <source lang="c">
  struct value_list_s

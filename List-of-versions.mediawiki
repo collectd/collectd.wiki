@@ -1,4 +1,4 @@
-List of minor versions, imported from the {{GitFile|ChangeLog}}.
+List of minor versions, imported from the [https://github.com/collectd/collectd/blob/main/ChangeLog ChangeLog].
 
 == Version 5 ==
 

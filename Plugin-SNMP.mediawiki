@@ -14,7 +14,7 @@ The '''SNMP plugin''' uses the [http://net-snmp.sourceforge.net/ Net-SNMP librar
 
 {{Generic Plugin|snmp}} The majority of documentation for this plugin has been moved to the [http://collectd.org/documentation/manpages/collectd-snmp.5.shtml collectd-snmp(5)] manual page.
 
-Some data definitions for the <em>SNMP</em> plugin can be found in the {{GitFile|contrib/snmp-data.conf}} file in the source tarball. If you have additions to this file, feel free to send them to the [[mailing list]].
+Some data definitions for the <em>SNMP</em> plugin can be found in the [https://github.com/collectd/collectd/blob/main/contrib/snmp-data.conf contrib/snmp-data.conf] file in the source tarball. If you have additions to this file, feel free to send them to the [[mailing list]].
 
 == Synopsis ==
 :''→ See: [[Plugin SNMP Config]]''

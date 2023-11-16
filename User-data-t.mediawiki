@@ -6,7 +6,7 @@ Write plugins which use the `user_data' pointer usually need the same data avail
 
 == Definition of the struct ==
 
-The structure is defined in {{GitFile|src/plugin.h}} as follows:
+The structure is defined in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h] as follows:
 
 <source lang="c">
  struct user_data_s
@@ -64,6 +64,6 @@ This example shows how to pass a pointer ''my_cfg'' to the callback function ''m
 
 This example shows how to use common `user_data' in write and flush callbacks.
 
-For real-world examples take a look at {{GitFile|src/mysql.c}} and {{GitFile|src/netapp.c}}.
+For real-world examples take a look at [https://github.com/collectd/collectd/blob/main/src/mysql.c src/mysql.c] and [https://github.com/collectd/collectd/blob/main/src/netapp.c src/netapp.c].
 
 [[Category:Development]]

@@ -82,7 +82,7 @@ Connection blocks specify ''how'' to connect to an ''MBeanServer'' and ''what'' 
 
 == Example graphs ==
 
-The following graphs have been collected using the example configuration available from {{GitFile|contrib/GenericJMX.conf}}.
+The following graphs have been collected using the example configuration available from [https://github.com/collectd/collectd/blob/main/contrib/GenericJMX.conf contrib/GenericJMX.conf].
 
 [[Image:Java memory eden space.png]]<br /><small>Java memory: Eden space ''(generation&nbsp;0)''</small>
 

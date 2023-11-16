@@ -18,7 +18,7 @@ Released on ''Monday, March 13, 2006''.
 
 Released on ''Tuesday, March 14, 2006''.
 
-* {{GitFile|src/utils_mount.c}} has been changed to not use the `MNTTAB' defined by the GNU libc, because it points to <code>/etc/fstab</code> rather than <code>/etc/mtab</code>.
+* [https://github.com/collectd/collectd/blob/main/src/utils_mount.c src/utils_mount.c] has been changed to not use the `MNTTAB' defined by the GNU libc, because it points to <code>/etc/fstab</code> rather than <code>/etc/mtab</code>.
 
 === Release 3.8.3 ===
 

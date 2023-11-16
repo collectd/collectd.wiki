@@ -36,7 +36,7 @@ Released on ''Thursday, February 26<sup>th</sup> 2015''.
 * ''Build system:'' Numerous fixes. Thanks to ''Bjørn Nordbø'', ''Jim Radford'', ''KOMEDA Shinji'', ''Lauri Tirkkonen'', ''Manuel Luis Sanmartin Rozada'', [[User:Mfournier|Marc Fournier]], ''Rainer Müller'', ''Yoga Ramalingam'' and ''Yves Mettier''. #326, #373, #653, #828
 * ''collectd:'' A use-after-free has been fixed in the <code>parse_value()</code> function. Thanks to ''Matthias Urlichs''.
 * ''collectd:'' Fix carriage return sign in types_list Thanks to [[User:Mfournier|Marc Fournier]] and ''@NsLib''.
-* ''collectd:'' Fix programming error in {{GitFile|src/configfile.c}} Thanks to ''Wilfried Goesgens''.
+* ''collectd:'' Fix programming error in [https://github.com/collectd/collectd/blob/main/src/configfile.c src/configfile.c] Thanks to ''Wilfried Goesgens''.
 * ''collectd:'' An off-by-one error has been fixed in the <code>strstripnewline()</code> function. Patch by [[User:Octo|Florian Forster]].
 * ''collectd:'' Use the complain mechanism to report filter chain write failures. Thanks to [[User:Tokkee|Sebastian Harl]].
 * ''collectd:'' Spelling and grammar of error messages have been fixed. Thanks to ''Katelyn Perry'' and ''Tim Laszlo''.

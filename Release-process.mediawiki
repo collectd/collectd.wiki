@@ -4,8 +4,8 @@ This page is meant as a rough guide for doing a ''collectd'' release.
 #* I usually get a list of all commits (<code>git log collectd-5.4.1..collectd-5.4</code>), go through this commit-by-commit.
 #* Write from a user's point of view. For example: <span style="color: darkgreen;">"Support for recent versions of ''gcrypt'' has been added."</span> rather than <span style="color: maroon;">"don't enable gcrypt thread callbacks when gcrypt recent enough"</span>.
 #* Write in the past tense, use passive form. For example: "Support for X has been added.", "The Y option has been added."
-# Convert the ChangeLog entry to plain-text and add it to the top of {{GitFile|ChangeLog}}. See [[#wiki2changelog.pl]] below.
-# Increase the version number in {{GitFile|version-gen.sh}}.
+# Convert the ChangeLog entry to plain-text and add it to the top of [https://github.com/collectd/collectd/blob/main/ChangeLog ChangeLog]. See [[#wiki2changelog.pl]] below.
+# Increase the version number in [https://github.com/collectd/collectd/blob/main/version-gen.sh version-gen.sh].
 # Commit and call <code>./build.sh</code> so autoconf picks up the new version number.
 # Tag the commit with <code>git tag --sign collectd-X.Y.Z</code> or <code>git tag --sign collectd-X.Y.Z-rc0</code>
 # Build tarballs with <code>make distcheck</code>
