@@ -10,7 +10,7 @@ Notifications are dispatched in the same manner in which performance data is dis
 * [[Plugin LogFile|LogFile]] plugin: The <em>LogFile</em> plugin has been extended to write notifications to the log file along with the other diagnostic output.
 * [[Plugin Network|Network]] plugin: The notifications can be sent and received using the network plugin, just like performance data.
 * [[Plugin Perl|Perl]] plugin: Plugins written in <em>Perl</em> can use notifications, too. The appropriate functions have been ported to Perl so that one can create and dispatch as well as receive and handle notifications.
-* [[Plugin SysLog|SysLog]] plugin: The <em>SysLog</em> plugin has been extended to support notifications. This feature has just been merged to {{GitBranch|master}} and will be included in version [[Version 5.1|5.1]].
+* [[Plugin SysLog|SysLog]] plugin: The <em>SysLog</em> plugin has been extended to support notifications. This feature has just been merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] and will be included in version [[Version 5.1|5.1]].
 * [[Plugin UnixSock|UnixSock]] plugin: The <em>UnixSock</em> plugin has been extended to provide the <code>PUTNOTIF</code> command. Using this command one can submit notifications to the system using the UNIX domain socket provided by this plugin.
 
 == Thresholds ==

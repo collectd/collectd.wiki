@@ -34,7 +34,7 @@ This simple match can be used to match counters with a counter reading of zero. 
 
 ''Ondrej Zajicek'' writes:
 :''“I am developing a Collectd plugin for Madwifi (a driver for Atheros wifi cards). Madwifi driver allows to run wireless cards in AP mode and have several private ioctls to acquire statistics about stations assciated to that AP, so standard wireless plugin is completely inadequate in that case.”''
-The plugin has been commited to {{GitBranch|master}} on August 11<sup>th</sup>.
+The plugin has been commited to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on August 11<sup>th</sup>.
 
 === [[Plugin GenericJMX|GenericJMX]] plugin ===
 

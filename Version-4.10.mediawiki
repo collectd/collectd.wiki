@@ -11,11 +11,11 @@ An option to the ''FileCount'' plugin to include hidden files and directories ha
 
 === [[Plugin Python|Python plugin]]: Support for Python 3 ===
 
-''Sven'' has implemented support for Python&nbsp;3. The code has been merged to {{GitBranch|master}} on ''January&nbsp;5<sup>th</sup>, 2010''.
+''Sven'' has implemented support for Python&nbsp;3. The code has been merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on ''January&nbsp;5<sup>th</sup>, 2010''.
 
 === [[Plugin cURL-XML|cURL-XML plugin]] ===
 
-Similar to [[Plugin cURL-JSON|cURL-JSON plugin]] but with XML as container format. A patch has been sent to the [[mailing list]] by ''Amit Gupta'' on ''November&nbsp;16<sup>th</sup>''. After some changes, the plugin has been merged to {{GitBranch|master}} on ''January&nbsp;13<sup>th</sup>''.
+Similar to [[Plugin cURL-JSON|cURL-JSON plugin]] but with XML as container format. A patch has been sent to the [[mailing list]] by ''Amit Gupta'' on ''November&nbsp;16<sup>th</sup>''. After some changes, the plugin has been merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on ''January&nbsp;13<sup>th</sup>''.
 
 === [[Plugin Swap|Swap plugin]] ===
 
@@ -35,7 +35,7 @@ The <code>ExcludeRegex</code> option has been implemented in the matching infras
 
 === [[Plugin Modbus|Modbus plugin]] ===
 
-Plugin for reading values from ''Modbus'' enabled devices via Modbus/TCP. [[User:Octo|octo]] is working on it. The code lives in {{GitBranch|ff/modbus}}.
+Plugin for reading values from ''Modbus'' enabled devices via Modbus/TCP. [[User:Octo|octo]] is working on it. The code lives in [https://github.com/collectd/collectd/tree/ff/modbus the <code>ff/modbus</code> branch].
 
 === {{Match|RegEx}} ===
 

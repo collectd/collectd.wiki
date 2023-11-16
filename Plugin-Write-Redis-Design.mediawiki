@@ -1,4 +1,4 @@
-Now that we have a C-based [[Plugin Redis|Redis plugin]] (it queries information about the server), how would we go about storing ''collectd'' metrics in a Redis database? A first version of a [[Plugin Write Redis|Write Redis plugin]] is available from {{GitBranch|ff/redis}}, in case you want to try different schemata for yourself.
+Now that we have a C-based [[Plugin Redis|Redis plugin]] (it queries information about the server), how would we go about storing ''collectd'' metrics in a Redis database? A first version of a [[Plugin Write Redis|Write Redis plugin]] is available from [https://github.com/collectd/collectd/tree/ff/redis the <code>ff/redis</code> branch], in case you want to try different schemata for yourself.
 
 == Problem description ==
 

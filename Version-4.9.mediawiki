@@ -34,29 +34,29 @@ This new plugin collects the number of context switches done by the operating sy
 
 === [[Plugin NetApp|NetApp plugin]] ===
 
-''NetApp'', the company famed for their storage solutions, provides a C&nbsp;API to query numerous statistics from their systems. ''Sven Trenkel'' has written a plugin for ''collectd'' that uses this interface and provides very detailed statistics about the internals of the storage. The changes have been merged to {{GitBranch|master}} on September&nbsp;30<sup>th</sup>.
+''NetApp'', the company famed for their storage solutions, provides a C&nbsp;API to query numerous statistics from their systems. ''Sven Trenkel'' has written a plugin for ''collectd'' that uses this interface and provides very detailed statistics about the internals of the storage. The changes have been merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on September&nbsp;30<sup>th</sup>.
 
 === [[Plugin OpenVPN|OpenVPN plugin]] ===
 
-An updated version of the plugin has been posted to the mailing list on ''September&nbsp;19<sup>th</sup>'' by ''Marco Chiappero''. It adds support for more versions of the status file and fixes the compressions metrics. The code has been merged to {{GitBranch|master}} on December&nbsp;6<sup>th</sup>.
+An updated version of the plugin has been posted to the mailing list on ''September&nbsp;19<sup>th</sup>'' by ''Marco Chiappero''. It adds support for more versions of the status file and fixes the compressions metrics. The code has been merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on December&nbsp;6<sup>th</sup>.
 
 === [[Plugin RouterOS|RouterOS plugin]] ===
 
-Plugin to query devices running ''RouterOS'', a Linux-based operating system by ''MikroTik''. The code has been merged to {{GitBranch|master}} on December&nbsp;6<sup>th</sup>.
+Plugin to query devices running ''RouterOS'', a Linux-based operating system by ''MikroTik''. The code has been merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on December&nbsp;6<sup>th</sup>.
 
 === [[Plugin Python|Python plugin]] ===
 
-Plugin which embeds a ''Python'' interpreter into ''collectd'' and provides the API in form of an object oriented Python API. Has been written by ''Sven Trenkel'' and currently lives in {{GitBranch|st/python}}. The code has been merged to {{GitBranch|master}} on December&nbsp;8<sup>th</sup>.
+Plugin which embeds a ''Python'' interpreter into ''collectd'' and provides the API in form of an object oriented Python API. Has been written by ''Sven Trenkel'' and currently lives in [https://github.com/collectd/collectd/tree/st/python the <code>st/python</code> branch]. The code has been merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on December&nbsp;8<sup>th</sup>.
 :ToDo: Add [http://collectd.org/documentation/manpages/collectd-python.5.shtml collectd-python(5)] to [[List of manual pages]]
 ::''☑ done'' -- [[User:Octo|octo]] 22:48, 11 December 2009 (UTC)
 
 === [[Plugin OpenVZ|OpenVZ plugin]] ===
 
-Perl-based plugin which queries information from ''OpenVZ'' containers. The plugin has been written by ''Jonathan Kolb'' and contributed on December&nbsp;2<sup>nd</sup>, 2009. It was merged to {{GitBranch|master}} on December&nbsp;8<sup>th</sup>.
+Perl-based plugin which queries information from ''OpenVZ'' containers. The plugin has been written by ''Jonathan Kolb'' and contributed on December&nbsp;2<sup>nd</sup>, 2009. It was merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on December&nbsp;8<sup>th</sup>.
 
 === [[Plugin Monitorus|Monitorus plugin]] ===
 
-Perl-based plugin which queries information from ''mon.itor.us'', a commercially, web-based monitoring service. The plugin has been written by ''Jeffrey&nbsp;B. Green'' and contributed on May&nbsp;29<sup>th</sup>, 2009. It was merged to {{GitBranch|master}} on December&nbsp;8<sup>th</sup>.
+Perl-based plugin which queries information from ''mon.itor.us'', a commercially, web-based monitoring service. The plugin has been written by ''Jeffrey&nbsp;B. Green'' and contributed on May&nbsp;29<sup>th</sup>, 2009. It was merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on December&nbsp;8<sup>th</sup>.
 
 == Changes ==
 
