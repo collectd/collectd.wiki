@@ -9,7 +9,7 @@
   | read
 |- valign="top"
   | '''Status:'''
-  | {{deprecated}}
+  | style="color: #600000; background: #ffe0e0;" | deprecated
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.4|5.4]]
