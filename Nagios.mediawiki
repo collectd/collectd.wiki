@@ -1,4 +1,3 @@
-{{Disambiguation}}
 '''Nagios''' is a free, open source monitoring tool. ''collectd'' can interact with ''Nagios'' in a number of ways:
 
 * '''[[collectd-nagios]]''', a tool that can export ''collectd'' data in a ''Nagios''-compatible format. See the [http://collectd.org/documentation/manpages/collectd-nagios.1.shtml collectd-nagios(1)] manpage for details.

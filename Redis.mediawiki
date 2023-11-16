@@ -8,5 +8,3 @@ There are several plugins which can be used in conjunction with '''Redis''', a '
 *: A shell script querying ''Redis'' performance data using ''nc'' and ''awk''.
 * '''[http://github.com/powdahound/redis-collectd-plugin redis-collectd-plugin]''' (repository on ''GitHub'' by [[User:Powdahound|powdahound]])
 *: Queries ''Redis'' performance data, too. It is implements in ''Python'' and is executed using the [[Plugin Python|Python plugin]].
-
-{{Disambiguation}}
