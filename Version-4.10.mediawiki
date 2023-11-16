@@ -1,4 +1,16 @@
-{{Navbox Version 4}}
+[List of versions]]
+* [[Version 4.10]]
+* [[Version 4.9]]
+* [[Version 4.8]]
+* [[Version 4.7]]
+* [[Version 4.6]]
+* [[Version 4.5]]
+* [[Version 4.4]]
+* [[Version 4.3]]
+* [[Version 4.2]]
+* [[Version 4.1]]
+* [[Version 4.0]]
+
 '''Version 4.10''' has been released on ''Saturday, May 1<sup>st</sup> 2010''. <!-- The newest release is ''4.10.0'' which as been released on ''Thursday, January 14, 2010''. --> This version is currently supported.
 
 == New features ==
