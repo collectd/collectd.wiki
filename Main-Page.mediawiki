@@ -1,0 +1,1 @@
+Welcome to the Wiki of [http://collectd.org/ collectd], the system statistics collection daemon.
