@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Intel RDT
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 5.7|5.7]]
   | Copyright=''2016–2018'' Intel Corporation<br /> ''Serhiy Pshyk'' <br /> ''Mateusz Starzyk'' <br /> ''Wojciech Andralojc'' <br /> ''Michał Aleksiński''

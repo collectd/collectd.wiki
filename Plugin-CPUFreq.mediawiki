@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=CPUFreq
   | Type=read
-  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Callbacks=init, read
   | Status={{supported}}
   | FirstVersion=[[Version 3.4|3.4]]
   | Copyright=''2005–2007'' Peter Holik

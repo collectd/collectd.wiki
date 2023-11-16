@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Aggregate
   | Type=read / write
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|write}}
+  | Callbacks=config, read, write
   | Status={{supported}}
   | FirstVersion=[[Version 5.2|5.2]]
   | Copyright=''2012'' [[User:Octo|Florian octo Forster]]

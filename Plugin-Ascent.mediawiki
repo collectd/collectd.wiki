@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Ascent
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Callbacks=config, init, read
   | Status={{supported}}
   | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2008'' [[User:Octo|Florian Forster]]

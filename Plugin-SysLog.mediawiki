@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Syslog
   | Type=log
-  | Callbacks={{Callback|config}}, {{Callback|log}}, {{Callback|shutdown}}
+  | Callbacks=config, log, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 1.2|1.2]]
   | Copyright=''2007'' [[User:Octo|Florian Forster]]

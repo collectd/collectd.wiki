@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Memory
   | Type=read
-  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Callbacks=init, read
   | Status={{supported}}
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Marco Chiappero

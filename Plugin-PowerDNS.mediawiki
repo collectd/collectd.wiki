@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=PowerDNS
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2007–2008'' C-Ware, Inc.<br />''2008'' Florian octo Forster

@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=virt
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.3|4.3]]
   | Copyright=''2007–2008'' Red Hat Inc.<br />''2007–2008'' Florian octo Forster

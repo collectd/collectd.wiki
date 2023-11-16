@@ -3,7 +3,7 @@ The '''sigrok plugin''' …
 {{Infobox Plugin
   | Name=sigrok
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}},{{Callback|shutdown}}
+  | Callbacks=config, init,shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2013'' Bert Vermeulen

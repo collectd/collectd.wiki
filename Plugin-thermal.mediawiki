@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=thermal
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008'' Michał Mirosław

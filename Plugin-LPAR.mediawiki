@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=LPAR
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Callbacks=config, read
   | Status={{supported}}
   | FirstVersion=[[Version 5.0|5.0]]
   | Copyright=''2010'' Aurélien Reynaud

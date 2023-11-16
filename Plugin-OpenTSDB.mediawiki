@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Write OpenTSDB
   | Type=write
-  | Callbacks={{Callback|init}}, {{Callback|config}}, {{Callback|write}}
+  | Callbacks=init, config, write
   | Status=
   | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2014'' David Schmitt

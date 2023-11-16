@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Write HTTP
   | Type=write
-  | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|write}}
+  | Callbacks=config, flush, write
   | Status={{supported}}
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Paul Sadauskas<br />''2009'' Doug MacEachern<br />''2007–2014'' Florian octo Forster

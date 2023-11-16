@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=gmond
   | Type=other
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|shutdown}}
+  | Callbacks=config, init, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' [[User:Octo|Florian Forster]]

@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=PostgreSQL
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|write}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, write, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008–2012'' Sebastian Harl<br />''2009'' Florian Forster

@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Mcelog
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 5.8|5.8]]
   | Copyright=''2016–2017'' Intel Corporation

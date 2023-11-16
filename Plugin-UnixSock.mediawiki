@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=UnixSock
   | Type=other
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|shutdown}}
+  | Callbacks=config, init, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007–2008'' Florian octo Forster

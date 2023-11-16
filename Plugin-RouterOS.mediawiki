@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=RouterOS
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Callbacks=config, read
   | Status={{supported}}
   | FirstVersion=[[Version 4.9|4.9]]
   | Copyright=''2009–2010'' [[User:Octo|Florian Forster]]

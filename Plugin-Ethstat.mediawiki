@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Ethstat
   | Type=read
-  | Callbacks={{Callback|read}}
+  | Callbacks=read
   | Status={{supported}}
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2011'' Cyril Feraudet <br /> ''2012'' Florian "octo" Forster

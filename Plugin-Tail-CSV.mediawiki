@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Tail CSV
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 5.3|5.3]]
   | Copyright=''2013'' Kris Nielander<br />''2013'' Florian Forster

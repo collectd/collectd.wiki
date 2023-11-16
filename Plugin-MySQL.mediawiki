@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=MySQL
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Callbacks=config, read
   | Status={{supported}}
   | FirstVersion=[[Version 3.6|3.6]]
   | Copyright=''2006–2010'' [[User:Octo|Florian Forster]]<br />''2008'' Mirko Buffoni<br />''2009'' Doug MacEachern<br />''2009'' [[User:Tokkee|Sebastian Harl]]<br />''2009'' Rodolphe Quiédeville

@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Pinba
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.10|4.10]]
   | Copyright=''2007–2009'' Antony Dovgal<br />''2010'' Phoenix Kayo<br />''2010'' Florian octo Forster

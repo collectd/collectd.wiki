@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Write Redis
   | Type=write
-  | Callbacks={{Callback|config}}, {{Callback|write}}
+  | Callbacks=config, write
   | Status={{in development|experimental}}
   | FirstVersion=[[Version 5.0|5.0]]
   | Copyright=''2010'' Florian octo Forster

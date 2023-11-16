@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=StatsD
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2013'' [[User:Octo|Florian Forster]]

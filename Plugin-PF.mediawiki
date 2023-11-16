@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=PF
   | Type=read
-  | Callbacks={{Callback|read}}
+  | Callbacks=read
   | Status={{supported}}
   | FirstVersion=[[Version 5.2|5.2]]
   | Copyright=''2010'' Pierre-Yves Ritschard<br />''2011'' Stefan Rinkes

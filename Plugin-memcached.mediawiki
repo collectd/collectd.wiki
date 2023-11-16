@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=memcached
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Callbacks=config, read
   | Status={{supported}}
   | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''2007'' Antony Dovgal<br />''2007–2009'' Florian octo Forster<br />''2009'' Doug MacEachern

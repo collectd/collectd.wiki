@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=DPDK Stat
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 5.7|5.7]]
   | Copyright=''2016'' Intel Corporation

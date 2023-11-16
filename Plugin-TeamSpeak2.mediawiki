@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=TeamSpeak2
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.4|4.4]]
   | Copyright=''2008'' Stefan Hacker<br />''2008'' Florian octo Forster

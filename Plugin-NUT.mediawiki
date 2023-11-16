@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=NUT
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.0|4.0]]
   | Copyright=''2007'' [[User:Octo|Florian Forster]]

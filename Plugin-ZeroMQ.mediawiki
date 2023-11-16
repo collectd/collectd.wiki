@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=ZeroMQ
   | Type=read, write
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|notification}}, {{Callback|shutdown}}, {{Callback|write}}
+  | Callbacks=config, init, notification, shutdown, write
   | Status={{in development}}
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2005–2010'' [[User:Octo|Florian Forster]]<br />''2009'' Aman Gupta<br />''2010'' Julien Ammous

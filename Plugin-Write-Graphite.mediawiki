@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Write Graphite
   | Type=write
-  | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|write}}
+  | Callbacks=config, flush, write
   | Status={{supported}}
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2012'' Pierre-Yves Ritschard<br />''2011'' Scott Sanders<br />''2009'' Paul Sadauskas<br />''2009'' Doug MacEachern<br />''2007–2012'' Florian Forster

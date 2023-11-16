@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=UUID
   | Type=other
-  | Callbacks={{Callback|config}}, {{Callback|init}}
+  | Callbacks=config, init
   | Status={{supported}}
   | FirstVersion=[[Version 4.3|4.3]]
   | Copyright=''2007'' Red Hat Inc.

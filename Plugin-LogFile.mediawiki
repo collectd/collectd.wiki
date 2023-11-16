@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=LogFile
   | Type=log
-  | Callbacks={{Callback|config}}, {{Callback|log}}, {{Callback|notification}}
+  | Callbacks=config, log, notification
   | Status={{supported}}
   | FirstVersion=[[Version 3.9|3.9]]
   | Copyright=''2007'' Sebastian Harl<br />''2007–2008'' [[User:Octo|Florian Forster]]

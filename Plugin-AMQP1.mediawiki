@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=AMQP1
   | Type=write
-  | Callbacks={{Callback|config}}, {{Callback|shutdown}}, {{Callback|write}}
+  | Callbacks=config, shutdown, write
   | Status={{supported}}
   | FirstVersion=[[Version 5.9|5.9]]
   | Copyright=''2017'' Andy Smith

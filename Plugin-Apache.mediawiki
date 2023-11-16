@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Apache
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Callbacks=config, read
   | Status={{supported}}
   | FirstVersion=[[Version 3.9|3.9]]
   | Copyright=''2006–2008'' Florian Forster<br />''2007'' Florent Monbillard

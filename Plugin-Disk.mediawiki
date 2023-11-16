@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Disk
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Callbacks=config, init, read
   | Status={{supported}}
   | FirstVersion=[[Version 1.5|1.5]]
   | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin

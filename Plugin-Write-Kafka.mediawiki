@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Write Kafka
   | Type=write
-  | Callbacks={{Callback|config}}, {{Callback|write}}
+  | Callbacks=config, write
   | Status={{supported}}
   | FirstVersion=[[Version 5.5|5.5]]
   | Copyright=''2014'' Pierre-Yves Ritschard

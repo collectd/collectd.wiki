@@ -2,7 +2,7 @@
 {{Infobox Plugin
   | Name=DPDK Telemetry
   | Type=read
-  | Callbacks={{Callback|init}}, {{Callback|read}}, {{Callback|config}}
+  | Callbacks=init, read, config
   | Status={{supported}}
   | FirstVersion=[[Version 5.11|5.11]]
   | Copyright=''2019'' Intel Corporation

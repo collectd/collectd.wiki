@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Battery
   | Type=read
-  | Callbacks={{Callback|init}}, {{Callback|read}}
+  | Callbacks=init, read
   | Status={{supported}}
   | FirstVersion=[[Version 3.7|3.7]]
   | Copyright=''2006–2014'' Florian octo Forster<br>''2008'' Michał Mirosław<br>''2014'' Andy Parkins

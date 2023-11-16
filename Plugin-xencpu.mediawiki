@@ -2,7 +2,7 @@
 {{Infobox Plugin
   | Name=xencpu
   | Type=read
-  | Callbacks={{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 5.6|5.6]]
   | Copyright=''2016'' Pavel Rochnyak<br />''2016'' Florian octo Forster

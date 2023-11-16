@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Java
   | Type=binding
-  | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|init}}, {{Callback|log}}, {{Callback|notification}}, {{Callback|read}}, {{Callback|shutdown}}, {{Callback|write}}
+  | Callbacks=config, flush, init, log, notification, read, shutdown, write
   | Status={{supported}}
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Florian Forster

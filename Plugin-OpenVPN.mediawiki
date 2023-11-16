@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=OpenVPN
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Callbacks=config, read
   | Status={{supported}}
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2008'' Doug MacEachern<br />''2009'' Florian octo Forster<br />''2009'' Marco Chiappero

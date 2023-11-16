@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Load
   | Type=read
-  | Callbacks={{Callback|read}}
+  | Callbacks=read
   | Status={{supported}}
   | FirstVersion=[[Version 1.0|1.0]]
   | Copyright=''2005–2008'' Florian octo Forster<br />''2009'' Manuel Sanmartin

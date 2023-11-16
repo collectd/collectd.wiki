@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=cURL-JSON
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Callbacks=config, read
   | Status= {{supported}}
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' Doug MacEachern<br />''2006–2009'' Florian octo Forster

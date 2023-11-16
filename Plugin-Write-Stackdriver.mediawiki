@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Write Stackdriver
   | Type=write
-  | Callbacks={{Callback|config}}, {{Callback|flush}}, {{Callback|init}}, {{Callback|write}}
+  | Callbacks=config, flush, init, write
   | Status={{in development}}
   | FirstVersion=[[Version 5.9|5.9]]
   | Copyright=''2018'' [[User:Octo|Florian Forster]]

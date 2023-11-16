@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=MongoDB
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status= {{in development}}
   | FirstVersion=[[Version 5.1|5.1]]
   | Copyright=''2010'' Ryan Cox

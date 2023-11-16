@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=TCPConns
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Callbacks=config, init, read
   | Status={{supported}}
   | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''2007–2008'' Florian octo Forster<br />''2008'' Michael Stapelberg

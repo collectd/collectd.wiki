@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=APC UPS
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 3.10|3.10]]
   | Copyright=''1996–1999'' Andre M. Hedrick<br />''2000–2004'' Kern Sibbald<br />''2006'' Anthony Gialluca<br />''2006–2007'' Florian octo Forster

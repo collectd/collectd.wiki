@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Sensors
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 1.4|1.4]]
   | Copyright=''2005–2008'' Florian octo Forster<br />''2006'' Luboš Staněk

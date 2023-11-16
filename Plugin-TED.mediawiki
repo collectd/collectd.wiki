@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=TED
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.7|4.7]]
   | Copyright=''2009'' Eric Reed

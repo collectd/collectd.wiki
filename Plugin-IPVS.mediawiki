@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=IPVS
   | Type=read
-  | Callbacks={{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.2|4.2]]
   | Copyright=''1997'' Steven Clarke<br />''1998–2004'' Wensong Zhang<br />''2003–2004'' Peter Kese<br />''2007'' Sebastian Harl

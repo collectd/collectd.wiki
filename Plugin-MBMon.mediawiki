@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=MBMon
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}
+  | Callbacks=config, read
   | Status={{supported}}
   | FirstVersion=[[Version 3.11|3.11]]
   | Copyright=''2006'' Flavio Stanchina<br />''2006–2007'' Florian octo Forster

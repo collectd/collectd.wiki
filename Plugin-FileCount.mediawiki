@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=FileCount
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Callbacks=config, init, read
   | Status={{supported}}
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008'' Alessandro Iurlano<br />''2008'' Florian octo Forster

@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=OneWire
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{in development|experimental}}
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008'' Florian octo Forster

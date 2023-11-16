@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=DNS
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}
+  | Callbacks=config, init, read
   | Status={{supported}}
   | FirstVersion=[[Version 3.11|3.11]]
   | Copyright=''2006–2007'' Florian octo Forster<br />''2009'' Mirko Buffoni

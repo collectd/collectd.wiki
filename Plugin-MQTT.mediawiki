@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=MQTT
   | Type=read, write
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|write}}
+  | Callbacks=config, init, write
   | Status={{supported}}
   | FirstVersion=[[Version 5.6|5.6]]
   | Copyright=''2014-2015'' Florian octo Forster<br />''2014'' Marc Falzon

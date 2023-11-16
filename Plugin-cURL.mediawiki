@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=cURL
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, init, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.6|4.6]]
   | Copyright=''2006–2009''  Florian octo Forster<br />''2009'' Aman Gupta

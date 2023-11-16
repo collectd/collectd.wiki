@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=LVM
   | Type=read
-  | Callbacks={{Callback|read}}
+  | Callbacks=read
   | Status={{deprecated}}
   | FirstVersion=[[Version 5.4|5.4]]
   | Copyright=''2013'' Chad Malfait

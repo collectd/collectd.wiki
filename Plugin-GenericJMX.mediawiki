@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=GenericJMX
   | Type=read
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|shutdown}}
+  | Callbacks=config, read, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.8|4.8]]
   | Copyright=''2009'' [[User:Octo|Florian Forster]]

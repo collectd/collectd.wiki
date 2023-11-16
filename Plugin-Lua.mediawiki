@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Lua
   | Type=binding
-  | Callbacks={{Callback|config}}, {{Callback|read}}, {{Callback|write}}, {{Callback|shutdown}}
+  | Callbacks=config, read, write, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 5.6|5.6]]
   | Copyright=''2010'' Julien Ammous<br /> ''2010'' Florian Forster <br/> ''2016'' Ruben Kerkhof

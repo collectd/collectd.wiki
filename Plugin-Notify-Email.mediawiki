@@ -1,7 +1,7 @@
 {{Infobox Plugin
   | Name=Notify Email
   | Type=notification
-  | Callbacks={{Callback|config}}, {{Callback|init}}, {{Callback|notification}}, {{Callback|shutdown}}
+  | Callbacks=config, init, notification, shutdown
   | Status={{supported}}
   | FirstVersion=[[Version 4.5|4.5]]
   | Copyright=''2008'' Oleg King<br />''2008'' Florian octo Forster
