@@ -13,7 +13,7 @@ The '''exec-munin.px plugin''' allows to use plugins that were written for ''Mun
 This script is included in the source code distribution as {{GitFile|contrib/exec-munin.px}}.
 
 == Synopsis ==
-{{See|{{GitFile|contrib/exec-munin.conf}}}}
+:''→ See: {{GitFile|contrib/exec-munin.conf''}}
 
  # /etc/exec-munin.conf
  AddType temperature temperature

@@ -12,7 +12,7 @@
 
 === Setting up your repository ===
 
-{{See|http://gerrit.googlecode.com/svn/documentation/2.2.1/user-upload.html}}
+:''→ See: http://gerrit.googlecode.com/svn/documentation/2.2.1/user-upload.html''
 
 If you have not yet done so, ''clone'' the ''collectd'' [[repository]]:
 

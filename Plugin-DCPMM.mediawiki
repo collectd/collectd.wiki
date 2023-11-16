@@ -13,7 +13,7 @@ The ''dcpmm plugin'' will collect Intel(R) Optane(TM) DC Persistent Memory (DCPM
 The plugin requires root privileges to perform the statistics collection.
 
 == Synopsis ==
-{{See|[[Plugin DCPMM/Config]]}}
+:''→ See: [[Plugin DCPMM/Config]]''
 
  <Plugin "dcpmm">
    Interval 10.0

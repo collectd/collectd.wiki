@@ -16,7 +16,7 @@ Performance counters are CPU hardware registers that count hardware events such 
 For a full description of available options please refer to the {{Manpage|collectd.conf|5|plugin_intel_pmu}} manual page.
 
 == Synopsis ==
-{{See|[[Plugin Intel PMU Config]]}}
+:''→ See: [[Plugin Intel PMU Config]]''
  <Plugin intel_pmu>
     ReportHardwareCacheEvents true
     ReportKernelPMUEvents true

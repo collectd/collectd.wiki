@@ -44,7 +44,7 @@ Because changes to the <em>file name</em> aren't noticed automatically, the <em>
 Last but not least: In the previous interval, we have read to the end of the file. If the file has been shortened in the meantime, our <em>file descriptor</em> will now point to an undefined void somewhere after the file. We'll assume that the file has been truncated to length zero. Some daemons do this rather than change the <em>file name</em> and create a new file with the old name. The <em>Tail</em> plugin will therefore start processing this file from the beginning.
 
 == Synopsis ==
-{{See|[[Plugin Tail Config]]}}
+:''→ See: [[Plugin Tail Config]]''
 
  <Plugin "tail">
   <File "/var/log/exim4/mainlog">

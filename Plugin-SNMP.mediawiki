@@ -17,7 +17,7 @@ The '''SNMP plugin''' uses the [http://net-snmp.sourceforge.net/ Net-SNMP librar
 Some data definitions for the <em>SNMP</em> plugin can be found in the {{GitFile|contrib/snmp-data.conf}} file in the source tarball. If you have additions to this file, feel free to send them to the [[mailing list]].
 
 == Synopsis ==
-{{See|[[Plugin SNMP Config]]}}
+:''→ See: [[Plugin SNMP Config]]''
 
  LoadPlugin snmp
  # ...

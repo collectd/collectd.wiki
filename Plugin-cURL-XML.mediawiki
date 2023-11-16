@@ -14,7 +14,7 @@ The '''cURL-XML plugin''' reads files using ''libcurl'' and parses it as ''Exten
 {{Generic Plugin|curl_xml}}
 
 == Synopsis ==
-{{See|[[Plugin cURL-XML/Config]]}}
+:''→ See: [[Plugin cURL-XML/Config]]''
 
  <Plugin "curl_xml">
    <URL "<nowiki>http://localhost/stats.xml</nowiki>">

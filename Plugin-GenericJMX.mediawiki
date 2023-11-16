@@ -15,7 +15,7 @@ The ''Java Management Extensions'' (JMX) is a generic framework to provide and q
 Advanced Java processes can use the JMX interface to provide performance information themselves. The ''Apache Tomcat'' application server, for example, provides information on the number of requests processed, the number of bytes sent, processing time, and thread counts.
 
 == Synopsis ==
-{{See|[[Plugin GenericJMX Config]]}}
+:''→ See: [[Plugin GenericJMX Config]]''
 
  <Plugin "java">
    # required JVM argument is the classpath
