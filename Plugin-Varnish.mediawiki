@@ -61,51 +61,51 @@ The '''Varnish plugin''' collects information about [http://www.varnish-software
 |-
 | <code>CollectBackend</code>
 | Back-end connection statistics, such as successful, reused, and closed connections.
-| {{EnabledCell}}
+| style="color: #006000; background: #e0ffe0;" | enabled
 |-
 | <code>CollectCache</code>
 | Cache hits and misses.
-| {{EnabledCell}}
+| style="color: #006000; background: #e0ffe0;" | enabled
 |-
 | <code>CollectConnections</code>
 | Number of client connections received, accepted and dropped.
-| {{EnabledCell}}
+| style="color: #006000; background: #e0ffe0;" | enabled
 |-
 | <code>CollectESI</code>
 | ''Edge Side Includes'' (ESI) parse statistics.
-| {{DisabledCell}}
+| style="color: #600000; background: #ffe0e0;" | disabled
 |-
 | <code>CollectFetch</code>
 | Statistics about ''fetches'' (HTTP requests sent to the backend).
-| {{DisabledCell}}
+| style="color: #600000; background: #ffe0e0;" | disabled
 |-
 | <code>CollectHCB</code>
 | Inserts and look-ups in the ''crit bit tree'' based hash. Look-ups are divided into locked and unlocked look-ups.
-| {{DisabledCell}}
+| style="color: #600000; background: #ffe0e0;" | disabled
 |-
 | <code>CollectSHM</code>
 | Statistics about the ''shared memory log'', a memory region to store log messages which is flushed to disk when full.
-| {{EnabledCell}}
+| style="color: #006000; background: #e0ffe0;" | enabled
 |-              
 | <code>CollectSM</code>
 | ''file'' (memory mapped file) storage statistics.
-| {{DisabledCell}}
+| style="color: #600000; background: #ffe0e0;" | disabled
 |-                      
 | <code>CollectSMA</code>
 | ''malloc'' or ''umem'' (''umem_alloc(3MALLOC)'' based) storage statistics. The ''umem'' storage component is Solaris specific.
-| {{DisabledCell}}
+| style="color: #600000; background: #ffe0e0;" | disabled
 |-              
 | <code>CollectSMS</code>
 | ''synth'' (synthetic content) storage statistics. This storage component is used internally only.
-| {{DisabledCell}}
+| style="color: #600000; background: #ffe0e0;" | disabled
 |-
 | <code>CollectTotals</code>
 | Collects overview counters, such as the number of sessions created, the number of requests and bytes transferred.
-| {{DisabledCell}}
+| style="color: #600000; background: #ffe0e0;" | disabled
 |-
 | <code>CollectWorkers</code>
 | Collect statistics about worker threads.
-| {{DisabledCell}}
+| style="color: #600000; background: #ffe0e0;" | disabled
 |}
 
 == Information for Varnish power users ==
