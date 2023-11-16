@@ -43,7 +43,7 @@ This version is currently supported.
 * ''SpamAssassin'': The plugin can now run in Perl's "tainted mode" (<code>-T</code>). Thanks to ''Akos Vandra''. #1962
 * [[Plugin Tail|Tail plugin]]: Support for calculating latency distribution of matching values has been added. Thanks to ''Pavel Rochnyack'' and [[User:Octo|Florian Forster]]. #1700
 * [[Plugin Tail|Tail plugin]]: The new <code>GaugePersist</code> option has been added. Thanks to [[User:Octo|Florian Forster]]. #2015
-* [[Target:Set|Target:Set]], [[Target:Replace|Target:Replace]], [[Match:RegEx|Match:RegEx]]: MetaData support has been added . Thanks to ''Igor Peshansky''. #1922, #1923, #1930
+* [[Target:Set|Target:Set]], [[Target:Replace|Target:Replace]], [[Match RegEx|Match:RegEx]]: MetaData support has been added . Thanks to ''Igor Peshansky''. #1922, #1923, #1930
 * [[Plugin turbostat|turbostat plugin]]: The new <code>LogicalCoreNames</code> option allows switching to per-core naming rather than per-CPU. Thanks to ''Brock Johnson''. #2056
 * [[Plugin virt|virt plugin]]: The new <code>BlockDeviceFormat</code> and <code>BlockDeviceFormatBasename</code> options help controlling the names reported for block-device metrics. Thanks to ''Deyan Chepishev''. #2004
 * [[Plugin Write Graphite|Write Graphite plugin]]: A new <code>DropDuplicateFields</code> option has been added. Thanks to ''Michael Leinartas''. #1915

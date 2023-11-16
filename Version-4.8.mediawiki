@@ -34,7 +34,7 @@ In order to handle counter resets more gracefully, <code>DERIVE</code> and <code
 Plugin to use [http://tokyocabinet.sourceforge.net/tyrantdoc/ TokyoTyrant] to collect information about a [http://tokyocabinet.sourceforge.net/ Tokyo Cabinet] database. The plugin was written by ''Paul Sadauskas''.
 :''See also:'' [http://github.com/absperf/collectd/commits/tokyotyrant Paul's Git repository]
 
-=== [[Match:Empty Counter|Empty Counter]] match ===
+=== [[Match Empty Counter|Empty Counter]] match ===
 
 This simple match can be used to match counters with a counter reading of zero. The intention is to be able to discard inactive counters.
 
@@ -85,7 +85,7 @@ Released on ''Sunday, September 13, 2009''.
 * [[Plugin UnixSock|UnixSock plugin]]: Add the <code>GETTHRESHOLD</code> command. This command can be used to query the thresholds configured for a particular [[identifier]].
 * [[Plugin Write HTTP|Write HTTP plugin]]: The new Write HTTP plugin sends the values collected by collectd to a web-server using HTTP POST requests. Thanks to ''Paul Sadauskas'' for the patch.
 * [[Plugin ZFS ARC|ZFS ARC plugin]]: The new ZFS&nbsp;ARC plugin collects information about the ''Adaptive Replacement Cache'' (ARC) of the ''Zeta File-System'' (ZFS). Thanks to ''Anthony Dewhurst'' for the patch.
-* [[Match:Empty Counter|Empty Counter match]]: The new Empty Counter match matches value lists, where at least one data source is of type <code>COUNTER</code> and the counter value of all counter data sources is zero.
+* [[Match Empty Counter|Empty Counter match]]: The new Empty Counter match matches value lists, where at least one data source is of type <code>COUNTER</code> and the counter value of all counter data sources is zero.
 
 === Release 4.8.1 ===
 

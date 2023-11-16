@@ -21,9 +21,9 @@ Released on ''Monday, February 16, 2009''.
 * ''collectd:'' The new `-T' command line argument allows more in-depth testing of a configuration. Thanks to Doug MacEachern for the patch.
 * ''collectd-nagios:'' The Nagios integration command has been updated to use libcollectdclient. The `percentage' aggregation function has been added. Thanks to Fabian Linzberger for the patch.
 * ''libcollectdclient:'' A library which abstracts communication with the unixsock plugin for clients has been added.
-* [[Match:RegEx|RegEx match]]: Match values by their identifies using regular expressions.
-* [[Match:TimeDiff|TimeDiff match]]: Match for values with an invalid timestamp.
-* [[Match:Value|Value match]]: Select values by their data sources' values.
+* [[Match RegEx|RegEx match]]: Match values by their identifies using regular expressions.
+* [[Match TimeDiff|TimeDiff match]]: Match for values with an invalid timestamp.
+* [[Match Value|Value match]]: Select values by their data sources' values.
 * [[Target:Notification|Notification target]]: Create and dispatch a notification.
 * [[Target:Replace|Replace target]]: Replace parts of an identifier using regular expressions.
 * [[Target:Set|Set target]]: Set (overwrite) entire parts of an identifier.
@@ -54,7 +54,7 @@ Released on ''Sunday, February 22, 2009''.
 
 * ''collectd:'' Many documentation fixes.
 * Collectd::Unixsock: Error handling has been improved.
-* [[Match:RegEx|RegEx match]]: Don't link with the PCRE library.
+* [[Match RegEx|RegEx match]]: Don't link with the PCRE library.
 * [[Plugin BIND|BIND plugin]]: Various bugs have been fixed. Thanks to Bruno Prémont for finding and fixing most of them.
 * [[Plugin IPMI|IPMI plugin]]: Fix an off-by-one error which could cause segmentation faults. Thanks to Peter Holik for his patch.
 
@@ -65,7 +65,7 @@ Released on ''Wednesday, March 18, 2009''.
 * ''collectd:'' Some Solaris utility code has been improved.
 * ''filter subsystem:'' Allow `Chains' without default targets.
 * ''liboping:'' A patch to comply with strict aliasing rules has been added.
-* [[Match:TimeDiff|TimeDiff match]]: Fix a typo: The match was registered with a wrong name which prevented this match to be used as documented. Thanks to Bruno Prémont for finding this problem.
+* [[Match TimeDiff|TimeDiff match]]: Fix a typo: The match was registered with a wrong name which prevented this match to be used as documented. Thanks to Bruno Prémont for finding this problem.
 * [[Plugin BIND|BIND plugin]]: Fix collection of the cached RR sets. The number of RR sets currently in the cache was collected as a counter value, which is nonsense. Thanks to Bruno Prémont for implementing this.
 * [[Plugin DNS|DNS plugin]]: Don't pass NULL to `pcap_open_live': Some systems, primarily BSDs, don't take it well and crash.
 * [[Plugin Oracle|Oracle plugin]]: Portability to 64 bit systems has been improved.

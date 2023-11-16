@@ -1,4 +1,4 @@
-This page contains some example configurations for the [[Match:Hashed|Hashed match]]. This page is meant as a cookbook, so if you have a configuration for an aspect not handled here please feel free to add anything that's useful for you.
+This page contains some example configurations for the [[Match Hashed|Hashed match]]. This page is meant as a cookbook, so if you have a configuration for an aspect not handled here please feel free to add anything that's useful for you.
 
 == Multiple Graphite servers ==
 

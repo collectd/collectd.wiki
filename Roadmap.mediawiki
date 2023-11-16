@@ -159,7 +159,7 @@ Maybe an option that can be passed to <em>write</em> functions by the [[Chains]]
 
 === Distributed setups ===
 
-Make it possible to have several "servers" with shared storage. When one server dies another one takes its place, so that you don't have gaps in your statistics. This is probably best implemented as a <em>match</em> that matches only those values the host is responsible for. A really simple first step is available in form of the [[Match:Hashed|Hashed match]] as of [[version 4.9]]. Adding automatic fail-over would be a nice second step.
+Make it possible to have several "servers" with shared storage. When one server dies another one takes its place, so that you don't have gaps in your statistics. This is probably best implemented as a <em>match</em> that matches only those values the host is responsible for. A really simple first step is available in form of the [[Match Hashed|Hashed match]] as of [[version 4.9]]. Adding automatic fail-over would be a nice second step.
 
 A solution for non-shared storage is probably even harder to implement and likely not worth the effort.
 

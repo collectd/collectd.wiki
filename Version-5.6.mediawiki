@@ -45,7 +45,7 @@ Released on ''Sunday, September 11<sup>th</sup> 2016''.
 * [[Plugin cURL|cURL plugin]], [[Plugin cURL-JSON|cURL-JSON plugin]], [[Plugin cURL-XML|cURL-XML plugin]]: The new <code>Statistics</code> reports various per-HTTP connection timers. Thanks to [[User:Tokkee|Sebastian Harl]]. #1004
 * [[Plugin DBI|DBI plugin]]: The <code>Interval</code> option has been added to <code>Database</code> blocks. Thanks to ''Michal Bebjak''.
 * [[Plugin Disk|Disk plugin]]: Support for ''FreeBSD'' has been added. Thanks to ''Xin Li'', ''Brad Davis'', ''Ruben Kerfhof'' and ''Kevin Bowling''.
-* [[Match:Empty Counter|Empty Counter match]]: Support for derives has been implemented. Thanks to [[User:Octo|Florian Forster]]. #1813
+* [[Match Empty Counter|Empty Counter match]]: Support for derives has been implemented. Thanks to [[User:Octo|Florian Forster]]. #1813
 * [[Plugin GenericJMX|GenericJMX plugin]]: Support for TabularData and the <code>PluginName</code> option have been added. Thanks to ''David Crane''. #1290, #1291
 * [[Plugin GPS|GPS plugin]]: This new plugin reports the number of sattelites seen by and precision of a GPS receiver. Thanks to ''Nicolas Jourden''. #1346
 * [[Plugin gRPC|gRPC plugin]]: This new client and server plugin allows sending and receiving metrics using the gRPC protocol. Comparable to the [[Plugin UnixSock|UnixSock plugin]], but using TCP and TLS. Thanks to [[User:Tokkee|Sebastian Harl]] and [[User:Octo|Florian Forster]].

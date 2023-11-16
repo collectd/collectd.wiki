@@ -22,15 +22,15 @@
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
 |-
   ! [[Table of Matches|List of Matches]]
-  ! * [[Match:Empty Counter|Empty Counter]]
-* [[Match:Hashed|Hashed]]
-* [[Match:RegEx|RegEx]]
-* [[Match:TimeDiff|TimeDiff]]
-* [[Match:Value|Value]]
+  ! * [[Match Empty Counter|Empty Counter]]
+* [[Match Hashed|Hashed]]
+* [[Match RegEx|RegEx]]
+* [[Match TimeDiff|TimeDiff]]
+* [[Match Value|Value]]
 |}
 == Description ==
 
-The '''Value match''' matches <em>value lists</em> by the actual values they contain, using minimum and maximum thresholds. If the [[value list]] contains multiple values ([[data source]]s), you can select whether <em>all</em> or <em>any</em> data sources need to match for a successful match. This match is usually used in conjunction with the [[Match:RegEx|RegEx match]].
+The '''Value match''' matches <em>value lists</em> by the actual values they contain, using minimum and maximum thresholds. If the [[value list]] contains multiple values ([[data source]]s), you can select whether <em>all</em> or <em>any</em> data sources need to match for a successful match. This match is usually used in conjunction with the [[Match RegEx|RegEx match]].
 
 This match only works with the values converted to a rate. If you match network traffic, for example, which is usually provided as a counter value, this match will not work with the actual (integer) counter value, but with the <em>rate</em>, the change over time. (Academics like to call this the <em>time differential</em>.) The conversion is done using the global [[Global cache|value cache]]. (Academics: <em>Finite difference</em>.&nbsp;;) Using this match in the <em>PreCache</em> chain therefore only works reliably for <em>gauge</em> values! See [[Chains#Pre- and post-cache chains]] for details.
 

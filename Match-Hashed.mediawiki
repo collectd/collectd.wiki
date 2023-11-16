@@ -22,11 +22,11 @@
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
 |-
   ! [[Table of Matches|List of Matches]]
-  ! * [[Match:Empty Counter|Empty Counter]]
-* [[Match:Hashed|Hashed]]
-* [[Match:RegEx|RegEx]]
-* [[Match:TimeDiff|TimeDiff]]
-* [[Match:Value|Value]]
+  ! * [[Match Empty Counter|Empty Counter]]
+* [[Match Hashed|Hashed]]
+* [[Match RegEx|RegEx]]
+* [[Match TimeDiff|TimeDiff]]
+* [[Match Value|Value]]
 |}
 
 The '''Hashed match''' calculates a hash value of the host part of the [[identifier]] and uses it to assign values to disjoint groups.

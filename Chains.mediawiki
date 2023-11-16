@@ -65,9 +65,9 @@ At the time of this writing, the following matches and targets were available. F
 
 A complete list of all available matches is available on the [[Table of Matches]] page.
 
-; [[Match:RegEx|RegEx]]: Matches values by identifies, using regular expressions.
-; [[Match:TimeDiff|TimeDiff]]: Matches values with an invalid time, i.&nbsp;e. a time that differs “too much” from the server's time.
-; [[Match:Value|Value]]: Matches the actual value of a data source.
+; [[Match RegEx|RegEx]]: Matches values by identifies, using regular expressions.
+; [[Match TimeDiff|TimeDiff]]: Matches values with an invalid time, i.&nbsp;e. a time that differs “too much” from the server's time.
+; [[Match Value|Value]]: Matches the actual value of a data source.
 
 === Targets ===
 
