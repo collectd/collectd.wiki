@@ -1,11 +1,33 @@
-{{Infobox Match
-  | Name=RegEx
-  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2008'' Sebastian Harl<br />''2008'' Florian octo Forster
-  | License=GPLv2
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
-}}
+{|
+|-
+  ! Name
+  ! RegEx match
+|-
+  | '''Type:'''
+  | match
+|-
+  | '''Status:'''
+  | supported
+|-
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|-
+  | '''Copyright:'''
+  | ''2008'' Sebastian Harl<br />''2008'' Florian octo Forster
+|-
+  | '''License:'''
+  | GPLv2
+|-
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
+|-
+  ! [[Table of Matches|List of Matches]]
+  ! * [[Match:Empty Counter|Empty Counter]]
+* [[Match:Hashed|Hashed]]
+* [[Match:RegEx|RegEx]]
+* [[Match:TimeDiff|TimeDiff]]
+* [[Match:Value|Value]]
+|}
 == Description ==
 
 The '''RegEx match''' uses <em>regular expressions</em> to match values using their [[identifier]]. The <em>identifier</em> consists of the five parts that are used to identify each [[value list]]: Host, plugin, plugin instance, type, and type instance. You can configure one <em>regular expression</em> for each part – the <em>RegEx</em> match matches if all <em>regular expressions</em> match.

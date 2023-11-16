@@ -1,11 +1,33 @@
-{{Infobox Match
-  | Name=Empty Counter
-  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.8|4.8]]
-  | Copyright=''2009'' Florian octo Forster
-  | License=MIT License
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_empty_counter collectd.conf(5)]
-}}
+{|
+|-
+  ! Name
+  ! Empty Counter match
+|-
+  | '''Type:'''
+  | match
+|-
+  | '''Status:'''
+  | supported
+|-
+  | '''FirstVersion:'''
+  | [[Version 4.8|4.8]]
+|-
+  | '''Copyright:'''
+  | ''2009'' Florian octo Forster
+|-
+  | '''License:'''
+  | MIT License
+|-
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_empty_counter collectd.conf(5)]
+|-
+  ! [[Table of Matches|List of Matches]]
+  ! * [[Match:Empty Counter|Empty Counter]]
+* [[Match:Hashed|Hashed]]
+* [[Match:RegEx|RegEx]]
+* [[Match:TimeDiff|TimeDiff]]
+* [[Match:Value|Value]]
+|}
 == Description ==
 
 The '''Empty Counter match''' matches value lists, where at least one [[data source]] is of type <code>COUNTER</code> and the counter value of all counter data sources is zero. For instance, an ''if_octets'' value list will only be matched if both, ''rx'' and ''tx'' hold the value zero.

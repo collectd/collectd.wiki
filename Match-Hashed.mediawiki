@@ -1,11 +1,33 @@
-{{Infobox Match
-  | Name=Hashed
-  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.9|4.9]]
-  | Copyright=''2009'' Florian octo Forster
-  | License=GPLv2
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
-}}
+{|
+|-
+  ! Name
+  ! Hashed match
+|-
+  | '''Type:'''
+  | match
+|-
+  | '''Status:'''
+  | supported
+|-
+  | '''FirstVersion:'''
+  | [[Version 4.9|4.9]]
+|-
+  | '''Copyright:'''
+  | ''2009'' Florian octo Forster
+|-
+  | '''License:'''
+  | GPLv2
+|-
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
+|-
+  ! [[Table of Matches|List of Matches]]
+  ! * [[Match:Empty Counter|Empty Counter]]
+* [[Match:Hashed|Hashed]]
+* [[Match:RegEx|RegEx]]
+* [[Match:TimeDiff|TimeDiff]]
+* [[Match:Value|Value]]
+|}
 
 The '''Hashed match''' calculates a hash value of the host part of the [[identifier]] and uses it to assign values to disjoint groups.
 

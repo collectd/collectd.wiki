@@ -1,11 +1,33 @@
-{{Infobox Match
-  | Name=TimeDiff
-  | Status= <span style="color: #006000; background: #e0ffe0;">supported</span>
-  | FirstVersion=[[Version 4.6|4.6]]
-  | Copyright=''2008–2009'' Florian octo Forster
-  | License=GPLv2
-  | Manpage=[http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
-}}
+{|
+|-
+  ! Name
+  ! TimeDiff match
+|-
+  | '''Type:'''
+  | match
+|-
+  | '''Status:'''
+  | supported
+|-
+  | '''FirstVersion:'''
+  | [[Version 4.6|4.6]]
+|-
+  | '''Copyright:'''
+  | ''2008–2009'' Florian octo Forster
+|-
+  | '''License:'''
+  | GPLv2
+|-
+  | '''Manpage:'''
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
+|-
+  ! [[Table of Matches|List of Matches]]
+  ! * [[Match:Empty Counter|Empty Counter]]
+* [[Match:Hashed|Hashed]]
+* [[Match:RegEx|RegEx]]
+* [[Match:TimeDiff|TimeDiff]]
+* [[Match:Value|Value]]
+|}
 == Description ==
 
 The '''TimeDiff match''' compares the time of values against the time it considers to be “now” and matches those values where the times differ more than a given threshold. It is intended to be used on server instances to filter out values from machines with a wrong time setting. Since the timestamp in [[RRD|RRD file]]s must be ever increasing, inserting only one value with a timestamp far in the future causes big problems. The purpose of this match is to prevent exactly this problem.
