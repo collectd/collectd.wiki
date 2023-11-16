@@ -112,7 +112,7 @@ Released on ''Tuesday, October 23<sup>rd</sup> 2018''.
 * [[Plugin Tail|Tail plugin]]: Several regressions have been fixed. Thanks to ''Pavel Rochnyak''. #2535, #2587, #2611
 * [[Plugin turbostat|turbostat plugin]]: A potential segfault due to an incorrect *free()* has been fixed. Thanks to ''Ruben Kerkhof''. #2948
 * [[Plugin UUID|UUID plugin]]: Fix hostname setting. Thanks to ''Pavel Rochnyak''. #2723
-* [[Plugin virt|virt plugin]]: A segfault during error handling has been fixed. Thanks to ''Ruben Kerkhof''. {{Issue|2919]}
+* [[Plugin virt|virt plugin]]: A segfault during error handling has been fixed. Thanks to ''Ruben Kerkhof''. #2919
 * [[Plugin Write Kafka|Write Kafka plugin]]: A build failure due to a deprecated API call has been fixed. Thanks to ''Pavel Rochnyak''. #2607, #2628, #2640
 * [[Plugin Write Prometheus|Write Prometheus plugin]]: Fix <code>MHD_USE_INTERNAL_POLLING_THREAD</code> flag in newer libmicrohttpd. Thanks to ''Pavel Rochnyak''. #2849
 * [[Plugin Write Prometheus|Write Prometheus plugin]]: set <code>SO_REUSEADDRESS</code> on listening socket. Thanks to ''Pavel Rochnyak''. #2570, #2673

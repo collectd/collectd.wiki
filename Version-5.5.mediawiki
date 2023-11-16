@@ -111,7 +111,7 @@ Released on ''Wednesday, May 27<sup>th</sup> 2015''.
 * [[Plugin Write HTTP|Write HTTP plugin]]: Several TLS-related configuration options have been added. Thanks to ''Ingmar Runge''. #666
 * [[Plugin Write HTTP|Write HTTP plugin]]: The <code>LowSpeedLimit</code> and <code>Timeout</code> options allow to reset slow/stalled network connections. Thanks to ''loginator17'' and [[User:Mfournier|Marc Fournier]]. #752, #985
 * [[Plugin Write HTTP|Write HTTP plugin]]: The size of the payload posted to the HTTP server can now be controlled with the <code>BufferSize</code> option. Thanks to [[User:Octo|Florian Forster]]. #722
-* [[Plugin Write Kafka|Write Kafka plugin]]: This new plugin sends data to ''Apache Kafka'', a distributed messaging queue. Thanks to ''Pierre-Yves Ritschard'', ''ciomaire'', ''Vincent Bernat'', [[User:Mfournier|Marc Fournier]]. #670, #694, #794, #853, {{Issue|014}}
+* [[Plugin Write Kafka|Write Kafka plugin]]: This new plugin sends data to ''Apache Kafka'', a distributed messaging queue. Thanks to ''Pierre-Yves Ritschard'', ''ciomaire'', ''Vincent Bernat'', [[User:Mfournier|Marc Fournier]]. #670, #694, #794, #853, #914
 * [[Plugin Write Log|Write Log plugin]]: This new plugin dispatches collected values to the configured log destination(s). Thanks to ''Pierre-Yves Ritschard''. #886
 * [[Plugin Write Riemann|Write Riemann plugin]]: Extra meta strings are now added as attributes in notifications. Thanks to ''John-John Tedro''. #417
 * [[Plugin Write Riemann|Write Riemann plugin]]: Notification message are now sent to the Riemann server via the description field. Thanks to ''Adrian Miron''. #575
