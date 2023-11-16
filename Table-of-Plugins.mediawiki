@@ -182,7 +182,7 @@ Plugins currently available:
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dpdkstat collectd.conf(5)]
 | [[Version 5.7|5.7]]
 |-
-| [[Plugin DPDK_Telemetry|DPDK_Telemetry plugin]]
+| [[Plugin DPDK Telemetry|DPDK Telemetry plugin]]
 | Read
 |
 | [[Version 5.11|5.11]]
@@ -267,7 +267,7 @@ Plugins currently available:
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_infiniband collectd.conf(5)]
 | [[Version 5.12|5.12]]
 |-
-| [[Plugin Intel_PMU|Intel_PMU plugin]]
+| [[Plugin Intel PMU|Intel PMU plugin]]
 | Read
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_intel_pmu collectd.conf(5)]
 | [[Version 5.8|5.8]]
@@ -572,7 +572,7 @@ Plugins currently available:
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_protocols collectd.conf(5)]
 | [[Version 4.7|4.7]]
 |-
-| [[Plugin puppet_reports|puppet_reports plugin]]
+| [[Plugin puppet reports|puppet reports plugin]]
 | Read
 | n/a
 | n/a
@@ -677,7 +677,7 @@ Plugins currently available:
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail collectd.conf(5)]
 | [[Version 4.4|4.4]]
 |-
-| [[Plugin Tail_CSV|Tail_CSV plugin]]
+| [[Plugin Tail CSV|Tail CSV plugin]]
 | Read
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tail_csv collectd.conf(5)]
 | [[Version 5.3|5.3]]
@@ -782,7 +782,7 @@ Plugins currently available:
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_http collectd.conf(5)]
 | [[Version 4.8|4.8]]
 |-
-| [[Plugin Write_Influxdb_UDP|Write_Influxdb_UDP plugin]]
+| [[Plugin Write Influxdb UDP|Write Influxdb UDP plugin]]
 | Write
 | 
 | [[Version 5.11|5.11]]

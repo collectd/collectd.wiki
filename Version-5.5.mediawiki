@@ -99,7 +99,7 @@ Released on ''Wednesday, May 27<sup>th</sup> 2015''.
 * [[Plugin PowerDNS|PowerDNS plugin]]: The plugin was updated for stats from pdns 3.4.3. Thanks to ''Ruben Kerkhof''. #965
 * [[Plugin Processes|Processes plugin]]: A memory-usage related optimization for low-profile systems has been added. Thanks to [[User:Octo|Florian Forster]]. #652
 * [[Plugin Python|Python plugin]]: Support for Python3 has been improved, <code>ModulePath</code> is now prepended to <code>sys.path</code>, and the <code>get_dataset()</code> function has been added to the Python API. Thanks to ''Sven Trenkel'' and ''Patrick Browne''. #890, #751, #771
-* [[Plugin Redis|Redis]] and [[Plugin Write_Redis|Write_Redis]] plugins: The support library has been switched from ''credis'' to ''hiredis''. Thanks to ''Andrés J. Díaz'', ''Victor Seva'', [[User:Mfournier|Marc Fournier]], ''Johan Bergström'', ''Michael Spiegle'' and ''brianpkelly''. #296, #464, #475, #799, #1030
+* [[Plugin Redis|Redis]] and [[Plugin Write Redis|Write Redis]] plugins: The support library has been switched from ''credis'' to ''hiredis''. Thanks to ''Andrés J. Díaz'', ''Victor Seva'', [[User:Mfournier|Marc Fournier]], ''Johan Bergström'', ''Michael Spiegle'' and ''brianpkelly''. #296, #464, #475, #799, #1030
 * [[Plugin Redis|Redis plugin]]: Custom commands can now be used to fetch values stored in Redis. Thanks to ''Pierre-Yves Ritschard''. #816
 * [[Plugin Redis|Redis plugin]]: Support for passwords up to 512 characters long has been added. Thanks to ''Jeremy Katz''. #532
 * [[Plugin Sensors|Sensors plugin]]: Support for lm_sensors' ''power'' sensors has been added. Thanks to ''Jan Kundrát''. #571

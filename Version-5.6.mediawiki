@@ -35,7 +35,7 @@ Released on ''Sunday, September 11<sup>th</sup> 2016''.
 * ''collectd:'' The <code>-T</code> command line switch now reports more errors. Thanks to ''Corey Kosak''. #1642
 * ''collectd:'' The max size of value list elements (<code>DATA_MAX_NAME_LEN</code>) has been doubled and is now configurable at build time. Thanks to ''Amy Lin'', [[User:Octo|Florian Forster]] and ''Radu Brumariu''. #1120
 * ''Set target:'' The <code>MetaData</code> option has been added. Thanks to ''Yves Mettier'' and ''Kevin Bowling''. #1106, #1656, #1913
-* [[Plugin AMQP|AMQP plugin]], [[Plugin Write_HTTP|Write_HTTP plugin]], [[Plugin Write_Kafka|Write_Kafka plugin]]: Support for libyajl < 2 has been added. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin AMQP|AMQP plugin]], [[Plugin Write HTTP|Write HTTP plugin]], [[Plugin Write Kafka|Write Kafka plugin]]: Support for libyajl < 2 has been added. Thanks to [[User:Octo|Florian Forster]].
 * [[Plugin APC UPS|APC UPS plugin]]: Parsing of end markers has been fixed. Thanks to [[User:Octo|Florian Forster]] #617
 * [[Plugin APC UPS|APC UPS plugin]]: The <code>PersistentConnection</code> option has been added. Thanks to [[User:Octo|Florian Forster]] #617
 * [[Plugin Ceph|Ceph plugin]], [[Plugin DNS|DNS plugin]], [[Plugin Exec|Exec plugin]], [[Plugin IPTables|IPTables plugin]], [[Plugin Ping|Ping plugin]], [[Plugin turbostat|turbostat plugin]]: When running unprivileged, these plugins will now warn about insuffiscient permissions or ''capabilities(7)''. Thanks to [[User:Mfournier|Marc Fournier]]. #1530

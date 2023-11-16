@@ -43,7 +43,7 @@
 * [[Plugin cURL|cURL]], [[Plugin cURL-XML|cURL-XML]] plugins: Option <code>Interval</code> has been added. Thanks to ''Pavel Rochnyak''. #2847
 * [[Plugin Disk|Disk plugin]]: Report number of in progress disk IO requests on FreeBSD. Thanks to ''Nathan Huff''. #2878
 * [[Plugin Exec|Exec plugin]]: Dynamic allocation of grname buffer has been added. Thanks to ''sreedi'', ''Florian Forster''. #2937
-* [[Plugin GPU_Nvidia|GPU_Nvidia plugin]]: New plugin to collect NVIDIA GPU stats. Thanks to ''Evgeny Naumov''. #2923
+* [[Plugin GPU Nvidia|GPU Nvidia plugin]]: New plugin to collect NVIDIA GPU stats. Thanks to ''Evgeny Naumov''. #2923
 * [[Plugin gRPC|gRPC plugin]]: The <code>VerifyPeer</code> option for servers has been added. Thanks to ''Florian Forster''. #2593
 * [[Plugin Intel RDT|Intel RDT plugin]]: Support for groups of PIDs has been added. Thanks to ''Wojciech Andralojc'', ''Mateusz Starzyk'', ''Michal Aleksinski''. #2891
 * [[Plugin IPMI|IPMI plugin]]: Config options <code>SELSensor</code> and <code>SELIgnoreSelected</code> have been added. Thanks to ''Mariusz Szafranski''. #2796
@@ -161,7 +161,7 @@
 * collectd: Recover setlocale() call in src/daemon/collectd.c do_init(). Thanks to ''Pavel Rochnyak''. #3214, #3181
 * collectd: Add snprintf wrapper for GCC 8.2/3. Thanks to ''zebity''. #3153,  #2895, #3038
 * collectd: Fix bug that leads to CPPFLAGS gets overridden with CFLAGS when libxmms is enabled. Thanks to ''Dagobert Michelsen''. #3207
-* [[Plugin Write_Riemann|Write_Riemann plugin]]: Copy MetaData to Riemann events in write_riemann. Thanks to ''Romain Tartière''. #3158
+* [[Plugin Write Riemann|Write Riemann plugin]]: Copy MetaData to Riemann events in write_riemann. Thanks to ''Romain Tartière''. #3158
 * [[Plugin virt|virt plugin]]: Fix memory leak with libvirt MetadataXPath enabled. Thanks to ''Pavel Rochnyak''. #3225, #3230
 
 === Release 5.9.2 ===

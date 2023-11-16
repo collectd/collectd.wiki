@@ -1,4 +1,4 @@
-This page contains some example configurations for the [[Plugin Intel_PMU|Intel_PMU plugin]]. This page is meant as a cookbook, so if you have a configuration for an aspect not handled here or a daemon not present, please feel free to add anything that's useful for you.
+This page contains some example configurations for the [[Plugin Intel PMU|Intel PMU plugin]]. This page is meant as a cookbook, so if you have a configuration for an aspect not handled here or a daemon not present, please feel free to add anything that's useful for you.
 
 == Collect only HWCacheEvents ==
  <Plugin intel_pmu>
@@ -34,4 +34,4 @@ A single value or comma separated list of values should be used for <code>HWSpec
 
 == See also ==
 * [https://wiki.opnfv.org/display/fastpath/PMU Intel PMU plugin high level design document]
-* [[Plugin Intel_PMU|Intel_PMU plugin]]
+* [[Plugin Intel PMU|Intel PMU plugin]]

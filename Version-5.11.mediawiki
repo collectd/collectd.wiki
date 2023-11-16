@@ -32,8 +32,8 @@
 * [[Plugin DF|DF plugin]]: LogOnce option has been added. Thanks to ''themylogin''. #2910
 * [[Plugin DPDK Telemetry|DPDK Telemetry plugin]]: New plugin to fetch DPDK metrics (with intent to replace dpdk_stat) has been added. Thanks to ''Reshma Pattan''. #3273
 * [[Plugin Disk|Disk plugin]]: A native (sysctl-based) implementation for NetBSD has been added. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. #3379, #3334
-* [[Plugin GPU_Nvidia‏‎|GPU_Nvidia‏‎ plugin]]: Configurable plugin instance by GPU name and/or GPU index has been added. Thanks to ''Robert Dietrich''. #3264
-* [[Plugin Intel_PMU|Intel_PMU plugin]]: Support for uncore multi pmu has been added. Thanks to ''Kamil Wiatrowski''. #3388
+* [[Plugin GPU Nvidia‏‎|GPU Nvidia‏‎ plugin]]: Configurable plugin instance by GPU name and/or GPU index has been added. Thanks to ''Robert Dietrich''. #3264
+* [[Plugin Intel PMU|Intel PMU plugin]]: Support for uncore multi pmu has been added. Thanks to ''Kamil Wiatrowski''. #3388
 * [[Plugin Ipstats|Ipstats plugin]]: New plugin to count incoming, outgoing, forwarded packets on FreeBSD has been added. Thanks to ''Marco van Tol''. #3187
 * [[Plugin Java|Java plugin]]: Support boolean input has been added. Thanks to ''Caden''. #3044
 * [[Plugin Logparser|Logparser plugin]]: New plugin for filtering and parsing log messages has been added. Thanks to ''Kamil Wiatrowski'', ''Krzysztof Matczak'', ''Marcin Możejko'', ''Adrian Boczkowski'', ''Radosław Jabłonski''. #3045
@@ -43,10 +43,10 @@
 * [[Plugin Redfish|Redfish plugin]]: New read plugin to collect out-of-band sensor data from Redfish endpoints has been added. Thanks to ''Marcin Możejko'', ''Adrian Boczkowski'', ''Michal Kobyliński'', ''Krzysztof Kepka'', ''Man Singh'', ''Zoltan Szabo''. #2926
 * [[Plugin Slurm|Slurm plugin]]: The new SLURM plugin gathers metrics from the SLURM workload manager has been added. Thanks to ''Pablo Llopis''. #3037
 * [[Plugin SNMP|SNMP plugin]]: Support for SNMP bulk transfer has been added. Thanks to ''Benoit Plessis''. #3269
-* [[Plugin Tail_CSV|Tail_CSV plugin]]: FieldSeparator option has been added. Thanks to ''Dheeraj Gupta''. #3394
+* [[Plugin Tail CSV|Tail CSV plugin]]: FieldSeparator option has been added. Thanks to ''Dheeraj Gupta''. #3394
 * [[Plugin UBI|UBI plugin]]: The new "ubifs" plugin reports block state for flash memory devices with UBIFS filesystem has been added. Thanks to ''Pierre Lebleu''. #3204
-* [[Plugin Write_HTTP|Write_HTTP plugin]]: Ability to configure cURL statistics has been added. Thanks to ''Nelson''. #3265
-* [[Plugin Write_Influxdb_UDP|Write_Influxdb_UDP plugin]]: New plugin to send values to InfluxDB using line protocol via udp has been added. Thanks to ''Carlos Peón Costa''. #3162
+* [[Plugin Write HTTP|Write HTTP plugin]]: Ability to configure cURL statistics has been added. Thanks to ''Nelson''. #3265
+* [[Plugin Write Influxdb UDP|Write Influxdb UDP plugin]]: New plugin to send values to InfluxDB using line protocol via udp has been added. Thanks to ''Carlos Peón Costa''. #3162
 * [[Plugin Zookeeper|Zookeeper plugin]]: 'quorum' stat has been added. Thanks to ''Chris Brown''. #2991
 
 ==== Removed support ====
@@ -77,14 +77,14 @@
 * [[Plugin Exec|Exec plugin]]: Select has been replaced with poll to allow more then 1024 open file descriptors. Thanks to ''Kamil Wiatrowski''. #3363
 * [[Plugin Exec|Exec plugin]]: A race condition when setting environment variables has been fixed. Thanks to ''Michael Kaufmann''. #3138
 * [[Plugin Exec|Exec plugin]]: Memory reclamation at plugin shutdown has been fixed. Thanks to ''Yousong Zhou''. #3310
-* [[Plugin GPU_Nvidia|GPU_Nvidia plugin]]: Build issues has been fixed. Thanks to ''Ruben Kerkhof''. #3393
+* [[Plugin GPU Nvidia|GPU Nvidia plugin]]: Build issues has been fixed. Thanks to ''Ruben Kerkhof''. #3393
 * [[Plugin Interface|Interface plugin]]: Reorder so that Linux-specific code is actually executed. Thanks to ''Dagobert Michelsen''. #3378
 * [[Plugin NFS|NFS plugin]]: Condition on existence of libkstat has been fixed. Thanks to ''Dagobert Michelsen''. #3382
 * [[Plugin Network|Network plugin]]: Memory leak has been fixed. Thanks to ''Ryan McCabe''. #3352
 * [[Plugin Network|Network plugin]]: Data race accessing sending_sockets has been fixed. Thanks to ''Yousong Zhou''. #3310
 * [[Plugin Processes|Processes plugin]]: Number of running processes has been fixed. Thanks to ''Bart De Vos''. #3243
 * [[Plugin turbostat|turbostat plugin]]: Parsing warnings has been fixed. Thanks to ''Ryan McCabe''. #3340
-* [[Plugin Write_Riemann|Write_Riemann plugin]]: Memory leak has been fixed. Thanks to ''Fabien Wernli''. #3351
-* [[Plugin Write_Stackdriver|Write_Stackdriver plugin]]: NaN value handing with gauge metrics has been fixed. Thanks to ''Jaroslaw Przybylowicz''. #3226
+* [[Plugin Write Riemann|Write Riemann plugin]]: Memory leak has been fixed. Thanks to ''Fabien Wernli''. #3351
+* [[Plugin Write Stackdriver|Write Stackdriver plugin]]: NaN value handing with gauge metrics has been fixed. Thanks to ''Jaroslaw Przybylowicz''. #3226
 
 [[Category:Version 5.11]]

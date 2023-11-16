@@ -112,8 +112,8 @@ Changes up to <code>967685af</code>.
 * [[Plugin DBI|DBI plugin]]: A warning mentioning the snmp plugin has been corrected. Thanks to ''Vincent Bernat''.
 * [[Plugin Network|Network plugin]]: Setting the <code>TimeToLive</code> option has been made more reliable. Thanks to ''Tim Laszlo''. #654
 * [[Plugin OpenVPN|OpenVPN plugin]]: Avoid reporting errors when no client are connected. Thanks to [[User:Octo|Florian Forster]]. #731
-* [[Plugin Notify_Email|Notify_Email plugin]]: The plugin isn't linked against libdl at build time anymore. Thanks to [[User:Mfournier|Marc Fournier]].
-* [[Plugin ZFS_ARC|ZFS_ARC plugin]]: Avoid reporting errors about missing values on Solaris 10. Thanks to ''Jan Andres''. #919
+* [[Plugin Notify Email|Notify Email plugin]]: The plugin isn't linked against libdl at build time anymore. Thanks to [[User:Mfournier|Marc Fournier]].
+* [[Plugin ZFS ARC|ZFS ARC plugin]]: Avoid reporting errors about missing values on Solaris 10. Thanks to ''Jan Andres''. #919
 
 
 [[Category:Version 5.3]]

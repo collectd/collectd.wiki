@@ -24,7 +24,7 @@ This version is currently supported.
 * ''collectd:'' The core daemon is now completely licensed under the ''MIT license''.
 * ''collectd:'' Added daemon option to avoid making BaseDir. Thanks to ''Nathaniel Wesley Filardo'' and [[User:Octo|Florian Forster]]. #2422
 * ''collectd:'' Global variables have been moved to their own module to make porting ''collectd'' easier. Thanks to ''Sean Campbell''. #2467
-* ''collectd'' as well as [[Plugin Apache|Apache]], [[Plugin memcached|memcached]], [[Plugin OpenLDAP|OpenLDAP]], [[Plugin Perl|Perl]], [[Plugin RouterOS|RouterOS]], [[Plugin SNMP|SNMP]], [[Plugin Tail_CSV|Tail-CSV]] plugins: Free userdata for <code>plugin_register_complex_read()</code>. Thanks to ''Pavel Rochnyack''. #2349
+* ''collectd'' as well as [[Plugin Apache|Apache]], [[Plugin memcached|memcached]], [[Plugin OpenLDAP|OpenLDAP]], [[Plugin Perl|Perl]], [[Plugin RouterOS|RouterOS]], [[Plugin SNMP|SNMP]], [[Plugin Tail CSV|Tail-CSV]] plugins: Free userdata for <code>plugin_register_complex_read()</code>. Thanks to ''Pavel Rochnyack''. #2349
 * ''Collectd'' client library: Added parsing and server code. Thanks to [[User:Octo|Florian Forster]]. #2258
 * ''Build system:'' Dependency on ''libltdl'' has been removed, support for libtool&nbsp;1 has been dropped. Thanks to ''Ruben Kerkhof''. #1898
 * ''Build system:'' The build system has been switched to non-recursive make. Thanks to ''Ruben Kerkhof''. #2085
@@ -32,7 +32,7 @@ This version is currently supported.
 * [[Plugin Chrony|Chrony plugin]]: Several issues found when working with a stratum-1 server have been fixed. Thanks to ''Miroslav Lichvar''. #2190
 * [[Plugin Ceph|Ceph plugin]]: Support for the Ceph version "Luminous" has been added. Thanks to ''Aleksei Zakharov''. #2464
 * [[Plugin CPU|CPU plugin]] : Linux-specific "guest" states have been added. Thanks to ''Xavier G''. #2439
-* [[Plugin cURL|cURL plugin]], [[Plugin cURL-JSON|cURL-JSON]], [[Plugin cURL-XML|cURL-XML]], [[Plugin DBI|DBI]], [[Plugin FileCount|FileCount]], [[Plugin memcachec|memcachec]], [[Plugin Oracle|Oracle]], [[Plugin PostgreSQL|PostgreSQL]], [[Plugin Table|Table]], [[Plugin Tail|Tail]], [[Plugin Tail_CSV|Tail CSV]] plugins: The ability to configure the <code>plugin</code> field of generated metrics has been added. Thanks to ''Pavel Rochnyack''. #1944, #1681, #1558
+* [[Plugin cURL|cURL plugin]], [[Plugin cURL-JSON|cURL-JSON]], [[Plugin cURL-XML|cURL-XML]], [[Plugin DBI|DBI]], [[Plugin FileCount|FileCount]], [[Plugin memcachec|memcachec]], [[Plugin Oracle|Oracle]], [[Plugin PostgreSQL|PostgreSQL]], [[Plugin Table|Table]], [[Plugin Tail|Tail]], [[Plugin Tail CSV|Tail CSV]] plugins: The ability to configure the <code>plugin</code> field of generated metrics has been added. Thanks to ''Pavel Rochnyack''. #1944, #1681, #1558
 * [[Plugin cURL-JSON|cURL-JSON plugin]]: Parsing of arrays has been fixed. Thanks to [[User:Octo|Florian Forster]]. #2281
 * [[Plugin DPDKEvents|DPDKEvents plugin]]: This new plugin reports link status and keep alive events. Thanks to [[User:MaryamTahhan|Maryam Tahhan]], ''Harry van Haaren'', ''Serhiy Pshyk'', ''Kim-Marie Jones'', ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. #2157, #2348, #2400, #2405, #2417
 * [[Plugin DPDKStat|DPDKStat plugin]]: The plugin has been refactored to make DPDK related utility functions reusable. Thanks to ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. #2130, #2348, #2400, #2405, #2417
