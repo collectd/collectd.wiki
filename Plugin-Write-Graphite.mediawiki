@@ -70,7 +70,7 @@ Data is sent as one metric per line, where each [[data source]] is on its own li
 == See also ==
 
 * [http://graphite.wikidot.com/ Graphite website]
-* Initial development project: {{Github | user=jssjr | repository=collectd-write_graphite}}
+* Initial development project: <code>[http://github.com/jssjr/collectd-write_graphite jssjr/collectd-write_graphite]</code>
 * [https://ssc-serv.com/graphite.shtml Graphite plugin] of [[SSC Serv]], a ''Windows'' service using a compatible naming schema.
 
 {{DEFAULTSORT:Write graphite}}

@@ -25,7 +25,7 @@
 |-
   ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The ''Carbon'' plugin writes data collected by ''collectd'' to Carbon, [http://graphite.wikidot.com/start Graphite]'s storage API. It can be found at {{Github|indygreg|collectd-carbon}}
+The ''Carbon'' plugin writes data collected by ''collectd'' to Carbon, [http://graphite.wikidot.com/start Graphite]'s storage API. It can be found at <code>[http://github.com/indygreg/collectd-carbon indygreg/collectd-carbon]</code>
 
 In essence, this is an alternative writer to RRD. Graphite's web UI has very compelling features, such as interactive graphs and dynamic functions.
 

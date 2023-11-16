@@ -27,7 +27,7 @@
 |}
 The '''MongoDB plugin''' connects to ''MongoDB'', a schema-less "NoSQL" database, and queries statistics about connections, operations, indexes, memory and so on.
 
-This plugin is in development. The code currently lives at {{Github|user=octo|repository=collectd|branch=rc/mongodb}} on ''Github''.
+This plugin is in development. The code currently lives at <code>[http://github.com/octo/collectd/commits/rc/mongodb octo/collectd/rc/mongodb]</code> on ''Github''.
 
 == Synopsis ==
 

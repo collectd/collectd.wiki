@@ -79,7 +79,7 @@ Configure the [[Plugin Exec|Exec plugin]]:
 == See also ==
 
 * http://code.google.com/p/redis/<br />Homepage of ''Redis''
-* [[Plugin Python|Python plugin]] based implementation at {{Github | user=powdahound | repository=redis-collectd-plugin}}.
+* [[Plugin Python|Python plugin]] based implementation at <code>[http://github.com/powdahound/redis-collectd-plugin powdahound/redis-collectd-plugin]</code>.
 * C-based implementation at [[Plugin Redis]].
 
 [[Category:Exec Plugins]]

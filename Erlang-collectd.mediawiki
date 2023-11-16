@@ -2,7 +2,7 @@
 
 == External links ==
 
-* {{Github | user=astro | repository=erlang-collectd}}
-* {{Github | user=cstar | repository=erlang-collectd}}
+* <code>[http://github.com/astro/erlang-collectd astro/erlang-collectd]</code>
+* <code>[http://github.com/cstar/erlang-collectd cstar/erlang-collectd]</code>
 
 [[Category:Development]]

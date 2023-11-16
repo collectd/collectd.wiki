@@ -10,7 +10,7 @@ The following features have been implemented and will be released with the next 
 
 === [[Plugin Varnish|Varnish plugin]] ===
 
-''Jérôme Renard'' has implemented a plugin which reads statistics from ''Varnish'', a caching proxy server for web applications. His code is available from {{Github | user=jeromer}}. —[[User:Octo|octo]] 11:17, 9 June 2010 (UTC)
+''Jérôme Renard'' has implemented a plugin which reads statistics from ''Varnish'', a caching proxy server for web applications. His code is available from <code>[http://github.com/jeromer/collectd jeromer/collectd]</code>. —[[User:Octo|octo]] 11:17, 9 June 2010 (UTC)
 
 === [[Plugin Redis|Redis plugin]] ===
 
@@ -26,7 +26,7 @@ A plugin for writing ''collectd'' data to a Redis database was written by ''[[Us
 * Available in [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] since August&nbsp;25. —[[User:Octo|octo]] 00:11, 4 November 2010 (UTC)
 
 === [[Plugin AMQP|AMQP plugin]] ===
-:→ {{Github | user=spahl | repository=collectd | branch=amqp}}, http://github.com/spahl/collectd/commits/amqp
+:→ <code>[http://github.com/spahl/collectd/commits/amqp spahl/collectd/amqp]</code>, http://github.com/spahl/collectd/commits/amqp
 
 ''Sebastien Pahl'' has written a write plugin which sends values via the [http://www.amqp.org/ ''Advanced Message Queuing Protocol''] (AMQP). It is using ''librabbitmq'' to do so. The code is available from the [http://github.com/spahl/collectd/commits/amqp amqp branch] on ''github''.
 
@@ -75,7 +75,7 @@ Write a library for the binary network protocol, so that external applications h
 * Sending encrypted packages is now possible, too. —[[User:Octo|octo]] 13:37, 19 August 2010 (UTC)
 
 === [[Plugin FreeSWITCH|FreeSWITCH]] plugin ===
-:''See also:'' {{Github|user=ldr|repository=collectd-freeswitch}}
+:''See also:'' <code>[http://github.com/ldr/collectd-freeswitch ldr/collectd-freeswitch]</code>
 
 Plugin which connects to FreeSWITCH, a free IP-telephony software, issues commands periodically and parses the returned output. The plugin was originally written by ''Leon de Rooij'' and is currently available from [https://github.com/collectd/collectd/tree/ldr/freeswitch the <code>ldr/freeswitch</code> branch].
 
@@ -107,15 +107,15 @@ The [[Plugin UnixSock|UnixSock plugin]] is limited to UNIX domain sockets. It'd 
 
 ''Manuel Luis Sanmartín Rozada'' has sent patches for a ''workload partitioning'' (WPAR) plugin for AIX to the [[mailing list]] on ''July 20th''. —[[User:Octo|octo]] 13:40, 4 August 2010 (UTC)
 
-The patches are now available from the {{Github|user=octo|repository=collectd|branch=ms/wpar}} branch on ''Github''. —[[User:Octo|octo]] 14:02, 4 August 2010 (UTC)
+The patches are now available from the <code>[http://github.com/octo/collectd/commits/ms/wpar octo/collectd/ms/wpar]</code> branch on ''Github''. —[[User:Octo|octo]] 14:02, 4 August 2010 (UTC)
 
 === [[Plugin MongoDB|MongoDB plugin]] ===
 
-There's a ''MongoDB plugin'' by ''Ryan Cox'' available from {{Github|user=ryancox|repository=collectd}}. The changes have since been rebased to the {{Github | user=octo | repository=collectd | branch=rc/mongodb}} branch on ''Github''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
+There's a ''MongoDB plugin'' by ''Ryan Cox'' available from <code>[http://github.com/ryancox/collectd ryancox/collectd]</code>. The changes have since been rebased to the <code>[http://github.com/octo/collectd/commits/rc/mongodb octo/collectd/rc/mongodb]</code> branch on ''Github''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
 
 === [[Plugin Write MongoDB|Write MongoDB plugin]] ===
 
-A write plugin for ''MongoDB'' has been developed by ''Akkarit Sangpetch''. The current version is available from the {{Github | user=octo | branch=as/mongodb}} branch on ''Gibhub''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
+A write plugin for ''MongoDB'' has been developed by ''Akkarit Sangpetch''. The current version is available from the <code>[http://github.com/octo/collectd/commits/as/mongodb octo/collectd/as/mongodb]</code> branch on ''Gibhub''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
 
 === [[Plugin ZeroMQ|ZeroMQ plugin]] ===
 
@@ -123,7 +123,7 @@ A write plugin for ''MongoDB'' has been developed by ''Akkarit Sangpetch''. The 
 
 === [[Plugin Lua|Lua plugin]] ===
 
-''Julien Ammous'' started writing a plugin which will eventually allow users to write plugins in the scripting language ''Lua''. The code is available from [https://github.com/collectd/collectd/tree/ja/lua the <code>ja/lua</code> branch] and {{Github| user=schmurfy | repository=collectd | branch=lua}}. —[[User:Octo|octo]] 08:02, 26 November 2010 (UTC)
+''Julien Ammous'' started writing a plugin which will eventually allow users to write plugins in the scripting language ''Lua''. The code is available from [https://github.com/collectd/collectd/tree/ja/lua the <code>ja/lua</code> branch] and <code>[http://github.com/schmurfy/collectd/commits/lua schmurfy/collectd/lua]</code>. —[[User:Octo|octo]] 08:02, 26 November 2010 (UTC)
 
 === [[Plugin Modbus|Modbus plugin]] ===
 
@@ -143,7 +143,7 @@ It might make (some) sense to implement a gearman worker plugin which receives N
 
 === [[Plugin LXC|LXC plugin]] ===
 
-''François-Xavier Bourlet'' is working on a [http://lxc.sourceforge.net/ ''LXC''] plugin. LXC is a linux-specific containers implementation (à la OpenVZ) based on kernel cgroups and namespaces. The code is available from {{Github | user=dotcloud | repository=collectd}} on ''Github''.
+''François-Xavier Bourlet'' is working on a [http://lxc.sourceforge.net/ ''LXC''] plugin. LXC is a linux-specific containers implementation (à la OpenVZ) based on kernel cgroups and namespaces. The code is available from <code>[http://github.com/dotcloud/collectd dotcloud/collectd]</code> on ''Github''.
 
 ----
 
