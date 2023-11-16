@@ -2,7 +2,7 @@ Since ''version 5.*'' is a different ''major version'' than ''version 4.*'', som
 
 == Upgrade strategy ==
 
-If you use ''collectd'' in a client / server setup, we recommend to upgrade the server instance(s) first. This allows you to use the [[Target:v5 upgrade|v5 upgrade target]] which transforms data sent by v4 clients to the new v5 layout. Once the server is running v5 and the ''v5&nbsp;upgrade target'' you can easily upgrade the clients one by one.
+If you use ''collectd'' in a client / server setup, we recommend to upgrade the server instance(s) first. This allows you to use the [[Target v5 upgrade|v5 upgrade target]] which transforms data sent by v4 clients to the new v5 layout. Once the server is running v5 and the ''v5&nbsp;upgrade target'' you can easily upgrade the clients one by one.
 
 This step-by-step migration suggestion assumes you have one or more dedicated ''collectd'' servers writing [[RRD]] files. The objective is to upgrade the servers and minimizing the resulting gap in the collected data.
 * If you have only ''one server'':
@@ -12,7 +12,7 @@ This step-by-step migration suggestion assumes you have one or more dedicated ''
 * On this separate server:
 ** Install the v5 daemon.
 ** Adapt the configuration for plugins collecting data locally. Usually this is fairly easy on central ''collectd'' servers.
-** Configure the [[Target:v5 upgrade|v5 upgrade target]]. Usually this is as simple as adding the following block to your ''collectd'' configuration:
+** Configure the [[Target v5 upgrade|v5 upgrade target]]. Usually this is as simple as adding the following block to your ''collectd'' configuration:
  LoadPlugin target_v5upgrade
  PreCacheChain "PreCache"
  <Chain "PreCache">

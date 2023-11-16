@@ -23,15 +23,15 @@
 |-
   ! [[Table of Targets|List of Targets]]
   ! '''Plugins:'''
-* [[Target:Notification|Notification]]
-* [[Target:Replace|Replace]]
-* [[Target:Scale|Scale]]
-* [[Target:Set|Set]]
+* [[Target Notification|Notification]]
+* [[Target Replace|Replace]]
+* [[Target Scale|Scale]]
+* [[Target Set|Set]]
 '''Built-in:'''
 * Jump
 * Return
 * Stop
-* [[Target:Write|Write]]
+* [[Target Write|Write]]
 |}
 The '''Write target''' is a built-in target of ''collectd's'' [[Chains|filter subsystem]]. It is used to send [[value list]]s to one or all write plugins, for example the [[Plugin RRDtool|RRDtool plugin]].
 

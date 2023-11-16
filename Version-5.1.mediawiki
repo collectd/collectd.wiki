@@ -43,4 +43,4 @@ Released on ''Monday, April 2, 2012''.
 * [[Plugin Write MongoDB|Write MongoDB plugin]]: The new "write_mongodb" plugin writes value lists to ''MongoDB'', a shema-less database. Thanks to ''Akkarit Sangpetch'' and ''Chris Lundquist'' for their work.
 * [[Plugin Write Graphite|Write Graphite plugin]]: The new "write_graphite" plugin writes value lists to Carbon, the storage layer of the Graphite time-series database. Thanks to ''Scott Sanders'' and [[User:Pyr|Pierre-Yves Ritschard]] for their work.
 * [[Plugin ZFS ARC|ZFS ARC plugin]]: Several new statistics have been added. Thanks to ''Aurelien Rougemont'' for his patches.
-* [[Target:Scale|Scale target]]: Support for scaling specific [[data source]]s only has been added. Thanks to ''Gerrie Roos'' for his patch.
+* [[Target Scale|Scale target]]: Support for scaling specific [[data source]]s only has been added. Thanks to ''Gerrie Roos'' for his patch.

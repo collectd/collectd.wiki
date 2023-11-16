@@ -17,7 +17,7 @@
 
 Import of the implemented features list on the [[roadmap]] at the time of the feature freeze.
 
-=== [[Target:Scale|Scale target]] ===
+=== [[Target Scale|Scale target]] ===
 
 The ''Scale target'' can be used to modify the values being handled by ''collectd''. Currently you can multiply the values by a constant (hence the name “scale”) and add an offset. This works not only for <code>GAUGE</code> but for all [[data source]] types.
 
@@ -92,7 +92,7 @@ Will be released on ''Monday, December 21, 2009''.
 * [[Plugin RouterOS|RouterOS plugin]]: The new [[Plugin RouterOS|RouterOS plugin]] queries interface and wireless registration statistics from RouterOS.
 * ''Various plugins:'' AIX support has been added to the cpu, disk, interface, load, memory, processes, and [[Plugin Swap|Swap plugin]]s. Thanks to ''Manuel Sanmartin'' for his patches.
 * [[Match Hashed|Hashed match]]: This match for simple load balancing and redundant storage has been added.
-* [[Target:Scale|Scale target]]: This target to scale (multiply) values by an arbitrary value has been added.
+* [[Target Scale|Scale target]]: This target to scale (multiply) values by an arbitrary value has been added.
 
 === Release 4.9.1 ===
 

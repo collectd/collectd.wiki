@@ -37,7 +37,7 @@ You can configure multiple <code>Node</code> blocks to send data to multiple ins
    # ...
  </Node>
 
-you can write to this instance only using the block syntax of the [[Target:Write|Write target]]:
+you can write to this instance only using the block syntax of the [[Target Write|Write target]]:
 
  <Target "write">
    Plugin "write_riemann/foobar"

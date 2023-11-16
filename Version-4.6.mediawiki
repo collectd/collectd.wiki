@@ -24,9 +24,9 @@ Released on ''Monday, February 16, 2009''.
 * [[Match RegEx|RegEx match]]: Match values by their identifies using regular expressions.
 * [[Match TimeDiff|TimeDiff match]]: Match for values with an invalid timestamp.
 * [[Match Value|Value match]]: Select values by their data sources' values.
-* [[Target:Notification|Notification target]]: Create and dispatch a notification.
-* [[Target:Replace|Replace target]]: Replace parts of an identifier using regular expressions.
-* [[Target:Set|Set target]]: Set (overwrite) entire parts of an identifier.
+* [[Target Notification|Notification target]]: Create and dispatch a notification.
+* [[Target Replace|Replace target]]: Replace parts of an identifier using regular expressions.
+* [[Target Set|Set target]]: Set (overwrite) entire parts of an identifier.
 * [[Plugin BIND|BIND plugin]]: This new plugin uses the new HTTP/XML interface to BIND statistics, allowing very detailed name server statistics. Thanks to Bruno Prémont for this plugin.
 * [[Plugin CPU|CPU plugin]]: Report `interrupt' separately when using sysctlbyname(3) (used under *BSD). Support for sysctl(3), for example for native OpenBSD support, has been added. Thanks to Simon Kuhnle for the patch.
 * [[Plugin CSV|CSV plugin]]: Make it possible to write values to STDOUT instead of files. This is meant for testing purposes mostly. The output written to STDOUT is compatible with the exec plugin. Thanks to Doug MacEachern for the patch.

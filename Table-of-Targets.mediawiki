@@ -6,19 +6,19 @@ Targets currently available:
 ! Manpage
 ! Available since
 |-
-| [[Target:Notification|Notification]]
+| [[Target Notification|Notification]]
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_notification collectd.conf(5)]
 | 4.6
 |-
-| [[Target:Replace|Replace]]
+| [[Target Replace|Replace]]
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_replace collectd.conf(5)]
 | 4.6
 |-
-| [[Target:Scale|Scale]]
+| [[Target Scale|Scale]]
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_scale collectd.conf(5)]
 | 4.9
 |-
-| [[Target:Set|Set]]
+| [[Target Set|Set]]
 | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_set collectd.conf(5)]
 | 4.6
 |-

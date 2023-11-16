@@ -23,15 +23,15 @@
 |-
   ! [[Table of Targets|List of Targets]]
   ! '''Plugins:'''
-* [[Target:Notification|Notification]]
-* [[Target:Replace|Replace]]
-* [[Target:Scale|Scale]]
-* [[Target:Set|Set]]
+* [[Target Notification|Notification]]
+* [[Target Replace|Replace]]
+* [[Target Scale|Scale]]
+* [[Target Set|Set]]
 '''Built-in:'''
 * Jump
 * Return
 * Stop
-* [[Target:Write|Write]]
+* [[Target Write|Write]]
 |}
 == Description ==
 

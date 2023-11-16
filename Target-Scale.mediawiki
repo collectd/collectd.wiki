@@ -23,15 +23,15 @@
 |-
   ! [[Table of Targets|List of Targets]]
   ! '''Plugins:'''
-* [[Target:Notification|Notification]]
-* [[Target:Replace|Replace]]
-* [[Target:Scale|Scale]]
-* [[Target:Set|Set]]
+* [[Target Notification|Notification]]
+* [[Target Replace|Replace]]
+* [[Target Scale|Scale]]
+* [[Target Set|Set]]
 '''Built-in:'''
 * Jump
 * Return
 * Stop
-* [[Target:Write|Write]]
+* [[Target Write|Write]]
 |}
 The '''Scale target''' can be used to modify the values being handled by ''collectd''. Currently you can multiply the values by a constant (hence the name “scale”) and add an offset. This works not only for <code>GAUGE</code> but for all [[data source]] types.
 

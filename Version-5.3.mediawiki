@@ -83,7 +83,7 @@ Released on ''Thursday, February 26<sup>th</sup> 2015''.
 * [[Plugin Python|Python plugin]]: Don't create empty meta_data_t objects. Thanks to [[User:Octo|Florian Forster]]. #716
 * [[Plugin Python|Python plugin]]: Fix Py list length check in <code>cpy_build_meta()</code>. Thanks to ''Yoga Ramalingam''.
 * [[Plugin Python|Python plugin]]: The <code>interval</code> member was fixed to export seconds as a double. Thanks to ''Justin Burnham''.
-* [[Target:Replace|Replace]] and [[Target:Set|Set]] targets: Fix error message. Thanks to [[User:Mfournier|Marc Fournier]]. #448
+* [[Target Replace|Replace]] and [[Target Set|Set]] targets: Fix error message. Thanks to [[User:Mfournier|Marc Fournier]]. #448
 * [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: Honor the <code>DataDir</code> config option; this fixes a regression. Thanks to [[User:Octo|Florian Forster]]. #380
 * [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: A memory leak when creating RRD files has been fixed. Thanks to ''Yves Mettier''. #661
 * [[Plugin SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [[User:Mfournier|Marc Fournier]] and ''Pierre-Yves Ritschard''. #610, #804

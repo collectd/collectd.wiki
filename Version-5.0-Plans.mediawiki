@@ -66,7 +66,7 @@ The following is a list of changes which are backwards-incompatible and therefor
 === [[Plugin ZFS ARC|ZFS ARC plugin]] ===
 
 *The [[type]]s used by this plugin should be split up. Especially <code>arc_counts</code> and <code>arc_size</code> which have four [[data source]]s each and are not extensible. —[[User:Octo|octo]] 07:27, 30 September 2010 (UTC)
-*: ☑ This has been changed in [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] and the [[Target:v5 upgrade|v5 upgrade target]] has been extended to take care of this change. —[[User:Octo|octo]] 14:57, 11 November 2010 (UTC)
+*: ☑ This has been changed in [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] and the [[Target v5 upgrade|v5 upgrade target]] has been extended to take care of this change. —[[User:Octo|octo]] 14:57, 11 November 2010 (UTC)
 
 === Sub-second timestamps ===
 
@@ -88,7 +88,7 @@ The following is a list of changes which are backwards-incompatible and therefor
 * Ideally, all [[data set]]s should only have ''one'' ''data source'', and the name of that data source should be "value". Especially annoying is the data set "conntrack", because its data source is named "entropy".
 *: ☑ This has been committed to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch]. —[[User:Octo|octo]] 15:41, 5 December 2010 (UTC)
 
-=== [[Target:v5 upgrade|v5 upgrade target]] ===
+=== [[Target v5 upgrade|v5 upgrade target]] ===
 
 * The '''v5 upgrade target''' can be used to upgrade ''version&nbsp;4'' data to a changed ''version&nbsp;5'' layout. For example, it ensures that the interface name is assigned to the ''plugin instance'' rather than the ''type instance'' and converts the ''df'' type to the ''df_complex'' type.
 

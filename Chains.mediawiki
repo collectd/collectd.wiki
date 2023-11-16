@@ -73,8 +73,8 @@ A complete list of all available matches is available on the [[Table of Matches]
 
 A complete list of all available targets is available on the [[Table of Targets]] page.
 
-; [[Target:Notification|Notification]]: Creates and dispatches a notification.
-; [[Target:Replace|Replace]]: Match parts of the identifier and replaces the matched string with something else.
-; [[Target:Set|Set]]: (Re)Set one part of the identifier completely with a fixed string.
+; [[Target Notification|Notification]]: Creates and dispatches a notification.
+; [[Target Replace|Replace]]: Match parts of the identifier and replaces the matched string with something else.
+; [[Target Set|Set]]: (Re)Set one part of the identifier completely with a fixed string.
 
 [[Category:Documentation]]
