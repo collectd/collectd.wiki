@@ -244,7 +244,7 @@ This plugin was originally called ''libvirt'', which caused problems with ''coll
 * [http://xmlsoft.org/ libxml2]
 
 == See also ==
-* [[Plugin virt/tests]]
+* [[Plugin virt Tests]]
 * [https://wiki.opnfv.org/display/fastpath/Virt Virt extensions high level design document]
 [[Category:Plugins]]
 [[Category:Xen]]

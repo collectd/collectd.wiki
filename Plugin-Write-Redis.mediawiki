@@ -10,7 +10,7 @@
 }}
 The '''Write Redis plugin''' stores values in ''Redis'', a ''“data structures server”''.
 
-The plugin is currently ''experimental''. Different ways of structuring the data is being discussed at [[Plugin Write Redis/Design]] – please feel free to add your ideas and experience.
+The plugin is currently ''experimental''. Different ways of structuring the data is being discussed at [[Plugin Write Redis Design]] – please feel free to add your ideas and experience.
 
 == Synopsis ==
 

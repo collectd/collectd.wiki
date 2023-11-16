@@ -3,7 +3,7 @@
 
 == See also ==
 
-* [[Version 5.0/Plans]]
+* [[Version 5.0 Plans]]
 * [[V4 to v5 migration guide]]
 * [[:Category:Version 5.0]]
 

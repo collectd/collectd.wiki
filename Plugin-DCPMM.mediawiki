@@ -151,7 +151,7 @@ The Health information metrics are the following:
 
 == See also ==
 
-* [[Plugin DCPMM/tests]]
+* [[Plugin DCPMM Tests]]
 * [https://wiki.opnfv.org/display/fastpath/DCPMM DCPMM plugin metric list]
 * [https://wiki.opnfv.org/display/fastpath/Collectd+DCPMM+Plugin+HLD DCPMM plugin high level design document]
 

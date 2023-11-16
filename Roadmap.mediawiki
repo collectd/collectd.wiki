@@ -62,7 +62,7 @@ The following features are actively being worked upon. They are in various stage
 
 === [[Plans for 5.0]] ===
 
-Backwards incompatible changes have been collected on the ''[[Version 5.0/Plans]]'' page. Make sure every point raised there has either been addressed or has actively been dismissed (i.e. not forgotten about).
+Backwards incompatible changes have been collected on the ''[[Version 5.0 Plans]]'' page. Make sure every point raised there has either been addressed or has actively been dismissed (i.e. not forgotten about).
 
 === perfmon output ===
 

@@ -15,7 +15,7 @@ The ''connectivity plugin'' queries interface status using netlink (man 7 netlin
 The plugin listens to interfaces enumerated within the plugin configuration (see below).  If no interfaces are listed, then the default is for all interfaces to be monitored.
 
 == Synopsis ==
-{{See|[[Plugin connectivity/Config]]}}
+{{See|[[Plugin connectivity Config]]}}
  
  <Plugin connectivity>
    Interface eth0

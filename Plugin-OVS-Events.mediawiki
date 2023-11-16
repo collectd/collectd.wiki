@@ -87,7 +87,7 @@ Instance block configuration options:
 
 == See also ==
 
-* [[Plugin Intel_PMU/tests]]
+* [[Plugin Intel PMU Tests]]
 * [https://wiki.opnfv.org/display/fastpath/Openvswitch Openvswitch plugin high level design document]
 
 [[Category:Plugins]]
