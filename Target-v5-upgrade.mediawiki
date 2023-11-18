@@ -1,6 +1,6 @@
 {|
 |-
-  ! Name
+  ! '''Name:'''
   ! v5 upgrade target
 |-
   | '''Type:'''
@@ -21,17 +21,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
 |-
+  ! See also:
   ! [[Table of Targets|List of Targets]]
-  ! '''Plugins:'''
-* [[Target Notification|Notification]]
-* [[Target Replace|Replace]]
-* [[Target Scale|Scale]]
-* [[Target Set|Set]]
-'''Built-in:'''
-* Jump
-* Return
-* Stop
-* [[Target Write|Write]]
 |}
 The '''v5 upgrade target''' can be used to upgrade ''version&nbsp;4'' data to a changed ''version&nbsp;5'' layout. For example, it ensures that the interface name is assigned to the ''[[Naming schema|plugin instance]]'' rather than the ''type instance'' and converts the ''df'' [[type]] to the ''df_complex'' type.
 

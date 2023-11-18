@@ -1,6 +1,6 @@
 {|
 |-
-  ! Name
+  ! '''Name:'''
   ! Replace target
 |-
   | '''Type:'''
@@ -21,17 +21,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
 |-
+  ! See also:
   ! [[Table of Targets|List of Targets]]
-  ! '''Plugins:'''
-* [[Target Notification|Notification]]
-* [[Target Replace|Replace]]
-* [[Target Scale|Scale]]
-* [[Target Set|Set]]
-'''Built-in:'''
-* Jump
-* Return
-* Stop
-* [[Target Write|Write]]
 |}
 == Description ==
 

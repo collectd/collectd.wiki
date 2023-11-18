@@ -1,6 +1,6 @@
 {|
 |-
-  ! Name
+  ! '''Name:'''
   ! Scale target
 |-
   | '''Type:'''
@@ -21,17 +21,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_targets collectd.conf(5)]
 |-
+  ! See also:
   ! [[Table of Targets|List of Targets]]
-  ! '''Plugins:'''
-* [[Target Notification|Notification]]
-* [[Target Replace|Replace]]
-* [[Target Scale|Scale]]
-* [[Target Set|Set]]
-'''Built-in:'''
-* Jump
-* Return
-* Stop
-* [[Target Write|Write]]
 |}
 The '''Scale target''' can be used to modify the values being handled by ''collectd''. Currently you can multiply the values by a constant (hence the name “scale”) and add an offset. This works not only for <code>GAUGE</code> but for all [[data source]] types.
 

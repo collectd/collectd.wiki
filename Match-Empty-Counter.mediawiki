@@ -1,6 +1,6 @@
 {|
 |-
-  ! Name
+  ! '''Name:'''
   ! Empty Counter match
 |-
   | '''Type:'''
@@ -21,13 +21,10 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_empty_counter collectd.conf(5)]
 |-
+  ! See also:
   ! [[Table of Matches|List of Matches]]
-  ! * [[Match Empty Counter|Empty Counter]]
-* [[Match Hashed|Hashed]]
-* [[Match RegEx|RegEx]]
-* [[Match TimeDiff|TimeDiff]]
-* [[Match Value|Value]]
 |}
+
 == Description ==
 
 The '''Empty Counter match''' matches value lists, where at least one [[data source]] is of type <code>COUNTER</code> and the counter value of all counter data sources is zero. For instance, an ''if_octets'' value list will only be matched if both, ''rx'' and ''tx'' hold the value zero.

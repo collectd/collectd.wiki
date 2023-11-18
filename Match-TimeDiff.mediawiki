@@ -1,6 +1,6 @@
 {|
 |-
-  ! Name
+  ! '''Name:'''
   ! TimeDiff match
 |-
   | '''Type:'''
@@ -21,12 +21,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#available_matches collectd.conf(5)]
 |-
+  ! See also:
   ! [[Table of Matches|List of Matches]]
-  ! * [[Match Empty Counter|Empty Counter]]
-* [[Match Hashed|Hashed]]
-* [[Match RegEx|RegEx]]
-* [[Match TimeDiff|TimeDiff]]
-* [[Match Value|Value]]
 |}
 == Description ==
 
