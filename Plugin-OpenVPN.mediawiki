@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! OpenVPN plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.6|4.6]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2008'' Doug MacEachern<br />''2009'' Florian octo Forster<br />''2009'' Marco Chiappero
+  | ''2008'' Doug MacEachern, ''2009'' Florian octo Forster, ''2009'' Marco Chiappero
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_openvpn collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''OpenVPN plugin''' reads the status file printed by [http://openvpn.net/ OpenVPN], an open source SSL VPN solution. If <em>OpenVPN</em> is configured to run in <em>Server</em> mode (sometimes known as <em>multi</em> mode, too), RX and TX statistics for each connected client are collected. If compression is activated, compression statistics are collected.
 

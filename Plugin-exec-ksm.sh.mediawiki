@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! exec-ksm.sh plugin
 |- valign="top"
   | '''Type:'''
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | ''n/a''
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''exec-ksm.sh plugin''' reads information about ''Kernel Samepage Merging'' (KSM), a feature of the Linux kernel. KSM checks the virtual memory for duplicate blocks and, if it finds any, merges them. This is especially useful for systems hosting several virtual guests.
 

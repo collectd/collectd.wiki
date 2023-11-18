@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Syslog plugin
 |- valign="top"
   | '''Type:'''
@@ -10,7 +10,7 @@
   | config, log, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 1.2|1.2]]
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_syslog collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''SysLog plugin''' receives log messages from the daemon and dispatches them to <em>syslog(3)</em>.  At version 5.1 and later, the Syslog plugin can also act as a consumer of [[Notifications_and_thresholds|Notifications]] if the ''NotifyLevel'' option is provided.
 

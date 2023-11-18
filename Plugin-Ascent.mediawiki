@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Ascent plugin
 |- valign="top"
   | '''Type:'''
@@ -10,7 +10,7 @@
   | config, init, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.4|4.4]]
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_ascent collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Ascent plugin''' reads and parses the statistics page of ''Ascent'', a free and open-source server software for the game ''World of Warcraft'' by ''Blizzard Entertainment''.
 

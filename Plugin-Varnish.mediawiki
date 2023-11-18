@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Varnish plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, init, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.0|5.0]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2010'' [[User:Jerome|Jérôme Renard]]<br />''2010'' [[User:Mfournier|Marc Fournier]]<br />''2010'' [[User:Octo|Florian Forster]]
+  | ''2010'' [[User:Jerome|Jérôme Renard]], ''2010'' [[User:Mfournier|Marc Fournier]], ''2010'' [[User:Octo|Florian Forster]]
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_varnish collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 == Description ==
 

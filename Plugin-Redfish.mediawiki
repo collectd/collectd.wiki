@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Redfish plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | init, config, read, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.11|5.11]]
 |- valign="top"
   | '''Copyright:'''
-  | 2018 Intel Corporation<br /> Marcin Mozejko <br /> Martin Kennelly <br /> Adrian Boczkowski<br/>
+  | 2018 Intel Corporation,  Marcin Mozejko ,  Martin Kennelly ,  Adrian Boczkowski<br/>
 |- valign="top"
   | '''License:'''
   | MIT License
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_redfish collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Redfish plugin''' collects out-of-band sensor data from Redfish endpoints. It can get multiple resources from different hardware that supports the Redfish protocol.
 

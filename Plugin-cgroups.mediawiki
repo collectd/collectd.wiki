@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! cgroups plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, init, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.4|5.4]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2011'' Michael Stapelberg <br />''2013'' Florian octo Forster
+  | ''2011'' Michael Stapelberg , ''2013'' Florian octo Forster
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_cgroups collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 
 This plugin collects CPU accounting information for processes in a cgroup.

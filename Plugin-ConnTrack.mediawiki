@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! ConnTrack plugin
 |- valign="top"
   | '''Type:'''
@@ -10,7 +10,7 @@
   | read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.7|4.7]]
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | ''n/a''
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''ConnTrack plugin''' tracks the number of entries in Linux's connection tracking table.
 

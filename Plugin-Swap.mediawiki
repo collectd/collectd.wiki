@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Swap plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | init, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 2.1|2.1]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2005–2009'' Florian octo Forster<br />''2009'' Stefan Völkel<br />''2009'' Manuel Sanmartin
+  | ''2005–2009'' Florian octo Forster, ''2009'' Stefan Völkel, ''2009'' Manuel Sanmartin
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | ''n/a''
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Swap plugin''' collects the amount of memory currently written onto hard disk or whatever the system calls “swap”.
 

@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! MQTT plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, init, write
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.6|5.6]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2014-2015'' Florian octo Forster<br />''2014'' Marc Falzon
+  | ''2014-2015'' Florian octo Forster, ''2014'' Marc Falzon
 |- valign="top"
   | '''License:'''
   | MIT License
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mqtt collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 
 The '''MQTT plugin''' transmits or receives values collected by ''collectd'' via the [http://mqtt.org/ MQTT] protocol.

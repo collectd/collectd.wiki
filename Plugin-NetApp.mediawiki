@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! NetApp plugin
 |- valign="top"
   | '''Type:'''
@@ -10,7 +10,7 @@
   | config, init, read, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.9|4.9]]
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netapp collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''NetApp plugin''' is a read plugin that connects to a ''NetApp'' storage system and queries various performance values from the system. Queried values include used&nbsp;/ free disk space, read and write operations, network&nbsp;IO, and CPU utilization.
 

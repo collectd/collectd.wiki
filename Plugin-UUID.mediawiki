@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! UUID plugin
 |- valign="top"
   | '''Type:'''
@@ -10,7 +10,7 @@
   | config, init
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.3|4.3]]
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_uuid collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''UUID plugin''' tries hard to determine the UUID (an unique identifier) of the system it is running on, using a file (default: <code>/etc/uuid</code>), <em>freedesktop.org's</em> <em>“Hardware Abstraction Layer”</em> (HAL) if available, <em>dmidecode(8)</em>, and another file, this time <code>/sys/hypervisor/uuid</code>.
 

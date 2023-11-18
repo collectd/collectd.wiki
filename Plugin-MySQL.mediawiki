@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! MySQL plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 3.6|3.6]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2006–2010'' [[User:Octo|Florian Forster]]<br />''2008'' Mirko Buffoni<br />''2009'' Doug MacEachern<br />''2009'' [[User:Tokkee|Sebastian Harl]]<br />''2009'' Rodolphe Quiédeville
+  | ''2006–2010'' [[User:Octo|Florian Forster]], ''2008'' Mirko Buffoni, ''2009'' Doug MacEachern, ''2009'' [[User:Tokkee|Sebastian Harl]], ''2009'' Rodolphe Quiédeville
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mysql collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 == Description ==
 

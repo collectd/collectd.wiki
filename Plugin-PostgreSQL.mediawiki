@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! PostgreSQL plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, init, read, write, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.5|4.5]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2008–2012'' Sebastian Harl<br />''2009'' Florian Forster
+  | ''2008–2012'' Sebastian Harl, ''2009'' Florian Forster
 |- valign="top"
   | '''License:'''
   | MIT License
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_postgresql collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''PostgreSQL plugin''' connects to and executes SQL statements on a [http://www.postgresql.org/ PostgreSQL] database. It then reads back the results and, depending on the configuration, the returned values are then converted into collectd “value lists” (the data structure used internally to pass statistics around).
 This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_postgresql the ''Plugin postgresql'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.

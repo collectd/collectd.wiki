@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Write Riemann plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, notification, write
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.3|5.3]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2012,2013'' Pierre-Yves Ritschard<br />''2013'' Florian Forster
+  | ''2012,2013'' Pierre-Yves Ritschard, ''2013'' Florian Forster
 |- valign="top"
   | '''License:'''
   | MIT License
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_riemann collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Write Riemann plugin''' stores values in ''Riemann'', a stream processing and monitoring system.
 

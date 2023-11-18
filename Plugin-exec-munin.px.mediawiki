@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! exec-munin.px plugin
 |- valign="top"
   | '''Type:'''
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | ''perldoc exec-munin.px''
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''exec-munin.px plugin''' allows to use plugins that were written for ''Munin'' with ''collectd’s'' [[Plugin Exec|Exec plugin]]. Since the data models of ''Munin'' and ''collectd'' are quite different rewriting the plugins should be preferred over using this transition layer. Having more than one [[data source]] for one [[data set]] doesn’t work with this script, for example.
 

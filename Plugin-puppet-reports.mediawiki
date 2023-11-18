@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! puppet_reports plugin
 |- valign="top"
   | '''Type:'''
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | ''n/a''
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''puppet_reports plugin''' parses puppet catalogs and produces
 metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in ''Python'' and is used via the [[Plugin Python|Python plugin]].

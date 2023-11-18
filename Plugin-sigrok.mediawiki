@@ -2,7 +2,7 @@ The '''sigrok plugin''' …
 
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! sigrok plugin
 |- valign="top"
   | '''Type:'''
@@ -12,7 +12,7 @@ The '''sigrok plugin''' …
   | config, init,shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.4|5.4]]
@@ -26,7 +26,8 @@ The '''sigrok plugin''' …
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_sigrok collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 == Description ==
 

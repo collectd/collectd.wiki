@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Exec plugin
 |- valign="top"
   | '''Type:'''
@@ -10,21 +10,22 @@
   | config, init, notification, read, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.0|4.0]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2007–2010'' Florian “octo” Forster<br />''2007–2009'' Sebastian Harl<br />''2008'' Peter Holik
+  | ''2007–2010'' Florian “octo” Forster, ''2007–2009'' Sebastian Harl, ''2008'' Peter Holik
 |- valign="top"
   | '''License:'''
   | GPLv2
 |- valign="top"
   | '''Manpage:'''
-  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_exec collectd.conf(5)]<br />[http://collectd.org/documentation/manpages/collectd-exec.5.shtml collectd-exec(5)]
+  | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_exec collectd.conf(5)], [http://collectd.org/documentation/manpages/collectd-exec.5.shtml collectd-exec(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 == Description ==
 

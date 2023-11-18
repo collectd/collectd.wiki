@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! HDDTemp plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, init, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 3.1|3.1]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2005–2006'' Vincent Stehlé<br />''2006–2007'' Florian octo Forster<br />''2008'' Sebastian Harl
+  | ''2005–2006'' Vincent Stehlé, ''2006–2007'' Florian octo Forster, ''2008'' Sebastian Harl
 |- valign="top"
   | '''License:'''
   | {{GPLv2+}}
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_hddtemp collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''HDDTemp plugin''' collects the temperature of hard disks. The temperatures are provided via SMART and queried by the external [http://www.guzu.net/linux/hddtemp.php hddtemp] daemon.
 

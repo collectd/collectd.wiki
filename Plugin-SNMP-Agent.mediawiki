@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! SNMP Agent plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | init, config, write, missing, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.8|5.8]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2017'' Intel Corporation<br />Roman Korynkevych<br/>Serhiy Pshyk<br/>
+  | ''2017'' Intel Corporation, Roman Korynkevych<br/>Serhiy Pshyk<br/>
 |- valign="top"
   | '''License:'''
   | MIT License
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_snmp_agent collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 
 The ''SNMP Agent plugin'' is an [http://www.net-snmp.org/tutorial/tutorial-5/toolkit/demon/ AgentX subagent] that receives and handles queries from SNMP master agent and returns the data collected by read plugins. The SNMP Agent plugin handles requests only for OIDs specified in configuration file. To handle SNMP queries the plugin gets data from collectd and translates requested values from collectd's internal format to SNMP format.

@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Write OpenTSDB plugin
 |- valign="top"
   | '''Type:'''
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | 
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 
 The '''OpenTSDB plugin''' translates and queues collectd metrics to an OpenTSDB instance.

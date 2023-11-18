@@ -1,7 +1,7 @@
 [[Category:Xen]]
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! xencpu plugin
 |- valign="top"
   | '''Type:'''
@@ -11,13 +11,13 @@
   | init, read, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.6|5.6]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2016'' Pavel Rochnyak<br />''2016'' Florian octo Forster
+  | ''2016'' Pavel Rochnyak, ''2016'' Florian octo Forster
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -25,7 +25,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_xencpu collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''xencpu plugin''' uses the API from [https://www.xenproject.org/ libxen] to gather statistics about hardware CPU load for machine running Xen. Load is calculated from CPU 'idle time' value, provided by hypervisor. Result is reported using the "percent" type, for each CPU (core).
 

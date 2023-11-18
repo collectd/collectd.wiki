@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! IP-Tables plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, read, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.0|4.0]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2007'' Sjoerd van der Berg<br />''2007'' Florian octo Forster<br />''2009'' Marco Chiappero
+  | ''2007'' Sjoerd van der Berg, ''2007'' Florian octo Forster, ''2009'' Marco Chiappero
 |- valign="top"
   | '''License:'''
   | {{GPLv2+}}
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_iptables collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''IP-Tables plugin''' can gather statistics from your [http://netfilter.org/projects/iptables/index.html ip_tables] based packet filter (aka. firewall) for both the IPv4 and the IPv6 protocol. It can collect the byte- and packet-counters of selected rules and submit them to collectd. You can select rules that should be collected either by their position (e.&nbsp;g. “the fourth rule in the ‘INPUT’ queue in the ‘filter’ table”) or by its comment (using the “COMMENT” match). This means that depending on your firewall layout you can collect certain services (such as the amount of web-traffic), source or destination hosts or networks, dropped packets and much more.
 

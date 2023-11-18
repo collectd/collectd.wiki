@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Processes plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, init, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 3.2|3.2]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2005'' Lyonel Vincent<br />''2006–2008'' Florian octo Forster<br />''2008'' Oleg King<br />''2009'' Sebastian Harl<br />''2009'' Andrés&nbsp;J. Díaz<br />''2009'' Manuel Sanmartin<br />''2010'' Clément Stenac
+  | ''2005'' Lyonel Vincent, ''2006–2008'' Florian octo Forster, ''2008'' Oleg King, ''2009'' Sebastian Harl, ''2009'' Andrés&nbsp;J. Díaz, ''2009'' Manuel Sanmartin, ''2010'' Clément Stenac
 |- valign="top"
   | '''License:'''
   | {{GPLv2+}}
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_processes collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Processes plugin''' collects the number of processes, grouped by their state (e.&nbsp;g. running, sleeping, zombies, etc.). In addition to that, it can select detailed statistics about selected processes, grouped by name.
 

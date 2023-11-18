@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! APC UPS plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, read, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 3.10|3.10]]
 |- valign="top"
   | '''Copyright:'''
-  | ''1996–1999'' Andre M. Hedrick<br />''2000–2004'' Kern Sibbald<br />''2006'' Anthony Gialluca<br />''2006–2007'' Florian octo Forster
+  | ''1996–1999'' Andre M. Hedrick, ''2000–2004'' Kern Sibbald, ''2006'' Anthony Gialluca, ''2006–2007'' Florian octo Forster
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_apcups collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''APC UPS plugin''' connects to an instance of [http://www.apcupsd.com/ Apcupsd] to read various statistics about a connected <em>uninterruptible power supply</em> (UPS), such as voltage, load, etc.
 

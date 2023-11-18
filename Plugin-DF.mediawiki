@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! DF plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, init, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 3.6|3.6]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2005–2009'' Florian octo Forster<br />''2009'' Paul Sadauskas
+  | ''2005–2009'' Florian octo Forster, ''2009'' Paul Sadauskas
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_df collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''DF plugin''' collects file system usage information, i. e. basically how much space on a mounted partition is used and how much is available. It's named after and very similar to the ''df(1)'' UNIX command that's been around forever.
 

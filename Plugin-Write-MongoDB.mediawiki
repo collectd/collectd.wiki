@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Write MongoDB plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, write
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.1|5.1]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2010'' Akkarit Sangpetch<br />''2010'' [[User:Octo|Florian Forster]]<br />''2012'' Chris Lundquist
+  | ''2010'' Akkarit Sangpetch, ''2010'' [[User:Octo|Florian Forster]], ''2012'' Chris Lundquist
 |- valign="top"
   | '''License:'''
   | MIT License
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_write_mongodb collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Write MongoDB plugin''' writes data collected by ''collectd'' to an instance of ''MongoDB'', a schema-less "NoSQL" database.
 

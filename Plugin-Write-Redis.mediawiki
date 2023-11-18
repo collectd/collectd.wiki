@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Write Redis plugin
 |- valign="top"
   | '''Type:'''
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | ''to do''
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Write Redis plugin''' stores values in ''Redis'', a ''“data structures server”''.
 

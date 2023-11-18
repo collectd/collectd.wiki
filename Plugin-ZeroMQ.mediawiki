@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! ZeroMQ plugin
 |- valign="top"
   | '''Type:'''
@@ -16,7 +16,7 @@
   | [[Version 5.1|5.1]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2005–2010'' [[User:Octo|Florian Forster]]<br />''2009'' Aman Gupta<br />''2010'' Julien Ammous
+  | ''2005–2010'' [[User:Octo|Florian Forster]], ''2009'' Aman Gupta, ''2010'' Julien Ammous
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_zeromq collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''ZeroMQ plugin''' transmits or receives values collected by ''collectd'' via the ''ØMQ'' ''(Zero Message Queue)'' messaging library. The data is encoded in the [[binary protocol]] used by the [[Plugin Network|Network plugin]], too. Depending on its configuration, the ''ZeroMQ plugin'' can operate in a number of messaging modes.
 

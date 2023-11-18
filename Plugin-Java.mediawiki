@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Java plugin
 |- valign="top"
   | '''Type:'''
@@ -10,7 +10,7 @@
   | config, flush, init, log, notification, read, shutdown, write
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.7|4.7]]
@@ -22,9 +22,10 @@
   | GPLv2
 |- valign="top"
   | '''Manpage:'''
-  | ''collectd.conf(5)''<br />[http://collectd.org/documentation/manpages/collectd-java.5.shtml collectd-java(5)]
+  | ''collectd.conf(5)'', [http://collectd.org/documentation/manpages/collectd-java.5.shtml collectd-java(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Java plugin''' embeds a <em>Java virtual machine</em> (JVM) into <em>collectd</em> and exposes the <em>application programming interface</em> (API) to Java programs. This allows to write own plugins in the popular language, which are then loaded and executed by the daemon without the need to start a new process and JVM every few seconds. Java classes written for the <em>Java</em> plugin are therefore more powerful and efficient than scripts executed by the [[Plugin Exec|Exec]] plugin.
 

@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! TCPConns plugin
 |- valign="top"
   | '''Type:'''
@@ -10,21 +10,22 @@
   | config, init, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.2|4.2]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2007–2008'' Florian octo Forster<br />''2008'' Michael Stapelberg
+  | ''2007–2008'' Florian octo Forster, ''2008'' Michael Stapelberg
 |- valign="top"
   | '''License:'''
-  | GPLv2<br />BSD License
+  | GPLv2, BSD License
 |- valign="top"
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_tcpconns collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''TCPConns plugin''' counts the number of TCP connections to or from a specified port. Typically the connections where you specify the local port are incoming connections while the connections where you specify the remote port are outgoing connections.
 

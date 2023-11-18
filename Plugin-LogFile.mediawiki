@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! LogFile plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, log, notification
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 3.9|3.9]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2007'' Sebastian Harl<br />''2007–2008'' [[User:Octo|Florian Forster]]
+  | ''2007'' Sebastian Harl, ''2007–2008'' [[User:Octo|Florian Forster]]
 |- valign="top"
   | '''License:'''
   | MIT License
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_logfile collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''LogFile plugin''' receives log messages from the daemon and writes them to a text file.
 

@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! gmond plugin
 |- valign="top"
   | '''Type:'''
@@ -10,7 +10,7 @@
   | config, init, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.7|4.7]]
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | ''collectd.conf(5)''
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''gmond plugin''' subscribes to a [http://en.wikipedia.org/wiki/Multicast Multicast group] to receive data from <em>gmond</em>, the client daemon of the [http://ganglia.info/ Ganglia] project. These values are mapped to types known to <em>collectd</em> and submitted to the system.
 

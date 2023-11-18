@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Protocols plugin
 |- valign="top"
   | '''Type:'''
@@ -10,7 +10,7 @@
   | config, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.7|4.7]]
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_protocols collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Protocols plugin''' collects information about the network protocols supported by the system, for example ''Internet Protocol'' (IP) and ''Transmission Control Protocol'' (TCP). Currently the plugin is only available under Linux and reads its information from the following two files in the <code>/proc</code> file-system:
 * <code>/proc/net/snmp</code>

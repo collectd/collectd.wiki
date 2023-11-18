@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! Capabilities plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | init, config, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 5.11|5.11]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2019'' Intel Corporation<br />Kamil Wiatrowski
+  | ''2019'' Intel Corporation, Kamil Wiatrowski
 |- valign="top"
   | '''License:'''
   | MIT License
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_capabilities collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''capabilities plugin''' collects platform capabilities decoded from hardware subsystems, for example from SMBIOS using [https://www.nongnu.org/dmidecode/ dmidecode]. The static platform data is exposed through a micro embedded webserver and returned by the plugin in json format.
 

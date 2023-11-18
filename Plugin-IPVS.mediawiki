@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! IPVS plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | init, read, shutdown
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 4.2|4.2]]
 |- valign="top"
   | '''Copyright:'''
-  | ''1997'' Steven Clarke<br />''1998–2004'' Wensong Zhang<br />''2003–2004'' Peter Kese<br />''2007'' Sebastian Harl
+  | ''1997'' Steven Clarke, ''1998–2004'' Wensong Zhang, ''2003–2004'' Peter Kese, ''2007'' Sebastian Harl
 |- valign="top"
   | '''License:'''
   | GPLv2
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | ''n/a''
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''IPVS plugin''' extracts statistics from [http://www.linuxvirtualserver.org/software/ipvs.html IP Virtual Server] (IPVS), the transport-layer load-balancer of the [http://www.linuxvirtualserver.org/ Linux Virtual Server] (LVS) project. It stores traffic and connections history for each of the <em>Real Servers</em> (RS) behind a local <em>Virtual Server</em> (VS). collectd must be run on <em>Directors</em> (in LVS jargon).
 

@@ -1,6 +1,6 @@
 {| class="with_background" style="float: right; font-size: 90%; width: 23em; margin-left: 1ex;" summary="Infobox"
 |-
-  ! Name
+  ! '''Name:'''
   ! MBMon plugin
 |- valign="top"
   | '''Type:'''
@@ -10,13 +10,13 @@
   | config, read
 |- valign="top"
   | '''Status:'''
-  | <span style="color: #006000; background: #e0ffe0;">supported</span>
+  | supported
 |- valign="top"
   | '''FirstVersion:'''
   | [[Version 3.11|3.11]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2006'' Flavio Stanchina<br />''2006–2007'' Florian octo Forster
+  | ''2006'' Flavio Stanchina, ''2006–2007'' Florian octo Forster
 |- valign="top"
   | '''License:'''
   | {{GPLv2+}}
@@ -24,7 +24,8 @@
   | '''Manpage:'''
   | [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_mbmon collectd.conf(5)]
 |-
-  ! colspan="2" style="text-align: center;" | [[Table of Plugins|List of Plugins]]
+  ! See also:
+  ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''MBMon plugin''' uses [http://www.nt.phys.kyushu-u.ac.jp/shimizu/download/download.html mbmon] to collect information from mainboard sensors, such as temperatures, fan rotation speeds and voltages. It is similar in nature to the [[Plugin Sensors|Sensors]] plugin.
 
