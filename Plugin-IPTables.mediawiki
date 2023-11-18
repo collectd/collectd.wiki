@@ -29,7 +29,7 @@
 |}
 The '''IP-Tables plugin''' can gather statistics from your [http://netfilter.org/projects/iptables/index.html ip_tables] based packet filter (aka. firewall) for both the IPv4 and the IPv6 protocol. It can collect the byte- and packet-counters of selected rules and submit them to collectd. You can select rules that should be collected either by their position (e.&nbsp;g. “the fourth rule in the ‘INPUT’ queue in the ‘filter’ table”) or by its comment (using the “COMMENT” match). This means that depending on your firewall layout you can collect certain services (such as the amount of web-traffic), source or destination hosts or networks, dropped packets and much more.
 
-Of course this plugin uses ''libiptc'' and does not fork the <em>iptables(8)</em>&nbsp;/ <em>ip6tables(8)</em> application. This means that it is talking directly with the kernel and the overhead is as low as it gets.
+Of course this plugin uses ''libiptc'' and does not fork the ''iptables(8)''&nbsp;/ ''ip6tables(8)'' application. This means that it is talking directly with the kernel and the overhead is as low as it gets.
 
 This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_iptables the ''Plugin iptables'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
@@ -117,11 +117,11 @@ Other resources on the web:
 
 === How to marry shorewall accounting and collectd ===
 
-There is a clear [http://www.shorewall.net/Accounting.html HOWTO] enable traffic accounting using <em>Shorewall</em>, a high-level tool for configuring <em>IP-Tables</em>. It gives you nice a overview of the usage in command line, but unfortunately counters are gone after <em>Shorewall</em> or the server are restarted. 
+There is a clear [http://www.shorewall.net/Accounting.html HOWTO] enable traffic accounting using ''Shorewall'', a high-level tool for configuring ''IP-Tables''. It gives you nice a overview of the usage in command line, but unfortunately counters are gone after ''Shorewall'' or the server are restarted. 
 
-The idea is to mix standard <em>Shorewall</em> accounting with <em>collectd</em> to have cute and accurate graphs.
+The idea is to mix standard ''Shorewall'' accounting with ''collectd'' to have cute and accurate graphs.
 
-<strong>Notice</strong>: The <em>shorewall-perl</em> package is required.
+<strong>Notice</strong>: The ''shorewall-perl'' package is required.
 
 A standard <code>accounting</code> file looks like this:
 
@@ -133,7 +133,7 @@ A standard <code>accounting</code> file looks like this:
  DONE            scigacz
 </source>
 
-To adapt it to <em>collectd's</em> <em>IP-Tables</em> plugin, you need to add comments to the <em>IP-Tables</em> rules:
+To adapt it to ''collectd's'' ''IP-Tables'' plugin, you need to add comments to the ''IP-Tables'' rules:
 
 <source>
  #ACTION         CHAIN   SOURCE          DESTINATION    

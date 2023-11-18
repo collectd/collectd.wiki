@@ -33,7 +33,7 @@ The '''MySQL plugin''' connects to an MySQL-database and issues a [http://dev.my
 
 If you're looking for a way to create statistics by executing and interpreting SQL statements, take a look at the [[Plugin DBI|DBI]] plugin.
 
-If you hoped to find a way to store data <em>in</em> a MySQL database, you're unfortunately out of luck since that is not possible (yet). It does not exist, because we didn't come up with suitable concept yet. You can help us by adding your thoughts and ideas to the “[[Store To RDBMS]]” page. Actually writing the code is not the issue.
+If you hoped to find a way to store data ''in'' a MySQL database, you're unfortunately out of luck since that is not possible (yet). It does not exist, because we didn't come up with suitable concept yet. You can help us by adding your thoughts and ideas to the “[[Store To RDBMS]]” page. Actually writing the code is not the issue.
 
 == Synopsis ==
 

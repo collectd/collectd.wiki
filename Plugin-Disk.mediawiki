@@ -28,14 +28,14 @@
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
 The '''Disk plugin''' collects performance statistics of hard-disks and, where supported, partitions. While the “octets” and “operations” are quite straight forward, the other two datasets need a little explanation:
-* <em>“merged”</em> are the number of operations, that could be merged into other, already queued operations, i.&nbsp;e. one physical disk access served two or more logical operations. Of course, the higher that number, the better.
-* <em>“time”</em> is the average time an I/O-operation took to complete. Since this is a little messy to calculate take the actual values with a grain of salt.
+* ''“merged”'' are the number of operations, that could be merged into other, already queued operations, i.&nbsp;e. one physical disk access served two or more logical operations. Of course, the higher that number, the better.
+* ''“time”'' is the average time an I/O-operation took to complete. Since this is a little messy to calculate take the actual values with a grain of salt.
 
 Since [[Version 5.5|5.5]] there are also additional metrics on the Linux platform:
 
-* <em>“io_time”</em> - time spent doing I/Os (ms). You can treat this metric as a device load percentage (Value of 1 sec time spent matches 100% of load).
-* <em>“weighted_io_time”</em> - measure of both  I/O completion time and the backlog that may be accumulating.
-* <em>“pending_operations”</em> - shows queue size of pending I/O operations.
+* ''“io_time”'' - time spent doing I/Os (ms). You can treat this metric as a device load percentage (Value of 1 sec time spent matches 100% of load).
+* ''“weighted_io_time”'' - measure of both  I/O completion time and the backlog that may be accumulating.
+* ''“pending_operations”'' - shows queue size of pending I/O operations.
 
 For details about these metrics you can also read [https://www.kernel.org/doc/Documentation/iostats.txt kernel documentation] (Explanations of fields "Field 9", "Field 10" and "Field 11").
 

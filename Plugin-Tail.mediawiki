@@ -29,7 +29,7 @@
 |}
 == Description ==
 
-The <em>Tail</em> plugin can be used to “tail” log files, i.&nbsp;e. follow them as <code>tail&nbsp;-F</code> does. Each line is given to one or more “matches” which test if the line is relevant for any statistics using a [http://en.wikipedia.org/wiki/Regular_expression POSIX extended regular expression]. So you could, for example, count the number of failed login attempts via [http://en.wikipedia.org/wiki/Secure_Shell SSH] by using the following regular expression with the <code>/var/log/auth.log</code> logfile:
+The ''Tail'' plugin can be used to “tail” log files, i.&nbsp;e. follow them as <code>tail&nbsp;-F</code> does. Each line is given to one or more “matches” which test if the line is relevant for any statistics using a [http://en.wikipedia.org/wiki/Regular_expression POSIX extended regular expression]. So you could, for example, count the number of failed login attempts via [http://en.wikipedia.org/wiki/Secure_Shell SSH] by using the following regular expression with the <code>/var/log/auth.log</code> logfile:
 
  \<sshd[^:]*: Invalid user [^ ]+ from\>
 
@@ -47,20 +47,20 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 === “Following” files ===
 
-To “follow” files, the <em>Tail</em> plugin does the following each interval:
-# Read and handle each line of an already opened <em>file descriptor</em> until the end of the file is reached.
+To “follow” files, the ''Tail'' plugin does the following each interval:
+# Read and handle each line of an already opened ''file descriptor'' until the end of the file is reached.
 # Check if the file has been truncated. If so, seek to the beginning of the file and start processing the file from there.
-# Retrieve the <em>inode</em> number associated with the <em>file name</em> that should be followed. This number is compared to the <em>inode</em> of the currently open <em>file descriptor</em>.
-# If the <em>inodes</em> differ, the originally opened file has been moved or replaced. The <em>file descriptor</em> is closed and the <em>file name</em> is (re)opened.
-# If no file had been open in <em>step&nbsp;1</em> (usually only true on the first iteration), open the <em>file name</em>, seek to the end but do not handle any lines.
+# Retrieve the ''inode'' number associated with the ''file name'' that should be followed. This number is compared to the ''inode'' of the currently open ''file descriptor''.
+# If the ''inodes'' differ, the originally opened file has been moved or replaced. The ''file descriptor'' is closed and the ''file name'' is (re)opened.
+# If no file had been open in ''step&nbsp;1'' (usually only true on the first iteration), open the ''file name'', seek to the end but do not handle any lines.
 
-To understand what's going on completely, you need to have a basic understanding of UNIX file systems. Especially: An <em>inode</em> is a number that determines the position of data on the disk (or whatever storage medium is in use). It's similar to an IP&nbsp;address, for example. A <em>file name</em> is basically a human readable name for an <em>inode</em>, similar to a domain name. A <em>file descriptor</em> is the representation of an opened file to a running program. To complete the analogy, it's similar to a TCP connection.
+To understand what's going on completely, you need to have a basic understanding of UNIX file systems. Especially: An ''inode'' is a number that determines the position of data on the disk (or whatever storage medium is in use). It's similar to an IP&nbsp;address, for example. A ''file name'' is basically a human readable name for an ''inode'', similar to a domain name. A ''file descriptor'' is the representation of an opened file to a running program. To complete the analogy, it's similar to a TCP connection.
 
-Once a file is opened (a <em>file descriptor</em> has been created), changes to the <em>file name</em> no longer affect the the running program directly. The <em>file name</em> can be removed or renamed, but since it is only an alias for an <em>inode</em>, the running program won't notice. By the way: This is why you have to notify some daemons when “rotating” the log file. <em>collectd's</em> [[Plugin LogFile|LogFile]] plugin doesn't keep the <em>file descriptor</em> open, though. (Analogy: Once a TCP connection is established, changes to the DNS won't be noticed.)
+Once a file is opened (a ''file descriptor'' has been created), changes to the ''file name'' no longer affect the the running program directly. The ''file name'' can be removed or renamed, but since it is only an alias for an ''inode'', the running program won't notice. By the way: This is why you have to notify some daemons when “rotating” the log file. ''collectd's'' [[Plugin LogFile|LogFile]] plugin doesn't keep the ''file descriptor'' open, though. (Analogy: Once a TCP connection is established, changes to the DNS won't be noticed.)
 
-Because changes to the <em>file name</em> aren't noticed automatically, the <em>inode</em> currently open is compared to the (newly looked up) <em>inode</em> the <em>file name</em> points to. If they differ, the <em>file name</em> now points to a new piece of data on the disk. We then assume that the file has been rotated, open the new <em>file name</em> and start reading from the beginning. (Analogy: Re-resolve the host name and compare IP&nbsp;addresses.)
+Because changes to the ''file name'' aren't noticed automatically, the ''inode'' currently open is compared to the (newly looked up) ''inode'' the ''file name'' points to. If they differ, the ''file name'' now points to a new piece of data on the disk. We then assume that the file has been rotated, open the new ''file name'' and start reading from the beginning. (Analogy: Re-resolve the host name and compare IP&nbsp;addresses.)
 
-Last but not least: In the previous interval, we have read to the end of the file. If the file has been shortened in the meantime, our <em>file descriptor</em> will now point to an undefined void somewhere after the file. We'll assume that the file has been truncated to length zero. Some daemons do this rather than change the <em>file name</em> and create a new file with the old name. The <em>Tail</em> plugin will therefore start processing this file from the beginning.
+Last but not least: In the previous interval, we have read to the end of the file. If the file has been shortened in the meantime, our ''file descriptor'' will now point to an undefined void somewhere after the file. We'll assume that the file has been truncated to length zero. Some daemons do this rather than change the ''file name'' and create a new file with the old name. The ''Tail'' plugin will therefore start processing this file from the beginning.
 
 == Synopsis ==
 :''→ See: [[Plugin Tail Config]]''
@@ -111,7 +111,7 @@ The configuration used when creating this graph was:
 
 === Emails received for local recipients ===
 
-Number of emails (per second) for local recipients, i.&nbsp;e. mail that is passed to a <em>mail delivery agent</em> (MDA). The graph shows about 3.5 hours of heavy spam activity. This graph is from a private box, for which four mails per second is a lot.
+Number of emails (per second) for local recipients, i.&nbsp;e. mail that is passed to a ''mail delivery agent'' (MDA). The graph shows about 3.5 hours of heavy spam activity. This graph is from a private box, for which four mails per second is a lot.
 
 [[Image:Plugin-tail-email type.png]]
 
@@ -139,7 +139,7 @@ Number of emails rejected due to the sender's IP-address being contained in a re
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 == See also ==
 

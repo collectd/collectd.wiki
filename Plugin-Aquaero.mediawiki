@@ -38,7 +38,7 @@ This plugin reads various metrics, e.g. fan speeds and temperatures, from Aquaer
 
 == Dependencies ==
 
-* <em>Aquaero hardware</em>
+* ''Aquaero hardware''
 
 == Caveats ==
 == History ==

@@ -36,7 +36,7 @@ This plugin collects CPU accounting information for processes in a cgroup.
 
 == Dependencies ==
 
-* <em>Linux</em>
+* ''Linux''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Cgroups}}

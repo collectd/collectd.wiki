@@ -39,7 +39,7 @@ For the <code>COUNTER</code>, <code>DERIVE</code>, and <code>ABSOLUTE</code> dat
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Targets]]
 {{DEFAULTSORT:Scale}}

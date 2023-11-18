@@ -29,7 +29,7 @@
 |}
 == Description ==
 
-The <em>CPUFreq</em> plugin collects the current CPU's frequency, mostly for mobile computers.
+The ''CPUFreq'' plugin collects the current CPU's frequency, mostly for mobile computers.
 
 == Example graph ==
 
@@ -38,7 +38,7 @@ The <em>CPUFreq</em> plugin collects the current CPU's frequency, mostly for mob
 == Dependencies ==
 
 * Linux
-** <code>/sys/devices/system/cpu/cpu<em>0</em>/cpufreq/scaling_cur_freq</code>
+** <code>/sys/devices/system/cpu/cpu''0''/cpufreq/scaling_cur_freq</code>
 
 [[Category:Plugins]]
 [[Category:Needs Info]]

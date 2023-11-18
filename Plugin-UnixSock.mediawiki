@@ -46,7 +46,7 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 == Examples ==
 

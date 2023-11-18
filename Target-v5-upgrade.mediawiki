@@ -138,6 +138,6 @@ Convert the ''arc_size'' type to the ''cache_size'' type. Only the [[data source
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 {{DEFAULTSORT:V5upgrade}}

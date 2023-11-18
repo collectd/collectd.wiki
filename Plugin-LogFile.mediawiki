@@ -29,7 +29,7 @@
 |}
 The '''LogFile plugin''' receives log messages from the daemon and writes them to a text file.
 
-In order for other plugins to be able to report errors and warnings during initialization, the <em>LogFile</em> plugin should be loaded as one of the first plugins, if not as <em>the</em> first plugin. This means that its <code>LoadPlugin</code> line should be one of the first lines in the configuration file.
+In order for other plugins to be able to report errors and warnings during initialization, the ''LogFile'' plugin should be loaded as one of the first plugins, if not as ''the'' first plugin. This means that its <code>LoadPlugin</code> line should be one of the first lines in the configuration file.
 
 == Synopsis ==
 
@@ -44,7 +44,7 @@ In order for other plugins to be able to report errors and warnings during initi
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 == See also ==
 

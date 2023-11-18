@@ -36,7 +36,7 @@ The "md" plugin reports the number of disks in various states in Linux software 
 
 == Dependencies ==
 
-* <em>Linux</em>
+* ''Linux''
 
 [[Category:Plugins]]
 [[Category:Needs Info]]

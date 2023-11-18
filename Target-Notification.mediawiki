@@ -46,11 +46,11 @@ The following placeholders will be replaced by their respective values in the <s
 * <code>%{plugin_instance}</code>
 * <code>%{type}</code>
 * <code>%{type_instance}</code>
-* <code>%{ds:<em>name</em>}</code><br />Will be replaced by the current <em>rate</em> of the data source <em>"name"</em>. Because counter values need to be transformed to rates, using this target in the <em>PreCache</em> chain may yield unexpected results.
+* <code>%{ds:''name''}</code><br />Will be replaced by the current ''rate'' of the data source ''"name"''. Because counter values need to be transformed to rates, using this target in the ''PreCache'' chain may yield unexpected results.
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Targets]]
 {{DEFAULTSORT:Notification}}

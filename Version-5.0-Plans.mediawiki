@@ -1,6 +1,6 @@
 '''Outdated!''' [[Version 5.0]] has been released and this document is left here for reference only.
 
-The following is a list of changes which are backwards-incompatible and therefore went into the [[Version 5.0|new major release 5.0]]. This page serves the purpose to remind us what we <em>wanted</em> to change but couldn't, so that we don't forget to change it before releasing the new version.
+The following is a list of changes which are backwards-incompatible and therefore went into the [[Version 5.0|new major release 5.0]]. This page serves the purpose to remind us what we ''wanted'' to change but couldn't, so that we don't forget to change it before releasing the new version.
 
 :''See also: [[V4 to v5 migration guide]]''
 
@@ -100,7 +100,7 @@ The following is a list of changes which are backwards-incompatible and therefor
 
 === [[Plugin Apache|Apache]] plugin ===
 
-* Rename the plugin to “httpd”, “mod_status” or similar, since <em>lighttpd</em> can be queried, too.
+* Rename the plugin to “httpd”, “mod_status” or similar, since ''lighttpd'' can be queried, too.
 ** Won't do that now. Too much hassle for users without any real gain. —[[User:Octo|octo]] 06:43, 7 January 2011 (UTC)
 * Remove the legacy code for configurations without <code>&lt;Instance&nbsp;/&gt;</code> blocks. Document the instance blocks properly, especially how to configure a host with an empty [[plugin instance]].
 *: ☑ Commited to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch]. —[[User:Octo|octo]] 09:47, 27 September 2010 (UTC)

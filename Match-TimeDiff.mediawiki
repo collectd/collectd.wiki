@@ -46,7 +46,7 @@ The '''TimeDiff match''' compares the time of values against the time it conside
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 == History ==
 

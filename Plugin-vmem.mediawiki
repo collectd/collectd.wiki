@@ -27,7 +27,7 @@
   ! See also:
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The '''vmem plugin''' collects information about the <em>virtual memory</em> subsystem of the kernel. Per default, information such as page-faults, page-in and page-out to and from memory and swap, and the total number of pages are collected. When <em>verbose</em> statistics are enabled, all page actions (allocations, refills, steals, …) are collected per zone (DMA, DMA32, …).
+The '''vmem plugin''' collects information about the ''virtual memory'' subsystem of the kernel. Per default, information such as page-faults, page-in and page-out to and from memory and swap, and the total number of pages are collected. When ''verbose'' statistics are enabled, all page actions (allocations, refills, steals, …) are collected per zone (DMA, DMA32, …).
 
 == Synopsis ==
 

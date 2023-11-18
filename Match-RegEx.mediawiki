@@ -26,7 +26,7 @@
 |}
 == Description ==
 
-The '''RegEx match''' uses <em>regular expressions</em> to match values using their [[identifier]]. The <em>identifier</em> consists of the five parts that are used to identify each [[value list]]: Host, plugin, plugin instance, type, and type instance. You can configure one <em>regular expression</em> for each part – the <em>RegEx</em> match matches if all <em>regular expressions</em> match.
+The '''RegEx match''' uses ''regular expressions'' to match values using their [[identifier]]. The ''identifier'' consists of the five parts that are used to identify each [[value list]]: Host, plugin, plugin instance, type, and type instance. You can configure one ''regular expression'' for each part – the ''RegEx'' match matches if all ''regular expressions'' match.
 
 == Synopsis ==
 
@@ -43,15 +43,15 @@ The '''RegEx match''' uses <em>regular expressions</em> to match values using th
  </Chain>
 </source>
 
-The above example matches all values, where the <em>host</em> field does not contain at least one dot, and ignore them. This can be useful on server instances to filter out values from hosts that do not report their name as <em>fully qualified domain name</em> (FQDN).
+The above example matches all values, where the ''host'' field does not contain at least one dot, and ignore them. This can be useful on server instances to filter out values from hosts that do not report their name as ''fully qualified domain name'' (FQDN).
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 == History ==
 
-The <em>RegEx</em> match has been available since [[Version 4.6]].
+The ''RegEx'' match has been available since [[Version 4.6]].
 
 [[Category:Matches]]
 {{DEFAULTSORT:Regex}}

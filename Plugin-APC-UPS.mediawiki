@@ -27,7 +27,7 @@
   ! See also:
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The '''APC UPS plugin''' connects to an instance of [http://www.apcupsd.com/ Apcupsd] to read various statistics about a connected <em>uninterruptible power supply</em> (UPS), such as voltage, load, etc.
+The '''APC UPS plugin''' connects to an instance of [http://www.apcupsd.com/ Apcupsd] to read various statistics about a connected ''uninterruptible power supply'' (UPS), such as voltage, load, etc.
 
 == Synopsis ==
 
@@ -47,7 +47,7 @@ The '''APC UPS plugin''' connects to an instance of [http://www.apcupsd.com/ Apc
 
 == Dependencies ==
 
-* <em>None</em>
+* ''None''
 
 == See also ==
 

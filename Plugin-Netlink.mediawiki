@@ -32,8 +32,8 @@
 The '''Netlink plugin''' will open a netlink socket to the Linux kernel and use it to get statistics for interfaces, ''qdiscs'', ''classes'', and, if you can make use of it, ''filters''. Since in most setups many of the statistics this plugin can collect aren't of interest, you can select which information to gather using the configuration. The details are documented in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_netlink collectd.conf(5)]  manpage.
 
 The interface statistics has been split up in two parts:
-* The <em>normal</em> interface statistics include exactly the same information as is collected by the [[Plugin Interface|Interface]] plugin – it's only collected in another way.
-* The <em>verbose</em> interface statistics give you all the other details that are available: Number of dropped packets, number of multicast packets, and RX- and TX-errors by error types. Under Linux, you cannot get any more verbose than that. These statistics basically correspond to the values returned by:
+* The ''normal'' interface statistics include exactly the same information as is collected by the [[Plugin Interface|Interface]] plugin – it's only collected in another way.
+* The ''verbose'' interface statistics give you all the other details that are available: Number of dropped packets, number of multicast packets, and RX- and TX-errors by error types. Under Linux, you cannot get any more verbose than that. These statistics basically correspond to the values returned by:
  # ip -s -s link list
 
 It is possible to use regular expressions to match interface names, if the name is surrounded by I</.../> and collectd was compiled with support for regexps. This is useful if there's a need to collect (or ignore) data for a group of interfaces that are similarly named, without the need to explicitly list all of them (especially useful if the list is dynamic).
@@ -47,7 +47,7 @@ Example:
  </Plugin>
 </source>
 
-But extended interface statistics is not all. The <em>Netlink</em> plugin can also gather statistics from Linux' ''traffic control subsystem'', i.&nbsp;e. the bytes and packets that passed a certain ''qdisc'', ''class'', or ''filter''. I'm afraid there is no one sentence answer to what all that is, but there's an [http://www.docum.org/docum.org/faq/cache/16.html article in the LARTC HowTo] which tries to explain that. If you have a traffic shaping or ''Quality of Service'' (QoS) setup and you need or want to know how much traffic is going over which ''qdisc'' or ''class'', this is the right plugin for you.
+But extended interface statistics is not all. The ''Netlink'' plugin can also gather statistics from Linux' ''traffic control subsystem'', i.&nbsp;e. the bytes and packets that passed a certain ''qdisc'', ''class'', or ''filter''. I'm afraid there is no one sentence answer to what all that is, but there's an [http://www.docum.org/docum.org/faq/cache/16.html article in the LARTC HowTo] which tries to explain that. If you have a traffic shaping or ''Quality of Service'' (QoS) setup and you need or want to know how much traffic is going over which ''qdisc'' or ''class'', this is the right plugin for you.
 
 Graphing ''filters'' is a bit troublesome: ''Filters'' don't have an ID of their own, so the parent's ID (i.e. the QDisc's handle, since filters always belong to a ''QDisc'', classes cannot have filters attached to them) is used. This may not result in a unique name if there is more than one ''filter'' attached to that ''qdisc'' or ''class''. If you want to get statistics about different traffic types, please have a look at the [[Plugin IPTables|IP-Tables]] plugin.
 

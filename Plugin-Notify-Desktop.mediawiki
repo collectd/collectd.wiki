@@ -27,7 +27,7 @@
   ! See also:
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The '''Notify Desktop plugin''' uses <em>libnotify</em> to display notifications to the user via the <em>desktop notification</em> specification, i.&nbsp;e. on an X&nbsp;display.
+The '''Notify Desktop plugin''' uses ''libnotify'' to display notifications to the user via the ''desktop notification'' specification, i.&nbsp;e. on an X&nbsp;display.
 
 == Synopsis ==
 

@@ -27,11 +27,11 @@
   ! See also:
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The '''gmond plugin''' subscribes to a [http://en.wikipedia.org/wiki/Multicast Multicast group] to receive data from <em>gmond</em>, the client daemon of the [http://ganglia.info/ Ganglia] project. These values are mapped to types known to <em>collectd</em> and submitted to the system.
+The '''gmond plugin''' subscribes to a [http://en.wikipedia.org/wiki/Multicast Multicast group] to receive data from ''gmond'', the client daemon of the [http://ganglia.info/ Ganglia] project. These values are mapped to types known to ''collectd'' and submitted to the system.
 
 === Built-in mappings ===
 
-To map data collected by <em>Ganglia</em> to <em>collectd's</em> “types”, some additional information is necessary. You can specify this information in the configuration file, but for some common data the appropriate information is already built-in. The Ganglia <em>metrics</em> that are understood without configuration are:
+To map data collected by ''Ganglia'' to ''collectd's'' “types”, some additional information is necessary. You can specify this information in the configuration file, but for some common data the appropriate information is already built-in. The Ganglia ''metrics'' that are understood without configuration are:
 ; System load
 : load_one, load_five, load_fifteen
 ; CPU usage
@@ -67,7 +67,7 @@ To map data collected by <em>Ganglia</em> to <em>collectd's</em> “types”, so
 
 == Dependencies ==
 
-* <em>libganglia</em>
+* ''libganglia''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Gmond}}

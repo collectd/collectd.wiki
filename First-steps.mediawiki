@@ -151,7 +151,7 @@ Congratulations, as far as collectd is concerned, you're all set! :)
 
 = Creating graphs =
 
-First off: <strong>It is not collectd's focus to generate graphs!</strong> [[List_of_front-ends|Other projects offer this.]] The focus is to collect the values and write it to files or send it to another host over a network. But since we have to visualize the data somehow, too, we have been nice enough to throw a script that's <em>good enough for us</em> into the <code>contrib/</code> directory. This script, however, is not part of collectd and not supported by us. It just happens to work sometimes.
+First off: <strong>It is not collectd's focus to generate graphs!</strong> [[List_of_front-ends|Other projects offer this.]] The focus is to collect the values and write it to files or send it to another host over a network. But since we have to visualize the data somehow, too, we have been nice enough to throw a script that's ''good enough for us'' into the <code>contrib/</code> directory. This script, however, is not part of collectd and not supported by us. It just happens to work sometimes.
 
 That being said, here's how it's installed: In the <code>contrib/</code> directory (or the directory <code>/usr/share/doc/collectd/examples/</code> if you installed the Debian package) you will find a directory named <code>collection3</code>. This directory holds all the necessary files for the graph generation, grouped again in subdirectories. Copy the entire directory somewhere, where your web server expects to find something.
 

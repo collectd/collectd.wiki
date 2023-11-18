@@ -24,7 +24,7 @@ All code ''must'' be formatted with [https://clang.llvm.org/docs/ClangFormat.htm
 
 == Plugins ==
 
-* <em>All</em> functions within a plugin should be declared <code style="color: darkgreen;">static</code>. The obvious exception is the "<code>module_register</code>" function (see [[plugin architecture]]).
+* ''All'' functions within a plugin should be declared <code style="color: darkgreen;">static</code>. The obvious exception is the "<code>module_register</code>" function (see [[plugin architecture]]).
 * The behavior of a plugin should not depend on compile time settings. If this cannot be guaranteed, for example because the library a plugin uses must be a certain version for an optional feature, this has to be documented in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml collectd.conf(5)] manual page.
 
 == Standard functions ==
@@ -81,7 +81,7 @@ char copy[strlen(orig) + 1] = {0};
 *  All source files must begin with a short license note including a copyright statement. We recommended to copy and adapt the comment from another file.
 * Any GPLv2 compatible, OSI approved, free&nbsp;/ open-source license is acceptable.
 * For new files, we ''recommend'' to use the [[:Category:MIT License|MIT license]].
-* ''GPL:'' Please note that most files in ''collectd'' are licensed under the terms of the <em>GPLv2 only</em>, not the otherwise widely used "GPLv2 or later" schema. If you want to permit the use of your code under the terms of the GPLv3, please adapt the header.
+* ''GPL:'' Please note that most files in ''collectd'' are licensed under the terms of the ''GPLv2 only'', not the otherwise widely used "GPLv2 or later" schema. If you want to permit the use of your code under the terms of the GPLv3, please adapt the header.
 * Please spell your name in the copyright notice as it should be written according to your native language. If you need non-ASCII characters for this, make sure the file is encoded using the UTF-8 character set.
 
 [[Category:Development]]

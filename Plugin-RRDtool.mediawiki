@@ -30,7 +30,7 @@
 == Description ==
 
 
-The <em>RRDtool</em> plugin writes values to RRD-files using [http://oss.oetiker.ch/rrdtool/ librrd]. In-depth information about the plugin is provided by the page [[Inside the RRDtool plugin]].
+The ''RRDtool'' plugin writes values to RRD-files using [http://oss.oetiker.ch/rrdtool/ librrd]. In-depth information about the plugin is provided by the page [[Inside the RRDtool plugin]].
 
 Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_rrdtool the ''Plugin rrdtool'' section] of the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml collectd.conf(5)] manual page for an in-depth description of the plugin's configuration.
 

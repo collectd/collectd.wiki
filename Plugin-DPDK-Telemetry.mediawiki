@@ -543,7 +543,7 @@ Plugin configuration:
 
 == History ==
 
-The <em>DPDK telemetry</em> plugin has been available since version 5.11.
+The ''DPDK telemetry'' plugin has been available since version 5.11.
 
 == See also ==
 [https://wiki.opnfv.org/display/fastpath/DPDK+telemetry+plugin+test+cases DPDK Telemetry plugin tests]

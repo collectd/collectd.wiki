@@ -1,15 +1,15 @@
 == Description ==
 
-This page described the plain text protocol used by some plugins to provide communication channels to the outside world. Using this protocol it is possible to submit statistics and notifications to the daemon as well as query the current value of collected statistics. Plugins currently using this protocol are [[Plugin Exec|Exec]] (partially) and [[Plugin UnixSock|UnixSock]]. A client-side implementation of this protocol is available as the <em>collectdclient</em> library starting with [[version 4.6]].
+This page described the plain text protocol used by some plugins to provide communication channels to the outside world. Using this protocol it is possible to submit statistics and notifications to the daemon as well as query the current value of collected statistics. Plugins currently using this protocol are [[Plugin Exec|Exec]] (partially) and [[Plugin UnixSock|UnixSock]]. A client-side implementation of this protocol is available as the ''collectdclient'' library starting with [[version 4.6]].
 
 == Replies ==
 
-Let's start with the replies, because they are simple and generic: Upon each request, the server answers with a one-line <em>status message</em> and possibly additional lines. The <em>status message</em> consists of a numeric status code, a space and a informative message.
+Let's start with the replies, because they are simple and generic: Upon each request, the server answers with a one-line ''status message'' and possibly additional lines. The ''status message'' consists of a numeric status code, a space and a informative message.
 
 For example:
  42 Answer to Life, the Universe, and Everything.
 
-The status code is less than zero to signal failure and greater than or equal to zero to signal success. If the value is greater than or equal to zero, it indicates the number of lines that are following the initial <em>status message</em>.
+The status code is less than zero to signal failure and greater than or equal to zero to signal success. If the value is greater than or equal to zero, it indicates the number of lines that are following the initial ''status message''.
 
 For example:
 <source>
@@ -19,7 +19,7 @@ For example:
  baz
 </source>
 
-Note that these status messages are never actually passed to the <em>Exec</em> plugin. If you write a script or program to be used with the <em>Exec</em> plugin, you don't have to worry about return values at all.
+Note that these status messages are never actually passed to the ''Exec'' plugin. If you write a script or program to be used with the ''Exec'' plugin, you don't have to worry about return values at all.
 
 == Requests ==
 
@@ -31,11 +31,11 @@ Please note, what full request message must be limited to 1024 bytes, otherwise 
 
 ==== Synopsis ====
 
- <strong>GETVAL</strong> <em>Identifier</em>
+ <strong>GETVAL</strong> ''Identifier''
 
 ==== Description ====
 
-If the value identified by ''[[Naming schema|Identifier]]'' is found the complete <em>value-list</em> is returned. If the <em>Identifier</em> contains any spaces, it <em>must</em> be enclosed in double quotes. The response is a list of name-value-pairs, each pair on its own line (the number of lines is indicated by the status line — see above). Each name-value-pair is of the form <code>name=value</code>. Counter-values are converted to a rate, e.&nbsp;g. bytes per second. Undefined values are returned as "NaN".
+If the value identified by ''[[Naming schema|Identifier]]'' is found the complete ''value-list'' is returned. If the ''Identifier'' contains any spaces, it ''must'' be enclosed in double quotes. The response is a list of name-value-pairs, each pair on its own line (the number of lines is indicated by the status line — see above). Each name-value-pair is of the form <code>name=value</code>. Counter-values are converted to a rate, e.&nbsp;g. bytes per second. Undefined values are returned as "NaN".
 
 ==== Example ====
 
@@ -83,25 +83,25 @@ Returns a list of the values available in the value cache together with the time
 
 ==== Synopsis ====
 
- <strong>PUTVAL</strong> <em>Identifier</em> [<em>OptionList</em>] <em>Valuelist</em>
+ <strong>PUTVAL</strong> ''Identifier'' [''OptionList''] ''Valuelist''
 
 ==== Description ====
 
-Submits one or more values (identified by <em>Identifier</em>) to the daemon which will dispatch it to all its write plugins.
+Submits one or more values (identified by ''Identifier'') to the daemon which will dispatch it to all its write plugins.
 
-The <em>OptionList</em> is an optional list of <em>Options</em>, where each option is a key-value-pair. A list of currently understood options can be found below, all other options will be ignored. Values that contain spaces must be quoted with double quotes.
+The ''OptionList'' is an optional list of ''Options'', where each option is a key-value-pair. A list of currently understood options can be found below, all other options will be ignored. Values that contain spaces must be quoted with double quotes.
 
-<em>Valuelist</em> is a colon-separated list of the time and the values, each either an ''unsigned integer'' if the [[data source]] is of type ''COUNTER'' or ''ABSOLUTE''<sup>(*)</sup>, a ''signed integer'' if the data source is of type ''DERIVE''<sup>(*)</sup> or a ''double'' if the data source is of type ''GAUGE''. You can submit an undefined ''GAUGE'' value by using “U”. When submitting “U” to a ''COUNTER'' the behavior is undefined. The time is given as epoch (i.&nbsp;e. standard UNIX time). You can use “N” instead of a time in epoch which is interpreted as “now”.
+''Valuelist'' is a colon-separated list of the time and the values, each either an ''unsigned integer'' if the [[data source]] is of type ''COUNTER'' or ''ABSOLUTE''<sup>(*)</sup>, a ''signed integer'' if the data source is of type ''DERIVE''<sup>(*)</sup> or a ''double'' if the data source is of type ''GAUGE''. You can submit an undefined ''GAUGE'' value by using “U”. When submitting “U” to a ''COUNTER'' the behavior is undefined. The time is given as epoch (i.&nbsp;e. standard UNIX time). You can use “N” instead of a time in epoch which is interpreted as “now”.
 
-You can mix options and values, but the order is important: Options only effect following values, so specifying an option as last field is allowed, but useless. Also, an option applies to <em>all</em> following values, so you don’t need to re-set an option over and over again.
+You can mix options and values, but the order is important: Options only effect following values, so specifying an option as last field is allowed, but useless. Also, an option applies to ''all'' following values, so you don’t need to re-set an option over and over again.
 
 <small>'''(*)''' The ''ABSOLUTE'' and ''DERIVE'' data source types have been added in ''[[Version 4.8]]''.</small>
 
 ==== Options ====
 
-The currently defined <em>Options</em> are:
+The currently defined ''Options'' are:
 
-* <code><strong>interval</strong>=<em>seconds</em></code><br />Gives the [[interval]] in which the data identified by <em>Identifier</em> is being collected.
+* <code><strong>interval</strong>=''seconds''</code><br />Gives the [[interval]] in which the data identified by ''Identifier'' is being collected.
 
 ==== Example ====
 
@@ -121,26 +121,26 @@ The currently defined <em>Options</em> are:
 
 ==== Synopsis ====
 
- <strong>PUTNOTIF</strong> [<em>OptionList</em>] <strong>message=</strong><em>Message</em>
+ <strong>PUTNOTIF</strong> [''OptionList''] <strong>message=</strong>''Message''
 
 ==== Description ====
 
 Submits a notification to the daemon which will then dispatch it to all plugins which have registered for receiving notifications.
 
-The <code>PUTNOTIF</code> command is followed by a list of options which further describe the notification. The <em>message</em> option is special in that it will consume the rest of the line as its value. The <em>message</em>, <em>severity</em>, and <em>time</em> options are mandatory.
+The <code>PUTNOTIF</code> command is followed by a list of options which further describe the notification. The ''message'' option is special in that it will consume the rest of the line as its value. The ''message'', ''severity'', and ''time'' options are mandatory.
 
 ==== Options ====
 
 Valid options are:
 
-* <strong>message</strong>=<em>Message</em> <span style="color: maroon;">(Required)</span><br />Sets the message of the notification. This is the message that will be made accessible to the user, so it should contain some useful information. As with all options: If the message includes spaces, it must be quoted with double quotes. This option is mandatory.
+* <strong>message</strong>=''Message'' <span style="color: maroon;">(Required)</span><br />Sets the message of the notification. This is the message that will be made accessible to the user, so it should contain some useful information. As with all options: If the message includes spaces, it must be quoted with double quotes. This option is mandatory.
 * <strong>severity=failure</strong>|<strong>warning</strong>|<strong>okay</strong> <span style="color: maroon;">(Required)</span><br />Sets the severity of the notification. This option is mandatory.
-* <strong>time</strong>=<em>Time</em> <span style="color: maroon;">(Required)</span><br />Sets the time of the notification. The time is given as "epoch", i. e. as seconds since January 1st, 1970, 00:00:00. This option is mandatory.
-* <strong>host</strong>=<em>Hostname</em>
-* <strong>plugin</strong>=<em>Plugin</em>
-* <strong>plugin_instance</strong>=<em>Plugin-Instance</em>
-* <strong>type</strong>=<em>Type</em>
-* <strong>type_instance</strong>=<em>Type-Instance</em><br />These "associative" options establish a relation between this notification and collected performance data. This connection is purely informal, i.&nbsp;e. the daemon itself doesn't do anything with this information. However, websites or GUIs may use this information to place notifications near the affected graph or table. All the options are optional, but <em>plugin_instance</em> without <em>plugin</em> or <em>type_instance</em> without <em>type</em> doesn't make much sense and should be avoided.
+* <strong>time</strong>=''Time'' <span style="color: maroon;">(Required)</span><br />Sets the time of the notification. The time is given as "epoch", i. e. as seconds since January 1st, 1970, 00:00:00. This option is mandatory.
+* <strong>host</strong>=''Hostname''
+* <strong>plugin</strong>=''Plugin''
+* <strong>plugin_instance</strong>=''Plugin-Instance''
+* <strong>type</strong>=''Type''
+* <strong>type_instance</strong>=''Type-Instance''<br />These "associative" options establish a relation between this notification and collected performance data. This connection is purely informal, i.&nbsp;e. the daemon itself doesn't do anything with this information. However, websites or GUIs may use this information to place notifications near the affected graph or table. All the options are optional, but ''plugin_instance'' without ''plugin'' or ''type_instance'' without ''type'' doesn't make much sense and should be avoided.
 
 ==== Example ====
 
@@ -160,15 +160,15 @@ Valid options are:
 
 ==== Synopsis ====
 
- <strong>FLUSH</strong> [<strong>timeout</strong>=<em>Timeout</em>] [<strong>plugin</strong>=<em>Plugin</em> [...]] [<strong>identifier</strong>=<em>Ident</em> [...]]
+ <strong>FLUSH</strong> [<strong>timeout</strong>=''Timeout''] [<strong>plugin</strong>=''Plugin'' [...]] [<strong>identifier</strong>=''Ident'' [...]]
 
 ==== Description ====
 
-Flushes all cached data older than <em>Timeout</em> seconds. If no timeout has been specified, it defaults to "−1" which causes all data to be flushed.
+Flushes all cached data older than ''Timeout'' seconds. If no timeout has been specified, it defaults to "−1" which causes all data to be flushed.
 
-If the <em>plugin</em> option has been specified, only the <em>Plugin</em> plugin will be flushed. You can have multiple <em>plugin</em> options to flush multiple plugins in one go. If the <em>plugin</em> option is not given all plugins providing a flush callback will be flushed.
+If the ''plugin'' option has been specified, only the ''Plugin'' plugin will be flushed. You can have multiple ''plugin'' options to flush multiple plugins in one go. If the ''plugin'' option is not given all plugins providing a flush callback will be flushed.
 
-If the <em>identifier</em> option is given only the specified values will be flushed. This is meant to be used by graphing or displaying front-ends which want to have the latest values for a specific graph. Again, you can specify the <em>identifier</em> option multiple times to flush several values. If this option is not specified at all, all values will be flushed.
+If the ''identifier'' option is given only the specified values will be flushed. This is meant to be used by graphing or displaying front-ends which want to have the latest values for a specific graph. Again, you can specify the ''identifier'' option multiple times to flush several values. If this option is not specified at all, all values will be flushed.
 
 ==== Example ====
 
@@ -188,7 +188,7 @@ If the <em>identifier</em> option is given only the specified values will be flu
 
 ==== Synopsis ====
 
- <strong>GETTHRESHOLD</strong> <em>Identifier</em>
+ <strong>GETTHRESHOLD</strong> ''Identifier''
 
 ==== Description ====
 
@@ -217,7 +217,7 @@ There are currently three libraries available which implement this protocol and 
 
 === libcollectdclient ===
 
-The <em>collectdclient</em> library was added in [[version 4.6]] and is installed automatically. It provides access to the daemon via this plain text protocol for C and C++ programs. Its main header file is [https://github.com/collectd/collectd/blob/main/src/libcollectdclient/client.h src/libcollectdclient/client.h] (installed to the package include directory), which is hopefully straight forward.
+The ''collectdclient'' library was added in [[version 4.6]] and is installed automatically. It provides access to the daemon via this plain text protocol for C and C++ programs. Its main header file is [https://github.com/collectd/collectd/blob/main/src/libcollectdclient/client.h src/libcollectdclient/client.h] (installed to the package include directory), which is hopefully straight forward.
 
 === go-collectd ===
 
@@ -252,11 +252,11 @@ Alternatively, you can use the [https://godoc.org/collectd.org/format collectd.o
 
 === Collectd::Unixsock ===
 
-This <em>Perl</em> module provides a pure-Perl implementation of the above protocol. It is used for example by the contributed <em>collection3</em> script to <em>flush</em> values just before creating the graph. Documentation is available as inline-POD, which you can access using:
+This ''Perl'' module provides a pure-Perl implementation of the above protocol. It is used for example by the contributed ''collection3'' script to ''flush'' values just before creating the graph. Documentation is available as inline-POD, which you can access using:
  perldoc Collectd/Unixsock.pm
 
 === collectd-unixsock.py ===
 
-This <em>Python</em> module provides a pure-Python interface for the <code>LISTVAL</code> and <code>GETVAL</code> commands. The other commands should be easy to add to this module, too. This file can be found at [https://github.com/collectd/collectd/blob/main/contrib/collectd-unixsock.py contrib/collectd-unixsock.py].
+This ''Python'' module provides a pure-Python interface for the <code>LISTVAL</code> and <code>GETVAL</code> commands. The other commands should be easy to add to this module, too. This file can be found at [https://github.com/collectd/collectd/blob/main/contrib/collectd-unixsock.py contrib/collectd-unixsock.py].
 
 [[Category:Development]]

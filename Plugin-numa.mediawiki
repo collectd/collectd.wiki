@@ -46,7 +46,7 @@ See the kernel documentation [https://www.kernel.org/doc/Documentation/numastat.
 
 == Dependencies ==
 
-* <em>Linux</em>
+* ''Linux''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Numa}}

@@ -29,7 +29,7 @@
 |}
 The '''Multimeter plugin''' reads a value (usually a voltage or current) from a multimeter connected to a serial bus. The plugin tries <code>/dev/ttyS0</code> … <code>/dev/ttyS9</code> in order to find a multimeter – no configuration is possible.
 
-The multimeter used for development was a <em>Metex M-4650CR</em>.
+The multimeter used for development was a ''Metex M-4650CR''.
 
 == Example graphs ==
 
@@ -37,7 +37,7 @@ The multimeter used for development was a <em>Metex M-4650CR</em>.
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Multimeter}}

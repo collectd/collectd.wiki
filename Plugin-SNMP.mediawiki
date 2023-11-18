@@ -29,11 +29,11 @@
 |}
 == Description ==
 
-The '''SNMP plugin''' uses the [http://net-snmp.sourceforge.net/ Net-SNMP library] to read values from network devices using the <em>Simple Network Management Protocol</em> (SNMP). SNMP is a widespread standard to provide management data from devices such as switches, routers, rack monitoring systems, uninterruptible power supplies (UPS), etc. While theoretically possible, collecting values from other computers via this protocol is discouraged in favor of collectd's own protocol, implemented by the [[Plugin Network|Network]] plugin.
+The '''SNMP plugin''' uses the [http://net-snmp.sourceforge.net/ Net-SNMP library] to read values from network devices using the ''Simple Network Management Protocol'' (SNMP). SNMP is a widespread standard to provide management data from devices such as switches, routers, rack monitoring systems, uninterruptible power supplies (UPS), etc. While theoretically possible, collecting values from other computers via this protocol is discouraged in favor of collectd's own protocol, implemented by the [[Plugin Network|Network]] plugin.
 
 This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_snmp the ''Plugin snmp'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration. The majority of documentation for this plugin has been moved to the [http://collectd.org/documentation/manpages/collectd-snmp.5.shtml collectd-snmp(5)] manual page.
 
-Some data definitions for the <em>SNMP</em> plugin can be found in the [https://github.com/collectd/collectd/blob/main/contrib/snmp-data.conf contrib/snmp-data.conf] file in the source tarball. If you have additions to this file, feel free to send them to the [[mailing list]].
+Some data definitions for the ''SNMP'' plugin can be found in the [https://github.com/collectd/collectd/blob/main/contrib/snmp-data.conf contrib/snmp-data.conf] file in the source tarball. If you have additions to this file, feel free to send them to the [[mailing list]].
 
 == Synopsis ==
 :''→ See: [[Plugin SNMP Config]]''

@@ -27,7 +27,7 @@
   ! See also:
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The '''CSV plugin''' writes values to plain text files in the well-known <em>comma separated values</em> (CSV) format. These files can then be imported in many other programs, such as the popular spreadsheet-programs.
+The '''CSV plugin''' writes values to plain text files in the well-known ''comma separated values'' (CSV) format. These files can then be imported in many other programs, such as the popular spreadsheet-programs.
 
 == Synopsis ==
 
@@ -40,7 +40,7 @@ The '''CSV plugin''' writes values to plain text files in the well-known <em>com
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Csv}}

@@ -61,7 +61,7 @@ This page is meant as a rough guide for doing a ''collectd'' release.
  
     s#^\* ##;
     s#'''([^']+)'''#<strong>$1</strong>#g;
-    s#''([^']+)''#<em>$1</em>#g;
+    s#''([^']+)''#''$1''#g;
  
     s#\[\[([^\|\]]+)\|([^\]]+)\]\]#<a href="/wiki/index.php/$1">$2</a>#g;
     s#{{Plugin\|([^}]+)}}#<a href="/wiki/index.php/Plugin:$1">$1 plugin</a>#g;

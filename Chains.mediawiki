@@ -4,11 +4,11 @@ Much of the mechanism and terminology has been borrowed from [http://netfilter.o
 
 == Mechanism and terminology ==
 
-The two concepts at the center of the whole mechanism are <em>"matches"</em> and <em>"targets"</em>: A match selects only those values which match a certain criteria, for example all values from host "foobar.example.com". A target performs an action, usually with or on the value. It could, for example, overwrite the hostname.
+The two concepts at the center of the whole mechanism are ''"matches"'' and ''"targets"'': A match selects only those values which match a certain criteria, for example all values from host "foobar.example.com". A target performs an action, usually with or on the value. It could, for example, overwrite the hostname.
 
-Any number of <em>matches</em> and one or more <em>targets</em> are combined into a <em>"rule"</em>. If <strong>all</strong> matches match a value (or no matches have been given at all), all targets are executed with the value. The matches are tried in the order as they are given in the configuration file, but since matches shouldn't have any side effects, the order shouldn't matter.
+Any number of ''matches'' and one or more ''targets'' are combined into a ''"rule"''. If <strong>all</strong> matches match a value (or no matches have been given at all), all targets are executed with the value. The matches are tried in the order as they are given in the configuration file, but since matches shouldn't have any side effects, the order shouldn't matter.
 
-Any number of <em>rules</em> and one or more <em>"default targets"</em> form a <em>"chain"</em>. If a chain is processed, each rule is tested in order and if it matches, the rule's targets are executed.
+Any number of ''rules'' and one or more ''"default targets"'' form a ''"chain"''. If a chain is processed, each rule is tested in order and if it matches, the rule's targets are executed.
 
 Each target returns one of three possible statuses:
 
@@ -27,7 +27,7 @@ There are four built-in targets. Plugins may provide additional targets, but you
 
 == Pre- and post-cache chains ==
 [[Image:Chain Cache Flow.png|thumb|Illustration how values are passed through the chains and are inserted into the value cache.]]
-The two chains currently available are called <em>"pre-cache chain"</em> and <em>"post-cache chain"</em>. To understand their difference, it's crucial to know how collectd's global cache is used.
+The two chains currently available are called ''"pre-cache chain"'' and ''"post-cache chain"''. To understand their difference, it's crucial to know how collectd's global cache is used.
 
 There is one [[global cache]] in collectd into which, by default, all values are inserted. This cached value is used to convert counter values to a rate, for example to the <code>StoreRates</code> option of the [[Plugin CSV|CSV]] plugin. The cache is especially important for the [[Plugin UnixSock|UnixSock]] plugin, which uses it to handle the <code>LISTVAL</code> and <code>GETVAL</code> commands (see [[Plain text protocol]]).
 

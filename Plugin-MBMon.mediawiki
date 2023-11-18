@@ -43,7 +43,7 @@ The '''MBMon plugin''' uses [http://www.nt.phys.kyushu-u.ac.jp/shimizu/download/
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Mbmon}}

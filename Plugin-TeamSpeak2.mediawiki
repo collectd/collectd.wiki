@@ -27,7 +27,7 @@
   ! See also:
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The '''TeamSpeak2 plugin''' connects to a [http://www.teamspeak.com/ TeamSpeak2] instance and collects traffic statistics and the number of current servers, channels and users. Statistics are collected for the global server and for all configured <em>vserver</em>.
+The '''TeamSpeak2 plugin''' connects to a [http://www.teamspeak.com/ TeamSpeak2] instance and collects traffic statistics and the number of current servers, channels and users. Statistics are collected for the global server and for all configured ''vserver''.
 
 == Synopsis ==
 
@@ -47,7 +47,7 @@ The '''TeamSpeak2 plugin''' connects to a [http://www.teamspeak.com/ TeamSpeak2]
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Teamspeak2}}

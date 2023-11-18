@@ -48,7 +48,7 @@ To "drop" the [[plugin instance|plugin]] or [[type instance]] you can set the fi
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Targets]]
 {{DEFAULTSORT:Set}}

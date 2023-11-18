@@ -1,6 +1,6 @@
 If you're collecting performance data for more than just one host, you probably want to have the data in one central place instead of having it spread out over potentially hundreds of servers. That's exactly what the [[Plugin Network|Network]] plugin is there for. All the configuration options are documented in the [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_network collectd.conf(5)] manual page.
 
-collectd's [[Plugin Network|Network]] plugin implements some very sophisticated features. We'll start with some simple examples and work our way up to the technically interesting setups. Since the statistics are collected on one host and stored on another host, the communication is unidirectional, i.&nbsp;e. one-way only. In the following we will call the process which is collecting the statistics (e.&nbsp;g. by reading a file in <code>/proc</code>) and sending them to another host the <em>"client"</em>, while the process listening on a socket, receiving and storing the values is called the <em>"server"</em>.
+collectd's [[Plugin Network|Network]] plugin implements some very sophisticated features. We'll start with some simple examples and work our way up to the technically interesting setups. Since the statistics are collected on one host and stored on another host, the communication is unidirectional, i.&nbsp;e. one-way only. In the following we will call the process which is collecting the statistics (e.&nbsp;g. by reading a file in <code>/proc</code>) and sending them to another host the ''"client"'', while the process listening on a socket, receiving and storing the values is called the ''"server"''.
 
 == Basic unicast setup ==
 
@@ -8,7 +8,7 @@ The most common and easiest setup is where you have one "server" and a bunch of 
 
 === The server ===
 
-On the server you need to load the <em>Network</em> plugin, a plugin to store the data somewhere (the most common plugin to do that is the [[Plugin RRDtool|RRDtool plugin]]) and a plugin to handle log-messages, i.e. either the [[Plugin LogFile|LogFile plugin]] or the [[Plugin SysLog|SysLog plugin]]:
+On the server you need to load the ''Network'' plugin, a plugin to store the data somewhere (the most common plugin to do that is the [[Plugin RRDtool|RRDtool plugin]]) and a plugin to handle log-messages, i.e. either the [[Plugin LogFile|LogFile plugin]] or the [[Plugin SysLog|SysLog plugin]]:
 
 <source>
  # Server
@@ -17,7 +17,7 @@ On the server you need to load the <em>Network</em> plugin, a plugin to store th
  LoadPlugin "rrdtool"
 </source>
 
-The <em>Network</em> plugin now needs to be told that it should be receiving data, making this instance a "server". This is done by telling it which IP-address to listen on using the <code>Listen</code> configuration option. We use the IP-address <code>192.168.0.42</code> in this example. You need to substitute that with the IP-address of the server. IPv6-addresses can be used here, too.
+The ''Network'' plugin now needs to be told that it should be receiving data, making this instance a "server". This is done by telling it which IP-address to listen on using the <code>Listen</code> configuration option. We use the IP-address <code>192.168.0.42</code> in this example. You need to substitute that with the IP-address of the server. IPv6-addresses can be used here, too.
 
 <source>
  # Server
@@ -28,7 +28,7 @@ The <em>Network</em> plugin now needs to be told that it should be receiving dat
 
 === The clients ===
 
-On the clients the <em>Network</em> plugin needs to be loaded, too. The output plugin (in our example that's the <em>RRDtool</em> plugin) does not need to be loaded. But you'll need some plugins that actually collect some data. In this example we'll use the [[Plugin CPU|CPU]] and [[Plugin Memory|Memory]] plugins as examples for plugins which collect data.
+On the clients the ''Network'' plugin needs to be loaded, too. The output plugin (in our example that's the ''RRDtool'' plugin) does not need to be loaded. But you'll need some plugins that actually collect some data. In this example we'll use the [[Plugin CPU|CPU]] and [[Plugin Memory|Memory]] plugins as examples for plugins which collect data.
 
 <source>
  # Client
@@ -38,7 +38,7 @@ On the clients the <em>Network</em> plugin needs to be loaded, too. The output p
  LoadPlugin "memory"
 </source>
 
-Now you need to tell the <em>Network</em> plugin where it should send the data to. Again, in this example this will be the IPv4-address <code>192.168.0.42</code>:
+Now you need to tell the ''Network'' plugin where it should send the data to. Again, in this example this will be the IPv4-address <code>192.168.0.42</code>:
 
 <source>
  # Client
@@ -52,7 +52,7 @@ See [[Troubleshooting]].
 
 == Basic multicast setup ==
 
-<em>Multicast</em> addresses (both, IPv4 and IPv6) are recognized automatically. On the client there is no difference to sending to a unicast address. The server, however, needs to "subscribe" to the multicast group. This is done automatically when a multicast group is configured. So the following example is all there's to it:
+''Multicast'' addresses (both, IPv4 and IPv6) are recognized automatically. On the client there is no difference to sending to a unicast address. The server, however, needs to "subscribe" to the multicast group. This is done automatically when a multicast group is configured. So the following example is all there's to it:
 
 <source>
  # Server
@@ -197,7 +197,7 @@ This table gives an overview over what configurations between client and server 
 
 == Simple proxy setup ==
 
-If for some reason the server is not directly reachable by the client, you can use a third instance as proxy between the two. This setup requires the option <code>Forward</code> to be set to <em>true</em> on the proxy:
+If for some reason the server is not directly reachable by the client, you can use a third instance as proxy between the two. This setup requires the option <code>Forward</code> to be set to ''true'' on the proxy:
 
 <source>
  # Client

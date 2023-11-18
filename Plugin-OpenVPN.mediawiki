@@ -27,7 +27,7 @@
   ! See also:
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The '''OpenVPN plugin''' reads the status file printed by [http://openvpn.net/ OpenVPN], an open source SSL VPN solution. If <em>OpenVPN</em> is configured to run in <em>Server</em> mode (sometimes known as <em>multi</em> mode, too), RX and TX statistics for each connected client are collected. If compression is activated, compression statistics are collected.
+The '''OpenVPN plugin''' reads the status file printed by [http://openvpn.net/ OpenVPN], an open source SSL VPN solution. If ''OpenVPN'' is configured to run in ''Server'' mode (sometimes known as ''multi'' mode, too), RX and TX statistics for each connected client are collected. If compression is activated, compression statistics are collected.
 
 == Synopsis ==
 
@@ -59,7 +59,7 @@ The '''OpenVPN plugin''' reads the status file printed by [http://openvpn.net/ O
 [[File:Openvpn-weekly.png|600px|left]]
 
 == Dependencies ==
-* <em>none</em>
+* ''none''
 
 [[Category:Plugins]]
 [[Category:Version 4.9]]

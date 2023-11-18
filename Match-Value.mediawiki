@@ -26,9 +26,9 @@
 |}
 == Description ==
 
-The '''Value match''' matches <em>value lists</em> by the actual values they contain, using minimum and maximum thresholds. If the [[value list]] contains multiple values ([[data source]]s), you can select whether <em>all</em> or <em>any</em> data sources need to match for a successful match. This match is usually used in conjunction with the [[Match RegEx|RegEx match]].
+The '''Value match''' matches ''value lists'' by the actual values they contain, using minimum and maximum thresholds. If the [[value list]] contains multiple values ([[data source]]s), you can select whether ''all'' or ''any'' data sources need to match for a successful match. This match is usually used in conjunction with the [[Match RegEx|RegEx match]].
 
-This match only works with the values converted to a rate. If you match network traffic, for example, which is usually provided as a counter value, this match will not work with the actual (integer) counter value, but with the <em>rate</em>, the change over time. (Academics like to call this the <em>time differential</em>.) The conversion is done using the global [[Global cache|value cache]]. (Academics: <em>Finite difference</em>.&nbsp;;) Using this match in the <em>PreCache</em> chain therefore only works reliably for <em>gauge</em> values! See [[Chains#Pre- and post-cache chains]] for details.
+This match only works with the values converted to a rate. If you match network traffic, for example, which is usually provided as a counter value, this match will not work with the actual (integer) counter value, but with the ''rate'', the change over time. (Academics like to call this the ''time differential''.) The conversion is done using the global [[Global cache|value cache]]. (Academics: ''Finite difference''.&nbsp;;) Using this match in the ''PreCache'' chain therefore only works reliably for ''gauge'' values! See [[Chains#Pre- and post-cache chains]] for details.
 
 == Synopsis ==
 
@@ -45,11 +45,11 @@ Match if the value of any data source is outside the range of 0–100.
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 == History ==
 
-The <em>Value</em> match has been available since version 4.6.0.
+The ''Value'' match has been available since version 4.6.0.
 
 [[Category:Matches]]
 {{DEFAULTSORT:Value}}

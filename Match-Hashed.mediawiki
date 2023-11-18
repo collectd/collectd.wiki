@@ -128,7 +128,7 @@ Now each server stores approximately ⅔&nbsp;of all data. Even when one server 
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Matches]]
 {{DEFAULTSORT:Hashed}}

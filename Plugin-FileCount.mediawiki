@@ -31,7 +31,7 @@ The '''FileCount plugin''' does something very simple: Count the number of files
 
 In addition to the number of files, the plugin also collects the total size of all files. Think: ''du(1)''.
 
-In come cases collecting all files in a directory is not desired. For instance, the session files of the [http://search.cpan.org/~markstos/CGI-Session/lib/CGI/Session.pm CGI::Session] Perl module reside in <em>/tmp</em>. But counting all files in <em>/tmp</em> doesn't tell you anything about the number of sessions. For this reason the plugin also allows you to specify which files to count. Files can be selected by:
+In come cases collecting all files in a directory is not desired. For instance, the session files of the [http://search.cpan.org/~markstos/CGI-Session/lib/CGI/Session.pm CGI::Session] Perl module reside in ''/tmp''. But counting all files in ''/tmp'' doesn't tell you anything about the number of sessions. For this reason the plugin also allows you to specify which files to count. Files can be selected by:
 
 * Name (shell wildcards)
 * Size

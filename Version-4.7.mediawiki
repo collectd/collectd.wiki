@@ -19,11 +19,11 @@ The following features first appeared in ''version 4.7''.
 
 === [[Plugin Java|Java]] plugin ===
 
-The <em>Java</em> plugin exposes the <em>collectd</em> API to Java, making it possible to write new plugins in Java, too. Documentation of the plugin is already available as [http://collectd.org/documentation/manpages/collectd-java.5.shtml collectd-java(5)].
+The ''Java'' plugin exposes the ''collectd'' API to Java, making it possible to write new plugins in Java, too. Documentation of the plugin is already available as [http://collectd.org/documentation/manpages/collectd-java.5.shtml collectd-java(5)].
 
 === [[Plugin Table|Table]] plugin ===
 
-The <em>Table</em> plugin makes it possible to parse files that contain tabular data, e.&nbsp;g. many files under <code>/proc</code> on Linux.
+The ''Table'' plugin makes it possible to parse files that contain tabular data, e.&nbsp;g. many files under <code>/proc</code> on Linux.
 
 === "Tick-less" read-function scheduling ===
 
@@ -36,31 +36,31 @@ Makes it possible to collect database statistics from multiple MySQL instances.
 
 === More flexible intervals in the [[Plugin SNMP|SNMP]] plugin ===
 
-The <em>SNMP</em> plugin uses the "complex read functions" now to register one read function for each device/host that's configured. This allows vastly more flexible "Intervals" being configured and moves all of the thread handling out of the plugin.
+The ''SNMP'' plugin uses the "complex read functions" now to register one read function for each device/host that's configured. This allows vastly more flexible "Intervals" being configured and moves all of the thread handling out of the plugin.
 
 === [[Plugin gmond|gmond]] plugin ===
 
-The new <em>gmond</em> plugin provides interoperability with [http://ganglia.info/ Ganglia]. It receives and decodes multicast traffic from <code>gmond</code> instances and dispatches the values to <em>collectd</em>. A possibility to add custom <em>“metrics”</em> is available, too.
+The new ''gmond'' plugin provides interoperability with [http://ganglia.info/ Ganglia]. It receives and decodes multicast traffic from <code>gmond</code> instances and dispatches the values to ''collectd''. A possibility to add custom ''“metrics”'' is available, too.
 
 === [[Plugin Uptime|Uptime]] plugin ===
 
-<em>Marco Chiappero</em> has written a plugin to keep track of the uptime of a system. The plugin should work on Linux, BSDs (including Mac OS X) and Solaris. He wants to change the Linux code to determine the boot-time once and then use <em>time(2)</em> to determine the current uptime, as it's done in the *BSD and Solaris code.
+''Marco Chiappero'' has written a plugin to keep track of the uptime of a system. The plugin should work on Linux, BSDs (including Mac OS X) and Solaris. He wants to change the Linux code to determine the boot-time once and then use ''time(2)'' to determine the current uptime, as it's done in the *BSD and Solaris code.
 
 === More flexible intervals in the [[Plugin OneWire|OneWire]] plugin ===
 
-Using a "complex read function" of course, see the note about the <em>SNMP</em> plugin above.
+Using a "complex read function" of course, see the note about the ''SNMP'' plugin above.
 
 === [[Plugin TED|TED]] plugin ===
 
-Plugin to read the current voltage and power consumption from <em>The Energy Detective</em> (TED). The homepage of the company selling those devices is http://www.theenergydetective.com/. Code has been provided by <em>Eric Reed</em>.
+Plugin to read the current voltage and power consumption from ''The Energy Detective'' (TED). The homepage of the company selling those devices is http://www.theenergydetective.com/. Code has been provided by ''Eric Reed''.
 
 === [[Plugin memcachec|memcachec]] plugin ===
 
-Plugin to query pages/data from <em>memcached</em> and parse them, just like the [[Plugin cURL|cURL]] plugin does.
+Plugin to query pages/data from ''memcached'' and parse them, just like the [[Plugin cURL|cURL]] plugin does.
 
 === Remove liboping ===
 
-The included version of [http://verplant.org/liboping/ liboping] was out of date. Since there is no real reason to handle this library specially, is has been removed from the <em>collectd</em> sources.
+The included version of [http://verplant.org/liboping/ liboping] was out of date. Since there is no real reason to handle this library specially, is has been removed from the ''collectd'' sources.
 
 === Authentication / Encryption for the [[Plugin Network|Network]] plugin ===
 
@@ -68,7 +68,7 @@ Implemented using [http://www.gnu.org/software/libgcrypt/ libgcrypt], see http:/
 
 === Multiple servers in the [[Plugin Apache|Apache]] plugin ===
 
-Make it possible to configure multiple servers in the <em>Apache</em> plugin. The patch has been provided by <em>Amit Gupta</em>.
+Make it possible to configure multiple servers in the ''Apache'' plugin. The patch has been provided by ''Amit Gupta''.
 
 === IPv6 support in the [[Plugin IPTables|IP-Tables plugin]] ===
 

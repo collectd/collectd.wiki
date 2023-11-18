@@ -78,7 +78,7 @@ Please note that the stats listed here are for PowerDNS Server version 3.1 and P
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Powerdns}}

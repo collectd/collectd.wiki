@@ -68,11 +68,11 @@ Backwards incompatible changes have been collected on the ''[[Version 5.0 Plans]
 
 === perfmon output ===
 
-<em>Dave McLellan</em> is looking into a text output plugin which creates <em>perfmon</em> compatible output (last contact: April 15<sup>th</sup>, 2009). See also: [[#output_text_plugin]]
+''Dave McLellan'' is looking into a text output plugin which creates ''perfmon'' compatible output (last contact: April 15<sup>th</sup>, 2009). See also: [[#output_text_plugin]]
 
 === Library for binary network protocol ===
 
-Write a library for the binary network protocol, so that external applications have an easier job interfacing with <em>collectd</em>. The new ''authentication and encryption feature'' (added in [[version 4.7]]) makes this even more desirable. [[User:Octo|Octo]] is working on it.
+Write a library for the binary network protocol, so that external applications have an easier job interfacing with ''collectd''. The new ''authentication and encryption feature'' (added in [[version 4.7]]) makes this even more desirable. [[User:Octo|Octo]] is working on it.
 * Sending plain and signed network packets is now possible. The code is available from [https://github.com/collectd/collectd/tree/ff/netlib the <code>ff/netlib</code> branch]. --[[User:Octo|octo]] 06:51, 18 August 2010 (UTC)
 * Sending encrypted packages is now possible, too. —[[User:Octo|octo]] 13:37, 19 August 2010 (UTC)
 
@@ -157,11 +157,11 @@ The following is a list of ideas we had but so far nobody has stepped up to impl
 
 This would allow to keep interesting data longer and less interesting data only for a short time. Also seasonal data could be added. It's not reasonable to add seasonal data to all RRD files, because it operates on unconsolidated primary datapoints (thus taking up a lot of disk space) and you can't specify one seasonal period that fits all kinds of data. [http://mailman.verplant.org/pipermail/collectd/2007-June/001051.html A discussion of this feature] can be found in the mailinglist's archive.
 
-Maybe an option that can be passed to <em>write</em> functions by the [[Chains]] mechanism would be a good idea for implementing this.
+Maybe an option that can be passed to ''write'' functions by the [[Chains]] mechanism would be a good idea for implementing this.
 
 === Distributed setups ===
 
-Make it possible to have several "servers" with shared storage. When one server dies another one takes its place, so that you don't have gaps in your statistics. This is probably best implemented as a <em>match</em> that matches only those values the host is responsible for. A really simple first step is available in form of the [[Match Hashed|Hashed match]] as of [[version 4.9]]. Adding automatic fail-over would be a nice second step.
+Make it possible to have several "servers" with shared storage. When one server dies another one takes its place, so that you don't have gaps in your statistics. This is probably best implemented as a ''match'' that matches only those values the host is responsible for. A really simple first step is available in form of the [[Match Hashed|Hashed match]] as of [[version 4.9]]. Adding automatic fail-over would be a nice second step.
 
 A solution for non-shared storage is probably even harder to implement and likely not worth the effort.
 
@@ -199,9 +199,9 @@ Starting with [[Version_5.2|version 5.2]], the [[Plugin PostgreSQL|PostgreSQL pl
 ''wprobe'' is a interface to query/manage wireless links, written by the guys over at [http://openwrt.org/ OpenWrt].
 :''See also:'' https://dev.openwrt.org/browser/trunk/package/wprobe
 
-=== <em>output_text</em> plugin ===
+=== ''output_text'' plugin ===
 
-[[User:Tokkee|Sebastian]] has suggested a <em>output_text</em> plugin that can write values to arbitrarily formatted (text-)files. See also: [[#perfmon_output]]
+[[User:Tokkee|Sebastian]] has suggested a ''output_text'' plugin that can write values to arbitrarily formatted (text-)files. See also: [[#perfmon_output]]
 
 === [[Plugin Apache|Apache]] plugin: Per virtualhost stats ===
 mod_watch gives access to stats like:

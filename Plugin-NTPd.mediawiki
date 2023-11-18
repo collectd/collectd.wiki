@@ -90,7 +90,7 @@ Details of the configuration can be found in the [http://collectd.org/documentat
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 --[[User:Sebg|Sebg]] 19:52, 26 February 2009 (UTC)
 

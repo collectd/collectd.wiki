@@ -26,7 +26,7 @@
 |}
 == Description ==
 
-The '''Replace target''' uses <em>regular expressions</em> to substitute parts of an [[identifier]] with another string. It is similar to the <code>s///</code> command known from <em>sed(1)</em> and <em>Perl</em>. This plugin is using the <em>extended POSIX</em> flavor of regular expressions, see <em>regex(7)</em>.
+The '''Replace target''' uses ''regular expressions'' to substitute parts of an [[identifier]] with another string. It is similar to the <code>s///</code> command known from ''sed(1)'' and ''Perl''. This plugin is using the ''extended POSIX'' flavor of regular expressions, see ''regex(7)''.
 
 == Synopsis ==
 
@@ -44,7 +44,7 @@ Please note that backslashes need to be escaped in the configuration.
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 [[Category:Targets]]
 {{DEFAULTSORT:Replace}}

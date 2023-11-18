@@ -30,7 +30,7 @@
 The '''DBI plugin''' uses [http://libdbi.sourceforge.net/ libdbi], a database abstraction library, to execute SQL statements on a database and read back the result. Depending on the configuration, the returned values are then converted into collectd "[[value list]]s" (the data structure used internally to pass statistics around).
 This plugin is a ''generic plugin'', i.e. it cannot work without configuration, because there is no reasonable default behavior. Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#plugin_dbi the ''Plugin dbi'' section] of the ''collectd.conf(5)'' manual page for an in-depth description of the plugin's configuration.
 
-Being an abstraction layer, <em>libdbi</em> can connect to and talk with a variety of database systems. Database specific code is encapsulated in "database drivers" (DBD), which are developed as the separate [http://libdbi-drivers.sourceforge.net/ libdbi-drivers] project. Currently, drivers for the following databases are available:
+Being an abstraction layer, ''libdbi'' can connect to and talk with a variety of database systems. Database specific code is encapsulated in "database drivers" (DBD), which are developed as the separate [http://libdbi-drivers.sourceforge.net/ libdbi-drivers] project. Currently, drivers for the following databases are available:
 
 * Firebird / Interbase
 * FreeTDS (provides access to MS SQL Server and Sybase)
@@ -39,7 +39,7 @@ Being an abstraction layer, <em>libdbi</em> can connect to and talk with a varie
 * PostgreSQL
 * SQLite / SQLite3
 
-The configuration syntax of the <em>DBI</em>, [[Plugin Oracle|Oracle]], and [[Plugin PostgreSQL|PostgreSQL]] plugins is very similar, because the configuration of those plugins is handled by the same module. Also, we tried to keep the syntax similar to that of the [[Plugin SNMP|SNMP]] plugin. So if you use any of those plugins already, most of the following will look familiar.
+The configuration syntax of the ''DBI'', [[Plugin Oracle|Oracle]], and [[Plugin PostgreSQL|PostgreSQL]] plugins is very similar, because the configuration of those plugins is handled by the same module. Also, we tried to keep the syntax similar to that of the [[Plugin SNMP|SNMP]] plugin. So if you use any of those plugins already, most of the following will look familiar.
 
 == Synopsis ==
 

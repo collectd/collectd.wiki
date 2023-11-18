@@ -6,7 +6,7 @@ As noted above, updating RRD-files is IO intensive, because only very little dat
 
 All these tiny, non-sequential IO-operations are sometimes referred to as "IO-hell". Due to the way hard disks work, they have a very hard time with such an access pattern and their transfer rate will drop to maybe 2 MByte/s - if you have good hardware.
 
-Of course, one <em>could</em> increase the interval in which data is collected, but nobody wants that...
+Of course, one ''could'' increase the interval in which data is collected, but nobody wants that...
 
 == Surviving IO-hell ==
 
@@ -16,10 +16,10 @@ Updating one value in an RRD file writes 8&nbsp;bytes of data to the file. (We'l
 
 Updating 60 values at once writes 480&nbsp;bytes to the file. For this, one or two blocks need to be read from disk and written back, resulting in a maximum of two read and write operations. And the second block is right behind the first one, reading/writing that one doesn't really count because it's an sequential access and therefore very fast.
 
-[[Image:Rrdtool-architecture.png|thumb|Schematic overview of the <em>RRDtool</em> plugin]]
+[[Image:Rrdtool-architecture.png|thumb|Schematic overview of the ''RRDtool'' plugin]]
 To cache the values in memory, the plugin uses a [http://en.wikipedia.org/wiki/Self-balancing_binary_search_tree self-balancing binary search tree]. Each node corresponds to an RRD file and holds the values that have not yet been written to the file. When a new value is added to a node, the plugin compares the timestamp on the oldest value with the timestamp on the value which is currently being inserted. If the difference (the "age" of the node) is too high, the node is put in the "update queue".
 
-If a value is received for a node that's already in the update queue, the node <em>in the queue</em> will be updated, so that the pending write operation will include this new value as well. It's not implemented like this, but think of this as if a node is either in the cache ''or'' in the queue, but not in both at the same time.
+If a value is received for a node that's already in the update queue, the node ''in the queue'' will be updated, so that the pending write operation will include this new value as well. It's not implemented like this, but think of this as if a node is either in the cache ''or'' in the queue, but not in both at the same time.
 
 A separate “queue thread” dequeues values from the update queue and writes them to the appropriate RRD file.
 
@@ -36,13 +36,13 @@ A solution to this problem is to throttle the speed at which RRD files are writt
 
 == Master IO-hell ==
 
-If in the previous paragraph you thought "What, it will take <em>even longer</em> until I can see the data?!?", you've spotted the problem with the solution so far: What good is a very high resolution, if it takes an hour for the data to actually show up in graphs? Not at all, of course, and this is where the last concept comes into play: Flushing.
+If in the previous paragraph you thought "What, it will take ''even longer'' until I can see the data?!?", you've spotted the problem with the solution so far: What good is a very high resolution, if it takes an hour for the data to actually show up in graphs? Not at all, of course, and this is where the last concept comes into play: Flushing.
 
 The idea behind "flushing" is, that the number of values is much higher than the number of times someone actually looks at the graph generated from that data. Why should the daemon write to the file system every ten seconds (8640 times a day!), if the graph is only looked at twice a day? Wouldn't it make much more sense to write to the file system only when needed? This is what we mean with "flushing".
 
-The <em>RRDtool</em> plugin can be told to write all values for one RRD file to disk <em>right now</em> (to "flush" the values). If the "<code>FLUSH</code>" request for a node is received, it is put into the "flush queue". If the node was already in the update queue, it is removed from there and enqueued in the flush queue instead. The queue thread handles the flush queue with absolute priority, i. e. nodes are only dequeued from the update queue if the flush queue is empty. This is the reason why dequeuing from the update queue can be limited: All files that were flushed are written to disk at the highest possible speed, not regarding the "speed limit" imposed on the update queue.
+The ''RRDtool'' plugin can be told to write all values for one RRD file to disk ''right now'' (to "flush" the values). If the "<code>FLUSH</code>" request for a node is received, it is put into the "flush queue". If the node was already in the update queue, it is removed from there and enqueued in the flush queue instead. The queue thread handles the flush queue with absolute priority, i. e. nodes are only dequeued from the update queue if the flush queue is empty. This is the reason why dequeuing from the update queue can be limited: All files that were flushed are written to disk at the highest possible speed, not regarding the "speed limit" imposed on the update queue.
 
-To send the "<code>FLUSH</code>" command to the <em>RRDtool</em> plugin, load the [[Plugin UnixSock|UnixSock]] plugin. Connect to the UNIX domain socket it opens and send the command as described in [[Plain text protocol]] and [http://collectd.org/documentation/manpages/collectd-unixsock.5.shtml collectd-unixsock(5)]. The sample graphing script in <code>contrib/</code>, <em>collection3</em>, can automatically send the "<code>FLUSH</code>" command before drawing a graph. If you need a pointer how to send the command with your own graphing solution, take a look at that script.
+To send the "<code>FLUSH</code>" command to the ''RRDtool'' plugin, load the [[Plugin UnixSock|UnixSock]] plugin. Connect to the UNIX domain socket it opens and send the command as described in [[Plain text protocol]] and [http://collectd.org/documentation/manpages/collectd-unixsock.5.shtml collectd-unixsock(5)]. The sample graphing script in <code>contrib/</code>, ''collection3'', can automatically send the "<code>FLUSH</code>" command before drawing a graph. If you need a pointer how to send the command with your own graphing solution, take a look at that script.
 
 === Performance graphs ===
 

@@ -40,13 +40,13 @@ The memcached plugin connects to a [http://www.danga.com/memcached/ memcached da
 
 == Example graph ==
 
-The following example graph shows the number of requests to a memcached daemon. You can see the <em>set</em> requests and the <em>get</em> requests, split up into cache hits and misses, too.
+The following example graph shows the number of requests to a memcached daemon. You can see the ''set'' requests and the ''get'' requests, split up into cache hits and misses, too.
 
 [[Image:Plugin-memcached-requests.png]]
 
 == Dependencies ==
 
-* <em>none</em>
+* ''none''
 
 == See also ==
 

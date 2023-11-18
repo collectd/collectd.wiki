@@ -29,11 +29,11 @@
 |}
 == Description ==
 
-Starting with [https://www.isc.org/software/bind BIND 9.5.0], the most widely used DNS server software provides [https://www.isc.org/software/bind/documentation/arm95#id2593121 extensive statistics] about queries, responses and lots of other information. The <em>BIND</em> plugin retrieves this information that's encoded in XML and provided via HTTP and submits the values to collectd.
+Starting with [https://www.isc.org/software/bind BIND 9.5.0], the most widely used DNS server software provides [https://www.isc.org/software/bind/documentation/arm95#id2593121 extensive statistics] about queries, responses and lots of other information. The ''BIND'' plugin retrieves this information that's encoded in XML and provided via HTTP and submits the values to collectd.
 
-This differs from the approach taken by the [[Plugin DNS|DNS]] plugin: The <em>DNS</em> plugin uses <em>libpcap</em> to capture (“sniff”) the network traffic and analyzes the DNS packets itself. Because it received the information from the <em>BIND</em> daemon, the <em>BIND</em> plugin can provide a level of detail the <em>DNS</em> plugin can't achieve, because it's missing the required information or acquiring that information would be too hard.
+This differs from the approach taken by the [[Plugin DNS|DNS]] plugin: The ''DNS'' plugin uses ''libpcap'' to capture (“sniff”) the network traffic and analyzes the DNS packets itself. Because it received the information from the ''BIND'' daemon, the ''BIND'' plugin can provide a level of detail the ''DNS'' plugin can't achieve, because it's missing the required information or acquiring that information would be too hard.
 
-To see all the statistics provided by BIND, configure the <em>statistics-channels</em> as outlined below and point an XML-enabled browser to the appropriate port, for example [http://localhost:8053/ http://localhost:8053/]. The statistics recognized and handled by <em>collectd</em> are:
+To see all the statistics provided by BIND, configure the ''statistics-channels'' as outlined below and point an XML-enabled browser to the appropriate port, for example [http://localhost:8053/ http://localhost:8053/]. The statistics recognized and handled by ''collectd'' are:
 
 === Global statistics ===
 

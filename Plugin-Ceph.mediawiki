@@ -59,7 +59,7 @@ A separate Daemon block must be configured for each ceph daemon to be monitored.
 
 == Dependencies ==
 
-* <em>Linux</em>
+* ''Linux''
 
 [[Category:Plugins]]
 {{DEFAULTSORT:Ceph}}

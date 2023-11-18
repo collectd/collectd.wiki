@@ -27,7 +27,7 @@
   ! See also:
   ! style="text-align: center;" | [[Table of Plugins|List of Plugins]]
 |}
-The '''SysLog plugin''' receives log messages from the daemon and dispatches them to <em>syslog(3)</em>.  At version 5.1 and later, the Syslog plugin can also act as a consumer of [[Notifications_and_thresholds|Notifications]] if the ''NotifyLevel'' option is provided.
+The '''SysLog plugin''' receives log messages from the daemon and dispatches them to ''syslog(3)''.  At version 5.1 and later, the Syslog plugin can also act as a consumer of [[Notifications_and_thresholds|Notifications]] if the ''NotifyLevel'' option is provided.
 
 Currently, using <tt>LogLevel "debug"</tt> is only valid if the collectd sources are built with <tt>-DCOLLECT_DEBUG</tt> at compilation time. 
 
@@ -42,7 +42,7 @@ Currently, using <tt>LogLevel "debug"</tt> is only valid if the collectd sources
 
 == Dependencies ==
 
-* <em>syslog(3)</em>
+* ''syslog(3)''
 
 == See also ==
 
