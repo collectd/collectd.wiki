@@ -1,4 +1,4 @@
-[List of versions]]
+[[List of versions]]
 * [[Version 5.12]]
 * [[Version 5.11]]
 * [[Version 5.10]]

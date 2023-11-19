@@ -1,4 +1,4 @@
-[List of versions]]
+[[List of versions]]
 * [[Version 4.10]]
 * [[Version 4.9]]
 * [[Version 4.8]]
