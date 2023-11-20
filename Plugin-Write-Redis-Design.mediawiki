@@ -76,7 +76,7 @@ So i'll try with a list like your example [[#Lists|here]]
 
 : Hi Thomas and thanks for your input :)
 : I have implemented a basic plugin which uses ''ZSETs'' (sorted sets) to store the values. Each entry is a string consisting of the time and the value(s), for example <code>"1281685461:123:234"</code>. Including the time serves two purposes: For one the floating point "score" doesn't need to be converted back to integer and second the entries become unique.
-: Currently there is no additional "index" of the values, but I guess that adding them so a set wouldn't be a problem and might help front-ends. Regards, —[[User:Octo|octo]] 07:50, 13 August 2010 (UTC)
+: Currently there is no additional "index" of the values, but I guess that adding them so a set wouldn't be a problem and might help front-ends. Regards, —[https://github.com/octo/ octo] 07:50, 13 August 2010 (UTC)
 
 ----
 
@@ -84,7 +84,7 @@ Jason D:
 
 Would anyone else find value in supporting pub/sub? We currently use the write_http output plugin to send metrics to an aggregator service (which in turn feeds them to Graphite). Unfortunately we have performance issues with that plugin and would just as soon write out to Redis (which is also consumed by said aggregator).
 
-* Have you considered the [[Plugin AMQP|AMQP plugin]]? It should do pubsub very efficiently and flexible. —[[User:Octo|octo]] 06:48, 10 August 2012 (UTC)
+* Have you considered the [[Plugin AMQP|AMQP plugin]]? It should do pubsub very efficiently and flexible. —[https://github.com/octo/ octo] 06:48, 10 August 2012 (UTC)
 
 Goran:
 

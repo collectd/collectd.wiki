@@ -4,7 +4,7 @@
   | License    = LGPLv2.1
   | Screenshot = 
   | Language   = C&nbsp;/ JavaScript
-  | Author     = [[User:Octo|Florian "octo" Forster]]
+  | Author     = [https://github.com/octo/ Florian "octo" Forster]
   | URL        = http://octo.it/c4/
 }}
 '''Collection 4''' (abbreviated as '''c4''') is a web-based [[front-end]] to data collected by ''collectd''. It is written as a FastCGI application in C.

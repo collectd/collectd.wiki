@@ -1,4 +1,4 @@
-Attendees: Dago, Barbara Kaczorowska, Elene Margalitadze, Emma Foley, Erick, [[User:Octo|Octo]], Jabir, Kamil, Matthias, Pawel Zak, Piotr Wysocki, Piotr Dresler, Svetlana Shmidt, Waldek Wojtkie, [[User:Sranganath|Sunku]]
+Attendees: Dago, Barbara Kaczorowska, Elene Margalitadze, Emma Foley, Erick, [https://github.com/octo/ Octo], Jabir, Kamil, Matthias, Pawel Zak, Piotr Wysocki, Piotr Dresler, Svetlana Shmidt, Waldek Wojtkie, Sunku
 
 == 5.12 release ==
 * Fixes from 5.11 will be merged into 5.12 (issue 3542), found a new PR merged into master (not main)

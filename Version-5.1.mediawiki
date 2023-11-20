@@ -22,11 +22,11 @@
 Released on ''Monday, April 2, 2012''.
 
 * Build system, [[Plugin IPTables|IP-Tables plugin]]: The shipped version of ''libiptc'' has been removed.
-* collectd-nagios: A list of value lists can now be queried using <code>-n&nbsp;LIST</code>. Thanks to [[User:Tokkee|Sebastian Harl]] for his patches.
+* collectd-nagios: A list of value lists can now be queried using <code>-n&nbsp;LIST</code>. Thanks to [https://github.com/tokkee/ Sebastian Harl] for his patches.
 * [[Plugin BIND|BIND plugin]]: The ''ParseTime'' option has been added. It allows to use the system time rather than the time reported by BIND.
 * [[Plugin cURL|cURL]], [[Plugin memcachec|memcachec]], [[Plugin Tail|tail]] plugins: The ''ExcludeRegexp'' option has been added. Thanks to ''Peter Warasin'' for his initial patch.
 * [[Plugin Ethstat|Ethstat plugin]]: The new "ethstat" plugin reads performance statistics directly from ethernet cards. Thanks to ''Cyril Feraudet'' for his patch.
-* [[Plugin GenericJMX|GenericJMX plugin]]: Support for querying MBean "Operations" (in addition to "Attributes") has been added. Thanks to [[User:Pyr|Pierre-Yves Ritschard]] for his patch.
+* [[Plugin GenericJMX|GenericJMX plugin]]: Support for querying MBean "Operations" (in addition to "Attributes") has been added. Thanks to [https://github.com/pyr/ Pierre-Yves Ritschard] for his patch.
 * [[Plugin IRQ|IRQ plugin]]: The selection / ignore code now uses the default ignorelist infrastructure, providing the standard feature set, e.g. regex matching.
 * [[Plugin MD|MD plugin]]: The new "md" plugin reports the number of disks in various states in Linux software RAID devices. Thanks to ''Michael Hanselmann'' for his patch.
 * [[Plugin Modbus|Modbus plugin]]: Support for signed integer register types has been added.
@@ -39,8 +39,8 @@ Released on ''Monday, April 2, 2012''.
 * [[Plugin SysLog|SysLog plugin]]: Support for writing notifications has been added.  Thanks to ''Fabien Wernli'' for his patch.
 * [[Plugin TCPConns|TCPConns plugin]]: Support for AIX has been added. Thanks to ''Manuel Luis Sanmartín Rozada'' for his patch.
 * [[Notifications and thresholds|Threshold plugin]]: The ''PersistOK'' option has been added. Thanks to ''Aaron Brady'' for his patch.
-* [[Plugin Varnish|Varnish plugin]]: Support for Varnish 3.0 has been added. Thanks to [[User:Jerome|Jérôme Renard]] for his patches.
+* [[Plugin Varnish|Varnish plugin]]: Support for Varnish 3.0 has been added. Thanks to Jérôme Renard for his patches.
 * [[Plugin Write MongoDB|Write MongoDB plugin]]: The new "write_mongodb" plugin writes value lists to ''MongoDB'', a shema-less database. Thanks to ''Akkarit Sangpetch'' and ''Chris Lundquist'' for their work.
-* [[Plugin Write Graphite|Write Graphite plugin]]: The new "write_graphite" plugin writes value lists to Carbon, the storage layer of the Graphite time-series database. Thanks to ''Scott Sanders'' and [[User:Pyr|Pierre-Yves Ritschard]] for their work.
+* [[Plugin Write Graphite|Write Graphite plugin]]: The new "write_graphite" plugin writes value lists to Carbon, the storage layer of the Graphite time-series database. Thanks to ''Scott Sanders'' and [https://github.com/pyr/ Pierre-Yves Ritschard] for their work.
 * [[Plugin ZFS ARC|ZFS ARC plugin]]: Several new statistics have been added. Thanks to ''Aurelien Rougemont'' for his patches.
 * [[Target Scale|Scale target]]: Support for scaling specific [[data source]]s only has been added. Thanks to ''Gerrie Roos'' for his patch.

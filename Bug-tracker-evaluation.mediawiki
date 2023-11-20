@@ -26,8 +26,8 @@ It'd be great if a bug tracker could provide the following features:
 '''Discussion'''
 
 Have all wanted features. I recommend using trunk, it is quote stable (I run it with 50 users) and have a lot more feature than latest 0.8 release. Trunk will be released as 0.9 soon. Deploying Redmine is as easy as deploying a rails application, the easiest way is using Passenger (aka mod_rails).
---[[User:Renchap|Renchap]] 16:58, 21 December 2009 (UTC)
-:From a first quick glance it looks nice. Git and email support are available from upstream. The version available in Debian is ''0.9.0~svn2907-1~bpo50+1''. I'm a bit shy about the whole Ruby-on-Rails thing, though: I don't really want to setup an web-application framework just for a simple bug tracker (that's hardly been used in the past). --[[User:Octo|octo]] 09:43, 22 December 2009 (UTC)
+--Renchap 16:58, 21 December 2009 (UTC)
+:From a first quick glance it looks nice. Git and email support are available from upstream. The version available in Debian is ''0.9.0~svn2907-1~bpo50+1''. I'm a bit shy about the whole Ruby-on-Rails thing, though: I don't really want to setup an web-application framework just for a simple bug tracker (that's hardly been used in the past). --[https://github.com/octo/ octo] 09:43, 22 December 2009 (UTC)
 
 === Bugzilla ===
 :''→ See: http://www.bugzilla.org/''

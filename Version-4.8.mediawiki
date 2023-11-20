@@ -50,7 +50,7 @@ The plugin has been commited to [https://github.com/collectd/collectd/tree/maste
 
 === [[Plugin GenericJMX|GenericJMX]] plugin ===
 
-A [[Plugin Java|Java-based]] plugin to read values from the ''Java Management Extensions'' (JMX). JMX is a generic framework to provide and query various management information. The interface is used by Java processes to provide internal statistics as well as by the ''Java Virtual Machine'' (JVM) to provide information about the memory used, threads and so on. The configuration is demonstrated in the [https://github.com/collectd/collectd/blob/main/contrib/GenericJMX.conf contrib/GenericJMX.conf] file. Written by [[User:Octo|octo]], tested (also) by [http://mspo.com Matthew Sporleder].
+A [[Plugin Java|Java-based]] plugin to read values from the ''Java Management Extensions'' (JMX). JMX is a generic framework to provide and query various management information. The interface is used by Java processes to provide internal statistics as well as by the ''Java Virtual Machine'' (JVM) to provide information about the memory used, threads and so on. The configuration is demonstrated in the [https://github.com/collectd/collectd/blob/main/contrib/GenericJMX.conf contrib/GenericJMX.conf] file. Written by [https://github.com/octo/ octo], tested (also) by [http://mspo.com Matthew Sporleder].
 
 === [[Plugin RRDtool|RRDtool plugin]]: Random timeouts ===
 

@@ -1,10 +1,10 @@
-Attendees: Borja, Emma, Jabor, kwiatrox, [[User:Ntsvetkov|Nikolay]], Piotr, [[User:Octo|octo]]
+Attendees: Borja, Emma, Jabor, kwiatrox, Nikolay, Piotr, [https://github.com/octo/ octo]
 
 
 == Version 5.11 patch release (5.11.1) ==
 
 * Two patches (one memory leak, double-close) have been fixed. Would be worthwhile to create a new patch release.
-*: → AI([[User:Octo|octo]]): create new patch release before next community call.
+*: → AI([https://github.com/octo/ octo]): create new patch release before next community call.
 
 == Interns ==
 

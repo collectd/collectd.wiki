@@ -168,7 +168,7 @@ And, finally you can use your graphing engine to achieve such a nice graph:
 
 [[Image:Iptables-example.png]]
 
---[[User:SergiuszPawlowicz|SergiuszPawlowicz]] 14:21, 20 March 2009 (UTC)
+--SergiuszPawlowicz 14:21, 20 March 2009 (UTC)
 
 [[Category:Plugins]]
 [[Category:Plugins requiring privileges]]

@@ -1,4 +1,4 @@
-'''Attendees:''' Nikolay, [[User:Octo|Octo]], Matthias, [[User:Sranganath|sunku]], Jabir
+'''Attendees:''' Nikolay, [https://github.com/octo/ Octo], Matthias, sunku, Jabir
 * Note: Might have missed to capture all attendees, if you (as the reader) were part of this call, please update your name
 
 == Derivative metrics via Collectd Plugins ==

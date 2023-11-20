@@ -47,7 +47,7 @@ The <code>ExcludeRegex</code> option has been implemented in the matching infras
 
 === [[Plugin Modbus|Modbus plugin]] ===
 
-Plugin for reading values from ''Modbus'' enabled devices via Modbus/TCP. [[User:Octo|octo]] is working on it. The code lives in [https://github.com/collectd/collectd/tree/ff/modbus the <code>ff/modbus</code> branch].
+Plugin for reading values from ''Modbus'' enabled devices via Modbus/TCP. [https://github.com/octo/ octo] is working on it. The code lives in [https://github.com/collectd/collectd/tree/ff/modbus the <code>ff/modbus</code> branch].
 
 === [[Match RegEx|RegEx match]] ===
 
@@ -60,7 +60,7 @@ The <code>Invert</code> option has been added by ''Schmurfy''.
 === Integrate [[Plugin Pinba|Pinba plugin]] ===
 
 ''Kayo Ayanami'' has written a plugin for ''collectd'' which receives UDP traffic from [http://pinba.org/ Pinba], a profiling extension for PHP. The [http://sourceforge.net/projects/collectd-pinba/ collectd-pinba] plugin is currently available from ''sourceforge.net''. Kayo has expressed willingness to re-license his code to a GPLv2-compatible license (currently it's GPLv3 or later) so we can integrate the plugin into the main ''collectd'' package. Last contact on ''January&nbsp;22<sup>nd</sup>, 2010''.
-: Asked for a status update on ''April&nbsp;5<sup>th</sup>, 2010'' via email. —[[User:Octo|octo]] 13:24, 5 April 2010 (UTC)
+: Asked for a status update on ''April&nbsp;5<sup>th</sup>, 2010'' via email. —[https://github.com/octo/ octo] 13:24, 5 April 2010 (UTC)
 
 == Changes ==
 
@@ -113,7 +113,7 @@ Released on ''Saturday, November 27, 2010''.
 * ''collectd:'' Fix a bug in the read function scheduling. In rare cases read functions may not have been called as often as requested.
 * ''collectd:'' Concurrency issues with <code>errno(3)</code> under ''AIX'' have been fixed: A thread-safe version of errno has to be requested under AIX. Thanks to ''Aurélien Reynaud'' for his patch.
 * ''collectd:'' A left-over hard-coded 2 has been replaced by the configurable timeout value.
-* [[Plugin cURL|cURL]], [[Plugin memcachec|memcachec]], [[Plugin Tail|Tail]] plugins: Fix handling of <code>DERIVE</code> [[data source]]s. Matching the end of a string has been improved; thanks to [[User:Tokkee|Sebastian Harl]] for the patch.
+* [[Plugin cURL|cURL]], [[Plugin memcachec|memcachec]], [[Plugin Tail|Tail]] plugins: Fix handling of <code>DERIVE</code> [[data source]]s. Matching the end of a string has been improved; thanks to [https://github.com/tokkee/ Sebastian Harl] for the patch.
 * [[Plugin cURL-JSON|cURL-JSON plugin]]: Fix a problem when parsing 64bit integers. Reading JSON data from non-HTTP sources has been fixed.
 * [[Plugin NetApp|NetApp plugin]]: Pass the interval setting to the dispatch function. Restore compatibility to ''NetApp'' Release&nbsp;7.3. Thanks to ''Sven Trenkel'' for the patch.
 * [[Plugin Network|Network plugin]]: Be less verbose about unchecked signatures, in order to prevent spamming the logs.

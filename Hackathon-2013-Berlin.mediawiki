@@ -3,7 +3,7 @@ There will be a '''collectd Hackathon''' on September 21, 2013 in ''Berlin''. ''
 ; What?
 : Hacking on ''collectd'' in a social environment: Get to know your peers, discuss the future direction of the project, get real-time feedback on your cool new feature or fix some bugs.
 ; When?
-: Saturday, September 21, 2013. [[User:Octo|octo]] gives a workshop and [[User:Pyr|pyr]] speaks at ''monitorama.eu'', which takes place the two days prior to the ''Hackathon''. Time is still ''to be determined'', but we'll start some time in the morning and we'll likely leave this open-ended.
+: Saturday, September 21, 2013. [https://github.com/octo/ octo] gives a workshop and [https://github.com/pyr/ pyr] speaks at ''monitorama.eu'', which takes place the two days prior to the ''Hackathon''. Time is still ''to be determined'', but we'll start some time in the morning and we'll likely leave this open-ended.
 ; Where?
 : At the [http://www.michelbergerhotel.com/#/de/meetings_conferences Michelberger Hotel] (Warschauer Straße&nbsp;39/40, Berlin [http://osm.org/go/0MbGUBlH8-?m= (map)]). It's right next to the subway and "S-Bahn" (city train) station ''Warschauer Straße''.
 

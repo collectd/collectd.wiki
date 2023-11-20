@@ -1,4 +1,4 @@
-Attendees: Slawomir Strehlau, [[User:Octo|Octo]], Pawel Zak, Matthias Runge, Pawel T, Piotr Dresler, [[User:Sranganath|Sunku]], Barbara Kaczorowska, Elene Margalitadze, Jabir Kanhira Kadavathu, Svetlana Schmidt
+Attendees: Slawomir Strehlau, [https://github.com/octo/ Octo], Pawel Zak, Matthias Runge, Pawel T, Piotr Dresler, Sunku, Barbara Kaczorowska, Elene Margalitadze, Jabir Kanhira Kadavathu, Svetlana Schmidt
 
 == NVMe extension to smart plugin ==
 * Please review the 2 updates made for NVMe extensions

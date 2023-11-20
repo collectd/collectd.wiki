@@ -1,4 +1,4 @@
-Attendees: Slawomir Strehlau, [[User:Octo|Octo]], Pawel Zak, Matthias Runge, Robert, Piotr Dresler, Kamil Waitrowski, [[User:Sranganath|Sunku]]
+Attendees: Slawomir Strehlau, [https://github.com/octo/ Octo], Pawel Zak, Matthias Runge, Robert, Piotr Dresler, Kamil Waitrowski, Sunku
 
 
 == Collectd 6.0 & Open Metrics work (by Octo) ==
@@ -26,10 +26,10 @@ Attendees: Slawomir Strehlau, [[User:Octo|Octo]], Pawel Zak, Matthias Runge, Rob
 ** Plugins that allow users to map inputs to plugin instance or type instance need special care, e.g. [[Plugin PostgreSQL|PostgreSQL plugin]].
 ** '''Suggestion:''' Let ''collectd 6'' ship with fewer plugins than ''collectd 5''. Let community migrate the plugins they depend on and drop unused plugins.
 ** '''Suggestion:''' Move infrequently used plugins into a separate repository, similar to the ''go-plugins'' and ''python-plugins'' repositories.
-** '''AI([[User:Octo|octo]]):''' put together a single document on design decisions, trade off with one huge document vs. many small ones is that all the info is consolidated into one place.
+** '''AI([https://github.com/octo/ octo]):''' put together a single document on design decisions, trade off with one huge document vs. many small ones is that all the info is consolidated into one place.
 * Next steps
 ** Not quite ready for everyone to jump in port plugins, but not far off. Would be great if folks could ear-mark some time.
-** [[User:Octo|octo]] will clean up git history, once it's in [https://github.com/collectd/collectd/tree/collectd-6.0 the <code>collectd-6.0</code> branch] more people can migrate plugins. Then will ask everyone to contribute – either collaborate in a [https://docs.google.com/spreadsheets/d/1ss4NJeJ00CwAmGgIRGQ2EJM9LFifPPrJcq_c0tGN_vY/edit Google Doc] or wiki.
+** [https://github.com/octo/ octo] will clean up git history, once it's in [https://github.com/collectd/collectd/tree/collectd-6.0 the <code>collectd-6.0</code> branch] more people can migrate plugins. Then will ask everyone to contribute – either collaborate in a [https://docs.google.com/spreadsheets/d/1ss4NJeJ00CwAmGgIRGQ2EJM9LFifPPrJcq_c0tGN_vY/edit Google Doc] or wiki.
 ** Migrating a few plugins to get a feel for the API and make improvements.
 *** Currently migrating the [[Plugin Memory|Memory plugin]] to figure out an elegant way to create a metric family with many similar metrics.
 * Misc
@@ -54,7 +54,7 @@ Attendees: Slawomir Strehlau, [[User:Octo|Octo]], Pawel Zak, Matthias Runge, Rob
 * Example usage of distribution metrics: considering latency of web service metrics, 1 metric every 10 sec, every metric with 2000 requests, naïve approach is calculate average latency of all requests happening in 10 seconds. If we want to use latency as Service Level Indicator, we may want to calculate 95th percentile of all metrics. This is what distribution metrics allows us to do, a distribution over certain range of metrics.
 
 == Go-collectd features ==
-* [[User:Sranganath|Sunku]] put together a google doc that details the feature list of go-collectd that are completed and yet to be written
+* Sunku put together a google doc that details the feature list of go-collectd that are completed and yet to be written
 ** https://docs.google.com/document/d/1DADPpZY_VmTrm2B40eo_6v8mHskxlCJcixNcPxsQlzQ/edit 
-* '''AI([[User:Sranganath|Sunku]]):''' send out the [https://docs.google.com/document/d/1DADPpZY_VmTrm2B40eo_6v8mHskxlCJcixNcPxsQlzQ/edit Google Doc] to the mailing list
+* '''AI(Sunku):''' send out the [https://docs.google.com/document/d/1DADPpZY_VmTrm2B40eo_6v8mHskxlCJcixNcPxsQlzQ/edit Google Doc] to the mailing list
 * Volunteers are welcome to join the efforts.

@@ -16,7 +16,7 @@
   | ''n/a''
 |- valign="top"
   | '''Copyright:'''
-  | ''2010'' [[User:Astro|Astro]]
+  | ''2010'' Astro
 |- valign="top"
   | '''License:'''
   | ''unknown''

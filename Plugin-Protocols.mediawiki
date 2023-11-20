@@ -16,7 +16,7 @@
   | [[Version 4.7|4.7]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2009–2010'' [[User:Octo|Florian Forster]]
+  | ''2009–2010'' [https://github.com/octo/ Florian Forster]
 |- valign="top"
   | '''License:'''
   | MIT License

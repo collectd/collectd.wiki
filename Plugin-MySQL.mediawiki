@@ -16,7 +16,7 @@
   | [[Version 3.6|3.6]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2006–2010'' [[User:Octo|Florian Forster]], ''2008'' Mirko Buffoni, ''2009'' Doug MacEachern, ''2009'' [[User:Tokkee|Sebastian Harl]], ''2009'' Rodolphe Quiédeville
+  | ''2006–2010'' [https://github.com/octo/ Florian Forster], ''2008'' Mirko Buffoni, ''2009'' Doug MacEachern, ''2009'' [https://github.com/tokkee/ Sebastian Harl], ''2009'' Rodolphe Quiédeville
 |- valign="top"
   | '''License:'''
   | GPLv2

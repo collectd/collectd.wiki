@@ -16,7 +16,7 @@
   | [[Version 5.1|5.1]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2005–2010'' [[User:Octo|Florian Forster]], ''2009'' Aman Gupta, ''2010'' Julien Ammous
+  | ''2005–2010'' [https://github.com/octo/ Florian Forster], ''2009'' Aman Gupta, ''2010'' Julien Ammous
 |- valign="top"
   | '''License:'''
   | GPLv2

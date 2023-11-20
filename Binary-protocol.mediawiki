@@ -183,8 +183,8 @@ The following numeric types are currently used to identify the type of a “part
 * [http://packages.python.org/collectd/ ''collectd'' Python module] by ''Eli Courtwright''.
 * [http://github.com/hyperic/jcollectd/blob/master/src/main/java/org/collectd/protocol/PacketWriter.java PacketWriter.java] of [[jcollectd]]
 * Of course the [[Plugin Network|Network plugin]] ([https://github.com/collectd/collectd/blob/main/src/network.c src/network.c]) of ''collectd'' itself
-* [http://github.com/astro/ruby-collectd/blob/master/lib/collectd/pkt.rb Ruby implementation] by [[User:Astro|Astro]].
-* [[erlang-collectd]], an Erlang implementation by [[User:Astro|Astro]]
+* [http://github.com/astro/ruby-collectd/blob/master/lib/collectd/pkt.rb Ruby implementation] by Astro.
+* [[erlang-collectd]], an Erlang implementation by Astro
 * [https://github.com/Aviogram/CollectD Aviogram/CollectD], a PHP server implementation.
 * [https://github.com/collectd/go-collectd go-collectd], a pure Go client and server implementation. See the [https://godoc.org/collectd.org/network "network" package].
 

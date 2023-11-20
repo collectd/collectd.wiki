@@ -4,7 +4,7 @@
   | License    = GPLv2
   | Screenshot = 
   | Language   = Perl
-  | Author     = [[User:Octo|Florian "octo" Forster]]
+  | Author     = [https://github.com/octo/ Florian "octo" Forster]
   | URL        = http://git.verplant.org/?p=collectd.git;a=tree;f=contrib/collection3
 }}
 '''Collection 3''' is a web-based [[front-end]] to [[Plugin RRDtool|RRD]] files created by ''collectd''. It is written as a CGI script in Perl.

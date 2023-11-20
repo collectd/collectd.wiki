@@ -10,7 +10,7 @@ The following features have been implemented and will be released with the next 
 
 === [[Plugin Varnish|Varnish plugin]] ===
 
-''Jérôme Renard'' has implemented a plugin which reads statistics from ''Varnish'', a caching proxy server for web applications. His code is available from <code>[http://github.com/jeromer/collectd jeromer/collectd]</code>. —[[User:Octo|octo]] 11:17, 9 June 2010 (UTC)
+''Jérôme Renard'' has implemented a plugin which reads statistics from ''Varnish'', a caching proxy server for web applications. His code is available from <code>[http://github.com/jeromer/collectd jeromer/collectd]</code>. —[https://github.com/octo/ octo] 11:17, 9 June 2010 (UTC)
 
 === [[Plugin Redis|Redis plugin]] ===
 
@@ -18,34 +18,34 @@ A new ''Redis'' plugin has been written by ''Andrés J. Díaz''. It connects to 
 
 ==== [[Plugin Write Redis|Write Redis plugin]] ====
 
-A plugin for writing ''collectd'' data to a Redis database was written by ''[[User:Octo|Florian Forster]]''. It was merged into [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on August&nbsp;17.
+A plugin for writing ''collectd'' data to a Redis database was written by ''[https://github.com/octo/ Florian Forster]''. It was merged into [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] on August&nbsp;17.
 
 === Thresholds ===
 
 ''Andrés J. Díaz'' has written a patch that introduces a global <code>timeout_g</code> variable rather than the hard-coded default (two). The patch has been sent to the mailing list on ''December 17, 2009''.
-* Available in [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] since August&nbsp;25. —[[User:Octo|octo]] 00:11, 4 November 2010 (UTC)
+* Available in [https://github.com/collectd/collectd/tree/master the <code>master</code> branch] since August&nbsp;25. —[https://github.com/octo/ octo] 00:11, 4 November 2010 (UTC)
 
 === [[Plugin AMQP|AMQP plugin]] ===
 :→ <code>[http://github.com/spahl/collectd/commits/amqp spahl/collectd/amqp]</code>, http://github.com/spahl/collectd/commits/amqp
 
 ''Sebastien Pahl'' has written a write plugin which sends values via the [http://www.amqp.org/ ''Advanced Message Queuing Protocol''] (AMQP). It is using ''librabbitmq'' to do so. The code is available from the [http://github.com/spahl/collectd/commits/amqp amqp branch] on ''github''.
 
-* I've rebase the code to the ''master'' branch and contacted ''Sebastien'' for some feedback. —[[User:Octo|octo]] 13:26, 4 August 2010 (UTC)
+* I've rebase the code to the ''master'' branch and contacted ''Sebastien'' for some feedback. —[https://github.com/octo/ octo] 13:26, 4 August 2010 (UTC)
 * Sending and receiving data via AMQP is now possible. Possible future todos:
 ** Use the ''parsetree'' interface of ''YAJL'' to parse received ''JSON'' data. Currently, the parsetree code has not yet been merged into YAJL's master branch.
-** Possibly rename the ''AMQP plugin'' to ''Write AMQP''. For consistency's sake it might be best to rename the [[Plugin CSV|CSV plugin]], [[Plugin RRDtool|RRDtool plugin]] and [[Plugin RRDCacheD|RRDCacheD plugin]], too. —[[User:Octo|octo]] 06:55, 18 August 2010 (UTC)
-*** No, since the AMQP plugin can send ''and'' receive values, renaming the plugin is not appropriate. —[[User:Octo|octo]] 20:43, 4 September 2010 (UTC)
-* Merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch]. Parsing JSON still not possible, though. —[[User:Octo|octo]] 08:42, 6 November 2010 (UTC)
+** Possibly rename the ''AMQP plugin'' to ''Write AMQP''. For consistency's sake it might be best to rename the [[Plugin CSV|CSV plugin]], [[Plugin RRDtool|RRDtool plugin]] and [[Plugin RRDCacheD|RRDCacheD plugin]], too. —[https://github.com/octo/ octo] 06:55, 18 August 2010 (UTC)
+*** No, since the AMQP plugin can send ''and'' receive values, renaming the plugin is not appropriate. —[https://github.com/octo/ octo] 20:43, 4 September 2010 (UTC)
+* Merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch]. Parsing JSON still not possible, though. —[https://github.com/octo/ octo] 08:42, 6 November 2010 (UTC)
 
 === [[Plugin LPAR|LPAR plugin]] ===
 
-''Aurélien Reynaud'' has sent a patch for an ''Logical Partitions'' ''(LPAR)'' plugin to the mailing list on ''August&nbsp;10''. It collects information about the (a?) virtualization infrastructure of AIX. —[[User:Octo|octo]] 07:23, 18 August 2010 (UTC)
-* Merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch]. —[[User:Octo|octo]] 08:44, 6 November 2010 (UTC)
+''Aurélien Reynaud'' has sent a patch for an ''Logical Partitions'' ''(LPAR)'' plugin to the mailing list on ''August&nbsp;10''. It collects information about the (a?) virtualization infrastructure of AIX. —[https://github.com/octo/ octo] 07:23, 18 August 2010 (UTC)
+* Merged to [https://github.com/collectd/collectd/tree/master the <code>master</code> branch]. —[https://github.com/octo/ octo] 08:44, 6 November 2010 (UTC)
 
 
 === Per-plugin interval configuration ===
 
-[[User:Tokkee|Sebastian 'tokkee' Harl]] implemented per-plugin interval support. It is included in the core since [[Version_5.2|version 5.2]].
+[https://github.com/tokkee/ Sebastian 'tokkee' Harl] implemented per-plugin interval support. It is included in the core since [[Version_5.2|version 5.2]].
 
 <source>
  # foobar is updated every 42 seconds.
@@ -72,9 +72,9 @@ Backwards incompatible changes have been collected on the ''[[Version 5.0 Plans]
 
 === Library for binary network protocol ===
 
-Write a library for the binary network protocol, so that external applications have an easier job interfacing with ''collectd''. The new ''authentication and encryption feature'' (added in [[version 4.7]]) makes this even more desirable. [[User:Octo|Octo]] is working on it.
-* Sending plain and signed network packets is now possible. The code is available from [https://github.com/collectd/collectd/tree/ff/netlib the <code>ff/netlib</code> branch]. --[[User:Octo|octo]] 06:51, 18 August 2010 (UTC)
-* Sending encrypted packages is now possible, too. —[[User:Octo|octo]] 13:37, 19 August 2010 (UTC)
+Write a library for the binary network protocol, so that external applications have an easier job interfacing with ''collectd''. The new ''authentication and encryption feature'' (added in [[version 4.7]]) makes this even more desirable. [https://github.com/octo/ Octo] is working on it.
+* Sending plain and signed network packets is now possible. The code is available from [https://github.com/collectd/collectd/tree/ff/netlib the <code>ff/netlib</code> branch]. --[https://github.com/octo/ octo] 06:51, 18 August 2010 (UTC)
+* Sending encrypted packages is now possible, too. —[https://github.com/octo/ octo] 13:37, 19 August 2010 (UTC)
 
 === [[Plugin FreeSWITCH|FreeSWITCH]] plugin ===
 :''See also:'' <code>[http://github.com/ldr/collectd-freeswitch ldr/collectd-freeswitch]</code>
@@ -87,7 +87,7 @@ It'd be nice to match values by the meta data attached to it and to attach or re
 
 === Event infrastructure ===
 
-Add an <code>EVENT</code> command to the [[Plugin UnixSock|UnixSock plugin]]. This command can be used to count events, such as page loads and the like. The goal is to make it possible for applications to implement statistics collection with the minimum of overhead. [[User:powdahound|powdahound]] is looking into it.
+Add an <code>EVENT</code> command to the [[Plugin UnixSock|UnixSock plugin]]. This command can be used to count events, such as page loads and the like. The goal is to make it possible for applications to implement statistics collection with the minimum of overhead. powdahound is looking into it.
 
 === [[Plugin NetCmd|NetCmd plugin]] ===
 
@@ -95,7 +95,7 @@ The [[Plugin UnixSock|UnixSock plugin]] is limited to UNIX domain sockets. It'd 
 
 === [[Plugin Erlang|Erlang plugin]] ===
 
-[[User:Octo|octo]] is working on an Erlang plugin. The plugin implements a ''C-node'' which can communicate with Erlang processes using message-passing. The code is available in [https://github.com/collectd/collectd/tree/ff/erlang the <code>ff/erlang</code> branch].
+[https://github.com/octo/ octo] is working on an Erlang plugin. The plugin implements a ''C-node'' which can communicate with Erlang processes using message-passing. The code is available in [https://github.com/collectd/collectd/tree/ff/erlang the <code>ff/erlang</code> branch].
 
 === InnoDB addon to [[Plugin MySQL|MySQL plugin]] ===
 
@@ -107,41 +107,41 @@ The [[Plugin UnixSock|UnixSock plugin]] is limited to UNIX domain sockets. It'd 
 
 === [[Plugin WPAR|WPAR plugin]] ===
 
-''Manuel Luis Sanmartín Rozada'' has sent patches for a ''workload partitioning'' (WPAR) plugin for AIX to the [[mailing list]] on ''July 20th''. —[[User:Octo|octo]] 13:40, 4 August 2010 (UTC)
+''Manuel Luis Sanmartín Rozada'' has sent patches for a ''workload partitioning'' (WPAR) plugin for AIX to the [[mailing list]] on ''July 20th''. —[https://github.com/octo/ octo] 13:40, 4 August 2010 (UTC)
 
-The patches are now available from the <code>[http://github.com/octo/collectd/commits/ms/wpar octo/collectd/ms/wpar]</code> branch on ''Github''. —[[User:Octo|octo]] 14:02, 4 August 2010 (UTC)
+The patches are now available from the <code>[http://github.com/octo/collectd/commits/ms/wpar octo/collectd/ms/wpar]</code> branch on ''Github''. —[https://github.com/octo/ octo] 14:02, 4 August 2010 (UTC)
 
 === [[Plugin MongoDB|MongoDB plugin]] ===
 
-There's a ''MongoDB plugin'' by ''Ryan Cox'' available from <code>[http://github.com/ryancox/collectd ryancox/collectd]</code>. The changes have since been rebased to the <code>[http://github.com/octo/collectd/commits/rc/mongodb octo/collectd/rc/mongodb]</code> branch on ''Github''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
+There's a ''MongoDB plugin'' by ''Ryan Cox'' available from <code>[http://github.com/ryancox/collectd ryancox/collectd]</code>. The changes have since been rebased to the <code>[http://github.com/octo/collectd/commits/rc/mongodb octo/collectd/rc/mongodb]</code> branch on ''Github''. —[https://github.com/octo/ octo] 00:07, 4 November 2010 (UTC)
 
 === [[Plugin Write MongoDB|Write MongoDB plugin]] ===
 
-A write plugin for ''MongoDB'' has been developed by ''Akkarit Sangpetch''. The current version is available from the <code>[http://github.com/octo/collectd/commits/as/mongodb octo/collectd/as/mongodb]</code> branch on ''Gibhub''. —[[User:Octo|octo]] 00:07, 4 November 2010 (UTC)
+A write plugin for ''MongoDB'' has been developed by ''Akkarit Sangpetch''. The current version is available from the <code>[http://github.com/octo/collectd/commits/as/mongodb octo/collectd/as/mongodb]</code> branch on ''Gibhub''. —[https://github.com/octo/ octo] 00:07, 4 November 2010 (UTC)
 
 === [[Plugin ZeroMQ|ZeroMQ plugin]] ===
 
-''Julien Ammous'' is working on a communication plugin which uses ''ØMQ'' (aka. ''ZeroMQ'') as transport mechanism. Apparently it works, but it'd be great if it was merged with the [https://github.com/collectd/collectd/tree/ff/netlib the <code>ff/netlib</code> branch] (see: [[#Library for binary network protocol]]) before including it in ''master''. The code lives in the [https://github.com/schmurfy/collectd/tree/zeromq zeromq] branch on ''Github''. —[[User:Octo|octo]] 08:12, 5 November 2010 (UTC)
+''Julien Ammous'' is working on a communication plugin which uses ''ØMQ'' (aka. ''ZeroMQ'') as transport mechanism. Apparently it works, but it'd be great if it was merged with the [https://github.com/collectd/collectd/tree/ff/netlib the <code>ff/netlib</code> branch] (see: [[#Library for binary network protocol]]) before including it in ''master''. The code lives in the [https://github.com/schmurfy/collectd/tree/zeromq zeromq] branch on ''Github''. —[https://github.com/octo/ octo] 08:12, 5 November 2010 (UTC)
 
 === [[Plugin Lua|Lua plugin]] ===
 
-''Julien Ammous'' started writing a plugin which will eventually allow users to write plugins in the scripting language ''Lua''. The code is available from [https://github.com/collectd/collectd/tree/ja/lua the <code>ja/lua</code> branch] and <code>[http://github.com/schmurfy/collectd/commits/lua schmurfy/collectd/lua]</code>. —[[User:Octo|octo]] 08:02, 26 November 2010 (UTC)
+''Julien Ammous'' started writing a plugin which will eventually allow users to write plugins in the scripting language ''Lua''. The code is available from [https://github.com/collectd/collectd/tree/ja/lua the <code>ja/lua</code> branch] and <code>[http://github.com/schmurfy/collectd/commits/lua schmurfy/collectd/lua]</code>. —[https://github.com/octo/ octo] 08:02, 26 November 2010 (UTC)
 
 === [[Plugin Modbus|Modbus plugin]] ===
 
-''Ivo De Decker'' has implemented a grouping feature for the <code>&lt;Data&nbsp;/&gt;</code> blocks of the ''Modbus plugin''. The code is available from [https://github.com/collectd/collectd/tree/id/modbus the <code>id/modbus</code> branch]. Last contact in a private email on January&nbsp;12th, 2011. —[[User:Octo|octo]] 10:25, 14 January 2011 (UTC)
+''Ivo De Decker'' has implemented a grouping feature for the <code>&lt;Data&nbsp;/&gt;</code> blocks of the ''Modbus plugin''. The code is available from [https://github.com/collectd/collectd/tree/id/modbus the <code>id/modbus</code> branch]. Last contact in a private email on January&nbsp;12th, 2011. —[https://github.com/octo/ octo] 10:25, 14 January 2011 (UTC)
 
 === [[Gearman]] ===
 
-Find out what this does and expand the page. —[[User:Octo|octo]] 22:32, 11 March 2011 (UTC)
+Find out what this does and expand the page. —[https://github.com/octo/ octo] 22:32, 11 March 2011 (UTC)
 
-Gearman allows to distribute work-loads to multiple workers. A (Gearman) client dispatches jobs to the Gearman job server which then distributes them to Gearman workers. The worker executes the requested task and sends back the result to the client (thru the Gearman job server). I'm not sure how collectd might benefit from that. -- [[User:Tokkee|tokkee]] 11:58, 7 July 2011 (UTC)
+Gearman allows to distribute work-loads to multiple workers. A (Gearman) client dispatches jobs to the Gearman job server which then distributes them to Gearman workers. The worker executes the requested task and sends back the result to the client (thru the Gearman job server). I'm not sure how collectd might benefit from that. -- [https://github.com/tokkee/ tokkee] 11:58, 7 July 2011 (UTC)
 
 It might make (some) sense to implement a gearman worker plugin which receives Nagios perfdata sent by the Nagios mod-gearman add-on and dispatches that data to collectd. I think the one challenging question is how to do the data mapping. The following approaches come to my mind:
 * Use the same approach as in most generic plugins, i.e. let the user specify each and every data set (check command and/or service description, perfdata label) plus how to convert that info collectd types.
 * Use a similar approach to [http://pnp4nagios.org PNP4Nagios], i.e. use default values (e.g. host = Nagios hostname, plugin = mod_gearman, plugin instance = check command or service description, type = gauge, type instance = perfdata label) and let the user overwrite (some of those) information, c.f. [http://docs.pnp4nagios.org/pnp-0.6/tpl_custom PNP's custom templates].
 * Combine the two approaches by defining a default data-mapping and (maybe) let other mappings "inherit" from that.
-[[User:Tokkee|tokkee]] 10:40, 9 January 2013 (UTC)
+[https://github.com/tokkee/ tokkee] 10:40, 9 January 2013 (UTC)
 
 === [[Plugin LXC|LXC plugin]] ===
 
@@ -170,7 +170,7 @@ This can be done with [http://www.drbd.org DRBD] together with [http://www.linux
 === Embed more scripting languages ===
 
 ; ECMA Common Language Infrastructure
-: ''Work in progress'', for information contact [[User:Octo|octo]].
+: ''Work in progress'', for information contact [https://github.com/octo/ octo].
 : Best known implementation is likely ''Microsoft .NET''; for UNIX there's a free implementation called ''Mono''.
 : Target language of a variety of programming languages, for example ''C#''.
 : http://mono-project.com/
@@ -201,7 +201,7 @@ Starting with [[Version_5.2|version 5.2]], the [[Plugin PostgreSQL|PostgreSQL pl
 
 === ''output_text'' plugin ===
 
-[[User:Tokkee|Sebastian]] has suggested a ''output_text'' plugin that can write values to arbitrarily formatted (text-)files. See also: [[#perfmon_output]]
+[https://github.com/tokkee/ Sebastian] has suggested a ''output_text'' plugin that can write values to arbitrarily formatted (text-)files. See also: [[#perfmon_output]]
 
 === [[Plugin Apache|Apache]] plugin: Per virtualhost stats ===
 mod_watch gives access to stats like:
@@ -211,7 +211,7 @@ mod_watch gives access to stats like:
 </source>
 Why not to use it?
 
-:Couldn't find a hopepage for this project. Where does it live? Is it still alive? --&nbsp;[[User:Octo|octo]] 21:16, 22 September 2009 (UTC)
+:Couldn't find a hopepage for this project. Where does it live? Is it still alive? --&nbsp;[https://github.com/octo/ octo] 21:16, 22 September 2009 (UTC)
 
 === pf (packetfilter) plugin ===
 
@@ -232,7 +232,7 @@ Also see the discussion in [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=680
 
 === Summarize CPU information ===
 
-Implement a configuration option in the [[Plugin CPU|CPU plugin]], which allows to dispatch the ''sum'' of all CPUs, rather than information about individual CPUs. —[[User:Octo|octo]] 06:31, 7 December 2010 (UTC)
+Implement a configuration option in the [[Plugin CPU|CPU plugin]], which allows to dispatch the ''sum'' of all CPUs, rather than information about individual CPUs. —[https://github.com/octo/ octo] 06:31, 7 December 2010 (UTC)
 Please see patch http://mailman.verplant.org/pipermail/collectd/2011-March/004415.html
 
 Also see the generic approach provided by the [[Plugin Aggregation|Aggregation plugin]].
@@ -251,7 +251,7 @@ In many cases on one server runned many apcupsd on different tcp ports. Plugin s
 
 ==== Linux ====
 
-The ''ReportByDevice'' option has been added to the ''Solaris'' code of the ''Swap plugin'' in [[version 5.0]]. Similar information can be read from <code>/proc/swaps</code> under Linux. Make this option available there, too. —[[User:Octo|octo]] 07:55, 2 January 2011 (UTC)
+The ''ReportByDevice'' option has been added to the ''Solaris'' code of the ''Swap plugin'' in [[version 5.0]]. Similar information can be read from <code>/proc/swaps</code> under Linux. Make this option available there, too. —[https://github.com/octo/ octo] 07:55, 2 January 2011 (UTC)
 
 ==== FreeBSD and OpenBSD ====
 
@@ -262,11 +262,11 @@ The prototype of the ''swapctl(2)'' function on BSD systems differs from the sam
 
 The ''configure'' script can already check for this second version, but the ''Swap plugin'' can not yet handle it. Implement this.
 
-More information is available from [http://www.openbsd.org/cgi-bin/man.cgi?query=swapctl&sektion=2 swapctl(2)]. —[[User:Octo|octo]] 13:31, 2 February 2011 (UTC)
+More information is available from [http://www.openbsd.org/cgi-bin/man.cgi?query=swapctl&sektion=2 swapctl(2)]. —[https://github.com/octo/ octo] 13:31, 2 February 2011 (UTC)
 
 === collectd-nagios ===
 
-Support querying multiple data-sets; apply consolidation to selected data-sets. --[[User:Tokkee|tokkee]] 14:46, 5 January 2011 (UTC)
+Support querying multiple data-sets; apply consolidation to selected data-sets. --[https://github.com/tokkee/ tokkee] 14:46, 5 January 2011 (UTC)
 
 Also see the ideas / discussion on [[Collectd-nagios]].
 
@@ -275,6 +275,6 @@ It'd be great to be able to see only the declared peer instead of all peer (decl
 Actually we can't see which server is declared as peer.
 
 === Reverse DNS Check ===
-XANi suggested to ignore values if the reverse DNS of the hostname submitted over the network does not match the sending IP. This could be implemented by adding the remote IP as meta-data to received value-lists in the network plugin and then add some match plugin to check that kind of information. --[[User:Tokkee|tokkee]] 06:44, 16 August 2011 (UTC)
+XANi suggested to ignore values if the reverse DNS of the hostname submitted over the network does not match the sending IP. This could be implemented by adding the remote IP as meta-data to received value-lists in the network plugin and then add some match plugin to check that kind of information. --[https://github.com/tokkee/ tokkee] 06:44, 16 August 2011 (UTC)
 
 [[Category:Development]]

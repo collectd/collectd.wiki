@@ -1,4 +1,4 @@
-'''erlang-collectd''' is an implementation of the [[binary protocol]] used by the [[Plugin Network|Network plugin]] in ''Erlang''. It was written in ''2009'' by [[User:Astro|astro]].
+'''erlang-collectd''' is an implementation of the [[binary protocol]] used by the [[Plugin Network|Network plugin]] in ''Erlang''. It was written in ''2009'' by astro.
 
 == External links ==
 

@@ -1,6 +1,6 @@
-In order to attract developers and other contributors to ''collectd'', I, [[User:Octo|octo]], am giving away <strong>free t-shirts</strong> to people who have contributed to the project in whatever form.
+In order to attract developers and other contributors to ''collectd'', I, [https://github.com/octo/ octo], am giving away <strong>free t-shirts</strong> to people who have contributed to the project in whatever form.
 
-The deal is simple: Everyone who puts a reasonable amount of work into the project, e.&nbsp;g. by contributing a cool new plugin, will get an immensely cool ''collectd t-shirt'' from me, [[User:Octo|octo]] (as long as t-shirts last). These t-shirts are not for sale, in order to keep them elitist&nbsp;;)
+The deal is simple: Everyone who puts a reasonable amount of work into the project, e.&nbsp;g. by contributing a cool new plugin, will get an immensely cool ''collectd t-shirt'' from me, [https://github.com/octo/ octo] (as long as t-shirts last). These t-shirts are not for sale, in order to keep them elitist&nbsp;;)
 
 How much ''“a reasonable amount of work”'' exactly is, is decided by me. You don't necessarily have to write any code to participate in the program – non-coding contributions such as translating the [[List of manual pages|manpages]] or giving a talk or writing an article about ''collectd'' will be considered, too.
 

@@ -22,10 +22,10 @@ This version is currently supported.
 === Release 5.8.0 ===
 
 * ''collectd:'' The core daemon is now completely licensed under the ''MIT license''.
-* ''collectd:'' Added daemon option to avoid making BaseDir. Thanks to ''Nathaniel Wesley Filardo'' and [[User:Octo|Florian Forster]]. #2422
+* ''collectd:'' Added daemon option to avoid making BaseDir. Thanks to ''Nathaniel Wesley Filardo'' and [https://github.com/octo/ Florian Forster]. #2422
 * ''collectd:'' Global variables have been moved to their own module to make porting ''collectd'' easier. Thanks to ''Sean Campbell''. #2467
 * ''collectd'' as well as [[Plugin Apache|Apache]], [[Plugin memcached|memcached]], [[Plugin OpenLDAP|OpenLDAP]], [[Plugin Perl|Perl]], [[Plugin RouterOS|RouterOS]], [[Plugin SNMP|SNMP]], [[Plugin Tail CSV|Tail-CSV]] plugins: Free userdata for <code>plugin_register_complex_read()</code>. Thanks to ''Pavel Rochnyack''. #2349
-* ''Collectd'' client library: Added parsing and server code. Thanks to [[User:Octo|Florian Forster]]. #2258
+* ''Collectd'' client library: Added parsing and server code. Thanks to [https://github.com/octo/ Florian Forster]. #2258
 * ''Build system:'' Dependency on ''libltdl'' has been removed, support for libtool&nbsp;1 has been dropped. Thanks to ''Ruben Kerkhof''. #1898
 * ''Build system:'' The build system has been switched to non-recursive make. Thanks to ''Ruben Kerkhof''. #2085
 * [[Plugin APC UPS|APC UPS plugin]]: The plugin's configuration is now optional. Without a <code>&lt;Plugin /&gt;</code> block reasonable defaults will be used. Thanks to ''Pavel Rochnyack''. #2351
@@ -33,11 +33,11 @@ This version is currently supported.
 * [[Plugin Ceph|Ceph plugin]]: Support for the Ceph version "Luminous" has been added. Thanks to ''Aleksei Zakharov''. #2464
 * [[Plugin CPU|CPU plugin]] : Linux-specific "guest" states have been added. Thanks to ''Xavier G''. #2439
 * [[Plugin cURL|cURL plugin]], [[Plugin cURL-JSON|cURL-JSON]], [[Plugin cURL-XML|cURL-XML]], [[Plugin DBI|DBI]], [[Plugin FileCount|FileCount]], [[Plugin memcachec|memcachec]], [[Plugin Oracle|Oracle]], [[Plugin PostgreSQL|PostgreSQL]], [[Plugin Table|Table]], [[Plugin Tail|Tail]], [[Plugin Tail CSV|Tail CSV]] plugins: The ability to configure the <code>plugin</code> field of generated metrics has been added. Thanks to ''Pavel Rochnyack''. #1944, #1681, #1558
-* [[Plugin cURL-JSON|cURL-JSON plugin]]: Parsing of arrays has been fixed. Thanks to [[User:Octo|Florian Forster]]. #2281
-* [[Plugin DPDKEvents|DPDKEvents plugin]]: This new plugin reports link status and keep alive events. Thanks to [[User:MaryamTahhan|Maryam Tahhan]], ''Harry van Haaren'', ''Serhiy Pshyk'', ''Kim-Marie Jones'', ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. #2157, #2348, #2400, #2405, #2417
+* [[Plugin cURL-JSON|cURL-JSON plugin]]: Parsing of arrays has been fixed. Thanks to [https://github.com/octo/ Florian Forster]. #2281
+* [[Plugin DPDKEvents|DPDKEvents plugin]]: This new plugin reports link status and keep alive events. Thanks to [https://github.com/maryamtahhan/ Maryam Tahhan], ''Harry van Haaren'', ''Serhiy Pshyk'', ''Kim-Marie Jones'', ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. #2157, #2348, #2400, #2405, #2417
 * [[Plugin DPDKStat|DPDKStat plugin]]: The plugin has been refactored to make DPDK related utility functions reusable. Thanks to ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. #2130, #2348, #2400, #2405, #2417
 * [[Plugin DPDKStat|DPDKStat plugin]]: The <code>LogLevel</code> and <code>RteDriverLibPath</code> config options have been added. Thanks to ''Jiri Prokes''. #2505
-* [[Plugin E-Mail|E-Mail plugin]] as well as [[Plugin Exec|Exec]] and [[Plugin UnixSock|Unixsock]] plugins: Use <code>_SC_GETPW_R_SIZE_MAX</code>. Thanks to [[User:Octo|Florian Forster]]. #2451
+* [[Plugin E-Mail|E-Mail plugin]] as well as [[Plugin Exec|Exec]] and [[Plugin UnixSock|Unixsock]] plugins: Use <code>_SC_GETPW_R_SIZE_MAX</code>. Thanks to [https://github.com/octo/ Florian Forster]. #2451
 * [[Plugin FileCount|FileCount plugin]]: Custom values for reported plugin, type and type instance. Thanks to ''Pavel Rochnyack''. #1979
 * [[Plugin GenericJMX|GenericJMX plugin]]: Support for <code>AtomicInteger</code> and <code>AtomicLong</code> has been added. Thanks to ''Pierre Mauduit''. #2158
 * [[Plugin gRPC|gRPC plugin]]: Support for meta data has been added. Thanks to ''Taylor Cramer''. #2378
@@ -46,11 +46,11 @@ This version is currently supported.
 * [[Plugin IntelRDT|Intel RDT plugin]]: Support for collectd's logging infrastructure has been added. PQoS monitoring groups are being reset on start-up to fix potential previous unclean shutdowns. Thanks to ''Roman Korynkevych''. #2089.
 * [[Plugin IPMI|IPMI plugin]]: Support for ''System Event Log'' (SEL) has been added. Thanks to ''Roman Korynkevych''. #2091
 * [[Plugin IPMI|IPMI plugin]]: Support for remote IPMI controllers has been added. Thanks to ''Pavel Rochnyack''. #2024
-* [[Plugin LVM|LVM plugin]]: A check for the <code>CAP_SYS_ADMIN</code> capability has been added. This will give users an informative warning when the process is not running with the required privileges for this plugin. Thanks to [[User:Octo|Florian Forster]]. #2426, #2499
-* [[Plugin mcelog|mcelog plugin]]: This new plugin subscribes to ''Machine Check Exceptions'' (MCE) and dispatches notifications. Metadata reset. Thanks to [[User:MaryamTahhan|Maryam Tahhan]], ''Volodymyr Mytnyk'', ''Taras Chornyi'', ''Krzysztof Matczak'' and ''Roman Korynkevych''. #2003, #2246, #2380
-* [[Plugin MQTT|MQTT plugin]]: Add support for TLS in <code>Subscriber</code> blocks. Thanks to [[User:Octo|Florian Forster]]. #2434
+* [[Plugin LVM|LVM plugin]]: A check for the <code>CAP_SYS_ADMIN</code> capability has been added. This will give users an informative warning when the process is not running with the required privileges for this plugin. Thanks to [https://github.com/octo/ Florian Forster]. #2426, #2499
+* [[Plugin mcelog|mcelog plugin]]: This new plugin subscribes to ''Machine Check Exceptions'' (MCE) and dispatches notifications. Metadata reset. Thanks to [https://github.com/maryamtahhan/ Maryam Tahhan], ''Volodymyr Mytnyk'', ''Taras Chornyi'', ''Krzysztof Matczak'' and ''Roman Korynkevych''. #2003, #2246, #2380
+* [[Plugin MQTT|MQTT plugin]]: Add support for TLS in <code>Subscriber</code> blocks. Thanks to [https://github.com/octo/ Florian Forster]. #2434
 * [[Plugin memcached|memcached plugin]]: Persistent connections have been implemented. Fix hit ratio reporting, add connections rate report. Thanks to ''Pavel Rochnyack''. #2388, #2385
-* [[Plugin memcached|memcached plugin]]: The ''type'' of the <code>listen_disabled</code> metric has been changed to <code>total_events</code>. Thanks to [[User:Octo|Florian Forster]]. #2386, #2468
+* [[Plugin memcached|memcached plugin]]: The ''type'' of the <code>listen_disabled</code> metric has been changed to <code>total_events</code>. Thanks to [https://github.com/octo/ Florian Forster]. #2386, #2468
 * [[Plugin Netlink|Netlink plugin]]: The dropped packets metric has been added. Thanks to ''Denys Fedoryshchenko''. #2053
 * [[Plugin NFS|NFS plugin]]: Support for NFS 4.2 metrics has been added. Thanks to ''Marek Becka''. #2369
 * [[Plugin NFS|NFS plugin]]: Config options to ignore specified NFS versions have been added. Thanks to ''Christian Bartolomäus''. #2430
@@ -79,13 +79,13 @@ This version is currently supported.
 * [[Plugin virt|virt plugin]]: Support for domain tags has been added. Thanks to ''Francesco Romani''. #2048
 * [[Plugin virt|virt plugin]]: Connection handling has been improved. Thanks to ''Francesco Romani''. #2100, #2101
 * [[Plugin virt|virt plugin]]: Many metrics have been added, including disk, hypervisor CPU usage, performance monitoring events, domain state, CPU pinning (affinity), file system, and job statistics. Thanks to ''Francesco Romani'' and ''Przemyslaw Szczerbik''. #2103, #2175, #2168
-* [[Plugin Write Graphite|Write Graphite plugin]]: Additional tests have been added. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin Write Graphite|Write Graphite plugin]]: Additional tests have been added. Thanks to [https://github.com/octo/ Florian Forster].
 * [[Plugin Write HTTP|Write HTTP plugin]]: The <code>Attribute</code> and <code>TTL</code> options for the KairosDB format have been added. Implementation of "Prefix" option. Thanks to ''jaroug'', ''Denis Pompilio'' and '' Pavel Rochnyack''. #2199, #2252, #2482
 * [[Plugin Write MongoDB|Write MongoDB plugin]]: Memory leaks have been fixed. Thanks to ''Saikrishna Arcot''. #2307
-* [[Plugin Write Prometheus|Write Prometheus plugin]]: Label values are now properly escaped. Thanks to [[User:Octo|Florian Forster]]. #2035
+* [[Plugin Write Prometheus|Write Prometheus plugin]]: Label values are now properly escaped. Thanks to [https://github.com/octo/ Florian Forster]. #2035
 * [[Plugin Write Redis|Write Redis plugin]]: Add <code>max_set_duration</code> to set duration for value. Thanks to ''Tomofumi Hayashi''. #2440
 * [[Plugin Write Riemann|Write Riemann plugin]]: Export times with microsecond resolution. Thanks to ''mcorbin''. #2315
-* [[Plugin Write TSDB|Write TSDB plugin]]: The options <code>ResolveInterval</code> and <code>ResolveJitter</code> have been added to control DNS lookup behavior. This prevents DNS flooding in case TSDB is not available. Thanks to ''Yves Mettier'' and [[User:Octo|Florian Forster]]. #2059
+* [[Plugin Write TSDB|Write TSDB plugin]]: The options <code>ResolveInterval</code> and <code>ResolveJitter</code> have been added to control DNS lookup behavior. This prevents DNS flooding in case TSDB is not available. Thanks to ''Yves Mettier'' and [https://github.com/octo/ Florian Forster]. #2059
 * [[Plugin ZFS ARC|ZFS ARC plugin]]: Header lines are now ignored in the Linux implementation. Thanks to ''YmrDtnJu''. #2097
 
 === Release 5.8.1 ===
@@ -93,19 +93,19 @@ This version is currently supported.
 Released on ''Tuesday, October 23<sup>rd</sup> 2018''.
 
 * ''collectd:'' Fix <code>BaseDir</code> option. Thanks to ''Mariusz Białończyk'' and ''Pavel Rochnyak''. #2857
-* ''collectd:'' improve error handling, check return values. Thanks to [[User:Octo|Florian Forster]].
+* ''collectd:'' improve error handling, check return values. Thanks to [https://github.com/octo/ Florian Forster].
 * ''Build System:'' use <code>kstat.h</code>, when available. Thanks to ''Dagobert Michelsen'' and ''Pavel Rochnyak''. #2784
 * ''Build System:'' Fix distcheck on MacOS. Thanks to ''Ruben Kerkhof''.
 * ''Build System:'' add missing include of <code>"collectd.h"</code> to fix builds on Solaris. Thanks to ''Pavel Rochnyak''.
 * ''Build System:'' add endianess checks for AIX, fix GCC issue on Mac byteorder, fix byteorder on Solaris, add fallback for endianess conversion. Thanks to ''Dagobert Michelsen'' (multiple cherry picks from master).
-* ''Build System:'' Out-of-tree builds have been fixed. Thanks to [[User:Octo|Florian Forster]]. #2602
-* ''Configuration:'' Error handling in the config parsing code has been improved. Thanks to [[User:Octo|Florian Forster]].
+* ''Build System:'' Out-of-tree builds have been fixed. Thanks to [https://github.com/octo/ Florian Forster]. #2602
+* ''Configuration:'' Error handling in the config parsing code has been improved. Thanks to [https://github.com/octo/ Florian Forster].
 * ''Documentation:'' Fix typo in ''collectd.conf(5)''. Thanks to ''Pavel Rochnyak''. #2760
 * ''Documentation:'' update note on dpdkstat. Thanks to ''Maryam Tahhan''. #2613
-* ''Various plugins:'' Errors found by the static code analysis tool ''Coverity'' were fixed. Thanks to [[User:Octo|Florian Forster]]. #2559, #2560, #2561, #2562, #2563, #2565, #2568, #2575, #2579, #2580, #2588, #2589
+* ''Various plugins:'' Errors found by the static code analysis tool ''Coverity'' were fixed. Thanks to [https://github.com/octo/ Florian Forster]. #2559, #2560, #2561, #2562, #2563, #2565, #2568, #2575, #2579, #2580, #2588, #2589
 * [[Plugin Ceph|Ceph plugin]]: A segfault has been fixed. Thanks to ''Aleksei Zakharov'' and ''Matthias Runge''. #2572
 * [[Plugin DF|DF plugin]]: fix memory leak in error case. Thanks to ''Takahashi tsc''.
-* [[Plugin Exec|Exec plugin]]: check return value of <code>plugin_thread_create()</code>. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin Exec|Exec plugin]]: check return value of <code>plugin_thread_create()</code>. Thanks to [https://github.com/octo/ Florian Forster].
 * [[Plugin Exec|Exec plugin]]: Handling of large groups has been fixed. Thanks to ''Sridhar Mallem''. #2696
 * [[Plugin Exec|Exec plugin]]: Incorrect use of *putenv(3)* has been fixed. Thanks to ''Daniel Vrátil''.
 * [[Plugin Exec|Exec plugin]]: A deadlock related to setting environment variables after *fork()* has been fixed. Thanks to ''Daniel Vrátil''.
@@ -120,7 +120,7 @@ Released on ''Tuesday, October 23<sup>rd</sup> 2018''.
 * [[Plugin OVS Stats|OVS Stats plugin]]: A deadlock situation has been fixed. Thanks to ''Volodymyr Mytnyk''. #2590
 * [[Plugin OVS Stats|OVS Stats plugin]]: Fix reconnect after thread terminated. Thanks to ''Volodymyr Mytnyk'' and ''Maryam Tahhan''. #2574
 * [[Plugin Perl|Perl plugin]]: A compilation failure has been fixed. Thanks to ''Pavel Rochnyak''. #2732
-* [[Plugin Perl|Perl plugin]]: Fix exporting notification meta data. Thanks to [[User:Octo|Florian Forster]].
+* [[Plugin Perl|Perl plugin]]: Fix exporting notification meta data. Thanks to [https://github.com/octo/ Florian Forster].
 * [[Plugin RRDtool|RRDtool plugin]]: Handling of very large <code>GAUGE</code> metrics has been fixed. Thanks to ''Miroslav Lichvar''. #2566
 * [[Plugin Tail|Tail plugin]]: Several regressions have been fixed. Thanks to ''Pavel Rochnyak''. #2535, #2587, #2611
 * [[Plugin turbostat|turbostat plugin]]: A potential segfault due to an incorrect *free()* has been fixed. Thanks to ''Ruben Kerkhof''. #2948

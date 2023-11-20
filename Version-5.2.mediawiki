@@ -22,7 +22,7 @@
 Released on ''Saturday, November 17<sup>th</sup>, 2012''.
 
 * ''collectd:'' The performance of the <code>[[Plain text protocol|LISTVAL]]</code> command has been improved. Thanks to ''Yves Mettier'' for the patch.
-* ''collectd:'' The possibility to configure the collection interval on a per-plugin basis has been added. Huge thanks to ''[[User:Tokkee|Sebastian Harl]]'' for his work.
+* ''collectd:'' The possibility to configure the collection interval on a per-plugin basis has been added. Huge thanks to ''[https://github.com/tokkee/ Sebastian Harl]'' for his work.
 * ''collectd-tg:'' This new binary allows to generate random but real looking collectd network traffic. This can be used to load-test new plugin, for example.
 * ''libcollectdclient:'' Code for constructing and sending network packets in the binary format has been added.
 * [[Plugin Aggregation|Aggregation plugin]]: This new plugin allows to aggregate multiple value lists into one.
@@ -36,7 +36,7 @@ Released on ''Saturday, November 17<sup>th</sup>, 2012''.
 * [[Plugin NTPd|NTPd plugin]]: The "IncludeUnitID" config option has been added. The behavior when a peer is unreachable has been improved. Thanks to ''Johan Kiviniemi'' for the patches.
 * [[Plugin Oracle|Oracle plugin]]: The "Host" config option has been added.
 * [[Plugin PF|PF plugin]]: This new plugin allows to collect statistics from BSD's packet filter "pf". Thanks to ''Pierre-Yves Ritschard'' and ''Stefan Rinkes'' for their work.
-* [[Plugin PostgreSQL|PostgreSQL plugin]]: The "Instance" config option has been added. Support for writing values to a PostgreSQL database has been added. Thanks to ''[[User:Tokkee|Sebastian Harl]]'' for the patches.
+* [[Plugin PostgreSQL|PostgreSQL plugin]]: The "Instance" config option has been added. Support for writing values to a PostgreSQL database has been added. Thanks to ''[https://github.com/tokkee/ Sebastian Harl]'' for the patches.
 * [[Plugin Processes|Processes plugin]]: Support for Solaris has been added. Thanks to ''Cosmin Ioiart'' for the patch.
 * [[Plugin Redis|Redis plugin]]: Support for authenticating via password has been added. Thanks to ''biancalana'' for the patch.
 * [[Plugin RRDCacheD|RRDCacheD plugin]]: The "HeartBeat", "RRARows", "RRATimespan", "StepSize" and "XFF" config options have been added.

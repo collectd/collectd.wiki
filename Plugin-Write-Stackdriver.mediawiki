@@ -16,7 +16,7 @@
   | [[Version 5.9|5.9]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2018'' [[User:Octo|Florian Forster]]
+  | ''2018'' [https://github.com/octo/ Florian Forster]
 |- valign="top"
   | '''License:'''
   | MIT License

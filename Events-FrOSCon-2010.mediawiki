@@ -24,12 +24,12 @@ If you would like to help out, please add yourself to the following list:
  |-
  | Sebastian "tokkee" Harl
  | Fr,&nbsp;20 – Su,&nbsp;22
- | [[User:Tokkee]]
+ | [https://github.com/tokkee/ tokkee]
  | I'll also organize the Debian booth and give a talk on Sunday, 17:45
  |-
  | Florian "octo" Forster
  | Fr,&nbsp;20 – Su,&nbsp;22
- | [[User:Octo]]
+ | [https://github.com/octo/ octo]
  | 
 |}
 

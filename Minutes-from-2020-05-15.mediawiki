@@ -1,4 +1,4 @@
-'''Attendees:''' Borja, Jabir, Krzysztof, kwiatrox, mkobyli, mmilews, Nikolay, [[User:Octo|octo]], Piotr
+'''Attendees:''' Borja, Jabir, Krzysztof, kwiatrox, mkobyli, mmilews, Nikolay, [https://github.com/octo/ octo], Piotr
 
 == collectd 5.11.1 date ==
 

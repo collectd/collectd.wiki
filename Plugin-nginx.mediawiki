@@ -16,7 +16,7 @@
   | [[Version 4.2|4.2]]
 |- valign="top"
   | '''Copyright:'''
-  | ''2006–2010'' [[User:Octo|Florian Forster]], ''2008'' Sebastian Harl
+  | ''2006–2010'' [https://github.com/octo/ Florian Forster], ''2008'' Sebastian Harl
 |- valign="top"
   | '''License:'''
   | MIT License

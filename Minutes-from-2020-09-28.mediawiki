@@ -1,4 +1,4 @@
-Attendees: [[User:Sranganath|Sunku]], Barbara K, Borja, Dago, Elene M, Florian, Jack, Nikolay T, Pawel Z, Svetlana S, Z, Rafal, Hari TG, Thomas, Susan Coombs, Jack, Jabir, Maick, [[User:Octo|Octo]]
+Attendees: Sunku, Barbara K, Borja, Dago, Elene M, Florian, Jack, Nikolay T, Pawel Z, Svetlana S, Z, Rafal, Hari TG, Thomas, Susan Coombs, Jack, Jabir, Maick, [https://github.com/octo/ Octo]
 
 
 == Distribution metrics - Presentation from Google interns ==
