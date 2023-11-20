@@ -1,1 +1,0 @@
-Please see '''[http://github.com/powdahound/gearman-collectd-plugin gearman-collectd-plugin]''' (repository on ''GitHub'' by [https://github.com/powdahound/ powdahound])
