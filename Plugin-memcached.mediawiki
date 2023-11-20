@@ -52,5 +52,4 @@ The following example graph shows the number of requests to a memcached daemon. 
 
 * [[Plugin memcachec|memcachec plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Memcached}}

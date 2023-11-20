@@ -23,4 +23,3 @@ Released on ''Wednesday, October 26, 2005''.
 * The init.d files have been improved.
 * Problems with the spec file have been fixed.
 
-[[Category:Version 3.2]]

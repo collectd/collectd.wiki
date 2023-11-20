@@ -65,5 +65,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 * [http://wiki.mikrotik.com/wiki/Librouteros Page “librouteros”] in MikroTik's wiki
 * [http://forum.mikrotik.com/viewtopic.php?f=2&t=37120 Announcement in the MikroTik forum]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Routeros}}

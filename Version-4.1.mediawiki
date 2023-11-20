@@ -79,4 +79,3 @@ Released on ''Friday, January 11, 2008''.
 * [[Plugin UnixSock|UnixSock plugin]]: A bug in the unixsock plugin caused it not to set the permission on the socket as documented in the manpage. Thanks to Evgeny Chukreev for fixing this issue.
 * ''collectd:'' The documentation has been improved.
 
-[[Category:Version 4.1]]

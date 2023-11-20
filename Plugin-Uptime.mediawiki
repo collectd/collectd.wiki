@@ -44,6 +44,4 @@ It can be useful especially on Linux based routers/firewalls.
 * *BSD / OS X
 ** <code>sysctl(3)</code>
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Uptime}}
-[[Category:Needs_Info]]

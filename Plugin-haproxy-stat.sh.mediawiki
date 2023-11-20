@@ -91,6 +91,4 @@ And add next type in types.db:
 * [[Plugin haproxy.rb]]
 * [http://oleg.in-da.ru Author's site]
 
-[[Category:Plugins]]
-[[Category:Exec Plugins]]
 {{DEFAULTSORT:Haproxy-stat.sh}}

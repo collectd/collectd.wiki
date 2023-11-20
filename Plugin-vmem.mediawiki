@@ -45,5 +45,4 @@ The '''vmem plugin''' collects information about the ''virtual memory'' subsyste
 
 * Linux with <code>/proc</code> file system
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Vmem}}

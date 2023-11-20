@@ -39,5 +39,4 @@ The multimeter used for development was a ''Metex M-4650CR''.
 
 * ''none''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Multimeter}}

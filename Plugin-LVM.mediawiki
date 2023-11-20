@@ -45,4 +45,3 @@ Example from Grafana 5.1.x with graphite data source; white theme.
 * ''lvm2app'' library
 
 {{DEFAULTSORT:Lvm}}
-[[Category:Plugins]]

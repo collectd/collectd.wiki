@@ -53,5 +53,4 @@ The above example matches all values, where the ''host'' field does not contain 
 
 The ''RegEx'' match has been available since [[Version 4.6]].
 
-[[Category:Matches]]
 {{DEFAULTSORT:Regex}}

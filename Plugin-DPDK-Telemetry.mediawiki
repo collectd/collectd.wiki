@@ -549,6 +549,4 @@ The ''DPDK telemetry'' plugin has been available since version 5.11.
 [https://wiki.opnfv.org/display/fastpath/DPDK+telemetry+plugin+test+cases DPDK Telemetry plugin tests]
 [https://wiki.opnfv.org/display/fastpath/DPDK+Telemetry+Plugin DPDK Telemetry plugin overview]
 
-[[Category:Plugins]]
-[[Category:Version 5.11]]
 {{DEFAULTSORT:DPDKTelemetry}}

@@ -92,5 +92,3 @@ After you've written comments and/or replies, they will be stored as ''Draft'', 
 
 * [http://gerrit.googlecode.com/svn/documentation/2.2.1/index.html Gerrit documentation]
 
-[[Category:Development]]
-[[Category:Documentation]]

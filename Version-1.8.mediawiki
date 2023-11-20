@@ -13,4 +13,3 @@ Released on ''Thursday, September 01, 2005''.
 * ''Much improved configure-script:'' libraries and features may now be disabled.
 * More detailed warnings/error messages when RRD update fails.
 
-[[Category:Version 1.8]]

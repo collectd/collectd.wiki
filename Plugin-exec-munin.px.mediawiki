@@ -65,6 +65,4 @@ This script is included in the source code distribution as [https://github.com/c
 * [http://munin.projects.linpro.no/ Munin homepage]
 * [https://github.com/collectd/collectd/blob/main/contrib/exec-munin.conf contrib/exec-munin.conf]
 
-[[Category:Plugins]]
-[[Category:Exec Plugins]]
 {{DEFAULTSORT:Exec-munin.px}}

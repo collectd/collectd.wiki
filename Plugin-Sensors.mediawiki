@@ -48,5 +48,4 @@ Since often not all sensors that can be collected are actually useful (I never n
 
 * [http://www.lm-sensors.org/ lm-sensors]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Sensors}}

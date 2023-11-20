@@ -165,4 +165,3 @@ Released on ''Friday, October 6<sup>th</sup> 2017''.
 * [[Plugin Write Graphite|Write Graphite plugin]]: Error handling in the case that calculating a metric's rate fails has been improved. Previously, the raw counter values were sent to Graphite. Thanks to ''Iain Buclaw''. #2209
 * [[Plugin Write Kafka|Write Kafka plugin]]: A 32 bit random number is now used when formatting a random key. Thanks to [https://github.com/octo/ Florian Forster]. #2074
 
-[[Category:Version 5.6]]

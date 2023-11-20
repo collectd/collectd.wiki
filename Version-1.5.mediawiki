@@ -12,4 +12,3 @@ Released on ''Sunday, July 17, 2005''.
 
 * Diskstats-RRDs now use major/minor for naming. Some systems have weird strings as disk-names..
 
-[[Category:Version 1.5]]

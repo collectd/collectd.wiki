@@ -71,5 +71,4 @@ The sensor type - one of the above - is detected automatically by the plugin and
 
 * 
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Barometer}}

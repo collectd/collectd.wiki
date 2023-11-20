@@ -45,5 +45,4 @@ The '''MBMon plugin''' uses [http://www.nt.phys.kyushu-u.ac.jp/shimizu/download/
 
 * ''none''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Mbmon}}

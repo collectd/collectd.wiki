@@ -43,6 +43,4 @@ The plugin is written in ''Perl'' and requires the [[Plugin Perl|Perl plugin]] t
 
 * http://mon.itor.us/
 
-[[Category:Plugins]]
-[[Category:Perl Plugins]]
 {{DEFAULTSORT:Monitorus}}

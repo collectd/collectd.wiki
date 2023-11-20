@@ -130,4 +130,3 @@ Released on ''Tuesday, October 23<sup>rd</sup> 2018''.
 * [[Plugin Write Prometheus|Write Prometheus plugin]]: Fix <code>MHD_USE_INTERNAL_POLLING_THREAD</code> flag in newer libmicrohttpd. Thanks to ''Pavel Rochnyak''. #2849
 * [[Plugin Write Prometheus|Write Prometheus plugin]]: set <code>SO_REUSEADDRESS</code> on listening socket. Thanks to ''Pavel Rochnyak''. #2570, #2673
 
-[[Category:Version 5.8]]

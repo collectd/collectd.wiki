@@ -130,5 +130,4 @@ Now each server stores approximately ⅔&nbsp;of all data. Even when one server 
 
 * ''none''
 
-[[Category:Matches]]
 {{DEFAULTSORT:Hashed}}

@@ -54,5 +54,4 @@ This will register a writer using the specified SSL certificates. It adds additi
 
 * [[Plugin Python|Python plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Opentsdb}}

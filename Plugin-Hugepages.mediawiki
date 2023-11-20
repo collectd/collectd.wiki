@@ -61,5 +61,4 @@ For a full description of available options please refer to the [http://collectd
 * [[Plugin Hugepages/tests]]
 * [https://wiki.opnfv.org/display/fastpath/Hugepages Hugepages plugin high level design document]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Hugepages}}

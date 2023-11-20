@@ -64,5 +64,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 * None
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Filecount}}

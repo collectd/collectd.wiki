@@ -83,4 +83,3 @@ The above example assumes that you have website ''www.example.com'' which is ser
 * http://pinba.org/
 
 {{DEFAULTSORT:Pinba}}
-[[Category:Plugins]]

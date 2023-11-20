@@ -10,4 +10,3 @@ The cache uses an ''AVL-tree'', a balanced binary search tree, to store and retr
 
 It is possible to attach [[Meta Data Interface|meta data]] to an entry in the cache ([[version 4.8]] and later), which allows for stateful decisions in the [[Chains|filter infrastructure]], eliminates the need for separate caches (for example in the [[Plugin Network|Network plugin]]) and other nice uses.
 
-[[Category:Development]]

@@ -89,5 +89,3 @@ If you know how to work with a debugger, knock yourself out and [[Submitting pat
 
 Just copy that output to a file and send us an email.
 
-[[Category:Development]]
-[[Category:Documentation]]

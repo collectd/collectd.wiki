@@ -266,6 +266,4 @@ None yet
 [https://wiki.opnfv.org/display/fastpath/Memory+RAS+Plugin+Executed+Tests Tests Executed]
 
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Mcelog}}

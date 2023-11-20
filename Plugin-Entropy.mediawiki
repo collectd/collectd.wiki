@@ -37,5 +37,4 @@ The '''Entropy plugin''' collects the available entropy on a system. Entropy is 
 
 * Linux
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Entropy}}

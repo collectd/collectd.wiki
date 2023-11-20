@@ -414,4 +414,3 @@ Since the ''Exec plugin'' was written before [[notification]]s were introduced i
 * The <code>plugin_flush_all</code> and <code>plugin_flush_one</code> functions have been removed. Use <code>plugin_flush</code> (available since [[version 4.5]]) instead.
 * Early versions of the ''Perl plugin'' expected the ''type'' as a separate argument to <code>plugin_dispatch_values</code>. Since [[version 4.4]] the preferred way to pass the type was inside the ''value list'' hashref. Code for the backwards compatibility has been removed.
 
-[[Category:Documentation]]

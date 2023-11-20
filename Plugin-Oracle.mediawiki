@@ -199,5 +199,4 @@ Now the plugin should build.
 * <code>libclntsh</code><br /><span style="font-size: smaller;">(An Oracle library with a mystic name. Should be part of OCI.)</span>
 * Suitable values for LD_LIBRARY_PATH and ORACLE_HOME have to be provided.
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Oracle}}

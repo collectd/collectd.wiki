@@ -75,6 +75,4 @@ For details about these metrics you can also read [https://www.kernel.org/doc/Do
 ** ''libperfstat(3)''
 * FreeBSD
 ** [https://www.freebsd.org/cgi/man.cgi?query=libgeom libgeom(3)]
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Disk}}

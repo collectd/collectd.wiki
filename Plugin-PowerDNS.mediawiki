@@ -80,5 +80,4 @@ Please note that the stats listed here are for PowerDNS Server version 3.1 and P
 
 * ''none''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Powerdns}}

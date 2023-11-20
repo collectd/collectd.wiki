@@ -43,4 +43,3 @@ The '''Write target''' is a built-in target of ''collectd's'' [[Chains|filter su
 
 * [[Chains]]
 
-[[Category:Documentation]]

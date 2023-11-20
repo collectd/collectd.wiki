@@ -64,5 +64,4 @@ Versions before 4.9 don't support this option; it's possible the ''OpenVZ plugin
 
 * [[Plugin Perl|Perl plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Openvz}}

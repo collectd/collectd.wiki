@@ -41,6 +41,4 @@ The '''Notify Desktop plugin''' uses ''libnotify'' to display notifications to t
 
 * [http://www.galago-project.org/ libnotify]
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Notify desktop}}

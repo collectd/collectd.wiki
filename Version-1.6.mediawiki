@@ -9,4 +9,3 @@ Released on ''Sunday, August 21, 2005''.
 * Collection/Museum scripts have been added under contrib/museum
 * ''collectd'' may now be started in unprivileged mode, though [[ping]] statistics will not work.
 
-[[Category:Version 1.6]]

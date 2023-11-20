@@ -110,5 +110,4 @@ Global statistics
 
 * [[Plugin DNS|DNS plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Bind}}

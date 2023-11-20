@@ -34,4 +34,3 @@ Matches currently available:
 * [[Table of Targets]]
 * [[Chains]] – in-depth explanation of the filter subsystem.
 
-[[Category:Matches]]

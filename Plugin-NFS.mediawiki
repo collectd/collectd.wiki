@@ -37,5 +37,4 @@ The '''NFS plugin''' collects information about the usage of the Network File Sy
 
 * Linux
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Nfs}}

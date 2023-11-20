@@ -42,5 +42,4 @@ The '''CSV plugin''' writes values to plain text files in the well-known ''comma
 
 * ''none''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Csv}}

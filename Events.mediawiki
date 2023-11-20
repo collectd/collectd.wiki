@@ -56,4 +56,3 @@ This page contains a list of events in which collectd was/is/will be involved in
 | [http://collectd.org/news.shtml#news60 collectd at the SYSTEMS 2008] (Munich, Germany)
 |}
 
-[[Category:Events]]

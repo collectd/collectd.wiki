@@ -38,6 +38,4 @@ The '''Serial plugin''' collects the traffic on serial interfaces.
 ** <code>/proc/tty/driver/serial</code> or
 ** <code>/proc/tty/driver/ttyS</code>
 
-[[Category:Plugins]]
-[[Category:Plugins requiring privileges]]
 {{DEFAULTSORT:Serial}}

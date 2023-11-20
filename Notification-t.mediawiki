@@ -41,4 +41,3 @@ The structure is defined in [https://github.com/collectd/collectd/blob/main/src/
  plugin_dispatch_notification (&n);
 </source>
 
-[[Category:Development]]

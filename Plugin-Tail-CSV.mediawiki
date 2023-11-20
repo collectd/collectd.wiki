@@ -62,5 +62,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 * [[Plugin Tail|Tail plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Tail CSV}}

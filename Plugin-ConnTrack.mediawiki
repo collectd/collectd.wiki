@@ -40,5 +40,4 @@ In order to do ''stateful packet inspection'' (SPI), the Linux packet filter ''I
 * Linux
 ** <code>/proc</code>-file system
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Conntrack}}

@@ -41,5 +41,4 @@ For the <code>COUNTER</code>, <code>DERIVE</code>, and <code>ABSOLUTE</code> dat
 
 * ''none''
 
-[[Category:Targets]]
 {{DEFAULTSORT:Scale}}

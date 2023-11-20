@@ -12,4 +12,3 @@ You can post to the list even if you're not subscribed. Your posting in held for
 
 You can read archived message in the [http://mailman.verplant.org/pipermail/collectd/ mailing list archives]. Please do that before asking questions that may have been answered before.
 
-[[Category:Development]]

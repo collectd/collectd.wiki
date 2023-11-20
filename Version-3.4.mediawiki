@@ -23,4 +23,3 @@ Released on ''Tuesday, November 15, 2005''.
 * A patch by ''Peter Holik'' adds a module for monitoring [[Plugin CPUFreq|CPU frequencies]].
 * The newly introduced <code>-f</code> switch prevents daemon initialization (forking, closing standard filehandles, etc.) Thanks to ''Alvaro Barcellos'' for this patch.
 
-[[Category:Version 3.4]]

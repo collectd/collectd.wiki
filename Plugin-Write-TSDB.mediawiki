@@ -53,5 +53,4 @@ This will register a write callback named <code>write_tsdb/localhost/4242</code>
 
 * [http://opentsdb.net/ OpenTSDB website]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Write tsdb}}

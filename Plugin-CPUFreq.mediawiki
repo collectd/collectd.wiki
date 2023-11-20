@@ -40,6 +40,4 @@ The ''CPUFreq'' plugin collects the current CPU's frequency, mostly for mobile c
 * Linux
 ** <code>/sys/devices/system/cpu/cpu''0''/cpufreq/scaling_cur_freq</code>
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Cpufreq}}

@@ -60,6 +60,4 @@ The '''Table plugin''' parses table-like structured plain text files. This allow
 
 * ''none''
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Table}}

@@ -80,4 +80,3 @@ Finally, users comfortable with compiling their own versions from scratch may wa
 * [[Plugin exec-redis.sh]]
 
 {{DEFAULTSORT:Redis}}
-[[Category:Plugins]]

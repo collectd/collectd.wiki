@@ -228,4 +228,3 @@ Released on ''Monday, November 28<sup>th</sup> 2016''.
 * [[Plugin Write Riemann|Write Riemann plugin]]: Build issues on Solaris have been fixed. Thanks to [https://github.com/octo/ Florian Forster].
 
 
-[[Category:Version 5.5]]

@@ -70,5 +70,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 * [http://libmodbus.org/ libmodbus]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Modbus}}

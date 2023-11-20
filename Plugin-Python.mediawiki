@@ -62,6 +62,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 * [[Plugin Java|Java plugin]]
 * [[Plugin Exec|Exec plugin]]
 
-[[Category:Plugins]]
-[[Category:Development]]
 {{DEFAULTSORT:Python}}

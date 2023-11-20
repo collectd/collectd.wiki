@@ -53,5 +53,4 @@ Please read [http://collectd.org/documentation/manpages/collectd.conf.5.shtml#pl
 
 * [http://oss.oetiker.ch/rrdtool/ librrd]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Rrdtool}}

@@ -72,4 +72,3 @@
 * [[Plugin SNMP Agent|SNMP Agent plugin]]: A strncat() truncation warning has been fixed. Thanks to ''Florian Forster''. #3564
 * [[Plugin IntelRDT|IntelRDT plugin]]: A build issue of the plugin's unit test has been fixed. Thanks to ''Florian Forster''. #3566
 
-[[Category:Version 5.12]]

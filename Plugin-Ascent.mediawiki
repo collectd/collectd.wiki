@@ -45,5 +45,4 @@ The '''Ascent plugin''' reads and parses the statistics page of ''Ascent'', a fr
 * ''libcurl''
 * ''libxml2''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Ascent}}

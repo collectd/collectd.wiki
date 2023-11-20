@@ -47,5 +47,4 @@ The '''IRQ plugin''' collects the number of times each interrupt has been handle
 * Linux
 ** <code>/proc</code>-file system
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Irq}}

@@ -55,6 +55,4 @@ If processes are selected (the [http://collectd.org/documentation/manpages/colle
 * AIX
 ** <code>&lt;procinfo.h&gt;</code>
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Processes}}

@@ -170,8 +170,6 @@ And, finally you can use your graphing engine to achieve such a nice graph:
 
 --SergiuszPawlowicz 14:21, 20 March 2009 (UTC)
 
-[[Category:Plugins]]
-[[Category:Plugins requiring privileges]]
 {{DEFAULTSORT:Iptables}}
 
 === How to do accounting with ferm and collectd ===
@@ -246,5 +244,4 @@ As you can inspect using iptables -N -nxv we can generate a match linke this:
 </source>
 
 
-[[Category:Plugins]]
 {{DEFAULTSORT:IPTables}}

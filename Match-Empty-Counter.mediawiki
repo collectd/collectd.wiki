@@ -58,5 +58,4 @@ The goal of this match is to match ''“inactive”'' counters, such as inactive
 
 The ''Value'' match has been available since version 4.8.0.
 
-[[Category:Matches]]
 {{DEFAULTSORT:Empty counter}}

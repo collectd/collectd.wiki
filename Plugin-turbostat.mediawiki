@@ -65,6 +65,4 @@ Example 2: (Big compilation near the end): <br/>
 == Dependencies ==
 * libcap-devel
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Turbostat}}

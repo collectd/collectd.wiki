@@ -69,5 +69,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 * [[Plugin cURL-XML|cURL-XML plugin]]
 * [[Plugin Apache|Apache plugin]]
 
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Curl}}

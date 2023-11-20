@@ -57,6 +57,4 @@ The [http://collectd.org/documentation/javadoc/ ''JavaDoc'' documentation of the
 * [https://github.com/collectd/collectd/blob/main/bindings/java/org/collectd/java/JMXMemory.java bindings/java/org/collectd/java/JMXMemory.java] – sample file to query memory usage via ''JMX''
 * [[jcollectd]]
 
-[[Category:Plugins]]
-[[Category:Development]]
 {{DEFAULTSORT:Java}}

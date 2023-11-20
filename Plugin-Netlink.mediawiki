@@ -84,5 +84,4 @@ If ''CollectVFStats'' is set to true plugin collects VF's statistics for Virtual
 * Linux 2.4 or later
 * <code>libmnl</code>
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Netlink}}

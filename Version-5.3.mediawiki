@@ -116,4 +116,3 @@ Changes up to <code>967685af</code>.
 * [[Plugin ZFS ARC|ZFS ARC plugin]]: Avoid reporting errors about missing values on Solaris 10. Thanks to ''Jan Andres''. #919
 
 
-[[Category:Version 5.3]]

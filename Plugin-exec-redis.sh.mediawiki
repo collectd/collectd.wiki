@@ -86,5 +86,4 @@ Configure the [[Plugin Exec|Exec plugin]]:
 * [[Plugin Python|Python plugin]] based implementation at <code>[http://github.com/powdahound/redis-collectd-plugin powdahound/redis-collectd-plugin]</code>.
 * C-based implementation at [[Plugin Redis]].
 
-[[Category:Exec Plugins]]
 {{DEFAULTSORT:Exec-munin.px}}

@@ -44,6 +44,4 @@ This plugin reads various metrics, e.g. fan speeds and temperatures, from Aquaer
 == History ==
 == See also ==
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Aquaero}}

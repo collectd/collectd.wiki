@@ -75,5 +75,4 @@ Versions before 4.9 don't support this option; it's possible the ''Carbon plugin
 
 * [[Plugin Python|Python plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:carbon}}

@@ -91,4 +91,3 @@ Released on ''Friday, January 02, 2009''.
 * [[Plugin Network|Network plugin]]: Fix the handling of `type' in the network protocol. Due to a programming mistake, only 4 or 8 bytes would be copied to a much larger buffer. This caused the `type' to be transferred much more often than necessary. In some cases, e. g. the `cpu' and `cpufreq' plugins being used at the same time, data may be corrupted in those files. Thanks to Bruno Prémont for debugging and reporting this issue.
 * [[Plugin UnixSock|UnixSock plugin]]: Make sure the initialization function is run only once. This resolves a file descriptor leak under systems which run the initialization more than once, such as Solaris.
 
-[[Category:Version 4.4]]

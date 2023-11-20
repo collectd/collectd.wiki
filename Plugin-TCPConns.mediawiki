@@ -82,5 +82,4 @@ The '''TCPConns plugin''' counts the number of TCP connections to or from a spec
 * Mac OS X (possibly also other *BSDs)
 ** <code>sysctlbyname(3)</code>
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Tcpconns}}

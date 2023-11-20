@@ -145,5 +145,4 @@ Number of emails rejected due to the sender's IP-address being contained in a re
 
 * [[Plugin Tail Config]], example configurations for the ''Tail'' plugin.
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Tail}}

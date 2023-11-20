@@ -233,6 +233,4 @@ For a full description of available options please refer to the [http://collectd
 * [[Plugin IntelRDT Tests]]
 * [https://wiki.opnfv.org/display/fastpath/Intel_RDT Intel RDT plugin high level design document]
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Intel_Rdt}}

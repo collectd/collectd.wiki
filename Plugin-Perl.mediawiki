@@ -77,6 +77,4 @@ Versions before 4.9 don't support this option; you'll have to compile with globa
 * [[Plugin Java|Java plugin]]
 * [[Plugin Exec|Exec plugin]]
 
-[[Category:Plugins]]
-[[Category:Development]]
 {{DEFAULTSORT:Perl}}

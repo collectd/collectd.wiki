@@ -7,4 +7,3 @@ Released on ''Thursday, August 25, 2005''.
 * Support for [[libstatgrab]] for [[load]], [[Plugin Memory|memory usage]] and [[Plugin Interface|network traffic]]. [[Plugin CPU|CPU]]- and [[disk]]-usage are not (yet) supported, since libstatgrab returns insufficient information. I will contact the authors.
 * Improved the CPU-initialization code for Solaris. Apparently CPUs aren't necessarily counted linear which is now handled correctly.
 
-[[Category:Version 1.7]]

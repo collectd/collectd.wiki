@@ -81,4 +81,3 @@ Released on ''Saturday, August 30, 2008''.
 * [[Plugin VServer|VServer plugin]]: A thread-unsafe function has been replaced.
 * [[Plugin Wireless|Wireless plugin]]: A work-around for broken wireless drivers has been added.
 
-[[Category:Version 4.3]]

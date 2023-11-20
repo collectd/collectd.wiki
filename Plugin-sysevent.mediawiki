@@ -95,5 +95,4 @@ message matches this filter, it will be published.
 * [https://wiki.opnfv.org/display/fastpath/Sysevent  High level design doc]
 * Pull request: #2624
 
-[[Category:Plugins]]
 {{DEFAULTSORT:procevent}}

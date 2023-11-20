@@ -79,4 +79,3 @@ So the steps are typically:
 * Please don't compress your patches in any way. If the moderation filter holds back your mail because it's too big, please be patient: Unless it's huge I'll let it through. If I don't seem to take any action please drop me a note: There's quite some spam in the moderation filter, so I may have missed your mail.
 * While 99.9&nbsp;% of the code is just plain ASCII, there are situations in which you need non-ASCII characters, such as adding your name to the copyright notice at the top of each file, to the [https://github.com/collectd/collectd/blob/main/AUTHORS AUTHORS] file or to the [https://github.com/collectd/collectd/blob/main/ChangeLog ChangeLog] file. In this case, please make sure that the character set used is ''UTF-8''. At the same time: Please write your name as it is supposed to be written, not some ASCII approximation of it – we consider this to be more polite.
 
-[[Category:Development]]

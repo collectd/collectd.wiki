@@ -37,6 +37,4 @@ The '''IPVS plugin''' extracts statistics from [http://www.linuxvirtualserver.or
 
 * <code>&lt;net/ip_vs.h&gt;</code> or <code>&lt;ip_vs.h&gt;</code><br />These header files are part of the Linux kernel. To build this plugin, you need to install the kernel headers or the kernel sources and make sure the ''configure'' script looks in the right place. By default the configure script looks in <code>"/lib/modules/`uname -r`/source"</code>. You can use the <code>KERNEL_DIR</code> environment variable to customize this behavior.
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Ipvs}}

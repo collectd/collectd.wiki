@@ -572,5 +572,4 @@ Instructions (counter) corresponding to perf metric PERF_COUNT_HW_INSTRUCTIONS.
 * [[Plugin Intel PMU Tests]]
 * [https://wiki.opnfv.org/display/fastpath/PMU PMU plugin high level design document]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Intel_PMU}}

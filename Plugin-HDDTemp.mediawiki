@@ -47,5 +47,4 @@ The '''HDDTemp plugin''' collects the temperature of hard disks. The temperature
 
 * [https://savannah.nongnu.org/projects/hddtemp/ hddtemp]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Hddtemp}}

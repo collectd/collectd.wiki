@@ -49,5 +49,4 @@ The '''Write Prometheus plugin''' starts an internal webserver on port <code>910
 * [https://prometheus.io/ Prometheus homepage]
 * [https://github.com/prometheus/collectd_exporter/ collectd_exporter]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Write Prometheus}}

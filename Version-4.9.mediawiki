@@ -162,4 +162,3 @@ Released on ''Saturday, November 27, 2010''.
 * [[Plugin RRDtool|RRDtool]], [[Plugin RRDCacheD|RRDCacheD]] plugins: Fix a too strict assertion when creating [[Plugin RRDtool|RRD]] files.
 * [[Match Value|Value match]]: A minor memory leak has been fixed. Thanks to ''Sven Trenkel'' for the patch.
 
-[[Category:Version 4.9]]

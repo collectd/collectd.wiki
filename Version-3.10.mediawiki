@@ -54,4 +54,3 @@ Released on ''Thursday, December 21, 2006''.
 
 * Max Kellermann has identified a bug in the server routine: When opening a socket fails the daemon will (re)try opening the socket in an endless loop, ultimately leading to a `EMFILE' error.
 
-[[Category:Version 3.10]]

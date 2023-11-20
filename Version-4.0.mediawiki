@@ -109,4 +109,3 @@ Released on ''Friday, September 28, 2007''.
 * [[Plugin Wireless|Wireless plugin]]: Correct the handling of cards returning signal and noise quality as percentage.
 * [[Plugin Perl|Perl plugin]]: Fix a possible buffer overflow in get_module_name().
 
-[[Category:Version 4.0]]

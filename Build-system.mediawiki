@@ -37,4 +37,3 @@ Again, your best bet is to copy an existing block and adapt it to your needs.
 
 After you have made your changes you need to generate the configure-script and some Makefile.in's. This can be done by simply typing make if you already have a configure script (the generated Makefile will check if it needs to re-generate the auto{conf,make} stuff) or by running the [https://github.com/collectd/collectd/blob/main/build.sh build.sh] script from the [[Repository|Git repository]]. After that you should be ready to go.
 
-[[Category:Development]]

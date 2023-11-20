@@ -49,5 +49,4 @@ The plugin can easily be extended to support other metrics than temperatures, to
 
 * [http://www.owfs.org/ libowfs]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Onewire}}

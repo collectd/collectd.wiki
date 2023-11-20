@@ -27,5 +27,3 @@ You can use the header [https://github.com/collectd/collectd/blob/main/src/utils
 * [[Plugin Write HTTP|Write HTTP plugin]]
 * http://www.json.org/
 
-[[Category:Development]]
-[[Category:Documentation]]

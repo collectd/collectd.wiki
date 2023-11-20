@@ -181,5 +181,4 @@ It might be reasonable to start with no specific configuration for sensors and l
 
 * [https://wiki.opnfv.org/display/fastpath/IPMI IPMI plugin high level design document]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Ipmi}}

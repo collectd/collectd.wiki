@@ -40,4 +40,3 @@ Types are defined in a configuration file called ''types.db''. See the [http://c
 
 The data set can be queried from the daemon using the <code>plugin_get_ds</code> function declared in [https://github.com/collectd/collectd/blob/main/src/plugin.h src/plugin.h]. The ''type'' member of a [[value_list_t]] can be used for this.
 
-[[Category:Development]]

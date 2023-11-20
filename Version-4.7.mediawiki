@@ -167,4 +167,3 @@ Released on ''Friday, December 18, 2009''.
 * [[Plugin SNMP|SNMP plugin]]: Handling of negative values has been fixed. Strings containing control characters are now interpreted as hex-strings.
 * [[Plugin UnixSock|UnixSock plugin]]: A memory leak in the <code>LISTVAL</code> command has been fixed. Thanks to ''Ben Knight'' for his patch.
 
-[[Category:Version 4.7]]

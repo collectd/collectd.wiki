@@ -33,4 +33,3 @@ Please note that the order of columns is important: The first column holds the a
 * ''hosts(5)''
 * ''hostname(7)''
 
-[[Category:Configuration]]

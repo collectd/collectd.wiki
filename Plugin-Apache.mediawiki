@@ -76,5 +76,4 @@ Details of the configuration can be found in the [http://collectd.org/documentat
 
 * [http://curl.haxx.se/libcurl/ libcurl]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Apache}}

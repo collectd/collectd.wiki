@@ -87,4 +87,3 @@ Released on ''Tuesday, April 22, 2008''.
 * [[Plugin HDDTemp|HDDTemp plugin]]: Error and warning messages have been improved.
 * [[Plugin Sensors|Sensors plugin]]: Fix sensor collection for some chip types.
 
-[[Category:Version 4.2]]

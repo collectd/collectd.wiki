@@ -49,4 +49,3 @@ We put much effort into the creation of collectd&nbsp;4, so this new major versi
 
 Now that you're done: Welcome to the next generation of statistics collection. Enjoy! :)
 
-[[Category:Documentation]]

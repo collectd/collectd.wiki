@@ -52,5 +52,4 @@ Because the available information is usually far too much to be useful, the inte
 * Linux
 ** <code>/proc</code>-file system
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Protocols}}

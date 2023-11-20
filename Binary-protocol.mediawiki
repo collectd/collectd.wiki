@@ -193,4 +193,3 @@ The following numeric types are currently used to identify the type of a “part
 * [[Plugin Network|Network]] plugin
 * The network protocol analyzer [http://www.wireshark.org/ Wireshark] supports dissecting this binary protocol since version&nbsp;1.4. The code can be found in [http://anonsvn.wireshark.org/viewvc/trunk/epan/dissectors/packet-collectd.c epan/dissectors/packet-collectd.c].
 
-[[Category:Development]]

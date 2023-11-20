@@ -107,5 +107,4 @@ The configuration syntax of the ''DBI'', [[Plugin Oracle|Oracle]], and [[Plugin 
 * [[Plugin Oracle|Oracle]] plugin
 * [[Plugin PostgreSQL|PostgreSQL]] plugin
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Dbi}}

@@ -100,4 +100,3 @@ If you're using ''vim'', you can configure it to run ''clang-format'' on each sa
   autocmd BufWritePost *.cc !clang-format -style=LLVM -i <afile>
 </source>
 
-[[Category:Development]]

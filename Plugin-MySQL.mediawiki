@@ -130,5 +130,4 @@ Information about incoming and outgoing traffic (bytes).
 
 * The [http://www.mysql.com/ MySQL] library.
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Mysql}}

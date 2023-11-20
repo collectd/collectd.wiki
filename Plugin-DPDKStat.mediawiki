@@ -60,5 +60,4 @@ DPDK 16.04 or later is required.
 
 * [https://git.dpdk.org/dpdk/ dpdk source]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:DPDKStat}}

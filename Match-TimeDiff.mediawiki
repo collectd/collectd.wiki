@@ -52,5 +52,4 @@ The '''TimeDiff match''' compares the time of values against the time it conside
 
 The ''TimeDiff'' match has been available since [[version 4.6]].
 
-[[Category:Matches]]
 {{DEFAULTSORT:Timediff}}

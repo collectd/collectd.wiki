@@ -48,5 +48,4 @@ See the kernel documentation [https://www.kernel.org/doc/Documentation/numastat.
 
 * ''Linux''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Numa}}

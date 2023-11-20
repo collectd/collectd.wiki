@@ -56,4 +56,3 @@ The structure is defined in [https://github.com/collectd/collectd/blob/main/src/
 </source>
 This example initializes, fills and dispatches a ''value_list_t'' data structure as seen in nearly every ''collectd'' [[Table of Plugins|plugin]]. Please note that neither <code>vl.interval</code> nor <code>vl.time</code> are filled in. In this case the value of <code>interval_g</code> and <code>cdtime()</code> ("now") will be filled in by <code>plugin_dispatch_values()</code>. This is the recommended behavior if these values are applicable.
 
-[[Category:Development]]

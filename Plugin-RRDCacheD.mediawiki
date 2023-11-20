@@ -75,5 +75,4 @@ Depth of the binary search tree used by the daemon. This is basically the number
 
 * [http://oss.oetiker.ch/rrdtool/ librrd] (≧&nbsp;1.4. Version&nbsp;1.3 is ''not'' recent enough!)
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Rrdcached}}

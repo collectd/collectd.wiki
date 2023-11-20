@@ -66,6 +66,4 @@ The ''Interface'' plugin collects information about the traffic (octets per seco
 
 * [https://ssc-serv.com/interface.shtml Interface plugin] of [[SSC Serv]].
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Interface}}

@@ -21,4 +21,3 @@ Released on ''Sunday, October 16, 2005''.
 * Added the `setsid' syscall to the startup code.
 * Support for [[Plugin HDDTemp|hddtemp]] has been added (thanks to ''Vincent Stehlé'')
 
-[[Category:Version 3.1]]

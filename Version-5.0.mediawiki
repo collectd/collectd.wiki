@@ -21,4 +21,3 @@
 * [[V4 to v5 migration guide]]
 * [[:Category:Version 5.0]]
 
-[[Category:Version 5.0]]

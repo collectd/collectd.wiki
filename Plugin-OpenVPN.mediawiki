@@ -61,6 +61,4 @@ The '''OpenVPN plugin''' reads the status file printed by [http://openvpn.net/ O
 == Dependencies ==
 * ''none''
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Openvpn}}

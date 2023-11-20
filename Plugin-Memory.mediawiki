@@ -58,6 +58,4 @@ Virtual memory statistics can be collected with the [[Plugin vmem|vmem plugin]] 
 
 * [https://ssc-serv.com/memory.shtml Memory plugin] of [[SSC Serv]].
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Memory}}

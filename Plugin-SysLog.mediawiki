@@ -48,5 +48,4 @@ Currently, using <tt>LogLevel "debug"</tt> is only valid if the collectd sources
 
 * [[Plugin LogFile|LogFile plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Syslog}}

@@ -89,4 +89,3 @@ Released on ''Monday, January 23<sup>rd</sup> 2017''.
 * [[Plugin Write Graphite|Write Graphite plugin]]: Error handling in the case that calculating a metric's rate fails has been improved. Previously, the raw counter values were sent to Graphite. Thanks to ''Iain Buclaw''. #2209
 * [[Plugin Write Prometheus|Write Prometheus plugin]]: An incorrect use of <code>realloc(3)</code> has been fixed. Thanks to [https://github.com/octo/ Florian Forster]. #2275
 
-[[Category:Version 5.7]]

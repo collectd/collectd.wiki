@@ -60,4 +60,3 @@ If a shared partition is ''uncapped'', it may consume surplus processing power b
 * [[Plugin WPAR|WPAR plugin]]
 
 {{DEFAULTSORT:Lpar}}
-[[Category:Plugins]]

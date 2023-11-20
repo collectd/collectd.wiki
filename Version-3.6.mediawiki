@@ -35,4 +35,3 @@ Released on ''Tuesday, January 24, 2006''.
 
 * Due to a bug in the configfile handling collectd wouldn't start in client mode. This released fixes this.
 
-[[Category:Version 3.6]]

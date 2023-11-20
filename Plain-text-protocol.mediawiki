@@ -259,4 +259,3 @@ This ''Perl'' module provides a pure-Perl implementation of the above protocol. 
 
 This ''Python'' module provides a pure-Python interface for the <code>LISTVAL</code> and <code>GETVAL</code> commands. The other commands should be easy to add to this module, too. This file can be found at [https://github.com/collectd/collectd/blob/main/contrib/collectd-unixsock.py contrib/collectd-unixsock.py].
 
-[[Category:Development]]

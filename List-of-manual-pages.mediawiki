@@ -12,4 +12,3 @@
 * [http://collectd.org/documentation/manpages/collectd-unixsock.5.shtml collectd-unixsock(5)]
 * [http://collectd.org/documentation/manpages/types.db.5.shtml types.db(5)]
 
-[[Category:Configuration]]

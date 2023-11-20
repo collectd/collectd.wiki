@@ -51,6 +51,4 @@ The '''exec-ksm.sh plugin''' reads information about ''Kernel Samepage Merging''
 * [https://github.com/collectd/collectd/blob/main/contrib/exec-ksm.sh contrib/exec-ksm.sh]
 * [http://www.kernel.org/doc/Documentation/vm/ksm.txt KSM documentation]
 
-[[Category:Plugins]]
-[[Category:Exec Plugins]]
 {{DEFAULTSORT:Exec-ksm.px}}

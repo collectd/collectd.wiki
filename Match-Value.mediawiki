@@ -51,5 +51,4 @@ Match if the value of any data source is outside the range of 0–100.
 
 The ''Value'' match has been available since version 4.6.0.
 
-[[Category:Matches]]
 {{DEFAULTSORT:Value}}

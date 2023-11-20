@@ -57,6 +57,4 @@ The '''haproxy.rb plugin''' connects to the load balancing software ''HAproxy'' 
 * git://github.com/ryansch/haproxy-collectd-plugin.git<br />git clone URL
 * http://github.com/ryansch/haproxy-collectd-plugin<br />Official Git repository at GitHub
 
-[[Category:Plugins]]
-[[Category:Exec Plugins]]
 {{DEFAULTSORT:Haproxy.rb}}

@@ -77,4 +77,3 @@ A complete list of all available targets is available on the [[Table of Targets]
 ; [[Target Replace|Replace]]: Match parts of the identifier and replaces the matched string with something else.
 ; [[Target Set|Set]]: (Re)Set one part of the identifier completely with a fixed string.
 
-[[Category:Documentation]]

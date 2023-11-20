@@ -61,5 +61,4 @@ interface(s) to monitor connect to.
 
 * [https://wiki.opnfv.org/display/fastpath/Connectivity Implementation details from OPNFV]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:connectivity}}

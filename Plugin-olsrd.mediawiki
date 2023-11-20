@@ -54,5 +54,4 @@ The '''olsrd plugin''' reads information about meshed networks from the ''txtinf
 
 * http://www.olsr.org/
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Olsrd}}

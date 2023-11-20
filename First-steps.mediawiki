@@ -188,5 +188,3 @@ The following steps are optional and depend on your infrastructure and the kind 
 
 Good luck and have fun ;)
 
-[[Category:Documentation]]
-[[Category:Configuration]]

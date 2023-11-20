@@ -10,4 +10,3 @@ Released on ''Saturday, July 09, 2005''.
 ** [[Plugin Interface|Traffic]]
 ** [[Plugin Memory|Memory info]]
 
-[[Category:Version 1.0]]

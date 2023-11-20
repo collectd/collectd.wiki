@@ -146,5 +146,4 @@ This is an example configuration that has to be done on the filer before collect
 * [[Plugin DF|DF plugin]]
 * [[Plugin Disk|Disk plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Netapp}}

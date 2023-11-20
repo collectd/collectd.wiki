@@ -49,5 +49,4 @@ The '''TeamSpeak2 plugin''' connects to a [http://www.teamspeak.com/ TeamSpeak2]
 
 * ''none''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Teamspeak2}}

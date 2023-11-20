@@ -46,5 +46,4 @@ The '''thermal plugin''' reads ACPI thermal zone information from the <code>sysf
 
 * Linux
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Thermal}}

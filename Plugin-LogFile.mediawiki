@@ -50,5 +50,4 @@ In order for other plugins to be able to report errors and warnings during initi
 
 * [[Plugin SysLog|SysLog plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Logfile}}

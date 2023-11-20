@@ -129,6 +129,4 @@ In ''Ruby'' you'd do something like:
 * [[Plain text protocol]]
 * [[:Category:Exec Plugins|Category "Exec Plugins"]], a list of plugins using the ''Exec plugin''.
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Exec}}

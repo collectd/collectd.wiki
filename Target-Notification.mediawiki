@@ -52,5 +52,4 @@ The following placeholders will be replaced by their respective values in the <s
 
 * ''none''
 
-[[Category:Targets]]
 {{DEFAULTSORT:Notification}}

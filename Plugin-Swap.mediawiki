@@ -50,6 +50,4 @@ The '''Swap plugin''' collects the amount of memory currently written onto hard 
 * Other
 ** [http://www.i-scream.org/libstatgrab/ libstatgrab]
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Swap}}

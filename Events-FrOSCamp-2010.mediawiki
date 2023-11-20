@@ -44,4 +44,3 @@ If you would like to help out, please add yourself to the following list:
 
 If you're going to help at the booth, it might be a good idea to look at [http://wiki.debian.org/DebianEventsHowto the Debian Events Howto]. Some content might be Debian specific but most of it applies to other projects/events as well.
 
-[[Category:Events]]

@@ -58,5 +58,4 @@ The '''memcachec plugin''' connects to a ''memcached'' server, queries one or mo
 
 * [[Plugin memcached|memcached plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Memcachec}}

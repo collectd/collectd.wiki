@@ -252,5 +252,3 @@ Of course, you can use the above setting to translate between IPv4 and IPv6, or 
 == Collectd as a transport layer ==
 Building on the idea of using a proxy, you can also write to a ''collectd'' server, and then from the server register a write plugin such as the [[Plugin Write Redis|Write Redis plugin]] or the [[Plugin Write MongoDB|Write MongoDB plugin]] to store the data. This gives you some access control as only the ''collectd'' ''servers'' will need database access. Furthermore, the dependencies of ''collectd'' ''client'' instances are reduced.
 
-[[Category:Documentation]]
-[[Category:Configuration]]

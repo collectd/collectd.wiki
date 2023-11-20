@@ -61,5 +61,4 @@ A separate Daemon block must be configured for each ceph daemon to be monitored.
 
 * ''Linux''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Ceph}}

@@ -44,5 +44,4 @@ The '''Battery plugin''' collects the battery's charge, the drawn current and th
 * Mac OS X
 ** <code>IOKit</code><br /><span style="font-size: smaller;">(Part of Mac OS X.)</span>
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Battery}}

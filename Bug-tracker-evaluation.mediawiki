@@ -52,4 +52,3 @@ Have all wanted features. I recommend using trunk, it is quote stable (I run it 
 * No Git integration from upstream.
 * GNATS' own bug tracker is broken.
 
-[[Category:Development]]

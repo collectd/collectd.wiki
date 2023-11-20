@@ -37,5 +37,4 @@ The '''PF plugin''' collects statistics about BSD's ''packet filter'', PF.
 
 * <code>&lt;net/pfvar.h&gt;</code>
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Pf}}

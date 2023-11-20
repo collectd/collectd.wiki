@@ -60,6 +60,4 @@ To use this script, do the following:
 
 * [https://documentation.solusvm.com/display/DOCS/Functions SolusVM documentation]
 
-[[Category:Plugins]]
-[[Category:Exec Plugins]]
 {{DEFAULTSORT:exec-solusvm-bandwidth.sh}}

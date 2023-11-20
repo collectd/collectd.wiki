@@ -7,4 +7,3 @@ There will be a '''collectd Hackathon''' on September 21, 2013 in ''Berlin''. ''
 ; Where?
 : At the [http://www.michelbergerhotel.com/#/de/meetings_conferences Michelberger Hotel] (Warschauer Straße&nbsp;39/40, Berlin [http://osm.org/go/0MbGUBlH8-?m= (map)]). It's right next to the subway and "S-Bahn" (city train) station ''Warschauer Straße''.
 
-[[Category:Events]]

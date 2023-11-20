@@ -57,5 +57,4 @@ Unfortunately most ''mail transfer agents'' (MTAs, also often inaccurately calle
 * [http://spamassassin.apache.org/ SpamAssassin]
 * [[Plugin UnixSock|UnixSock plugin]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:E-mail}}

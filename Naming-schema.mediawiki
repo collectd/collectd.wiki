@@ -47,4 +47,3 @@ An example which combines both fields would be the [[Plugin CPU|CPU]] plugin: ''
 
 Unfortunately, not all plugins use this correctly. The [[Plugin Interface|Interface]] plugin sets the ''type instance'' to the name of the interface, when in fact it should use the ''plugin instance'' for this. Changing such mistakes is a backwards incompatible change, however, and is therefore on [[Version 5.0/Plans|our ToDo-list for the next major version]].
 
-[[Category:Development]]

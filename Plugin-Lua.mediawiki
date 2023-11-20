@@ -59,6 +59,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 * [[Plugin Exec|Exec plugin]]
 
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Lua}}

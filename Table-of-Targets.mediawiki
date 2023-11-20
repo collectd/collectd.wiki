@@ -30,4 +30,3 @@ Targets currently available:
 * [[Table of Matches]]
 * [[Chains]] – in-depth explanation of the filter subsystem.
 
-[[Category:Targets]]

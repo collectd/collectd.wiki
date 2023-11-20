@@ -67,5 +67,4 @@ For a full description of available options please refer to the [http://collectd
 
 * [https://git.dpdk.org/dpdk/ dpdk source]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:DPDKEvents}}

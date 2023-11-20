@@ -66,6 +66,4 @@ This warning tells you that you have more than one CPU, but that due to limitati
 
 The ''CPU'' plugin has been available since version 1.3.
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Cpu}}

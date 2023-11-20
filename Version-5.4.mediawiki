@@ -172,4 +172,3 @@ Released on ''Tuesday, July 26<sup>th</sup> 2016''.
 * [[Plugin ZFS ARC|ZFS ARC plugin]]: The plugin was will not emit warning about missing "l2_size" stats anymore. Thanks to ''Jan Andres''. #919
 * 152 patches have been applied to numerous plugins and core components, fixing various programming errors which were reported by scan-build, libasan, FBInfer, coverity-scan, clang and gcc-6: Thanks to ''Ruben Kerkhof'', [https://github.com/octo/ Florian Forster], [https://github.com/mfournier/ Marc Fournier], ''Corey Kosak'', ''Laurent'', ''Claudius Zingerli'' and ''Fabien Wernli''.
 
-[[Category:Version 5.4]]

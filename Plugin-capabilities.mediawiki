@@ -63,6 +63,4 @@ The capabilities plugin doesn't operate like a regular read plugin. Since it exp
 
 * [[Plugin capabilities Tests|capabilities/tests plugin]]
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Capabilities}}

@@ -46,6 +46,4 @@ The ''system load'' is defined as the number of runnable tasks in the run-queue 
 * Other
 ** [http://www.i-scream.org/libstatgrab/ libstatgrab]
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Load}}

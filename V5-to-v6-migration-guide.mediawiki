@@ -45,4 +45,3 @@ Example:
 }
 </source>
 
-[[Category:Documentation]]

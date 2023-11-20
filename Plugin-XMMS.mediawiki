@@ -39,6 +39,4 @@ Not really useful, just something that got written because we can.
 
 * XMMS&nbsp;1
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Xmms}}

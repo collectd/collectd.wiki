@@ -61,4 +61,3 @@ Note: There is no need to notify the daemon after moving or removing the log fil
 == Caveats ==
 
 {{DEFAULTSORT:log_logstash}}
-[[Category:Plugins]]

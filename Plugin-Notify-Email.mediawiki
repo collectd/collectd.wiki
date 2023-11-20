@@ -45,5 +45,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 * [http://www.stafford.uklinux.net/libesmtp/ libESMTP]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Notify email}}

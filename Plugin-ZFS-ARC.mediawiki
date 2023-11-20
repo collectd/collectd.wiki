@@ -37,5 +37,4 @@ The '''ZFS ARC plugin''' collects information about the ''Adaptive Replacement C
 
 * ''kstat(3)'' (Solaris)
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Zfs arc}}

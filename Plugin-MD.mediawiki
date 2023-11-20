@@ -38,6 +38,4 @@ The "md" plugin reports the number of disks in various states in Linux software 
 
 * ''Linux''
 
-[[Category:Plugins]]
-[[Category:Needs Info]]
 {{DEFAULTSORT:Md}}

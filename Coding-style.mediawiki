@@ -84,4 +84,3 @@ char copy[strlen(orig) + 1] = {0};
 * ''GPL:'' Please note that most files in ''collectd'' are licensed under the terms of the ''GPLv2 only'', not the otherwise widely used "GPLv2 or later" schema. If you want to permit the use of your code under the terms of the GPLv3, please adapt the header.
 * Please spell your name in the copyright notice as it should be written according to your native language. If you need non-ASCII characters for this, make sure the file is encoded using the UTF-8 character set.
 
-[[Category:Development]]

@@ -47,5 +47,4 @@ The '''nginx plugin''' connects to [http://nginx.net/ nginx] (pronounced “engi
 
 * [http://curl.haxx.se/libcurl/ libcurl]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Nginx}}

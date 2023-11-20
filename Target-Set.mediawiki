@@ -50,5 +50,4 @@ To "drop" the [[plugin instance|plugin]] or [[type instance]] you can set the fi
 
 * ''none''
 
-[[Category:Targets]]
 {{DEFAULTSORT:Set}}

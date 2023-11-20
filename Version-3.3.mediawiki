@@ -24,4 +24,3 @@ Released on ''Friday, November 04, 2005''.
 ** [[Plugin Tape|tape]], traffic from/to tape devices
 * The <code>memory.rrd</code> now accepts more than 4Gig of memory.
 
-[[Category:Version 3.3]]

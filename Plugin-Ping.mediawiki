@@ -49,7 +49,4 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 
 * [http://verplant.org/liboping/ liboping]
 
-[[Category:Plugins]]
-[[Category:Plugins requiring privileges]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Ping}}

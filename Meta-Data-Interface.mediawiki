@@ -19,4 +19,3 @@ All declarations are in the [https://github.com/collectd/collectd/blob/main/src/
 * <code>[[value_list_t]]</code>
 * <code>[[notification_t]]</code>
 
-[[Category:Development]]

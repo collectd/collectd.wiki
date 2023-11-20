@@ -80,5 +80,3 @@ For more information on the configuration parameters, see [http://collectd.org/d
 * [https://wiki.opnfv.org/display/fastpath/SNMP+Agent+HLD SNMP Agent plugin high level description document]
 
 {{DEFAULTSORT:SNMP Agent}}
-[[Category:Plugins]]
-[[Category:Plugins|Generic_Plugins]]

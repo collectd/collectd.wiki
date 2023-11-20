@@ -111,5 +111,4 @@ Instance block configuration options:
 * [[Plugin Intel PMU Tests]]
 * [https://wiki.opnfv.org/display/fastpath/Openvswitch Openvswitch plugin high level design document]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:ovs_events}}

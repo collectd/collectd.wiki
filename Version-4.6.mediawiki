@@ -105,4 +105,3 @@ Released on ''Thursday, September 10, 2009''.
 * [[Plugin virt|libvirt plugin]]: Re-connect to libvirtd if connecting fails. Thanks to ''Alan Pevec'' for the patch.
 * [[Plugin PowerDNS|PowerDNS plugin]]: Set a timeout when reading data from the datagram socket. Handling of the “LocalSocket” option has been fixed.  An incorrectly used “type” has been corrected. Thanks to ''Luke Heberling'' for his patches.
 
-[[Category:Version 4.6]]

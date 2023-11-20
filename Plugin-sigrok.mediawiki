@@ -68,5 +68,4 @@ collectd configuration:
 * [http://sigrok.org/wiki/Libsigrok libsigrok]
 
 
-[[Category:Plugins]]
 {{DEFAULTSORT:sigrok}}

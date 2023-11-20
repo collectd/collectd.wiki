@@ -43,5 +43,4 @@ This plugin has been written to be used in highly virtualized environments, such
 
 * [http://freedesktop.org/wiki/Software/hal libhal] ''(optional)''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Uuid}}

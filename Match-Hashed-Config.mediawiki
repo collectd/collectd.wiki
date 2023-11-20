@@ -78,4 +78,3 @@ This exmaple assumed that you have multiple [[Plugin Write Graphite|Graphite]] s
  </Chain>
 </source>
 
-[[Category:Example config|Hashed]]

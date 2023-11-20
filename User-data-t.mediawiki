@@ -66,4 +66,3 @@ This example shows how to use common `user_data' in write and flush callbacks.
 
 For real-world examples take a look at [https://github.com/collectd/collectd/blob/main/src/mysql.c src/mysql.c] and [https://github.com/collectd/collectd/blob/main/src/netapp.c src/netapp.c].
 
-[[Category:Development]]

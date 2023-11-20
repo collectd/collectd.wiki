@@ -51,5 +51,4 @@ The '''MIC plugin''' collects statistics about Intel ''Many Integrated Core'' (M
 
 * MIC Access SDK
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Mic}}

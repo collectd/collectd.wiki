@@ -87,4 +87,3 @@
 * [[Plugin Write Riemann|Write Riemann plugin]]: Memory leak has been fixed. Thanks to ''Fabien Wernli''. #3351
 * [[Plugin Write Stackdriver|Write Stackdriver plugin]]: NaN value handing with gauge metrics has been fixed. Thanks to ''Jaroslaw Przybylowicz''. #3226
 
-[[Category:Version 5.11]]

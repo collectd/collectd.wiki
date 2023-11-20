@@ -446,6 +446,4 @@ Depends on sysfs and proc file systems
 * [https://wiki.opnfv.org/display/fastpath/PCIe+Advanced+Error+Reporting+Plugin plugin metric list]
 * [https://wiki.opnfv.org/display/fastpath/PCIe+Errors+High+Level+Design PCIe Errors high level design document]
 * [https://github.com/collectd/collectd/pull/2733 PR#2733 on github]
-[[Category:Plugins]]
-[[Category:Plugins requiring privileges]]
 {{DEFAULTSORT:PCIe_Errors}}

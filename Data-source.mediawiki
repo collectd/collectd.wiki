@@ -44,4 +44,3 @@ There are four data source types which are basically identical to the data sourc
 
 For a description of data source types in ''RRDtool'' please refer to the ''rrdcreate(1)'' manual page.
 
-[[Category:Development]]

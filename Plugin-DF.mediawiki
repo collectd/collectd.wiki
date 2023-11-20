@@ -138,4 +138,3 @@ If the <code>ReportReserved</code> configuration option is set to ''false'' (the
 Setting <code>ReportReserved</code> to ''true'' is recommended and the (only) behavior of version&nbsp;5.
 
 {{DEFAULTSORT:Df}}
-[[Category:Plugins]]

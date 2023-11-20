@@ -93,4 +93,3 @@ The configuration syntax of the ''PostgreSQL'', [[Plugin DBI|DBI]], and [[Plugin
 * [[Plugin Oracle|Oracle plugin]]
 
 {{DEFAULTSORT:Postgresql}}
-[[Category:Plugins]]

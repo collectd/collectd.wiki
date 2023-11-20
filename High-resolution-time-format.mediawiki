@@ -55,4 +55,3 @@ If you need to read a time value from the user, for example when using the [[pla
  tmp_t = DOUBLE_TO_CDTIME_T (tmp_d);
 </source>
 
-[[Category:Development]]

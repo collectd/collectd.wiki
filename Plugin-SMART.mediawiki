@@ -54,4 +54,3 @@ Example graphs from Graphite with Grafana 5.1.x
 * ''libudev''
 
 {{DEFAULTSORT:Smart}}
-[[Category:Plugins]]

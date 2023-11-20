@@ -90,4 +90,3 @@ Released on ''Saturday, May 09, 2009''.
 * [[Plugin RRDtool|RRDtool plugin]]: Fix a possible race condition: If the network plugin is initialized and dispatches a value before the rrdtool plugin is initialized, the daemon may crash.
 * [[Plugin Memory|Memory plugin]]: Fix a potential problem under Solaris.
 
-[[Category:Version 4.5]]

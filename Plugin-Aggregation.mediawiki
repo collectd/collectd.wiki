@@ -71,5 +71,4 @@ This registers a writer by the name
 
 * ''None''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Aggregation}}

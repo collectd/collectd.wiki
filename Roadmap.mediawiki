@@ -277,4 +277,3 @@ Actually we can't see which server is declared as peer.
 === Reverse DNS Check ===
 XANi suggested to ignore values if the reverse DNS of the hostname submitted over the network does not match the sending IP. This could be implemented by adding the remote IP as meta-data to received value-lists in the network plugin and then add some match plugin to check that kind of information. --[https://github.com/tokkee/ tokkee] 06:44, 16 August 2011 (UTC)
 
-[[Category:Development]]

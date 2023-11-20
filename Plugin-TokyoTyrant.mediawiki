@@ -48,5 +48,4 @@ The '''TokyoTyrant plugin''' reads the number of records and file size from a ru
 * [http://tokyocabinet.sourceforge.net/ Tokyo Cabinet]
 * [http://tokyocabinet.sourceforge.net/tyrantdoc/ Tokyo Tyrant]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Tokyotyrant}}

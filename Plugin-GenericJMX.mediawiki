@@ -121,5 +121,4 @@ The following graphs have been collected using the example configuration availab
 * [[Plugin GenericJMX Config]]
 * http://java.sun.com/javase/technologies/core/mntr-mgmt/javamanagement/
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Genericjmx}}

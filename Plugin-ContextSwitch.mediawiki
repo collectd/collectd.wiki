@@ -44,5 +44,4 @@ The '''ContextSwitch plugin''' collects the number of context switches done by t
 
 * Linux
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Contextswitch}}

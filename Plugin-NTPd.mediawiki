@@ -94,5 +94,4 @@ Details of the configuration can be found in the [http://collectd.org/documentat
 
 --Sebg 19:52, 26 February 2009 (UTC)
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Ntpd}}

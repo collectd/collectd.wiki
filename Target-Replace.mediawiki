@@ -46,5 +46,4 @@ Please note that backslashes need to be escaped in the configuration.
 
 * ''none''
 
-[[Category:Targets]]
 {{DEFAULTSORT:Replace}}

@@ -18,4 +18,3 @@ the required ''.pc-files'' will be lying in a non-standard directory. You can in
 * http://pkg-config.freedesktop.org/ — official homepage
 * ''pkg-config(1)'' manual page
 
-[[Category:Documentation]]

@@ -90,4 +90,3 @@ This plugin is a ''generic plugin'', i.e. it cannot work without configuration, 
 * [[Plugin cURL-XML|cURL-XML plugin]]
 
 {{DEFAULTSORT:Curl-json}}
-[[Category:Plugins]]

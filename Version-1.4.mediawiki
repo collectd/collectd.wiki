@@ -19,4 +19,3 @@ Released on ''Monday, July 11, 2005''.
 
 * The [[Plugin Memory|meminfo]] module has been changed to work with more platforms and/or kernel versions.
 
-[[Category:Version 1.4]]

@@ -62,6 +62,4 @@ In addition the extended attribute values that CvmFS reports can be reported.
 * ''python''
 * [[Plugin Python|Python plugin]]
 
-[[Category:Plugins]]
-[[Category:Python Plugins]]
 {{DEFAULTSORT:CvmFS}}

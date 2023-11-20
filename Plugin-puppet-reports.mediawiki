@@ -59,6 +59,4 @@ metrics for the last run. The plugin is written by ''Pierre-Yves Ritschard'' in 
 
 * http://github.com/exoscale/collectd-puppet-reports<br />Official Git repository at GitHub
 
-[[Category:Plugins]]
-[[Category:Python Plugins]]
 {{DEFAULTSORT:puppet_reports}}

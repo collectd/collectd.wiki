@@ -50,5 +50,4 @@ The '''TED plugin''' connects to a device named ''“The Energy Detective”'' (
 
 * http://www.theenergydetective.com/
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Ted}}

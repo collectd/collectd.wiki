@@ -122,5 +122,4 @@ To solve this issue, the ''netsnmp'' library must be changed. A solution would b
 
 * [[Plugin SNMP Config]]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Snmp}}

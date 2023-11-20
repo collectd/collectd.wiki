@@ -69,5 +69,4 @@ To map data collected by ''Ganglia'' to ''collectd's'' “types”, some additio
 
 * ''libganglia''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Gmond}}

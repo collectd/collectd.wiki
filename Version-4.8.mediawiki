@@ -120,4 +120,3 @@ Released on ''Thursday, January 14, 2010''.
 * ''Documentation:'' Some manpage fixes.
 * [[Plugin RRDtool|RRDtool plugin]]: Fix a bug with random write timeouts. Due to an incorrect initialization some files may be suspended basically indefinitely. After flushing the files they were written regularly again.
 
-[[Category:Version 4.8]]

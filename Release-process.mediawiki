@@ -71,4 +71,3 @@ This page is meant as a rough guide for doing a ''collectd'' release.
   }
 </source>
 
-[[Category:Development]]

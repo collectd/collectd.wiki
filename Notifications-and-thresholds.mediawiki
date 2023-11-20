@@ -33,4 +33,3 @@ Of course, other solutions can do that kind of checks, too. But the way to do th
 
 So with collectd's notifications you're very flexible: A notification can inform the user that a host is unreachable, that the harddisk is dead or that the moon was destroyed. But, using the threshold values, a notification can be created when the system temperature exceeds 70 degrees (Celsius), too. So as much functionality as appropriate has been pulled into the daemon so that the plugins can focus on what they were meant to do.
 
-[[Category:Documentation]]

@@ -37,5 +37,4 @@ The '''Tape plugin''' collects the amount of data read from&nbsp;/ written to a 
 * Solaris
 ** ''libkstat(3)''
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Tape}}

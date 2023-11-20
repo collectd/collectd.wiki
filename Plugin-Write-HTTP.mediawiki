@@ -179,5 +179,4 @@ A common requirement is the ability to direct selected metrics toward the 'write
 * [[Plugin UnixSock|UnixSock plugin]]
 * [https://ssc-serv.com/write_http.shtml Write HTTP plugin] of [[SSC Serv]], which is compatible to collectd's implementation.
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Write http}}

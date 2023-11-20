@@ -134,4 +134,3 @@ The following is a '''list of front-ends''' to the data collected by ''collectd'
 ; Flush
 : Whether or not the front-end is able to send a [[Plain text protocol|FLUSH]] command to the daemon before querying the data for the graph. This is interesting when the ''CacheTimeout'' option of the [[Plugin RRDtool|RRDtool plugin]] has been set to a high value.
 
-[[Category:Front-end|Front-ends]]

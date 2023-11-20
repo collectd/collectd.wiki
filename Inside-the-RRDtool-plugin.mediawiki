@@ -58,4 +58,3 @@ The following graphs are from a system that has been upgraded from ''collectd 4
 
 [[Image:Writes per second-disk time.png]]
 
-[[Category:Documentation]]

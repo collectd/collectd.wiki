@@ -6,4 +6,3 @@ Released on ''Sunday, July 10, 2005''.
 
 * Nothing really useful to say ;)
 
-[[Category:Version 1.1]]

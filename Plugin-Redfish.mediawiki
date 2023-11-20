@@ -228,5 +228,4 @@ To support the Redfish based sensor monitoring, the standard Redfish interfaces 
 * [https://wiki.opnfv.org/display/fastpath/Redfish Redfish plugin high level design documents]
 
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Redfish}}

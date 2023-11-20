@@ -65,4 +65,3 @@ This one line in the beginning of the perl script fixes the issue:<br>
 </source>
 
 
-[[Category:Documentation]]

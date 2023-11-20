@@ -82,5 +82,4 @@ Memory used by a VServer.
 ** <code>/proc</code>-file system
 ** [http://linux-vserver.org/ Linux VServer Kernel extensions]
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Vserver}}

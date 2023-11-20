@@ -39,4 +39,3 @@ Released on ''Saturday, February 18, 2006''.
 * A simple bug in the [[Plugin Battery|Battery plugin]] has been fixed. It should now work with ACPI based batteries as well. Thanks to ''Sebastian'' for fixing this.
 * Fixing a bug that prevented ''collectd'' to be built without ''librrd''. Thanks to ''Werner Heuser'' for reporting it.
 
-[[Category:Version 3.7]]

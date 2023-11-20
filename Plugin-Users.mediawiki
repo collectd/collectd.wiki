@@ -37,5 +37,4 @@ The '''Users plugin''' counts the number of users currently logged into the syst
 
 * <code>getutxent(3)</code> or <code>getutent(3)</code>
 
-[[Category:Plugins]]
 {{DEFAULTSORT:Users}}

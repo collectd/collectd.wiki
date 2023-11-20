@@ -59,6 +59,4 @@ For some documentation on the protocol used, please visit ''[[Binary protocol]]'
 * [[Troubleshooting]] the client/server setup
 * [[Binary protocol]]
 
-[[Category:Plugins]]
-[[Category:Version 4.9]]
 {{DEFAULTSORT:Network}}
