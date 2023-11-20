@@ -2,20 +2,20 @@ Attendees: Krzysztof, Dago, Sunku, Matthias, Jabir, Michal, Kamil, Florian, King
 
 Meeting minutes:
 Went through following issues in today's call:
-*1. Enable collection of Prepared_stmt_count  #3287
+*1. Enable collection of Prepared_stmt_count  [https://github.com/collectd/collectd/issues/3287 #3287]
 **	- One person have volunteered to help in the comments
 **	- We should close if no one responds based on the labeling scheme
-* 2. Feedback Requested: Collectd Release Process Proposal  #3223 
+* 2. Feedback Requested: Collectd Release Process Proposal  [https://github.com/collectd/collectd/issues/3223 #3223] 
 **	- Sunku to clean up release process proposal doc, rename it to community engagement
 **	- To cross reference comments from this to already discussed items at the Munich meetup
 **	- Will publish the update on mailing list
-*3. [WiP] linux_delay plugin: New plugin for Linux delay accounting. #3073 
+*3. [WiP] linux_delay plugin: New plugin for Linux delay accounting. [https://github.com/collectd/collectd/issues/3073 #3073] 
 **	- Interested folks could add on mentioned features
 **	- Open for anyone to take it up
-*4. collectd memory: huge pages counted as used  #2914 
+*4. collectd memory: huge pages counted as used  [https://github.com/collectd/collectd/issues/2914 #2914] 
 **	- Happy to close it if there is no response
 **	- Sunku to share the link on how to find more info on hugepages: https://access.redhat.com/solutions/320303
-*5. No internal queueing anymore when all write plugins fail?  #1543
+*5. No internal queueing anymore when all write plugins fail?  [https://github.com/collectd/collectd/issues/1543 #1543]
 **	- This is a fairly common issue that is noticed
 **	- From collectd point of view we could only retry latest set of data, while still blowing away lot of metrics
 **	- Alternative is to reimplementing queue logic in most of write plugins

@@ -20,70 +20,70 @@
 === Release 5.11.0 ===
 
 ==== New features ====
-* ''collectd'': A Code of Conduct has been added. Thanks to ''Florian Forster''. #3401
-* ''text protocol'': Support for meta_data in PUTVAL has been added. Thanks to ''Rafael Marinheiro'', ''Dagobert Michelsen''. #3381, #2726
-* ''utils_cache'': Internal API has changed - exposed meta_data_toc function. Thanks to ''Javier Kohen''. #3339
-* ''filter_chain'': Auto load matches and targets if AutoLoadPlugin option is set. Thanks to ''Manuel Luis Sanmartín Rozada''. #1034
-* [[Plugin AMQP|AMQP plugin]]: TLS support has been added. Thanks to ''Märt Bakhoff''. #3391
-* [[Plugin Battery|Battery plugin]]: Read from Linux sysfs charge files has been added. Thanks to ''Nimrod Maclomhair''. #3190
-* [[Plugin Buddyinfo|Buddyinfo plugin]]: New plugin for memory fragmentation info has been added. Thanks to ''Asaf Kahlon''. #3303
-* [[Plugin capabilities|capabilities plugin]]: New plugin to read static platform data has been added. Thanks to ''Kamil Wiatrowski'', ''Dagobert Michelsen''. #3384, #3292
-* [[Plugin DCPMM|DCPMM plugin]]: New plugin for Intel Optane DC Presistent Memory (DCPMM) has been added. Thanks to ''Hari TG''. #3274
-* [[Plugin DF|DF plugin]]: LogOnce option has been added. Thanks to ''themylogin''. #2910
-* [[Plugin DPDK Telemetry|DPDK Telemetry plugin]]: New plugin to fetch DPDK metrics (with intent to replace dpdk_stat) has been added. Thanks to ''Reshma Pattan''. #3273
-* [[Plugin Disk|Disk plugin]]: A native (sysctl-based) implementation for NetBSD has been added. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. #3379, #3334
-* [[Plugin GPU Nvidia‏‎|GPU Nvidia‏‎ plugin]]: Configurable plugin instance by GPU name and/or GPU index has been added. Thanks to ''Robert Dietrich''. #3264
-* [[Plugin Intel PMU|Intel PMU plugin]]: Support for uncore multi pmu has been added. Thanks to ''Kamil Wiatrowski''. #3388
-* [[Plugin Ipstats|Ipstats plugin]]: New plugin to count incoming, outgoing, forwarded packets on FreeBSD has been added. Thanks to ''Marco van Tol''. #3187
-* [[Plugin Java|Java plugin]]: Support boolean input has been added. Thanks to ''Caden''. #3044
-* [[Plugin Logparser|Logparser plugin]]: New plugin for filtering and parsing log messages has been added. Thanks to ''Kamil Wiatrowski'', ''Krzysztof Matczak'', ''Marcin Możejko'', ''Adrian Boczkowski'', ''Radosław Jabłonski''. #3045
-* [[Plugin Network|Network plugin]]: New metadata "network:ip_address" has been added. Thanks to ''Takuro Ashie''. #3191
-* [[Plugin NFS|NFS plugin]]: An implementation for NetBSD (using sysctl) has been added. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. #3377, #3333
-* [[Plugin NUT|NUT plugin]]: Support for the "output.realpower" value from the ups code has been added. Thanks to ''Michael Poetters''. #2528
-* [[Plugin Redfish|Redfish plugin]]: New read plugin to collect out-of-band sensor data from Redfish endpoints has been added. Thanks to ''Marcin Możejko'', ''Adrian Boczkowski'', ''Michal Kobyliński'', ''Krzysztof Kepka'', ''Man Singh'', ''Zoltan Szabo''. #2926
-* [[Plugin Slurm|Slurm plugin]]: The new SLURM plugin gathers metrics from the SLURM workload manager has been added. Thanks to ''Pablo Llopis''. #3037
-* [[Plugin SNMP|SNMP plugin]]: Support for SNMP bulk transfer has been added. Thanks to ''Benoit Plessis''. #3269
-* [[Plugin Tail CSV|Tail CSV plugin]]: FieldSeparator option has been added. Thanks to ''Dheeraj Gupta''. #3394
-* [[Plugin UBI|UBI plugin]]: The new "ubifs" plugin reports block state for flash memory devices with UBIFS filesystem has been added. Thanks to ''Pierre Lebleu''. #3204
-* [[Plugin Write HTTP|Write HTTP plugin]]: Ability to configure cURL statistics has been added. Thanks to ''Nelson''. #3265
-* [[Plugin Write Influxdb UDP|Write Influxdb UDP plugin]]: New plugin to send values to InfluxDB using line protocol via udp has been added. Thanks to ''Carlos Peón Costa''. #3162
-* [[Plugin Zookeeper|Zookeeper plugin]]: 'quorum' stat has been added. Thanks to ''Chris Brown''. #2991
+* ''collectd'': A Code of Conduct has been added. Thanks to ''Florian Forster''. [https://github.com/collectd/collectd/issues/3401 #3401]
+* ''text protocol'': Support for meta_data in PUTVAL has been added. Thanks to ''Rafael Marinheiro'', ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3381 #3381], [https://github.com/collectd/collectd/issues/2726 #2726]
+* ''utils_cache'': Internal API has changed - exposed meta_data_toc function. Thanks to ''Javier Kohen''. [https://github.com/collectd/collectd/issues/3339 #3339]
+* ''filter_chain'': Auto load matches and targets if AutoLoadPlugin option is set. Thanks to ''Manuel Luis Sanmartín Rozada''. [https://github.com/collectd/collectd/issues/1034 #1034]
+* [[Plugin AMQP|AMQP plugin]]: TLS support has been added. Thanks to ''Märt Bakhoff''. [https://github.com/collectd/collectd/issues/3391 #3391]
+* [[Plugin Battery|Battery plugin]]: Read from Linux sysfs charge files has been added. Thanks to ''Nimrod Maclomhair''. [https://github.com/collectd/collectd/issues/3190 #3190]
+* [[Plugin Buddyinfo|Buddyinfo plugin]]: New plugin for memory fragmentation info has been added. Thanks to ''Asaf Kahlon''. [https://github.com/collectd/collectd/issues/3303 #3303]
+* [[Plugin capabilities|capabilities plugin]]: New plugin to read static platform data has been added. Thanks to ''Kamil Wiatrowski'', ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3384 #3384], [https://github.com/collectd/collectd/issues/3292 #3292]
+* [[Plugin DCPMM|DCPMM plugin]]: New plugin for Intel Optane DC Presistent Memory (DCPMM) has been added. Thanks to ''Hari TG''. [https://github.com/collectd/collectd/issues/3274 #3274]
+* [[Plugin DF|DF plugin]]: LogOnce option has been added. Thanks to ''themylogin''. [https://github.com/collectd/collectd/issues/2910 #2910]
+* [[Plugin DPDK Telemetry|DPDK Telemetry plugin]]: New plugin to fetch DPDK metrics (with intent to replace dpdk_stat) has been added. Thanks to ''Reshma Pattan''. [https://github.com/collectd/collectd/issues/3273 #3273]
+* [[Plugin Disk|Disk plugin]]: A native (sysctl-based) implementation for NetBSD has been added. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3379 #3379], [https://github.com/collectd/collectd/issues/3334 #3334]
+* [[Plugin GPU Nvidia‏‎|GPU Nvidia‏‎ plugin]]: Configurable plugin instance by GPU name and/or GPU index has been added. Thanks to ''Robert Dietrich''. [https://github.com/collectd/collectd/issues/3264 #3264]
+* [[Plugin Intel PMU|Intel PMU plugin]]: Support for uncore multi pmu has been added. Thanks to ''Kamil Wiatrowski''. [https://github.com/collectd/collectd/issues/3388 #3388]
+* [[Plugin Ipstats|Ipstats plugin]]: New plugin to count incoming, outgoing, forwarded packets on FreeBSD has been added. Thanks to ''Marco van Tol''. [https://github.com/collectd/collectd/issues/3187 #3187]
+* [[Plugin Java|Java plugin]]: Support boolean input has been added. Thanks to ''Caden''. [https://github.com/collectd/collectd/issues/3044 #3044]
+* [[Plugin Logparser|Logparser plugin]]: New plugin for filtering and parsing log messages has been added. Thanks to ''Kamil Wiatrowski'', ''Krzysztof Matczak'', ''Marcin Możejko'', ''Adrian Boczkowski'', ''Radosław Jabłonski''. [https://github.com/collectd/collectd/issues/3045 #3045]
+* [[Plugin Network|Network plugin]]: New metadata "network:ip_address" has been added. Thanks to ''Takuro Ashie''. [https://github.com/collectd/collectd/issues/3191 #3191]
+* [[Plugin NFS|NFS plugin]]: An implementation for NetBSD (using sysctl) has been added. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3377 #3377], [https://github.com/collectd/collectd/issues/3333 #3333]
+* [[Plugin NUT|NUT plugin]]: Support for the "output.realpower" value from the ups code has been added. Thanks to ''Michael Poetters''. [https://github.com/collectd/collectd/issues/2528 #2528]
+* [[Plugin Redfish|Redfish plugin]]: New read plugin to collect out-of-band sensor data from Redfish endpoints has been added. Thanks to ''Marcin Możejko'', ''Adrian Boczkowski'', ''Michal Kobyliński'', ''Krzysztof Kepka'', ''Man Singh'', ''Zoltan Szabo''. [https://github.com/collectd/collectd/issues/2926 #2926]
+* [[Plugin Slurm|Slurm plugin]]: The new SLURM plugin gathers metrics from the SLURM workload manager has been added. Thanks to ''Pablo Llopis''. [https://github.com/collectd/collectd/issues/3037 #3037]
+* [[Plugin SNMP|SNMP plugin]]: Support for SNMP bulk transfer has been added. Thanks to ''Benoit Plessis''. [https://github.com/collectd/collectd/issues/3269 #3269]
+* [[Plugin Tail CSV|Tail CSV plugin]]: FieldSeparator option has been added. Thanks to ''Dheeraj Gupta''. [https://github.com/collectd/collectd/issues/3394 #3394]
+* [[Plugin UBI|UBI plugin]]: The new "ubifs" plugin reports block state for flash memory devices with UBIFS filesystem has been added. Thanks to ''Pierre Lebleu''. [https://github.com/collectd/collectd/issues/3204 #3204]
+* [[Plugin Write HTTP|Write HTTP plugin]]: Ability to configure cURL statistics has been added. Thanks to ''Nelson''. [https://github.com/collectd/collectd/issues/3265 #3265]
+* [[Plugin Write Influxdb UDP|Write Influxdb UDP plugin]]: New plugin to send values to InfluxDB using line protocol via udp has been added. Thanks to ''Carlos Peón Costa''. [https://github.com/collectd/collectd/issues/3162 #3162]
+* [[Plugin Zookeeper|Zookeeper plugin]]: 'quorum' stat has been added. Thanks to ''Chris Brown''. [https://github.com/collectd/collectd/issues/2991 #2991]
 
 ==== Removed support ====
-* [[Plugin LVM|LVM plugin]]: Plugin has been removed, as liblvm2app has been deprecated. Thanks to ''Ruben Kerkhof''. #3309
+* [[Plugin LVM|LVM plugin]]: Plugin has been removed, as liblvm2app has been deprecated. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/3309 #3309]
 
 ==== Bug fixes / Cleanup / Improvements ====
-* ''collectd'': Missing package in specfile has been fixed. Thanks to ''Fabien Wernli''. #3399
-* ''collectd'': Factored out read_text_file_contents for reading text files and used it to fix a potential unterminated string in the thermal plugin. Thanks to ''Igor Peshansky''. #3359
-* ''collectd'': Error/warning messages has been extended with more information. Thanks to ''Dagobert Michelsen''. #3386
-* ''collectd'': Regression caused by #3217 has been fixed. Thanks to ''Pavel Rochnyak''. #3349
-* ''collectd'': Consistent ssnprintf/__ssnprintf returns, new ssnprintf2 for error handling. Thanks to ''Zebity Spring''. #3283
-* ''build'': version-gen.sh has been cleaned up. Thanks to ''William Pursell''. #2635
-* ''build'': Linking with Python 3.8 has been fixed. Thanks to ''Alexander Meshcheryakov''. #3344
-* ''build'': Avoid $< (implied source) in non-inference rules / Building grpc with non-GNU make has been fixed. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. #3376, #3330
-* ''build'': Fixed libtokyotyrant handling. Thanks to ''Edgar Fuß''. #3329
-* ''build'': Refactored library for utils_llist. Thanks to ''Javier Kohen''. #3331
-* ''filter_chain'': Constant for max plugin name length introduced in #1034 has been fixed. Thanks to ''Dagobert Michelsen''. #3385
-* ''ignorelist'': Coding style has been fixed. Thanks to ''Dagobert Michelsen''. #3397
-* ''match_regex'': Accept all data types of meta data. Thanks to ''Takuro Ashie''. #3231
-* ''perl unixsock'': Made the module robust against socket errors and disconnects. Thanks to ''Guillem Jover''. #3083
-* ''tree-wide'': Race condition when setting thread names has been fixed. Thanks to ''Michael Kaufmann''. #2762
-* ''types.db'': ping_droprate range spec has been fixed. Thanks to ''Yousong Zhou''. #3244
-* ''utils/format_graphite'': Comma sign has been added to the list of prohibited characters. Thanks to ''Marat Salimzianov''. #2998
-* [[Plugin Aggregation|Aggregation plugin]]: Unreachable clause where both tmp_plugin and tmp_plugin_instance are non-empty has been fixed. Thanks to ''Ling Huang''. #3350
-* [[Plugin AMQP1|AMQP1 plugin]]: Leaks on error paths has been fixed. Thanks to ''Ryan McCabe''. #3352
-* [[Plugin Apache|Apache plugin]]: BusyWorkers/IdleWorkers update has been fixed. Thanks to ''Christian W. Zuckschwerdt''. #3131
-* [[Plugin CPU|CPU plugin]], [[Plugin Memory|Memory plugin]], [[Plugin Swap|Swap plugin]], [[Plugin UUID|UUID plugin]]: Contain use of sysctl / sysctrlbyname to BSD variants, as deprecated on Linux. Thanks to ''Zebity Spring''. #3342
-* [[Plugin Exec|Exec plugin]]: Select has been replaced with poll to allow more then 1024 open file descriptors. Thanks to ''Kamil Wiatrowski''. #3363
-* [[Plugin Exec|Exec plugin]]: A race condition when setting environment variables has been fixed. Thanks to ''Michael Kaufmann''. #3138
-* [[Plugin Exec|Exec plugin]]: Memory reclamation at plugin shutdown has been fixed. Thanks to ''Yousong Zhou''. #3310
-* [[Plugin GPU Nvidia|GPU Nvidia plugin]]: Build issues has been fixed. Thanks to ''Ruben Kerkhof''. #3393
-* [[Plugin Interface|Interface plugin]]: Reorder so that Linux-specific code is actually executed. Thanks to ''Dagobert Michelsen''. #3378
-* [[Plugin NFS|NFS plugin]]: Condition on existence of libkstat has been fixed. Thanks to ''Dagobert Michelsen''. #3382
-* [[Plugin Network|Network plugin]]: Memory leak has been fixed. Thanks to ''Ryan McCabe''. #3352
-* [[Plugin Network|Network plugin]]: Data race accessing sending_sockets has been fixed. Thanks to ''Yousong Zhou''. #3310
-* [[Plugin Processes|Processes plugin]]: Number of running processes has been fixed. Thanks to ''Bart De Vos''. #3243
-* [[Plugin turbostat|turbostat plugin]]: Parsing warnings has been fixed. Thanks to ''Ryan McCabe''. #3340
-* [[Plugin Write Riemann|Write Riemann plugin]]: Memory leak has been fixed. Thanks to ''Fabien Wernli''. #3351
-* [[Plugin Write Stackdriver|Write Stackdriver plugin]]: NaN value handing with gauge metrics has been fixed. Thanks to ''Jaroslaw Przybylowicz''. #3226
+* ''collectd'': Missing package in specfile has been fixed. Thanks to ''Fabien Wernli''. [https://github.com/collectd/collectd/issues/3399 #3399]
+* ''collectd'': Factored out read_text_file_contents for reading text files and used it to fix a potential unterminated string in the thermal plugin. Thanks to ''Igor Peshansky''. [https://github.com/collectd/collectd/issues/3359 #3359]
+* ''collectd'': Error/warning messages has been extended with more information. Thanks to ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3386 #3386]
+* ''collectd'': Regression caused by [https://github.com/collectd/collectd/issues/3217 #3217] has been fixed. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/3349 #3349]
+* ''collectd'': Consistent ssnprintf/__ssnprintf returns, new ssnprintf2 for error handling. Thanks to ''Zebity Spring''. [https://github.com/collectd/collectd/issues/3283 #3283]
+* ''build'': version-gen.sh has been cleaned up. Thanks to ''William Pursell''. [https://github.com/collectd/collectd/issues/2635 #2635]
+* ''build'': Linking with Python 3.8 has been fixed. Thanks to ''Alexander Meshcheryakov''. [https://github.com/collectd/collectd/issues/3344 #3344]
+* ''build'': Avoid $< (implied source) in non-inference rules / Building grpc with non-GNU make has been fixed. Thanks to ''Edgar Fuß'', ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3376 #3376], [https://github.com/collectd/collectd/issues/3330 #3330]
+* ''build'': Fixed libtokyotyrant handling. Thanks to ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3329 #3329]
+* ''build'': Refactored library for utils_llist. Thanks to ''Javier Kohen''. [https://github.com/collectd/collectd/issues/3331 #3331]
+* ''filter_chain'': Constant for max plugin name length introduced in [https://github.com/collectd/collectd/issues/1034 #1034] has been fixed. Thanks to ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3385 #3385]
+* ''ignorelist'': Coding style has been fixed. Thanks to ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3397 #3397]
+* ''match_regex'': Accept all data types of meta data. Thanks to ''Takuro Ashie''. [https://github.com/collectd/collectd/issues/3231 #3231]
+* ''perl unixsock'': Made the module robust against socket errors and disconnects. Thanks to ''Guillem Jover''. [https://github.com/collectd/collectd/issues/3083 #3083]
+* ''tree-wide'': Race condition when setting thread names has been fixed. Thanks to ''Michael Kaufmann''. [https://github.com/collectd/collectd/issues/2762 #2762]
+* ''types.db'': ping_droprate range spec has been fixed. Thanks to ''Yousong Zhou''. [https://github.com/collectd/collectd/issues/3244 #3244]
+* ''utils/format_graphite'': Comma sign has been added to the list of prohibited characters. Thanks to ''Marat Salimzianov''. [https://github.com/collectd/collectd/issues/2998 #2998]
+* [[Plugin Aggregation|Aggregation plugin]]: Unreachable clause where both tmp_plugin and tmp_plugin_instance are non-empty has been fixed. Thanks to ''Ling Huang''. [https://github.com/collectd/collectd/issues/3350 #3350]
+* [[Plugin AMQP1|AMQP1 plugin]]: Leaks on error paths has been fixed. Thanks to ''Ryan McCabe''. [https://github.com/collectd/collectd/issues/3352 #3352]
+* [[Plugin Apache|Apache plugin]]: BusyWorkers/IdleWorkers update has been fixed. Thanks to ''Christian W. Zuckschwerdt''. [https://github.com/collectd/collectd/issues/3131 #3131]
+* [[Plugin CPU|CPU plugin]], [[Plugin Memory|Memory plugin]], [[Plugin Swap|Swap plugin]], [[Plugin UUID|UUID plugin]]: Contain use of sysctl / sysctrlbyname to BSD variants, as deprecated on Linux. Thanks to ''Zebity Spring''. [https://github.com/collectd/collectd/issues/3342 #3342]
+* [[Plugin Exec|Exec plugin]]: Select has been replaced with poll to allow more then 1024 open file descriptors. Thanks to ''Kamil Wiatrowski''. [https://github.com/collectd/collectd/issues/3363 #3363]
+* [[Plugin Exec|Exec plugin]]: A race condition when setting environment variables has been fixed. Thanks to ''Michael Kaufmann''. [https://github.com/collectd/collectd/issues/3138 #3138]
+* [[Plugin Exec|Exec plugin]]: Memory reclamation at plugin shutdown has been fixed. Thanks to ''Yousong Zhou''. [https://github.com/collectd/collectd/issues/3310 #3310]
+* [[Plugin GPU Nvidia|GPU Nvidia plugin]]: Build issues has been fixed. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/3393 #3393]
+* [[Plugin Interface|Interface plugin]]: Reorder so that Linux-specific code is actually executed. Thanks to ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3378 #3378]
+* [[Plugin NFS|NFS plugin]]: Condition on existence of libkstat has been fixed. Thanks to ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3382 #3382]
+* [[Plugin Network|Network plugin]]: Memory leak has been fixed. Thanks to ''Ryan McCabe''. [https://github.com/collectd/collectd/issues/3352 #3352]
+* [[Plugin Network|Network plugin]]: Data race accessing sending_sockets has been fixed. Thanks to ''Yousong Zhou''. [https://github.com/collectd/collectd/issues/3310 #3310]
+* [[Plugin Processes|Processes plugin]]: Number of running processes has been fixed. Thanks to ''Bart De Vos''. [https://github.com/collectd/collectd/issues/3243 #3243]
+* [[Plugin turbostat|turbostat plugin]]: Parsing warnings has been fixed. Thanks to ''Ryan McCabe''. [https://github.com/collectd/collectd/issues/3340 #3340]
+* [[Plugin Write Riemann|Write Riemann plugin]]: Memory leak has been fixed. Thanks to ''Fabien Wernli''. [https://github.com/collectd/collectd/issues/3351 #3351]
+* [[Plugin Write Stackdriver|Write Stackdriver plugin]]: NaN value handing with gauge metrics has been fixed. Thanks to ''Jaroslaw Przybylowicz''. [https://github.com/collectd/collectd/issues/3226 #3226]
 

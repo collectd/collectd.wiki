@@ -20,55 +20,55 @@
 === Release 5.12.0 ===
 
 ==== New features ====
-* [[Plugin Varnish|Varnish plugin]]: Added varnish 6 support. Thanks to ''Charly Koza'', ''Ismael Puerto''. #3445
-* [[Plugin AMQP1|AMQP1 plugin]]: New options to limit send queue length has been added.  Thanks to ''Ryan McCabe''. #3432
-* [[Plugin Mdevents|Mdevents plugin]]: New plugin to generate notifications about events in RAID arrays. Thanks to ''Krzysztof Kazimierczak'', ''Maciej Fijałkowskii'', ''Michał Kobyliński''. #2841
-* [[Plugin AMQP|AMQP plugin]]: Updated option to allow multiple hosts to support failover. Thanks to ''Märt Bakhoff''. #3410
-* [[Plugin MySQL|MySQL plugin]]: Reporting of the fields Slave_IO_Running and Slave_SQL_Running has been added. Thanks to ''Thomas Mieslinger''. #3463
-* [[Plugin Write HTTP|Write HTTP plugin]]: libcurl default HTTP response has been moved to a buffer instead of stdout. Thanks to ''Duane Waddle''. #3263
-* [[Plugin Disk|Disk plugin]]: Provided an udev rule with ID_SERIAL based attribute so disk and partition data don't get mixed incorrectly in udev-based disk naming. Thanks to ''Maciej S. Szmigiero''. #3441
-* [[Plugin Swap|Swap plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. #3501
-* [[Plugin Netstat UDP|Netstat UDP plugin]]: New plugin ((currently NetBSD-only) to report UDP summary statistics has been aded. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. #3502
-* [[Plugin SMART|SMART plugin]]: SMART plugin has been extended with NVMe device functionality. Thanks to ''Bartłomiej Kotłowski'', ''Paweł Żak'', ''Sławomir Strehlau''. #3510
-* [[Plugin InfiniBand|InfiniBand plugin]]: New plugin to collect metrics about IB ports has been added. Thanks to ''Luke Yeager''. #3494
-* [[Plugin SNMP|SNMP plugin]]: Count option was added allowing to gather the number of table entries (matching given criteria) rather than their values. Thanks to ''Edgar Fuß''. #3504
-* [[Plugin CPU|CPU plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. #3496
-* [[Plugin IRQ|IRQ plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. #3498
-* [[Plugin Processes|Processes plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. #3500
-* [[Plugin Entropy|Entropy plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. #3497
-* [[Plugin Netlink|Netlink plugin]]: VFs statistics and link info has been added. Thanks to ''Kamil Wiatrowski''. #3487
-* [[Plugin Memory|Memory plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. #3499
-* [[Plugin Curl Jolokia|Curl Jolokia plugin]]: New plugin has been added to integrate jolokia to fetch jmx counters via HTTP/json. Thanks to ''Wilfried Goesgens''. #2470
+* [[Plugin Varnish|Varnish plugin]]: Added varnish 6 support. Thanks to ''Charly Koza'', ''Ismael Puerto''. [https://github.com/collectd/collectd/issues/3445 #3445]
+* [[Plugin AMQP1|AMQP1 plugin]]: New options to limit send queue length has been added.  Thanks to ''Ryan McCabe''. [https://github.com/collectd/collectd/issues/3432 #3432]
+* [[Plugin Mdevents|Mdevents plugin]]: New plugin to generate notifications about events in RAID arrays. Thanks to ''Krzysztof Kazimierczak'', ''Maciej Fijałkowskii'', ''Michał Kobyliński''. [https://github.com/collectd/collectd/issues/2841 #2841]
+* [[Plugin AMQP|AMQP plugin]]: Updated option to allow multiple hosts to support failover. Thanks to ''Märt Bakhoff''. [https://github.com/collectd/collectd/issues/3410 #3410]
+* [[Plugin MySQL|MySQL plugin]]: Reporting of the fields Slave_IO_Running and Slave_SQL_Running has been added. Thanks to ''Thomas Mieslinger''. [https://github.com/collectd/collectd/issues/3463 #3463]
+* [[Plugin Write HTTP|Write HTTP plugin]]: libcurl default HTTP response has been moved to a buffer instead of stdout. Thanks to ''Duane Waddle''. [https://github.com/collectd/collectd/issues/3263 #3263]
+* [[Plugin Disk|Disk plugin]]: Provided an udev rule with ID_SERIAL based attribute so disk and partition data don't get mixed incorrectly in udev-based disk naming. Thanks to ''Maciej S. Szmigiero''. [https://github.com/collectd/collectd/issues/3441 #3441]
+* [[Plugin Swap|Swap plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3501 #3501]
+* [[Plugin Netstat UDP|Netstat UDP plugin]]: New plugin ((currently NetBSD-only) to report UDP summary statistics has been aded. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3502 #3502]
+* [[Plugin SMART|SMART plugin]]: SMART plugin has been extended with NVMe device functionality. Thanks to ''Bartłomiej Kotłowski'', ''Paweł Żak'', ''Sławomir Strehlau''. [https://github.com/collectd/collectd/issues/3510 #3510]
+* [[Plugin InfiniBand|InfiniBand plugin]]: New plugin to collect metrics about IB ports has been added. Thanks to ''Luke Yeager''. [https://github.com/collectd/collectd/issues/3494 #3494]
+* [[Plugin SNMP|SNMP plugin]]: Count option was added allowing to gather the number of table entries (matching given criteria) rather than their values. Thanks to ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3504 #3504]
+* [[Plugin CPU|CPU plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3496 #3496]
+* [[Plugin IRQ|IRQ plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3498 #3498]
+* [[Plugin Processes|Processes plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3500 #3500]
+* [[Plugin Entropy|Entropy plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3497 #3497]
+* [[Plugin Netlink|Netlink plugin]]: VFs statistics and link info has been added. Thanks to ''Kamil Wiatrowski''. [https://github.com/collectd/collectd/issues/3487 #3487]
+* [[Plugin Memory|Memory plugin]]: Implementation for NetBSD has been added. Thanks to ''Håvard Eidnes'', ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3499 #3499]
+* [[Plugin Curl Jolokia|Curl Jolokia plugin]]: New plugin has been added to integrate jolokia to fetch jmx counters via HTTP/json. Thanks to ''Wilfried Goesgens''. [https://github.com/collectd/collectd/issues/2470 #2470]
 
 ==== Bug fixes / Cleanup / Improvements ====
-* [[Plugin Write Sensu|Write Sensu plugin]]: IncludeSource option has been added. Thanks to ''Märt Bakhoff''. #3398
-* [[Plugin Intel PMU|Intel PMU plugin]]: Check for libjevents version has been improved. Thanks to ''Kamil Wiatrowski''. #3407
-* [[Plugin Python|Python plugin]]: Error-handling code of PyType_Ready has been added. Thanks to ''Jia Zhouyang''. #3402
-* ''collectd'': Updated specfile for EL8. Thanks to ''Fabien Wernli''. #3346
-* [[Plugin OpenVPN|OpenVPN plugin]]: Parsing of empty fields has been fixed. Thanks to ''Pavel Rochnyak''. #3425
-* [[Plugin DPDK Telemetry|DPDK Telemetry plugin]]: Build issues has been fixed. Thanks to ''Fabrice Fontaine''. #3439
-* [[Plugin MQTT|MQTT plugin]]: A problem with stuck after 20 (qos=1) messages has been fixed. Thanks to ''Viulian''. #2730
-* [[Plugin Varnish|Varnish plugin]]: Target in category for varnish 6 has been added. Thanks to ''Charly Koza''. #3446
-* [[Plugin MQTT|MQTT plugin]]: Resubscribe after a reconnect. Thanks to ''Maciej S. Szmigiero''. #3452
-* [[Plugin Zookeeper|Zookeeper plugin]]: Missing 3.5 mntr fields has been added. Thanks to ''Théophane Charbonnier''. #3450
-* [[Plugin Sensors|Sensors plugin]]: The documentation has been improved. Thanks to ''Florian Forster''. #3443
-* ''types.db(5)'': Documentation of metric definitions has been improved. Thanks to ''Florian Forster''. #3458
-* [[Plugin Intel PMU|Intel PMU plugin]]: The possible crash on plugin init has been fixed. Thanks to ''Kamil Wiatrowski''. #3480
-* [[Plugin Processes|Processes plugin]]: Size of reading buffer for /proc/stat has been increased. Thanks to ''Mhumpula''. #3479
-* [[Plugin UBI|UBI plugin]]: Data source type has been fixed from counter to gauge. Thanks to ''Florian Eckert''. #3486
-* [[Plugin IntelRDT|IntelRDT plugin]]: NaN values in csv output has been fixed. Thanks to ''Michał Aleksiński'', ''Paweł Tomaszewski''. #3503
-* [[Plugin capabilities|capabilities plugin]]: Conditionalized return type for microhttpd callback functions. Thanks to ''José M. Guisado''. #3512
-* [[Plugin Write Prometheus|Write Prometheus plugin]]: fix for libmicrohttpd api change. Thanks to ''Bernd Zeimetz''. #3514
-* [[Plugin NFS|NFS plugin]]: NetBSD implementation has been fixed, undefined suppress_warning variable has been removed. Thanks to ''Edgar Fuß''. #3495
-* ''collection3'': Some small titles has been improved from {type_instance} to {instance}. Thanks to ''Christian Tacke''. #3476
-* [[Plugin Slurm|Slurm plugin]]: Compatibility with Slurm versions >= 20.02 has been provided. Thanks to ''Pablo Llopis''. #3518
-* ''collectd'': Build fix: duplicate switch case has been removed. Thanks to ''Sebastian Schmidt''. #3536
-* [[Plugin InfiniBand|InfiniBand plugin]]: The build has been fixed by linking with libignorelist. Thanks to ''Luke Yeager''. #3516
-* [[Plugin cURL|cURL plugin]]: Memory leak has been fixed. Thanks to ''Barbara Kaczorowska''. #3547
-* [[Plugin Network|Network plugin]]: Initialization of sockent_t has been simplified. Thanks to ''Florian Forster'', ''Dagobert Michelsen''. #3543
-* [[Plugin MySQL|MySQL plugin]]: Compatibility with MariaDB >=10.5 has been fixed. Thanks to ''Alexander Meshcheryakov''. #3548
-* [[Plugin Zookeeper|Zookeeper plugin]]: Missing mntr fields has been fixed. Thanks to ''Théophane Charbonnier''. #3449
-* [[Plugin Ceph|Ceph plugin]]: An incorrect close on file descriptor 0 has been fixed. Thanks to ''Florian Forster''. #3459
-* [[Plugin SNMP Agent|SNMP Agent plugin]]: A strncat() truncation warning has been fixed. Thanks to ''Florian Forster''. #3564
-* [[Plugin IntelRDT|IntelRDT plugin]]: A build issue of the plugin's unit test has been fixed. Thanks to ''Florian Forster''. #3566
+* [[Plugin Write Sensu|Write Sensu plugin]]: IncludeSource option has been added. Thanks to ''Märt Bakhoff''. [https://github.com/collectd/collectd/issues/3398 #3398]
+* [[Plugin Intel PMU|Intel PMU plugin]]: Check for libjevents version has been improved. Thanks to ''Kamil Wiatrowski''. [https://github.com/collectd/collectd/issues/3407 #3407]
+* [[Plugin Python|Python plugin]]: Error-handling code of PyType_Ready has been added. Thanks to ''Jia Zhouyang''. [https://github.com/collectd/collectd/issues/3402 #3402]
+* ''collectd'': Updated specfile for EL8. Thanks to ''Fabien Wernli''. [https://github.com/collectd/collectd/issues/3346 #3346]
+* [[Plugin OpenVPN|OpenVPN plugin]]: Parsing of empty fields has been fixed. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/3425 #3425]
+* [[Plugin DPDK Telemetry|DPDK Telemetry plugin]]: Build issues has been fixed. Thanks to ''Fabrice Fontaine''. [https://github.com/collectd/collectd/issues/3439 #3439]
+* [[Plugin MQTT|MQTT plugin]]: A problem with stuck after 20 (qos=1) messages has been fixed. Thanks to ''Viulian''. [https://github.com/collectd/collectd/issues/2730 #2730]
+* [[Plugin Varnish|Varnish plugin]]: Target in category for varnish 6 has been added. Thanks to ''Charly Koza''. [https://github.com/collectd/collectd/issues/3446 #3446]
+* [[Plugin MQTT|MQTT plugin]]: Resubscribe after a reconnect. Thanks to ''Maciej S. Szmigiero''. [https://github.com/collectd/collectd/issues/3452 #3452]
+* [[Plugin Zookeeper|Zookeeper plugin]]: Missing 3.5 mntr fields has been added. Thanks to ''Théophane Charbonnier''. [https://github.com/collectd/collectd/issues/3450 #3450]
+* [[Plugin Sensors|Sensors plugin]]: The documentation has been improved. Thanks to ''Florian Forster''. [https://github.com/collectd/collectd/issues/3443 #3443]
+* ''types.db(5)'': Documentation of metric definitions has been improved. Thanks to ''Florian Forster''. [https://github.com/collectd/collectd/issues/3458 #3458]
+* [[Plugin Intel PMU|Intel PMU plugin]]: The possible crash on plugin init has been fixed. Thanks to ''Kamil Wiatrowski''. [https://github.com/collectd/collectd/issues/3480 #3480]
+* [[Plugin Processes|Processes plugin]]: Size of reading buffer for /proc/stat has been increased. Thanks to ''Mhumpula''. [https://github.com/collectd/collectd/issues/3479 #3479]
+* [[Plugin UBI|UBI plugin]]: Data source type has been fixed from counter to gauge. Thanks to ''Florian Eckert''. [https://github.com/collectd/collectd/issues/3486 #3486]
+* [[Plugin IntelRDT|IntelRDT plugin]]: NaN values in csv output has been fixed. Thanks to ''Michał Aleksiński'', ''Paweł Tomaszewski''. [https://github.com/collectd/collectd/issues/3503 #3503]
+* [[Plugin capabilities|capabilities plugin]]: Conditionalized return type for microhttpd callback functions. Thanks to ''José M. Guisado''. [https://github.com/collectd/collectd/issues/3512 #3512]
+* [[Plugin Write Prometheus|Write Prometheus plugin]]: fix for libmicrohttpd api change. Thanks to ''Bernd Zeimetz''. [https://github.com/collectd/collectd/issues/3514 #3514]
+* [[Plugin NFS|NFS plugin]]: NetBSD implementation has been fixed, undefined suppress_warning variable has been removed. Thanks to ''Edgar Fuß''. [https://github.com/collectd/collectd/issues/3495 #3495]
+* ''collection3'': Some small titles has been improved from {type_instance} to {instance}. Thanks to ''Christian Tacke''. [https://github.com/collectd/collectd/issues/3476 #3476]
+* [[Plugin Slurm|Slurm plugin]]: Compatibility with Slurm versions >= 20.02 has been provided. Thanks to ''Pablo Llopis''. [https://github.com/collectd/collectd/issues/3518 #3518]
+* ''collectd'': Build fix: duplicate switch case has been removed. Thanks to ''Sebastian Schmidt''. [https://github.com/collectd/collectd/issues/3536 #3536]
+* [[Plugin InfiniBand|InfiniBand plugin]]: The build has been fixed by linking with libignorelist. Thanks to ''Luke Yeager''. [https://github.com/collectd/collectd/issues/3516 #3516]
+* [[Plugin cURL|cURL plugin]]: Memory leak has been fixed. Thanks to ''Barbara Kaczorowska''. [https://github.com/collectd/collectd/issues/3547 #3547]
+* [[Plugin Network|Network plugin]]: Initialization of sockent_t has been simplified. Thanks to ''Florian Forster'', ''Dagobert Michelsen''. [https://github.com/collectd/collectd/issues/3543 #3543]
+* [[Plugin MySQL|MySQL plugin]]: Compatibility with MariaDB >=10.5 has been fixed. Thanks to ''Alexander Meshcheryakov''. [https://github.com/collectd/collectd/issues/3548 #3548]
+* [[Plugin Zookeeper|Zookeeper plugin]]: Missing mntr fields has been fixed. Thanks to ''Théophane Charbonnier''. [https://github.com/collectd/collectd/issues/3449 #3449]
+* [[Plugin Ceph|Ceph plugin]]: An incorrect close on file descriptor 0 has been fixed. Thanks to ''Florian Forster''. [https://github.com/collectd/collectd/issues/3459 #3459]
+* [[Plugin SNMP Agent|SNMP Agent plugin]]: A strncat() truncation warning has been fixed. Thanks to ''Florian Forster''. [https://github.com/collectd/collectd/issues/3564 #3564]
+* [[Plugin IntelRDT|IntelRDT plugin]]: A build issue of the plugin's unit test has been fixed. Thanks to ''Florian Forster''. [https://github.com/collectd/collectd/issues/3566 #3566]
 

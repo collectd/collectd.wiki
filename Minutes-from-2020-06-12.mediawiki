@@ -43,18 +43,18 @@
 * Topic moved to next call
 
 == Issue grooming session ==
-# De-duplicate received network packets #77
+# De-duplicate received network packets [https://github.com/collectd/collectd/issues/77 #77]
 #* Its a good to have feature, however no activity since 2012
 #* Added a comment to see if anyone is still interested
 #* Added waiting for response - 1st time label
-# Implement a TCP response time measurement module #123
+# Implement a TCP response time measurement module [https://github.com/collectd/collectd/issues/123 #123]
 #* The plugin has already been contributed by makefu
 #* Added a comment for the author to move the python plugin to python plugin repo, once created
-# filecount: User filter #163
+# filecount: User filter [https://github.com/collectd/collectd/issues/163 #163]
 #* No activity for many years
 #* Original requester responded mentioning not interested anymore
 #* Closed the issue
-# support multiple instances of same plugin #183
+# support multiple instances of same plugin [https://github.com/collectd/collectd/issues/183 #183]
 #* The type of aggregation mentioned is usually done by time series database
 #* Popular TSDB used are Influxdb, Prometheus, already does this
 #* Replied asking if this is still relevant/required

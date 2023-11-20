@@ -93,6 +93,6 @@ message matches this filter, it will be published.
 == See also ==
 
 * [https://wiki.opnfv.org/display/fastpath/Sysevent  High level design doc]
-* Pull request: #2624
+* Pull request: [https://github.com/collectd/collectd/issues/2624 #2624]
 
 {{DEFAULTSORT:procevent}}

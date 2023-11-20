@@ -22,111 +22,111 @@ This version is currently supported.
 === Release 5.8.0 ===
 
 * ''collectd:'' The core daemon is now completely licensed under the ''MIT license''.
-* ''collectd:'' Added daemon option to avoid making BaseDir. Thanks to ''Nathaniel Wesley Filardo'' and [https://github.com/octo/ Florian Forster]. #2422
-* ''collectd:'' Global variables have been moved to their own module to make porting ''collectd'' easier. Thanks to ''Sean Campbell''. #2467
-* ''collectd'' as well as [[Plugin Apache|Apache]], [[Plugin memcached|memcached]], [[Plugin OpenLDAP|OpenLDAP]], [[Plugin Perl|Perl]], [[Plugin RouterOS|RouterOS]], [[Plugin SNMP|SNMP]], [[Plugin Tail CSV|Tail-CSV]] plugins: Free userdata for <code>plugin_register_complex_read()</code>. Thanks to ''Pavel Rochnyack''. #2349
-* ''Collectd'' client library: Added parsing and server code. Thanks to [https://github.com/octo/ Florian Forster]. #2258
-* ''Build system:'' Dependency on ''libltdl'' has been removed, support for libtool&nbsp;1 has been dropped. Thanks to ''Ruben Kerkhof''. #1898
-* ''Build system:'' The build system has been switched to non-recursive make. Thanks to ''Ruben Kerkhof''. #2085
-* [[Plugin APC UPS|APC UPS plugin]]: The plugin's configuration is now optional. Without a <code>&lt;Plugin /&gt;</code> block reasonable defaults will be used. Thanks to ''Pavel Rochnyack''. #2351
-* [[Plugin Chrony|Chrony plugin]]: Several issues found when working with a stratum-1 server have been fixed. Thanks to ''Miroslav Lichvar''. #2190
-* [[Plugin Ceph|Ceph plugin]]: Support for the Ceph version "Luminous" has been added. Thanks to ''Aleksei Zakharov''. #2464
-* [[Plugin CPU|CPU plugin]] : Linux-specific "guest" states have been added. Thanks to ''Xavier G''. #2439
-* [[Plugin cURL|cURL plugin]], [[Plugin cURL-JSON|cURL-JSON]], [[Plugin cURL-XML|cURL-XML]], [[Plugin DBI|DBI]], [[Plugin FileCount|FileCount]], [[Plugin memcachec|memcachec]], [[Plugin Oracle|Oracle]], [[Plugin PostgreSQL|PostgreSQL]], [[Plugin Table|Table]], [[Plugin Tail|Tail]], [[Plugin Tail CSV|Tail CSV]] plugins: The ability to configure the <code>plugin</code> field of generated metrics has been added. Thanks to ''Pavel Rochnyack''. #1944, #1681, #1558
-* [[Plugin cURL-JSON|cURL-JSON plugin]]: Parsing of arrays has been fixed. Thanks to [https://github.com/octo/ Florian Forster]. #2281
-* [[Plugin DPDKEvents|DPDKEvents plugin]]: This new plugin reports link status and keep alive events. Thanks to [https://github.com/maryamtahhan/ Maryam Tahhan], ''Harry van Haaren'', ''Serhiy Pshyk'', ''Kim-Marie Jones'', ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. #2157, #2348, #2400, #2405, #2417
-* [[Plugin DPDKStat|DPDKStat plugin]]: The plugin has been refactored to make DPDK related utility functions reusable. Thanks to ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. #2130, #2348, #2400, #2405, #2417
-* [[Plugin DPDKStat|DPDKStat plugin]]: The <code>LogLevel</code> and <code>RteDriverLibPath</code> config options have been added. Thanks to ''Jiri Prokes''. #2505
-* [[Plugin E-Mail|E-Mail plugin]] as well as [[Plugin Exec|Exec]] and [[Plugin UnixSock|Unixsock]] plugins: Use <code>_SC_GETPW_R_SIZE_MAX</code>. Thanks to [https://github.com/octo/ Florian Forster]. #2451
-* [[Plugin FileCount|FileCount plugin]]: Custom values for reported plugin, type and type instance. Thanks to ''Pavel Rochnyack''. #1979
-* [[Plugin GenericJMX|GenericJMX plugin]]: Support for <code>AtomicInteger</code> and <code>AtomicLong</code> has been added. Thanks to ''Pierre Mauduit''. #2158
-* [[Plugin gRPC|gRPC plugin]]: Support for meta data has been added. Thanks to ''Taylor Cramer''. #2378
-* [[Plugin IPC|IPC plugin]]: Fixed failed compilation on AIX. Thanks to ''Pavel Rochnyack''. #2357
-* [[Plugin Intel PMU|Intel PMU plugin]]: This new plugin collects CPU performance metrics using Intel's ''Performance Monitoring Unit'' (PMU). Scaling information added to metadata. Thanks to ''Serhiy Pshyk'' and ''Roman Korynkevych''. #2276, #2398, #2374
-* [[Plugin IntelRDT|Intel RDT plugin]]: Support for collectd's logging infrastructure has been added. PQoS monitoring groups are being reset on start-up to fix potential previous unclean shutdowns. Thanks to ''Roman Korynkevych''. #2089.
-* [[Plugin IPMI|IPMI plugin]]: Support for ''System Event Log'' (SEL) has been added. Thanks to ''Roman Korynkevych''. #2091
-* [[Plugin IPMI|IPMI plugin]]: Support for remote IPMI controllers has been added. Thanks to ''Pavel Rochnyack''. #2024
-* [[Plugin LVM|LVM plugin]]: A check for the <code>CAP_SYS_ADMIN</code> capability has been added. This will give users an informative warning when the process is not running with the required privileges for this plugin. Thanks to [https://github.com/octo/ Florian Forster]. #2426, #2499
-* [[Plugin mcelog|mcelog plugin]]: This new plugin subscribes to ''Machine Check Exceptions'' (MCE) and dispatches notifications. Metadata reset. Thanks to [https://github.com/maryamtahhan/ Maryam Tahhan], ''Volodymyr Mytnyk'', ''Taras Chornyi'', ''Krzysztof Matczak'' and ''Roman Korynkevych''. #2003, #2246, #2380
-* [[Plugin MQTT|MQTT plugin]]: Add support for TLS in <code>Subscriber</code> blocks. Thanks to [https://github.com/octo/ Florian Forster]. #2434
-* [[Plugin memcached|memcached plugin]]: Persistent connections have been implemented. Fix hit ratio reporting, add connections rate report. Thanks to ''Pavel Rochnyack''. #2388, #2385
-* [[Plugin memcached|memcached plugin]]: The ''type'' of the <code>listen_disabled</code> metric has been changed to <code>total_events</code>. Thanks to [https://github.com/octo/ Florian Forster]. #2386, #2468
-* [[Plugin Netlink|Netlink plugin]]: The dropped packets metric has been added. Thanks to ''Denys Fedoryshchenko''. #2053
-* [[Plugin NFS|NFS plugin]]: Support for NFS 4.2 metrics has been added. Thanks to ''Marek Becka''. #2369
-* [[Plugin NFS|NFS plugin]]: Config options to ignore specified NFS versions have been added. Thanks to ''Christian Bartolomäus''. #2430
-* [[Plugin NUT|NUT plugin]]: The <code>ConnectTimeout</code>, <code>ForceSSL</code>, <code>VerifyPeer</code> and <code>CAPath</code> options have been added. Thanks to ''Pavel Rochnyack'' and ''Steven Bell''. #2145, #2354
-* [[Plugin OpenLDAP|OpenLDAP plugin]]: A segfault after a connection failure has been fixed. Thanks to ''Pavel Rochnyack''. #2377
-* [[Plugin OpenVPN|OpenVPN plugin]]: Added support for status files from latest OpenVPN-2.4 and possible from future versions. Thanks to ''Pavel Rochnyack''. #2352
-* [[Plugin OVS Events|OVS Events plugin]]: This new plugin reports link state changes from ''Open vSwitch'' (OVS). Thanks to ''Volodymyr Mytnyk''. #1971
-* [[Plugin OVS Stats|OVS Stats plugin]]: This new plugin reports bridge / interface statistics from ''Open vSwitch'' (OVS). Thanks to ''Volodymyr Mytnyk'' and ''Taras Chornyi''. #2137
-* [[Plugin Perl|Perl plugin]]: Bugfix, added check of proper interpreter initialization. Thanks to ''Pavel Rochnyack''. #2391
-* [[Plugin PostgreSQL|PostgreSQL plugin]]: The plugin now sets the <code>application_name</code> parameter when connecting to the database. Thanks to ''daniacs''. #2497
-* [[Plugin Processes|Processes plugin]]: The I/O operations reported for selected processes has been fixed. The metric <code>ps_disk_octets</code> has been renamed to <code>io_octets</code> because it actually contains the number of I/O operation by the process, not just disk related I/O. Same for <code>io_ops</code> (previously <code>ps_disk_ops</code>). The new metric <code>disk_octets</code> has been added and is reporting ''disk'' I/O only. Add option to collect the count of active memory maps for Linux processes. The <code>CollectFileDescriptor</code> and <code>CollectContextSwitch</code> options have been added. Thanks to ''Pavel Rochnyack'' and to ''Wilfried Goesgens''. #2232, #2454, #1989
-* [[Plugin Processes|Processes]] and [[Plugin TCPConns|TCPConns]] plugins: The OpenBSD implementation has been changed to use <code>kvm_openfiles</code> with <code>KVM_NO_FILES</code>. Thanks to ''Jeremie Courreges-Anglas''. #2061
-* [[Plugin Python|Python plugin]]: Extend Notification class to include metadata. Thanks to ''Volodymyr Mytnyk''. #2135
-* [[Plugin Python|Python plugin]]: The <code>CollectdException</code> class has been added. This allows to throw an exception without a stack trace being logged. Thanks to ''Sven Trenkel''. #2330, #2346
-* [[Plugin Sensors|Sensors plugin]]: Support for (electrical) current has been added. Thanks to ''Clemens Gruber''. #2255
-* [[Plugin SNMP|SNMP plugin]]: Error handling has been improved: a potential double-free is now avoided (potentially leaking memory) and handling of non-failing subtrees has been fixed. Thanks to ''Pavel Rochnyack''. #2449
-* [[Plugin SNMP|SNMP plugin]]: The <code>Timeout</code> and <code>Retries</code> config options have been added. Thanks to ''Carlos Vicente''. #1472, #2488
-* [[Plugin SNMP Agent|SNMP Agent plugin]]: This new plugin implements an SNMP AgentX subagent that receives and handles queries from SNMP master agent and returns configured metrics. Thanks to ''Roman Korynkevych'', ''Serhiy Pshyk'' and ''Pavel Rochnyack''. #2105, #2362
-* [[Plugin Synproxy|Synproxy plugin]]: This new plugin provides statistics for Linux SYNPROXY. Thanks to ''Marek Bečka''. #2381
-* [[Plugin Tail|Tail plugin]]: Allow the calculation of several distributions in one "tail" instance through a "bucket" type. Thanks to ''Pavel Rochnyack''. #2442
-* [[Plugin turbostat|turbostat plugin]]: Import <code>msr-index.h</code> header from Linux and better support for mutliple packages. Thanks to ''Vincent Brillault''. #2445, #2446
-* [[Plugin Uptime|Uptime plugin]]: Changed implementation to read from <code>/proc/uptime</code> instead of <code>/proc/stat</code>. Update for Linux and AIX, uptime is read directly using a system call. Update for BSD and Solaris, uptime is calculated by subtracting boot time from current time. Thanks to ''Ivan Kurnosov'' and ''Marcin Jurkowski''. #2431, #2034
-* [[Plugin UUID|UUID plugin]]: Support for ''libhal'' has been removed. Thanks to ''Ruben Kerkhof''. #2080
-* [[Plugin Varnish|Varnish plugin]]: Extended the varnish plugin with varnish-plus counters. Fixed invalid data source type. Thanks to ''Denes Matetelki''. #2453, #2463
-* [[Plugin virt|virt plugin]]: The plugin has been updated to use <code>virConnectListAllDomains()</code>. Thanks to ''Denis Silakov''. #2051
-* [[Plugin virt|virt plugin]]: Support for domain tags has been added. Thanks to ''Francesco Romani''. #2048
-* [[Plugin virt|virt plugin]]: Connection handling has been improved. Thanks to ''Francesco Romani''. #2100, #2101
-* [[Plugin virt|virt plugin]]: Many metrics have been added, including disk, hypervisor CPU usage, performance monitoring events, domain state, CPU pinning (affinity), file system, and job statistics. Thanks to ''Francesco Romani'' and ''Przemyslaw Szczerbik''. #2103, #2175, #2168
+* ''collectd:'' Added daemon option to avoid making BaseDir. Thanks to ''Nathaniel Wesley Filardo'' and [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2422 #2422]
+* ''collectd:'' Global variables have been moved to their own module to make porting ''collectd'' easier. Thanks to ''Sean Campbell''. [https://github.com/collectd/collectd/issues/2467 #2467]
+* ''collectd'' as well as [[Plugin Apache|Apache]], [[Plugin memcached|memcached]], [[Plugin OpenLDAP|OpenLDAP]], [[Plugin Perl|Perl]], [[Plugin RouterOS|RouterOS]], [[Plugin SNMP|SNMP]], [[Plugin Tail CSV|Tail-CSV]] plugins: Free userdata for <code>plugin_register_complex_read()</code>. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2349 #2349]
+* ''Collectd'' client library: Added parsing and server code. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2258 #2258]
+* ''Build system:'' Dependency on ''libltdl'' has been removed, support for libtool&nbsp;1 has been dropped. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/1898 #1898]
+* ''Build system:'' The build system has been switched to non-recursive make. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/2085 #2085]
+* [[Plugin APC UPS|APC UPS plugin]]: The plugin's configuration is now optional. Without a <code>&lt;Plugin /&gt;</code> block reasonable defaults will be used. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2351 #2351]
+* [[Plugin Chrony|Chrony plugin]]: Several issues found when working with a stratum-1 server have been fixed. Thanks to ''Miroslav Lichvar''. [https://github.com/collectd/collectd/issues/2190 #2190]
+* [[Plugin Ceph|Ceph plugin]]: Support for the Ceph version "Luminous" has been added. Thanks to ''Aleksei Zakharov''. [https://github.com/collectd/collectd/issues/2464 #2464]
+* [[Plugin CPU|CPU plugin]] : Linux-specific "guest" states have been added. Thanks to ''Xavier G''. [https://github.com/collectd/collectd/issues/2439 #2439]
+* [[Plugin cURL|cURL plugin]], [[Plugin cURL-JSON|cURL-JSON]], [[Plugin cURL-XML|cURL-XML]], [[Plugin DBI|DBI]], [[Plugin FileCount|FileCount]], [[Plugin memcachec|memcachec]], [[Plugin Oracle|Oracle]], [[Plugin PostgreSQL|PostgreSQL]], [[Plugin Table|Table]], [[Plugin Tail|Tail]], [[Plugin Tail CSV|Tail CSV]] plugins: The ability to configure the <code>plugin</code> field of generated metrics has been added. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/1944 #1944], [https://github.com/collectd/collectd/issues/1681 #1681], [https://github.com/collectd/collectd/issues/1558 #1558]
+* [[Plugin cURL-JSON|cURL-JSON plugin]]: Parsing of arrays has been fixed. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2281 #2281]
+* [[Plugin DPDKEvents|DPDKEvents plugin]]: This new plugin reports link status and keep alive events. Thanks to [https://github.com/maryamtahhan/ Maryam Tahhan], ''Harry van Haaren'', ''Serhiy Pshyk'', ''Kim-Marie Jones'', ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. [https://github.com/collectd/collectd/issues/2157 #2157], [https://github.com/collectd/collectd/issues/2348 #2348], [https://github.com/collectd/collectd/issues/2400 #2400], [https://github.com/collectd/collectd/issues/2405 #2405], [https://github.com/collectd/collectd/issues/2417 #2417]
+* [[Plugin DPDKStat|DPDKStat plugin]]: The plugin has been refactored to make DPDK related utility functions reusable. Thanks to ''Krzysztof Matczak'', ''Przemyslaw Szczerbik'', ''Christian Ehrhardt'' and ''Luca Boccassi''. [https://github.com/collectd/collectd/issues/2130 #2130], [https://github.com/collectd/collectd/issues/2348 #2348], [https://github.com/collectd/collectd/issues/2400 #2400], [https://github.com/collectd/collectd/issues/2405 #2405], [https://github.com/collectd/collectd/issues/2417 #2417]
+* [[Plugin DPDKStat|DPDKStat plugin]]: The <code>LogLevel</code> and <code>RteDriverLibPath</code> config options have been added. Thanks to ''Jiri Prokes''. [https://github.com/collectd/collectd/issues/2505 #2505]
+* [[Plugin E-Mail|E-Mail plugin]] as well as [[Plugin Exec|Exec]] and [[Plugin UnixSock|Unixsock]] plugins: Use <code>_SC_GETPW_R_SIZE_MAX</code>. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2451 #2451]
+* [[Plugin FileCount|FileCount plugin]]: Custom values for reported plugin, type and type instance. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/1979 #1979]
+* [[Plugin GenericJMX|GenericJMX plugin]]: Support for <code>AtomicInteger</code> and <code>AtomicLong</code> has been added. Thanks to ''Pierre Mauduit''. [https://github.com/collectd/collectd/issues/2158 #2158]
+* [[Plugin gRPC|gRPC plugin]]: Support for meta data has been added. Thanks to ''Taylor Cramer''. [https://github.com/collectd/collectd/issues/2378 #2378]
+* [[Plugin IPC|IPC plugin]]: Fixed failed compilation on AIX. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2357 #2357]
+* [[Plugin Intel PMU|Intel PMU plugin]]: This new plugin collects CPU performance metrics using Intel's ''Performance Monitoring Unit'' (PMU). Scaling information added to metadata. Thanks to ''Serhiy Pshyk'' and ''Roman Korynkevych''. [https://github.com/collectd/collectd/issues/2276 #2276], [https://github.com/collectd/collectd/issues/2398 #2398], [https://github.com/collectd/collectd/issues/2374 #2374]
+* [[Plugin IntelRDT|Intel RDT plugin]]: Support for collectd's logging infrastructure has been added. PQoS monitoring groups are being reset on start-up to fix potential previous unclean shutdowns. Thanks to ''Roman Korynkevych''. [https://github.com/collectd/collectd/issues/2089 #2089].
+* [[Plugin IPMI|IPMI plugin]]: Support for ''System Event Log'' (SEL) has been added. Thanks to ''Roman Korynkevych''. [https://github.com/collectd/collectd/issues/2091 #2091]
+* [[Plugin IPMI|IPMI plugin]]: Support for remote IPMI controllers has been added. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2024 #2024]
+* [[Plugin LVM|LVM plugin]]: A check for the <code>CAP_SYS_ADMIN</code> capability has been added. This will give users an informative warning when the process is not running with the required privileges for this plugin. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2426 #2426], [https://github.com/collectd/collectd/issues/2499 #2499]
+* [[Plugin mcelog|mcelog plugin]]: This new plugin subscribes to ''Machine Check Exceptions'' (MCE) and dispatches notifications. Metadata reset. Thanks to [https://github.com/maryamtahhan/ Maryam Tahhan], ''Volodymyr Mytnyk'', ''Taras Chornyi'', ''Krzysztof Matczak'' and ''Roman Korynkevych''. [https://github.com/collectd/collectd/issues/2003 #2003], [https://github.com/collectd/collectd/issues/2246 #2246], [https://github.com/collectd/collectd/issues/2380 #2380]
+* [[Plugin MQTT|MQTT plugin]]: Add support for TLS in <code>Subscriber</code> blocks. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2434 #2434]
+* [[Plugin memcached|memcached plugin]]: Persistent connections have been implemented. Fix hit ratio reporting, add connections rate report. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2388 #2388], [https://github.com/collectd/collectd/issues/2385 #2385]
+* [[Plugin memcached|memcached plugin]]: The ''type'' of the <code>listen_disabled</code> metric has been changed to <code>total_events</code>. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2386 #2386], [https://github.com/collectd/collectd/issues/2468 #2468]
+* [[Plugin Netlink|Netlink plugin]]: The dropped packets metric has been added. Thanks to ''Denys Fedoryshchenko''. [https://github.com/collectd/collectd/issues/2053 #2053]
+* [[Plugin NFS|NFS plugin]]: Support for NFS 4.2 metrics has been added. Thanks to ''Marek Becka''. [https://github.com/collectd/collectd/issues/2369 #2369]
+* [[Plugin NFS|NFS plugin]]: Config options to ignore specified NFS versions have been added. Thanks to ''Christian Bartolomäus''. [https://github.com/collectd/collectd/issues/2430 #2430]
+* [[Plugin NUT|NUT plugin]]: The <code>ConnectTimeout</code>, <code>ForceSSL</code>, <code>VerifyPeer</code> and <code>CAPath</code> options have been added. Thanks to ''Pavel Rochnyack'' and ''Steven Bell''. [https://github.com/collectd/collectd/issues/2145 #2145], [https://github.com/collectd/collectd/issues/2354 #2354]
+* [[Plugin OpenLDAP|OpenLDAP plugin]]: A segfault after a connection failure has been fixed. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2377 #2377]
+* [[Plugin OpenVPN|OpenVPN plugin]]: Added support for status files from latest OpenVPN-2.4 and possible from future versions. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2352 #2352]
+* [[Plugin OVS Events|OVS Events plugin]]: This new plugin reports link state changes from ''Open vSwitch'' (OVS). Thanks to ''Volodymyr Mytnyk''. [https://github.com/collectd/collectd/issues/1971 #1971]
+* [[Plugin OVS Stats|OVS Stats plugin]]: This new plugin reports bridge / interface statistics from ''Open vSwitch'' (OVS). Thanks to ''Volodymyr Mytnyk'' and ''Taras Chornyi''. [https://github.com/collectd/collectd/issues/2137 #2137]
+* [[Plugin Perl|Perl plugin]]: Bugfix, added check of proper interpreter initialization. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2391 #2391]
+* [[Plugin PostgreSQL|PostgreSQL plugin]]: The plugin now sets the <code>application_name</code> parameter when connecting to the database. Thanks to ''daniacs''. [https://github.com/collectd/collectd/issues/2497 #2497]
+* [[Plugin Processes|Processes plugin]]: The I/O operations reported for selected processes has been fixed. The metric <code>ps_disk_octets</code> has been renamed to <code>io_octets</code> because it actually contains the number of I/O operation by the process, not just disk related I/O. Same for <code>io_ops</code> (previously <code>ps_disk_ops</code>). The new metric <code>disk_octets</code> has been added and is reporting ''disk'' I/O only. Add option to collect the count of active memory maps for Linux processes. The <code>CollectFileDescriptor</code> and <code>CollectContextSwitch</code> options have been added. Thanks to ''Pavel Rochnyack'' and to ''Wilfried Goesgens''. [https://github.com/collectd/collectd/issues/2232 #2232], [https://github.com/collectd/collectd/issues/2454 #2454], [https://github.com/collectd/collectd/issues/1989 #1989]
+* [[Plugin Processes|Processes]] and [[Plugin TCPConns|TCPConns]] plugins: The OpenBSD implementation has been changed to use <code>kvm_openfiles</code> with <code>KVM_NO_FILES</code>. Thanks to ''Jeremie Courreges-Anglas''. [https://github.com/collectd/collectd/issues/2061 #2061]
+* [[Plugin Python|Python plugin]]: Extend Notification class to include metadata. Thanks to ''Volodymyr Mytnyk''. [https://github.com/collectd/collectd/issues/2135 #2135]
+* [[Plugin Python|Python plugin]]: The <code>CollectdException</code> class has been added. This allows to throw an exception without a stack trace being logged. Thanks to ''Sven Trenkel''. [https://github.com/collectd/collectd/issues/2330 #2330], [https://github.com/collectd/collectd/issues/2346 #2346]
+* [[Plugin Sensors|Sensors plugin]]: Support for (electrical) current has been added. Thanks to ''Clemens Gruber''. [https://github.com/collectd/collectd/issues/2255 #2255]
+* [[Plugin SNMP|SNMP plugin]]: Error handling has been improved: a potential double-free is now avoided (potentially leaking memory) and handling of non-failing subtrees has been fixed. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2449 #2449]
+* [[Plugin SNMP|SNMP plugin]]: The <code>Timeout</code> and <code>Retries</code> config options have been added. Thanks to ''Carlos Vicente''. [https://github.com/collectd/collectd/issues/1472 #1472], [https://github.com/collectd/collectd/issues/2488 #2488]
+* [[Plugin SNMP Agent|SNMP Agent plugin]]: This new plugin implements an SNMP AgentX subagent that receives and handles queries from SNMP master agent and returns configured metrics. Thanks to ''Roman Korynkevych'', ''Serhiy Pshyk'' and ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2105 #2105], [https://github.com/collectd/collectd/issues/2362 #2362]
+* [[Plugin Synproxy|Synproxy plugin]]: This new plugin provides statistics for Linux SYNPROXY. Thanks to ''Marek Bečka''. [https://github.com/collectd/collectd/issues/2381 #2381]
+* [[Plugin Tail|Tail plugin]]: Allow the calculation of several distributions in one "tail" instance through a "bucket" type. Thanks to ''Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2442 #2442]
+* [[Plugin turbostat|turbostat plugin]]: Import <code>msr-index.h</code> header from Linux and better support for mutliple packages. Thanks to ''Vincent Brillault''. [https://github.com/collectd/collectd/issues/2445 #2445], [https://github.com/collectd/collectd/issues/2446 #2446]
+* [[Plugin Uptime|Uptime plugin]]: Changed implementation to read from <code>/proc/uptime</code> instead of <code>/proc/stat</code>. Update for Linux and AIX, uptime is read directly using a system call. Update for BSD and Solaris, uptime is calculated by subtracting boot time from current time. Thanks to ''Ivan Kurnosov'' and ''Marcin Jurkowski''. [https://github.com/collectd/collectd/issues/2431 #2431], [https://github.com/collectd/collectd/issues/2034 #2034]
+* [[Plugin UUID|UUID plugin]]: Support for ''libhal'' has been removed. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/2080 #2080]
+* [[Plugin Varnish|Varnish plugin]]: Extended the varnish plugin with varnish-plus counters. Fixed invalid data source type. Thanks to ''Denes Matetelki''. [https://github.com/collectd/collectd/issues/2453 #2453], [https://github.com/collectd/collectd/issues/2463 #2463]
+* [[Plugin virt|virt plugin]]: The plugin has been updated to use <code>virConnectListAllDomains()</code>. Thanks to ''Denis Silakov''. [https://github.com/collectd/collectd/issues/2051 #2051]
+* [[Plugin virt|virt plugin]]: Support for domain tags has been added. Thanks to ''Francesco Romani''. [https://github.com/collectd/collectd/issues/2048 #2048]
+* [[Plugin virt|virt plugin]]: Connection handling has been improved. Thanks to ''Francesco Romani''. [https://github.com/collectd/collectd/issues/2100 #2100], [https://github.com/collectd/collectd/issues/2101 #2101]
+* [[Plugin virt|virt plugin]]: Many metrics have been added, including disk, hypervisor CPU usage, performance monitoring events, domain state, CPU pinning (affinity), file system, and job statistics. Thanks to ''Francesco Romani'' and ''Przemyslaw Szczerbik''. [https://github.com/collectd/collectd/issues/2103 #2103], [https://github.com/collectd/collectd/issues/2175 #2175], [https://github.com/collectd/collectd/issues/2168 #2168]
 * [[Plugin Write Graphite|Write Graphite plugin]]: Additional tests have been added. Thanks to [https://github.com/octo/ Florian Forster].
-* [[Plugin Write HTTP|Write HTTP plugin]]: The <code>Attribute</code> and <code>TTL</code> options for the KairosDB format have been added. Implementation of "Prefix" option. Thanks to ''jaroug'', ''Denis Pompilio'' and '' Pavel Rochnyack''. #2199, #2252, #2482
-* [[Plugin Write MongoDB|Write MongoDB plugin]]: Memory leaks have been fixed. Thanks to ''Saikrishna Arcot''. #2307
-* [[Plugin Write Prometheus|Write Prometheus plugin]]: Label values are now properly escaped. Thanks to [https://github.com/octo/ Florian Forster]. #2035
-* [[Plugin Write Redis|Write Redis plugin]]: Add <code>max_set_duration</code> to set duration for value. Thanks to ''Tomofumi Hayashi''. #2440
-* [[Plugin Write Riemann|Write Riemann plugin]]: Export times with microsecond resolution. Thanks to ''mcorbin''. #2315
-* [[Plugin Write TSDB|Write TSDB plugin]]: The options <code>ResolveInterval</code> and <code>ResolveJitter</code> have been added to control DNS lookup behavior. This prevents DNS flooding in case TSDB is not available. Thanks to ''Yves Mettier'' and [https://github.com/octo/ Florian Forster]. #2059
-* [[Plugin ZFS ARC|ZFS ARC plugin]]: Header lines are now ignored in the Linux implementation. Thanks to ''YmrDtnJu''. #2097
+* [[Plugin Write HTTP|Write HTTP plugin]]: The <code>Attribute</code> and <code>TTL</code> options for the KairosDB format have been added. Implementation of "Prefix" option. Thanks to ''jaroug'', ''Denis Pompilio'' and '' Pavel Rochnyack''. [https://github.com/collectd/collectd/issues/2199 #2199], [https://github.com/collectd/collectd/issues/2252 #2252], [https://github.com/collectd/collectd/issues/2482 #2482]
+* [[Plugin Write MongoDB|Write MongoDB plugin]]: Memory leaks have been fixed. Thanks to ''Saikrishna Arcot''. [https://github.com/collectd/collectd/issues/2307 #2307]
+* [[Plugin Write Prometheus|Write Prometheus plugin]]: Label values are now properly escaped. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2035 #2035]
+* [[Plugin Write Redis|Write Redis plugin]]: Add <code>max_set_duration</code> to set duration for value. Thanks to ''Tomofumi Hayashi''. [https://github.com/collectd/collectd/issues/2440 #2440]
+* [[Plugin Write Riemann|Write Riemann plugin]]: Export times with microsecond resolution. Thanks to ''mcorbin''. [https://github.com/collectd/collectd/issues/2315 #2315]
+* [[Plugin Write TSDB|Write TSDB plugin]]: The options <code>ResolveInterval</code> and <code>ResolveJitter</code> have been added to control DNS lookup behavior. This prevents DNS flooding in case TSDB is not available. Thanks to ''Yves Mettier'' and [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2059 #2059]
+* [[Plugin ZFS ARC|ZFS ARC plugin]]: Header lines are now ignored in the Linux implementation. Thanks to ''YmrDtnJu''. [https://github.com/collectd/collectd/issues/2097 #2097]
 
 === Release 5.8.1 ===
 
 Released on ''Tuesday, October 23<sup>rd</sup> 2018''.
 
-* ''collectd:'' Fix <code>BaseDir</code> option. Thanks to ''Mariusz Białończyk'' and ''Pavel Rochnyak''. #2857
+* ''collectd:'' Fix <code>BaseDir</code> option. Thanks to ''Mariusz Białończyk'' and ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2857 #2857]
 * ''collectd:'' improve error handling, check return values. Thanks to [https://github.com/octo/ Florian Forster].
-* ''Build System:'' use <code>kstat.h</code>, when available. Thanks to ''Dagobert Michelsen'' and ''Pavel Rochnyak''. #2784
+* ''Build System:'' use <code>kstat.h</code>, when available. Thanks to ''Dagobert Michelsen'' and ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2784 #2784]
 * ''Build System:'' Fix distcheck on MacOS. Thanks to ''Ruben Kerkhof''.
 * ''Build System:'' add missing include of <code>"collectd.h"</code> to fix builds on Solaris. Thanks to ''Pavel Rochnyak''.
 * ''Build System:'' add endianess checks for AIX, fix GCC issue on Mac byteorder, fix byteorder on Solaris, add fallback for endianess conversion. Thanks to ''Dagobert Michelsen'' (multiple cherry picks from master).
-* ''Build System:'' Out-of-tree builds have been fixed. Thanks to [https://github.com/octo/ Florian Forster]. #2602
+* ''Build System:'' Out-of-tree builds have been fixed. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2602 #2602]
 * ''Configuration:'' Error handling in the config parsing code has been improved. Thanks to [https://github.com/octo/ Florian Forster].
-* ''Documentation:'' Fix typo in ''collectd.conf(5)''. Thanks to ''Pavel Rochnyak''. #2760
-* ''Documentation:'' update note on dpdkstat. Thanks to ''Maryam Tahhan''. #2613
-* ''Various plugins:'' Errors found by the static code analysis tool ''Coverity'' were fixed. Thanks to [https://github.com/octo/ Florian Forster]. #2559, #2560, #2561, #2562, #2563, #2565, #2568, #2575, #2579, #2580, #2588, #2589
-* [[Plugin Ceph|Ceph plugin]]: A segfault has been fixed. Thanks to ''Aleksei Zakharov'' and ''Matthias Runge''. #2572
+* ''Documentation:'' Fix typo in ''collectd.conf(5)''. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2760 #2760]
+* ''Documentation:'' update note on dpdkstat. Thanks to ''Maryam Tahhan''. [https://github.com/collectd/collectd/issues/2613 #2613]
+* ''Various plugins:'' Errors found by the static code analysis tool ''Coverity'' were fixed. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/2559 #2559], [https://github.com/collectd/collectd/issues/2560 #2560], [https://github.com/collectd/collectd/issues/2561 #2561], [https://github.com/collectd/collectd/issues/2562 #2562], [https://github.com/collectd/collectd/issues/2563 #2563], [https://github.com/collectd/collectd/issues/2565 #2565], [https://github.com/collectd/collectd/issues/2568 #2568], [https://github.com/collectd/collectd/issues/2575 #2575], [https://github.com/collectd/collectd/issues/2579 #2579], [https://github.com/collectd/collectd/issues/2580 #2580], [https://github.com/collectd/collectd/issues/2588 #2588], [https://github.com/collectd/collectd/issues/2589 #2589]
+* [[Plugin Ceph|Ceph plugin]]: A segfault has been fixed. Thanks to ''Aleksei Zakharov'' and ''Matthias Runge''. [https://github.com/collectd/collectd/issues/2572 #2572]
 * [[Plugin DF|DF plugin]]: fix memory leak in error case. Thanks to ''Takahashi tsc''.
 * [[Plugin Exec|Exec plugin]]: check return value of <code>plugin_thread_create()</code>. Thanks to [https://github.com/octo/ Florian Forster].
-* [[Plugin Exec|Exec plugin]]: Handling of large groups has been fixed. Thanks to ''Sridhar Mallem''. #2696
+* [[Plugin Exec|Exec plugin]]: Handling of large groups has been fixed. Thanks to ''Sridhar Mallem''. [https://github.com/collectd/collectd/issues/2696 #2696]
 * [[Plugin Exec|Exec plugin]]: Incorrect use of *putenv(3)* has been fixed. Thanks to ''Daniel Vrátil''.
 * [[Plugin Exec|Exec plugin]]: A deadlock related to setting environment variables after *fork()* has been fixed. Thanks to ''Daniel Vrátil''.
-* [[Plugin Intel PMU|Intel PMU plugin]]: add core groups feature. Thanks to ''Kamil Wiatrowski''. #2681
+* [[Plugin Intel PMU|Intel PMU plugin]]: add core groups feature. Thanks to ''Kamil Wiatrowski''. [https://github.com/collectd/collectd/issues/2681 #2681]
 * [[Plugin Intel PMU|Intel PMU plugin]]: fix compatibility issue with collectd 5.8. Thanks to ''Kamil Wiatrowski''.
-* [[Plugin Intel PMU|Intel PMU plugin]]: fix possible <code>NULL</code> pointer dereference. Thanks to ''Kamil Wiatrowski''. #2676
-* [[Plugin IPMI|IPMI plugin]]: A segfault caused by a wrong data type has been fixed. Thanks to ''Mariusz Szafrański''. #2742
-* [[Plugin IPMI|IPMI plugin]]: The sensor configuration option has been fixed. Thanks to ''Pavel Rochnyak''. #2629
-* [[Plugin memcached|memcached plugin]]: A deadlock situation has been fixed. Thanks to ''Pavel Rochnyak''. #2612
-* [[Plugin NFS|NFS plugin]]: Support for NFSv4 has been fixed. Thanks to ''Jan-Philipp Litza''. #2076
-* [[Plugin NTPd|NTPd plugin]]: A memory leak in the error handling path has been fixed. Thanks to ''Ruben Kerkhof''. #2942
-* [[Plugin OVS Stats|OVS Stats plugin]]: A deadlock situation has been fixed. Thanks to ''Volodymyr Mytnyk''. #2590
-* [[Plugin OVS Stats|OVS Stats plugin]]: Fix reconnect after thread terminated. Thanks to ''Volodymyr Mytnyk'' and ''Maryam Tahhan''. #2574
-* [[Plugin Perl|Perl plugin]]: A compilation failure has been fixed. Thanks to ''Pavel Rochnyak''. #2732
+* [[Plugin Intel PMU|Intel PMU plugin]]: fix possible <code>NULL</code> pointer dereference. Thanks to ''Kamil Wiatrowski''. [https://github.com/collectd/collectd/issues/2676 #2676]
+* [[Plugin IPMI|IPMI plugin]]: A segfault caused by a wrong data type has been fixed. Thanks to ''Mariusz Szafrański''. [https://github.com/collectd/collectd/issues/2742 #2742]
+* [[Plugin IPMI|IPMI plugin]]: The sensor configuration option has been fixed. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2629 #2629]
+* [[Plugin memcached|memcached plugin]]: A deadlock situation has been fixed. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2612 #2612]
+* [[Plugin NFS|NFS plugin]]: Support for NFSv4 has been fixed. Thanks to ''Jan-Philipp Litza''. [https://github.com/collectd/collectd/issues/2076 #2076]
+* [[Plugin NTPd|NTPd plugin]]: A memory leak in the error handling path has been fixed. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/2942 #2942]
+* [[Plugin OVS Stats|OVS Stats plugin]]: A deadlock situation has been fixed. Thanks to ''Volodymyr Mytnyk''. [https://github.com/collectd/collectd/issues/2590 #2590]
+* [[Plugin OVS Stats|OVS Stats plugin]]: Fix reconnect after thread terminated. Thanks to ''Volodymyr Mytnyk'' and ''Maryam Tahhan''. [https://github.com/collectd/collectd/issues/2574 #2574]
+* [[Plugin Perl|Perl plugin]]: A compilation failure has been fixed. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2732 #2732]
 * [[Plugin Perl|Perl plugin]]: Fix exporting notification meta data. Thanks to [https://github.com/octo/ Florian Forster].
-* [[Plugin RRDtool|RRDtool plugin]]: Handling of very large <code>GAUGE</code> metrics has been fixed. Thanks to ''Miroslav Lichvar''. #2566
-* [[Plugin Tail|Tail plugin]]: Several regressions have been fixed. Thanks to ''Pavel Rochnyak''. #2535, #2587, #2611
-* [[Plugin turbostat|turbostat plugin]]: A potential segfault due to an incorrect *free()* has been fixed. Thanks to ''Ruben Kerkhof''. #2948
-* [[Plugin UUID|UUID plugin]]: Fix hostname setting. Thanks to ''Pavel Rochnyak''. #2723
-* [[Plugin virt|virt plugin]]: A segfault during error handling has been fixed. Thanks to ''Ruben Kerkhof''. #2919
-* [[Plugin Write Kafka|Write Kafka plugin]]: A build failure due to a deprecated API call has been fixed. Thanks to ''Pavel Rochnyak''. #2607, #2628, #2640
-* [[Plugin Write Prometheus|Write Prometheus plugin]]: Fix <code>MHD_USE_INTERNAL_POLLING_THREAD</code> flag in newer libmicrohttpd. Thanks to ''Pavel Rochnyak''. #2849
-* [[Plugin Write Prometheus|Write Prometheus plugin]]: set <code>SO_REUSEADDRESS</code> on listening socket. Thanks to ''Pavel Rochnyak''. #2570, #2673
+* [[Plugin RRDtool|RRDtool plugin]]: Handling of very large <code>GAUGE</code> metrics has been fixed. Thanks to ''Miroslav Lichvar''. [https://github.com/collectd/collectd/issues/2566 #2566]
+* [[Plugin Tail|Tail plugin]]: Several regressions have been fixed. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2535 #2535], [https://github.com/collectd/collectd/issues/2587 #2587], [https://github.com/collectd/collectd/issues/2611 #2611]
+* [[Plugin turbostat|turbostat plugin]]: A potential segfault due to an incorrect *free()* has been fixed. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/2948 #2948]
+* [[Plugin UUID|UUID plugin]]: Fix hostname setting. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2723 #2723]
+* [[Plugin virt|virt plugin]]: A segfault during error handling has been fixed. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/2919 #2919]
+* [[Plugin Write Kafka|Write Kafka plugin]]: A build failure due to a deprecated API call has been fixed. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2607 #2607], [https://github.com/collectd/collectd/issues/2628 #2628], [https://github.com/collectd/collectd/issues/2640 #2640]
+* [[Plugin Write Prometheus|Write Prometheus plugin]]: Fix <code>MHD_USE_INTERNAL_POLLING_THREAD</code> flag in newer libmicrohttpd. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2849 #2849]
+* [[Plugin Write Prometheus|Write Prometheus plugin]]: set <code>SO_REUSEADDRESS</code> on listening socket. Thanks to ''Pavel Rochnyak''. [https://github.com/collectd/collectd/issues/2570 #2570], [https://github.com/collectd/collectd/issues/2673 #2673]
 

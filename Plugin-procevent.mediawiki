@@ -81,6 +81,6 @@ In the case of either a matching process start or exit (in the listening thread)
 == See also ==
 
 * [https://wiki.opnfv.org/display/fastpath/Procevent  High level design doc]
-* Pull request: #2623
+* Pull request: [https://github.com/collectd/collectd/issues/2623 #2623]
 
 {{DEFAULTSORT:procevent}}

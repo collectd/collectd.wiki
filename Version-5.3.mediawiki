@@ -54,7 +54,7 @@ Released on ''Saturday, July 13<sup>th</sup> 2013''.
 
 Released on ''Thursday, February 26<sup>th</sup> 2015''.
 
-* ''Build system:'' Numerous fixes. Thanks to ''Bjørn Nordbø'', ''Jim Radford'', ''KOMEDA Shinji'', ''Lauri Tirkkonen'', ''Manuel Luis Sanmartin Rozada'', [https://github.com/mfournier/ Marc Fournier], ''Rainer Müller'', ''Yoga Ramalingam'' and ''Yves Mettier''. #326, #373, #653, #828
+* ''Build system:'' Numerous fixes. Thanks to ''Bjørn Nordbø'', ''Jim Radford'', ''KOMEDA Shinji'', ''Lauri Tirkkonen'', ''Manuel Luis Sanmartin Rozada'', [https://github.com/mfournier/ Marc Fournier], ''Rainer Müller'', ''Yoga Ramalingam'' and ''Yves Mettier''. [https://github.com/collectd/collectd/issues/326 #326], [https://github.com/collectd/collectd/issues/373 #373], [https://github.com/collectd/collectd/issues/653 #653], [https://github.com/collectd/collectd/issues/828 #828]
 * ''collectd:'' A use-after-free has been fixed in the <code>parse_value()</code> function. Thanks to ''Matthias Urlichs''.
 * ''collectd:'' Fix carriage return sign in types_list Thanks to [https://github.com/mfournier/ Marc Fournier] and ''@NsLib''.
 * ''collectd:'' Fix programming error in [https://github.com/collectd/collectd/blob/main/src/configfile.c src/configfile.c] Thanks to ''Wilfried Goesgens''.
@@ -63,56 +63,56 @@ Released on ''Thursday, February 26<sup>th</sup> 2015''.
 * ''collectd:'' Spelling and grammar of error messages have been fixed. Thanks to ''Katelyn Perry'' and ''Tim Laszlo''.
 * ''collectdctl:'' Fixed buffering issues which caused trouble on AIX and Solaris. Thanks to ''Yoga Ramalingam''.
 * ''Documentation:'' Details and example about multi-instance filterchain targets have been added. Thanks to [https://github.com/mfournier/ Marc Fournier].
-* ''Documentation:'' The <code>CollectStatistics</code> option of the [[Plugin RRDCacheD|RRDCacheD plugin]] has been documented. Thanks to ''Micha Krause''. #907
+* ''Documentation:'' The <code>CollectStatistics</code> option of the [[Plugin RRDCacheD|RRDCacheD plugin]] has been documented. Thanks to ''Micha Krause''. [https://github.com/collectd/collectd/issues/907 #907]
 * ''Documentation:'' The [[Plugin Write Redis|Write Redis plugin]] has been documented. Thanks to [https://github.com/mfournier/ Marc Fournier].
 * ''Documentation:'' The synopsis of the [[Notifications and thresholds|Threshold plugin]] has been fixed. Thanks to ''Fabien Wernli''.
 * ''Documentation:'' The <code>GraphiteSeparateInstances</code> and <code>GraphiteAlwaysAppendDS</code> options of the [[Plugin AMQP|AMQP plugin]] have been documented. Thanks to [https://github.com/mfournier/ Marc Fournier].
-* [[Plugin Aggregation|Aggregation plugin]]: <code>utils_vl_lookup</code>: A race when creating user objects has been fixed. Thanks to [https://github.com/tokkee/ Sebastian Harl]. #535
-* [[Plugin CPU|CPU plugin]]: Temperature code for Mac&nbsp;OS&nbsp;X has been removed. Thanks to [https://github.com/octo/ Florian Forster] and [https://github.com/mfournier/ Marc Fournier]. #22
+* [[Plugin Aggregation|Aggregation plugin]]: <code>utils_vl_lookup</code>: A race when creating user objects has been fixed. Thanks to [https://github.com/tokkee/ Sebastian Harl]. [https://github.com/collectd/collectd/issues/535 #535]
+* [[Plugin CPU|CPU plugin]]: Temperature code for Mac&nbsp;OS&nbsp;X has been removed. Thanks to [https://github.com/octo/ Florian Forster] and [https://github.com/mfournier/ Marc Fournier]. [https://github.com/collectd/collectd/issues/22 #22]
 * [[Plugin CSV|CSV plugin]]: A regression which would lead to the <code>DataDir</code> option to be ignored has been fixed. Thanks to ''Manuel Luis Sanmartin Rozada''.
 * [[Plugin cURL|cURL]], [[Plugin cURL-JSON|cURL-JSON]], [[Plugin cURL-XML|cURL-XML]] and [[Plugin Write HTTP|Write HTTP]] plugins: Call <code>curl_global_init()</code> in the plugins' <code>init()</code> callback. Thanks to ''Jeremy Katz''.
-* [[Plugin cURL|cURL]] and [[Plugin memcachec|memcachec]] plugins: Fix calculation of gauge, average, minimum and maximum. Previously, they were calculated from the start of the daemon, which is not the documented behavior. Thanks to [https://github.com/octo/ Florian Forster]. #663
-* [[Plugin Exec|Exec]], [[Plugin UnixSock|UnixSock]] plugins: Fix parsing of the <code>time</code> option of the <code>PUTNOTIF</code> command. Thanks to ''Adrian Miron''. #477
+* [[Plugin cURL|cURL]] and [[Plugin memcachec|memcachec]] plugins: Fix calculation of gauge, average, minimum and maximum. Previously, they were calculated from the start of the daemon, which is not the documented behavior. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/663 #663]
+* [[Plugin Exec|Exec]], [[Plugin UnixSock|UnixSock]] plugins: Fix parsing of the <code>time</code> option of the <code>PUTNOTIF</code> command. Thanks to ''Adrian Miron''. [https://github.com/collectd/collectd/issues/477 #477]
 * [[Plugin Java|Java plugin]]: Conversion from Java's time representaion to collectd's representation has been fixed. Thanks to ''Manuel Luis Sanmartín Rozada''.
-* [[Plugin IPMI|IPMI plugin]]: A conflict with the [[Plugin Java|Java plugin]] over the <code>SIGUSR2</code> signal has been fixed. Thanks to ''Vincent Bernat''. #114
+* [[Plugin IPMI|IPMI plugin]]: A conflict with the [[Plugin Java|Java plugin]] over the <code>SIGUSR2</code> signal has been fixed. Thanks to ''Vincent Bernat''. [https://github.com/collectd/collectd/issues/114 #114]
 * [[Plugin Java|Java plugin]]: Make sure <code>cjni_thread_detach()</code> is called on all paths. Thanks to [https://github.com/octo/ Florian Forster].
 * [[Plugin LogFile|LogFile]] and [[Plugin SysLog|SysLog]] plugins: Avoid total silence in case of a misconfiguration. Thanks to [https://github.com/mfournier/ Marc Fournier] and ''Wilfried Goesgens''.  
 * [[Plugin memcached|memcached plugin]]: Connecting to a UNIX socket has been fixed. Thanks to ''Jim Radford''.
-* [[Plugin Network|Network plugin]]: Support for recent versions of ''gcrypt'' has been added. Thanks to ''Vincent Bernat''. #632
-* [[Plugin Network|Network plugin]]: Robustness of the client connecting behavior has been improved. Thanks to [https://github.com/octo/ Florian Forster]. #627
-* [[Plugin Python|Python plugin]]: Don't create empty meta_data_t objects. Thanks to [https://github.com/octo/ Florian Forster]. #716
+* [[Plugin Network|Network plugin]]: Support for recent versions of ''gcrypt'' has been added. Thanks to ''Vincent Bernat''. [https://github.com/collectd/collectd/issues/632 #632]
+* [[Plugin Network|Network plugin]]: Robustness of the client connecting behavior has been improved. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/627 #627]
+* [[Plugin Python|Python plugin]]: Don't create empty meta_data_t objects. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/716 #716]
 * [[Plugin Python|Python plugin]]: Fix Py list length check in <code>cpy_build_meta()</code>. Thanks to ''Yoga Ramalingam''.
 * [[Plugin Python|Python plugin]]: The <code>interval</code> member was fixed to export seconds as a double. Thanks to ''Justin Burnham''.
-* [[Target Replace|Replace]] and [[Target Set|Set]] targets: Fix error message. Thanks to [https://github.com/mfournier/ Marc Fournier]. #448
-* [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: Honor the <code>DataDir</code> config option; this fixes a regression. Thanks to [https://github.com/octo/ Florian Forster]. #380
-* [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: A memory leak when creating RRD files has been fixed. Thanks to ''Yves Mettier''. #661
-* [[Plugin SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [https://github.com/mfournier/ Marc Fournier] and ''Pierre-Yves Ritschard''. #610, #804
-* [[Plugin Swap|Swap plugin]]: Fix behavior under ''OpenVZ'' by making <code>cached</code> optional. Thanks to [https://github.com/octo/ Florian Forster]. #733
+* [[Target Replace|Replace]] and [[Target Set|Set]] targets: Fix error message. Thanks to [https://github.com/mfournier/ Marc Fournier]. [https://github.com/collectd/collectd/issues/448 #448]
+* [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: Honor the <code>DataDir</code> config option; this fixes a regression. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/380 #380]
+* [[Plugin RRDtool|RRDtool]] and [[Plugin RRDCacheD|RRDCacheD]] plugins: A memory leak when creating RRD files has been fixed. Thanks to ''Yves Mettier''. [https://github.com/collectd/collectd/issues/661 #661]
+* [[Plugin SNMP|SNMP plugin]]: Fix a memory leak. Thanks to [https://github.com/mfournier/ Marc Fournier] and ''Pierre-Yves Ritschard''. [https://github.com/collectd/collectd/issues/610 #610], [https://github.com/collectd/collectd/issues/804 #804]
+* [[Plugin Swap|Swap plugin]]: Fix behavior under ''OpenVZ'' by making <code>cached</code> optional. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/733 #733]
 * [[Notifications and thresholds|Threshold plugin]]: Population of the <code>time</code> field in notifications has been added. Thanks to ''Manuel Luis Sanmartín Rozada''.
 * [[Plugin virt|libvirt plugin]]: Only gather stats for running domains. Thanks to ''Ruben Kerkhof''.
 * [[Plugin Write Graphite|Write Graphite plugin]]: Escape characters not supported by Graphite. Thanks to ''Pierre-Yves Ritschard'' and [https://github.com/mfournier/ Marc Fournier].
-* [[Plugin Write HTTP|Write HTTP plugin]]: Make callback names context-dependent. Thanks to [https://github.com/mfournier/ Marc Fournier]. #821
+* [[Plugin Write HTTP|Write HTTP plugin]]: Make callback names context-dependent. Thanks to [https://github.com/mfournier/ Marc Fournier]. [https://github.com/collectd/collectd/issues/821 #821]
 * [[Plugin Write Riemann|Write Riemann plugin]]: Receive acknowledge message when using TCP. Thanks to ''John-John Tedro''.
 
 === Changes to the next 5.3 release ===
 
 Changes up to <code>967685af</code>.
 
-* ''Build system:'' A few missing entries were added to the build summary. <code>version-gen.sh</code> has been reverted back to use <code>/bin/sh</code> rather than bash and was fixed to work properly on MacOSX. Feature detection now also works if configure is run with <code>CC="gcc -Wall -Werror"</code>. The JVM detection has been fixed to properly follow symlinks and now defaults to <code>/usr/lib/jvm</code>. Thanks to ''Ruben Kerkhof'' and [https://github.com/mfournier/ Marc Fournier]. #195, #1014, #1024
+* ''Build system:'' A few missing entries were added to the build summary. <code>version-gen.sh</code> has been reverted back to use <code>/bin/sh</code> rather than bash and was fixed to work properly on MacOSX. Feature detection now also works if configure is run with <code>CC="gcc -Wall -Werror"</code>. The JVM detection has been fixed to properly follow symlinks and now defaults to <code>/usr/lib/jvm</code>. Thanks to ''Ruben Kerkhof'' and [https://github.com/mfournier/ Marc Fournier]. [https://github.com/collectd/collectd/issues/195 #195], [https://github.com/collectd/collectd/issues/1014 #1014], [https://github.com/collectd/collectd/issues/1024 #1024]
 * ''Documentation:'' Various fixes.
-* ''collectd:'' The plugin loading mechanism was made resistant against libltdl versions vulnerable to CVE-2009-3736. Thanks to [https://github.com/tokkee/ Sebastian Harl]. #951
-* ''collectd:'' A copy-paste error in an error message in <code>meta_data.c</code> has been corrected. Thanks to ''hshopeful''. #1006
-* ''liboconfig'': A small memory leak was corrected. Thanks to ''Ruben Kerkhof'' and [https://github.com/mfournier/ Marc Fournier]. #1025, #1027
-* [[Plugin AMQP|AMQP plugin]]: Support for building against librabbitmq-c 0.6.0 was added. Thanks to ''Remi Collet''. #1008
-* [[Plugin BIND|BIND plugin]]: A copy-paste mistake has been fixed. Thanks to ''Thomas Kho''. #992
-* [[Plugin cURL-XML|cURL-XML plugin]]: A regression introduced by a previous bugfix as well as some small memory leaks were fixed. Thanks to ''Fabien Wernli'' and [https://github.com/mfournier/ Marc Fournier]. #935
-* [[Plugin PowerDNS|PowerDNS plugin]]: An error preventing a log message from getting printed has been fixed. Thanks to ''Ruben Kerkhof''. #953
-* [[Plugin Processes|Processes plugin]], [[Plugin Swap|Swap plugin]]: These plugins have been fixed to work properly inside FreeBSD jails. Thanks to ''biancalana''. #1019
-* [[Plugin Processes|Processes plugin]]: The plugin was fixed to work properly on Solaris and is now enabled by default on this platform. Thanks to ''Jan Andres''. #919
+* ''collectd:'' The plugin loading mechanism was made resistant against libltdl versions vulnerable to CVE-2009-3736. Thanks to [https://github.com/tokkee/ Sebastian Harl]. [https://github.com/collectd/collectd/issues/951 #951]
+* ''collectd:'' A copy-paste error in an error message in <code>meta_data.c</code> has been corrected. Thanks to ''hshopeful''. [https://github.com/collectd/collectd/issues/1006 #1006]
+* ''liboconfig'': A small memory leak was corrected. Thanks to ''Ruben Kerkhof'' and [https://github.com/mfournier/ Marc Fournier]. [https://github.com/collectd/collectd/issues/1025 #1025], [https://github.com/collectd/collectd/issues/1027 #1027]
+* [[Plugin AMQP|AMQP plugin]]: Support for building against librabbitmq-c 0.6.0 was added. Thanks to ''Remi Collet''. [https://github.com/collectd/collectd/issues/1008 #1008]
+* [[Plugin BIND|BIND plugin]]: A copy-paste mistake has been fixed. Thanks to ''Thomas Kho''. [https://github.com/collectd/collectd/issues/992 #992]
+* [[Plugin cURL-XML|cURL-XML plugin]]: A regression introduced by a previous bugfix as well as some small memory leaks were fixed. Thanks to ''Fabien Wernli'' and [https://github.com/mfournier/ Marc Fournier]. [https://github.com/collectd/collectd/issues/935 #935]
+* [[Plugin PowerDNS|PowerDNS plugin]]: An error preventing a log message from getting printed has been fixed. Thanks to ''Ruben Kerkhof''. [https://github.com/collectd/collectd/issues/953 #953]
+* [[Plugin Processes|Processes plugin]], [[Plugin Swap|Swap plugin]]: These plugins have been fixed to work properly inside FreeBSD jails. Thanks to ''biancalana''. [https://github.com/collectd/collectd/issues/1019 #1019]
+* [[Plugin Processes|Processes plugin]]: The plugin was fixed to work properly on Solaris and is now enabled by default on this platform. Thanks to ''Jan Andres''. [https://github.com/collectd/collectd/issues/919 #919]
 * [[Plugin DBI|DBI plugin]]: A warning mentioning the snmp plugin has been corrected. Thanks to ''Vincent Bernat''.
-* [[Plugin Network|Network plugin]]: Setting the <code>TimeToLive</code> option has been made more reliable. Thanks to ''Tim Laszlo''. #654
-* [[Plugin OpenVPN|OpenVPN plugin]]: Avoid reporting errors when no client are connected. Thanks to [https://github.com/octo/ Florian Forster]. #731
+* [[Plugin Network|Network plugin]]: Setting the <code>TimeToLive</code> option has been made more reliable. Thanks to ''Tim Laszlo''. [https://github.com/collectd/collectd/issues/654 #654]
+* [[Plugin OpenVPN|OpenVPN plugin]]: Avoid reporting errors when no client are connected. Thanks to [https://github.com/octo/ Florian Forster]. [https://github.com/collectd/collectd/issues/731 #731]
 * [[Plugin Notify Email|Notify Email plugin]]: The plugin isn't linked against libdl at build time anymore. Thanks to [https://github.com/mfournier/ Marc Fournier].
-* [[Plugin ZFS ARC|ZFS ARC plugin]]: Avoid reporting errors about missing values on Solaris 10. Thanks to ''Jan Andres''. #919
+* [[Plugin ZFS ARC|ZFS ARC plugin]]: Avoid reporting errors about missing values on Solaris 10. Thanks to ''Jan Andres''. [https://github.com/collectd/collectd/issues/919 #919]
 
 

@@ -2,7 +2,7 @@
 
 == collectd 5.11.1 date ==
 
-* Only one fix in the 5.11 branch, #3351. Postponing to next meeting.
+* Only one fix in the 5.11 branch, [https://github.com/collectd/collectd/issues/3351 #3351]. Postponing to next meeting.
 
 == Interns! ==
 
@@ -16,23 +16,23 @@
 
 == Issue grooming session ==
 
-# ntpd plugin: private mode (7) is now deprecated #932
+# ntpd plugin: private mode (7) is now deprecated [https://github.com/collectd/collectd/issues/932 #932]
 #* NTPd deprecated "mode 7" which is no longer enabled server side by default.
 #* Recommendation is to use "mode 6", which is standardized.
 #* "mode 6" is human readable, so parser needs to be rewritten.
 #: → flaged as bug (was feature request), left open, low priority
-# Feature Request: need for self monitoring plugin (collectd getting metrics from itself) #849
+# Feature Request: need for self monitoring plugin (collectd getting metrics from itself) [https://github.com/collectd/collectd/issues/849 #849]
 #* Provide metrics about collectd's own operation
 #* Nice to have.
 #* FR has been open for ~5 years without movement.
 #: → Pinged the issue and set the "Waiting for response – 1st time" label.
-# nginx plugin: support several instances #780
+# nginx plugin: support several instances [https://github.com/collectd/collectd/issues/780 #780]
 #* Offer to review a PR was not picked up in ~4 years.
 #: → Closed due to inactivity
-# curl enhancement #614
+# curl enhancement [https://github.com/collectd/collectd/issues/614 #614]
 #* User wants to match depending on a value on the preceding line.
 #* Renamed to "curl plugin: Enable multi-line matching."
 #: → Provided work around and closed.
-# Allow includes from within &lt;Plugin&gt; scope #476
+# Allow includes from within &lt;Plugin&gt; scope [https://github.com/collectd/collectd/issues/476 #476]
 #* Offer to review a PR was not picked up in ~4 years.
 #: → Closed due to inactivity
