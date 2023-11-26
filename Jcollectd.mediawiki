@@ -1,8 +1,0 @@
-'''jcollectd''' is an implementation of ''collectd's'' network protocol in pure Java and was the base of the Java ''application programming interface'' (API) used by the [[Plugin Java|Java]] plugin. If was developed by ''Doug MacEachern'' of ''Hyperic'' and is licensed under the GPLv2.
-
-The code allows you to receive ''MBeans'' from any Java application using the ''Java management extensions'' (JMX) and translate those values into ''collectd'' metrics. Those are then transmitted over the network using the [[Plugin Network|Network]] plugin's [[binary protocol]].
-
-== External links ==
-
-* http://support.hyperic.com/display/hypcomm/jcollectd<br />''jcollectd's'' homepage
-* http://github.com/hyperic/jcollectd/tree/master<br />Git repository. Clone-URL: <code><nowiki>git://github.com/hyperic/jcollectd.git</nowiki></code>
