@@ -22,6 +22,26 @@ Absolute CPU usage, activated with the `ReportUsage` option, is reported as as m
 | cpu-${cpu_num}/percent-${state} | system.cpu.utilization{system.cpu.logical_number="${cpu_num}",system.cpu.state="${state}"} |
 | cpu/count | system.cpu.logical.count |
 
+### DF plugin
+
+
+| v5 metric | v6 metric |
+| --- | --- |
+| df-${mount_point_or_device}/df_complex-${state} | system.filesystem.usage |
+| df-${mount_point_or_device}/percent_bytes-${state} | system.filesystem.utilization |
+| df-${mount_point_or_device}/df_inodes-${state} | system.filesystem.inodes.usage |
+| df-${mount_point_or_device}/percent_inodes-${state} | system.filesystem.inodes.utilization |
+
+**Labels:**
+
+| Label name | Description |
+| --- | --- |
+| system.device | Name of the block device, e.g. "/dev/sda1". |
+| system.filesystem.mountpoint | Mount point (a path). |
+| system.filesystem.state | One of "used", "free", or "reserved". |
+| system.filesystem.mode | One of "ro" or "rw". |
+| system.filesystem.type | The file system type, e.g. "ext4". |
+
 ### Interface plugin
 
 | v5 metric | v6 metric |
