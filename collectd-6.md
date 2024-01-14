@@ -15,3 +15,13 @@ The new data model allows us to provide more labels and to name the labels. The 
 Relative CPU utilization, activated with the `ReportUtilizatoin` option, is now reported as a *fraction*, i.e. a number between zero and one. This fraction is global, over all CPUs. In other words the states of all CPUs of a system sum up to one. With collectd 5, relative utilization was reported as a percentage, i.e. a number between 0 and 100, and the states of each CPU individually summed up to 100.
 
 Absolute CPU usage, activated with the `ReportUsage` option, is reported as as microseconds the CPU spent in each state. This differs from the [OpenTelemetry Semantic Convention](https://opentelemetry.io/docs/specs/semconv/system/system-metrics/#processor-metrics), which asks for this metric to be reported in seconds. However, collectd doesn't support floating point counter metrics yet.
+
+### Interface plugin
+
+| v5 metric | v6 metric |
+| --- | --- |
+| interface-${device}/if_octets | system.network.io{system.device="${device}",network.io.direction="receive\|transmit"} |
+| interface-${device}/if_packets | system.network.packets{system.device="${device}",network.io.direction="receive\|transmit"} |
+| interface-${device}/if_errors | system.network.errors{system.device="${device}",network.io.direction="receive\|transmit"} |
+| interface-${device}/if_dropped | system.network.dropped{system.device="${device}",network.io.direction="receive\|transmit"} |
+
