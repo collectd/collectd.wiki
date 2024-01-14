@@ -24,7 +24,6 @@ Absolute CPU usage, activated with the `ReportUsage` option, is reported as as m
 
 ### DF plugin
 
-
 | v5 metric | v6 metric |
 | --- | --- |
 | df-${mount_point_or_device}/df_complex-${state} | system.filesystem.usage |
@@ -41,6 +40,18 @@ Absolute CPU usage, activated with the `ReportUsage` option, is reported as as m
 | system.filesystem.state | One of "used", "free", or "reserved". |
 | system.filesystem.mode | One of "ro" or "rw". |
 | system.filesystem.type | The file system type, e.g. "ext4". |
+
+### Disk plugin
+
+| v5 metric | v6 metric |
+| --- | --- |
+| disk-${device}/disk_octets | system.disk.io{system.device="${device}",disk.io.direction="read\|write"} |
+| disk-${device}/disk_ops | system.disk.operations{system.device="${device}",disk.io.direction="read\|write"} |
+| disk-${device}/disk_time | system.disk.operation_time{system.device="${device}",disk.io.direction="read\|write"} |
+| disk-${device}/disk_merged | system.disk.merged{system.device="${device}",disk.io.direction="read\|write"} |
+| disk-${device}/disk_io_time | system.disk.io_time{system.device="${device}"} and system.disk.weighted_io_time{system.device="${device}"} |
+| disk-${device}/pending_operations | system.disk.pending_operations{system.device="${device}"} |
+| disk-${device}/percent-utilization | system.disk.utilization{system.device="${device}"} |
 
 ### Interface plugin
 
