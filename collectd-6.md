@@ -1,0 +1,17 @@
+**collectd 6** is the next *major version* of collectd. It contains significant and backwards incompatible changes to the data model.
+
+## Changes
+
+### Data Model
+
+**Metric labels:** collectd 6 identifies metric instances using "labels", i.e. an arbitrary number of key-value pairs. collectd 5 provided two "instance" fields, plugin instance and type instance, that worked decent for many situations. Plugin authors frequently ran into limitations with this model, though, for example when more than two dimensions were required or when the dimensions did not align with the "plugin" and "type" framework.
+
+The new data model allows us to provide more labels and to name the labels. The [df plugin](Plugin-DF) is a good example: in collectd 5 users needed to decide whether metrics should be identified by device or by mount point. The new data model allows us to report both. Additionally, the plugin now reports the filesystem type and mode (read-only vs. read/write).
+
+**Resource attributes:** collectd 6 also uses "labels" to identify the resource being monitored. This replaces the "host" field in collectd 5's "value list". By using a more flexible schema, we can now better identify resources that don't really have a hostname, e.g. ModBus temperature sensors or "serverless" cloud services. This approach also allows users to provide additional information about the monitored resource, such as a version number or build timestamp.
+
+### CPU plugin
+
+Relative CPU utilization, activated with the `ReportUtilizatoin` option, is now reported as a *fraction*, i.e. a number between zero and one. This fraction is global, over all CPUs. In other words the states of all CPUs of a system sum up to one. With collectd 5, relative utilization was reported as a percentage, i.e. a number between 0 and 100, and the states of each CPU individually summed up to 100.
+
+Absolute CPU usage, activated with the `ReportUsage` option, is reported as as microseconds the CPU spent in each state. This differs from the [OpenTelemetry Semantic Convention](https://opentelemetry.io/docs/specs/semconv/system/system-metrics/#processor-metrics), which asks for this metric to be reported in seconds. However, collectd doesn't support floating point counter metrics yet.
