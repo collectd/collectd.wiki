@@ -16,6 +16,12 @@ Relative CPU utilization, activated with the `ReportUtilizatoin` option, is now 
 
 Absolute CPU usage, activated with the `ReportUsage` option, is reported as as microseconds the CPU spent in each state. This differs from the [OpenTelemetry Semantic Convention](https://opentelemetry.io/docs/specs/semconv/system/system-metrics/#processor-metrics), which asks for this metric to be reported in seconds. However, collectd doesn't support floating point counter metrics yet.
 
+| v5 metric | v6 metric |
+| --- | --- |
+| cpu-${cpu_num}/cpu-${state} | system.cpu.time{system.cpu.logical_number="${cpu_num}",system.cpu.state="${state}"} |
+| cpu-${cpu_num}/percent-${state} | system.cpu.utilization{system.cpu.logical_number="${cpu_num}",system.cpu.state="${state}"} |
+| cpu/count | system.cpu.logical.count |
+
 ### Interface plugin
 
 | v5 metric | v6 metric |
