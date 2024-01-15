@@ -62,3 +62,16 @@ Absolute CPU usage, activated with the `ReportUsage` option, is reported as as m
 | interface-${device}/if_errors | system.network.errors{system.device="${device}",network.io.direction="receive\|transmit"} |
 | interface-${device}/if_dropped | system.network.dropped{system.device="${device}",network.io.direction="receive\|transmit"} |
 
+### Memory plugin
+
+* "utilization" (relative metric) is reported as a fraction of one, instead of a percentage.
+* Config options have been renamed:
+    * `ValuesAbsolute` → `ReportUsage`
+    * `ValuesPercentage` → `ReportUtilization`
+* The `slab` and `available` states have been removed from the Linux implementation, since they overlapped with other states, causing some memory to be counted twice.
+* The `shared` state has been added to the Linux implementation. This is in line with the [OpenTelemetry Semantic Convention](https://opentelemetry.io/docs/specs/semconv/system/system-metrics/#memory-metrics).
+
+| v5 metric | v6 metric |
+| --- | --- |
+| memory/memory-${state} | system.memory.usage{system.memory.state="${state}"} |
+| memory/percent-${state} | system.memory.utilization{system.memory.state="${state}"} |
