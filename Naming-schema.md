@@ -43,7 +43,7 @@ These are a few examples of valid identifiers.
 
 The difference of the *plugin instance* field and the *type instance* field is not very intuitive.
 
-The idea is basically to group values belonging to one another using the same **plugin instance**. Take the [Disk](Plugin-Disk "wikilink") plugin, for example: The *plugin instance* is set to the name of the disk or partition, grouping the *values* belonging together, for example the number of bytes and the number of operations.
+The idea is to group values belonging together using the same **plugin instance**. Take the [Disk](Plugin-Disk "wikilink") plugin, for example: The *plugin instance* is set to the name of the device or partition, creating a sort of "namespace" for each device.
 
 The **type instance** is used to separate *values* of identical *type* which nonetheless belong to one another. The [Memory](Plugin-Memory "wikilink") plugin is an example of this: All *values* are of *type* “memory” and the *type instance* is set to “used”, “free”, etc. to describe the data contained in the file further. Using the *plugin instance* here would not be correct, because all files belong to the same physical memory.
 
