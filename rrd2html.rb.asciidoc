@@ -1,10 +1,11 @@
 = https://github.com/LevitatingBusinessMan/rrd2html.rb[rrd2html.rb]
 
-`rrd2html.rb` is a simple ruby script to automate the creation of graphs with `rrdtool` and then turning them into html. It does so using by embedding the images as base64.
+`rrd2html.rb` is a simple ruby script to automate the creation of graphs (via .toml configurations) with `rrdtool` and then turning them into html. It does so using by embedding the images as base64.
 
-It utilizes toml configuration files to configure graphs. It will output a list of `<img/><br/>` tags that can be viewed in the browser standalone or embedded into some other page.
+It will output a list of `<img/><br/>` tags that can be viewed in the browser standalone or embedded into some other page.
 
-There also exists a `.slim` html template that runs the script which can be used especially for cgi.
+There also exists a `.slim` html template configured for cgi.
+It will generate a complete webpage with the option to automatically refresh the page.
 
 For more information, instructions and tips checkout the homepage.
 
