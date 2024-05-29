@@ -21,6 +21,7 @@ The following is a **list of front-ends** to the data collected by *collectd*.
 | [Vizir](Vizir "wikilink")                               | Web-based   | Ruby on Rails                                       | Rickshaw/D3js     | Yes       |
 | [Sick Muse](Sick-Muse "wikilink")                       | Web-based   | Python, jQuery, Backbone.js                         | Flot              | unknown   |
 | [RRDscout](RRDscout "wikilink")                         | Web-based   | Python, Flask                                       | RRDtool           | unknown   |
+| [rrd2html.rb](rrd2html.rb "wikilink")                   | CGI script  | Ruby                                                | RRDtool          | no
 
 ## Legend
 
