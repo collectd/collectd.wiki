@@ -8,7 +8,7 @@ The following information is included in the data structure:
   - The [interval](interval "wikilink") in which new values are to be expected.
   - A pointer to a [meta data](Meta-Data-Interface "wikilink") structure.
 
-The structure is defined in [src/plugin.h](https://github.com/collectd/collectd/blob/main/src/plugin.h). It should be initialized using `VALUE_LIST_INIT` or `VALUE_LIST_STATIC`.
+The structure is defined in [src/daemon/plugin.h](https://github.com/collectd/collectd/blob/main/src/daemon/plugin.h). It should be initialized using `VALUE_LIST_INIT` or `VALUE_LIST_STATIC`.
 
 ## Definition of the struct
 
