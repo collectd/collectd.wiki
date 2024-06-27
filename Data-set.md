@@ -1,4 +1,4 @@
-The **data\_set\_t** structure describes a value being passed around in *collectd*. It serves a similar purpose as a *schema* in relational databases and describes the data contained in a [value-list-t](value-list-t "wikilink") structure. The **type** field in the *value list* is used to refer to one specific *data set*. The two terms, “data set” and “type”, are often used interchangeably in the documentation.
+The **data\_set\_t** structure describes a value being passed around in *collectd*. It serves a similar purpose as a *schema* in relational databases and describes the data contained in a [value-list-t](value-list "wikilink") structure. The **type** field in the *value list* is used to refer to one specific *data set*. The two terms, “data set” and “type”, are often used interchangeably in the documentation.
 
 The following information is stored in this structure:
 
