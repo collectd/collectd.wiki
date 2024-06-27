@@ -37,4 +37,4 @@ Types are defined in a configuration file called *types.db*. See the [types.db(5
 
 ## Look-up
 
-The data set can be queried from the daemon using the `plugin_get_ds` function declared in [src/plugin.h](https://github.com/collectd/collectd/blob/main/src/plugin.h). The *type* member of a [value-list-t](value-list-t "wikilink") can be used for this.
+The data set can be queried from the daemon using the `plugin_get_ds` function declared in [src/daemon/plugin.h](https://github.com/collectd/collectd/blob/main/src/daemon/plugin.h). The *type* member of a [value-list-t](value-list-t "wikilink") can be used for this.
