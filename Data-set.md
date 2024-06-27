@@ -10,7 +10,7 @@ The following information is stored in this structure:
 
 ## Definition of the struct
 
-The structure is defined in [src/plugin.h](https://github.com/collectd/collectd/blob/main/src/plugin.h) as follows:
+The structure is defined in [src/daemon/plugin.h](https://github.com/collectd/collectd/blob/main/src/daemon/plugin.h) as follows:
 
 ``` c
  struct data_source_s
