@@ -78,7 +78,7 @@ Unlike \`String parts\`, Username value does not contain a null byte at the end.
 
 The Length specifies the full length of the Signature part. Unlike Encrypted part, Length does not contain length of signed content, so Username field length can be calculated as Length - 36 (2 bytes of Type field + 2 bytes of Length field + 32 bytes of Hash field).
 
-Hash value is calculated for Username field + signed parts content.
+Hash value is calculated for Username field + signed parts content as HMAC-SHA256.
 
 ### Encrypted part
 
