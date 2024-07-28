@@ -83,6 +83,8 @@ Hash value is calculated for Username field + signed parts content.
 ### Encrypted part
 
 Encrypted part is container, it contains other parts in encrypted form.
+Encryption is done via AES in OFB mode. 
+The init vector is provided and the AES key is computed as an SHA-256 hash of the key string.
 
 The encrypted part consists of fields:
 
@@ -91,12 +93,14 @@ The encrypted part consists of fields:
   - Username length (16 bit field, length of Username field)
   - Username (without null byte)
   - Init vector (16 bytes fixed length)
-  - Hash (20 bytes fixed length)
   - Encrypted data
+    - Hash (20 bytes fixed length)
+    - Encrypted parts
 
 Unlike \`String parts\`, Username value does not contain a null byte at the end.
 
 The Length specifies the full length of the Encrypted part including 'Encrypted data' length.
+The encrypted data starts with an SHA-1 hash of the following data.
 
 ## Part types
 
