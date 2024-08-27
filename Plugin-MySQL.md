@@ -11,7 +11,7 @@
 
 ## Description
 
-The **MySQL plugin** connects to an MySQL-database and issues a [`SHOW STATUS` command](http://dev.mysql.com/doc/refman/5.0/en/show-status.html) periodically. The command returns the server status variables, many of which are collected. The plugin has successfully been tested with the MySQL versions 4 and 5.
+The **MySQL plugin** connects to an MariaDB or MySQL-database and issues a [`SHOW STATUS` command](http://dev.mysql.com/doc/refman/5.0/en/show-status.html) periodically. The command returns the server status variables, many of which are collected. The plugin has successfully been tested with the MySQL versions 4 and 5. 
 
 If you're looking for a way to create statistics by executing and interpreting SQL statements, take a look at the [DBI](Plugin-DBI "wikilink") plugin.
 
