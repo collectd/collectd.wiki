@@ -29,6 +29,8 @@ The plugin aims to be very efficient. It keeps the TCP connection to *Carbon* op
     SeparateInstances true
     StoreRates false
     AlwaysAppendDS false
+    PreserveSeparator false
+    DropDuplicateFields false
     #UseTags false
   </Node>
  </Plugin>
