@@ -11,6 +11,6 @@
 
 ## See also
 
-  - [Official website](http://pommi.nethuis.nl/category/cgp/)
-  - Clone URL: `http://git.nethuis.nl/pub/cgp.git`
-  - [Gitweb interface](http://git.nethuis.nl/?p=cgp.git)
+  - [Official website](https://github.com/pommi/CGP)
+  - [Blog post](https://cloud-infra.engineer/collectd-graph-panel-v1/)
+  - Clone URL: `https://github.com/pommi/CGP.git`
