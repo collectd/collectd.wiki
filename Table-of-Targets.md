@@ -1,12 +1,13 @@
 Targets currently available:
 
-| Name                                           | Manpage                                                                                                | Available since |
-| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------ | --------------- |
-| [Notification](Target-Notification "wikilink") | [collectd.conf(5)](http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_notification) | 4.6             |
-| [Replace](Target-Replace "wikilink")           | [collectd.conf(5)](http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_replace)      | 4.6             |
-| [Scale](Target-Scale "wikilink")               | [collectd.conf(5)](http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_scale)        | 4.9             |
-| [Set](Target-Set "wikilink")                   | [collectd.conf(5)](http://collectd.org/documentation/manpages/collectd.conf.5.shtml#item_set)          | 4.6             |
-|                                                |                                                                                                        |                 |
+| Name                                           | Manpage                                                                                             | Available since |                                         
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------- |
+| [Notification](Target-Notification "wikilink") | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.6             |   
+| [Replace](Target-Replace "wikilink")           | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.6             |   
+| [Scale](Target-Scale "wikilink")               | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.9             |   
+| [Set](Target-Set "wikilink")                   | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.6             |   
+| [Write](../Target-Write)                       | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.6             |   
+|                                                |                                                                                                     |                 |   
 
 ## See also
 
