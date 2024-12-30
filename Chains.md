@@ -116,13 +116,13 @@ At the time of this writing, the following matches and targets were available. F
 A complete list of all available matches is available on the [Table-of-Matches](Table-of-Matches "wikilink") page.
 
   - [RegEx](Match-RegEx "wikilink"): Matches values by identifies, using regular expressions.
-    [TimeDiff](Match-TimeDiff "wikilink"): Matches values with an invalid time, i. e. a time that differs “too much” from the server's time.
-    [Value](Match-Value "wikilink"): Matches the actual value of a data source.
+  - [TimeDiff](Match-TimeDiff "wikilink"): Matches values with an invalid time, i. e. a time that differs “too much” from the server's time.
+  - [Value](Match-Value "wikilink"): Matches the actual value of a data source.
 
 ### Targets
 
 A complete list of all available targets is available on the [Table-of-Targets](Table-of-Targets "wikilink") page.
 
   - [Notification](Target-Notification "wikilink"): Creates and dispatches a notification.
-    [Replace](Target-Replace "wikilink"): Match parts of the identifier and replaces the matched string with something else.
-    [Set](Target-Set "wikilink"): (Re)Set one part of the identifier completely with a fixed string.
+  - [Replace](Target-Replace "wikilink"): Match parts of the identifier and replaces the matched string with something else.
+  - [Set](Target-Set "wikilink"): (Re)Set one part of the identifier completely with a fixed string.
