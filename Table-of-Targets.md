@@ -6,7 +6,7 @@ Targets currently available:
 | [Replace](Target-Replace "wikilink")           | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.6             |   
 | [Scale](Target-Scale "wikilink")               | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.9             |   
 | [Set](Target-Set "wikilink")                   | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.6             |   
-| [Write](Target-Write "wikilink")                       | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.6             |   
+| [Write](Target-Write "wikilink")               | [collectd.conf(5)](https://collectd.org/documentation/manpages/collectd.conf.html#built-in-targets) | 4.6             |   
 |                                                |                                                                                                     |                 |   
 
 ## See also
