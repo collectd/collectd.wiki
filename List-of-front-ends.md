@@ -20,7 +20,7 @@ The following is a **list of front-ends** to the data collected by *collectd*.
 | [Visage](Visage "wikilink")                             | Web-based   | Ruby + Sinatra, MooTools                            | HighCharts (SVG)  | No        |
 | [Vizir](Vizir "wikilink")                               | Web-based   | Ruby on Rails                                       | Rickshaw/D3js     | Yes       |
 | [Sick Muse](Sick-Muse "wikilink")                       | Web-based   | Python, jQuery, Backbone.js                         | Flot              | unknown   |
-| [RRDscout](RRDscout "wikilink")                         | Web-based   | Python, Flask                                       | RRDtool           | unknown   |
+| [RRDscout](RRDscout "wikilink")                         | Web-based   | Python2.6, Flask                                    | RRDtool           | unknown   |
 | [rrd2html.rb](rrd2html.rb "wikilink")                   | CGI script  | Ruby                                                | RRDtool          | no
 
 ## Legend
