@@ -21,9 +21,9 @@ Each target returns one of three possible statuses:
 There are four built-in targets. Plugins may provide additional targets, but you have to load those plugins prior to using those matches. For an overview of other currently available matches, see [\#Other-matches-and-targets](#Other-matches-and-targets "wikilink") below.
 
   - jump: Jumps to another chain and starts executing it. If the called chain encounters a Return status, the next target or rule after the jump target will be executed.
-    stop: Issues the Stop status. This means that processing of this value will be stopped immediately and no further targets or rules will be executed.
-    return: Issues the Return status. This means that processing of the current chain is stopped and processing will continue with the next target or match after the jump that called the chain.
-    write: The only built-in target that isn't directly concerned with control flow: The write target will send the value one, some, or all write plugins. Writers name themselves depending on their module name and possibly their configuration; when specifying your writer plugin see its respective page.
+  - stop: Issues the Stop status. This means that processing of this value will be stopped immediately and no further targets or rules will be executed.
+  - return: Issues the Return status. This means that processing of the current chain is stopped and processing will continue with the next target or match after the jump that called the chain.
+  - write: The only built-in target that isn't directly concerned with control flow: The write target will send the value one, some, or all write plugins. Writers name themselves depending on their module name and possibly their configuration; when specifying your writer plugin see its respective page.
 
 ## Pre- and post-cache chains
 
