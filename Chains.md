@@ -13,8 +13,8 @@ Any number of *rules* and one or more *"default targets"* form a *"chain"*. If a
 Each target returns one of three possible statuses:
 
   - Continue: Execute the next target, rule or default target if the end of a chain is reached.
-    Return: The execution of the chain is stopped, and the chain itself will return the Continue status. This means that no more targets and rules will be executed in the current chain, but outside the chain (i. e. in the calling chain or in the main daemon), processing will continue normally.
-    Stop: Processing of this value is stopped entirely. No further target will be executed and the core daemon will not pass this value to any more chains.
+  - Return: The execution of the chain is stopped, and the chain itself will return the Continue status. This means that no more targets and rules will be executed in the current chain, but outside the chain (i. e. in the calling chain or in the main daemon), processing will continue normally.
+  - Stop: Processing of this value is stopped entirely. No further target will be executed and the core daemon will not pass this value to any more chains.
 
 ## Built-in targets
 
