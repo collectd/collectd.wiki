@@ -10,7 +10,7 @@
 
 ## Description
 
-The **Replace target** uses *regular expressions* to substitute parts of an [identifier](identifier "wikilink") with another string. It is similar to the `s///` command known from *sed(1)* and *Perl*. This plugin is using the *extended POSIX* flavor of regular expressions, see *regex(7)*.
+The **Replace target** uses *regular expressions* to substitute parts of an [identifier](Naming-schema#identifier "wikilink") with another string. It is similar to the `s///` command known from *sed(1)* and *Perl*. This plugin is using the *extended POSIX* flavor of regular expressions, see *regex(7)*.
 
 ## Synopsis
 
