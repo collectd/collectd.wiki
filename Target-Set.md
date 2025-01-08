@@ -10,7 +10,7 @@
 
 ## Description
 
-The **Set target** sets or re-sets parts of an [identifier](identifier "wikilink").
+The **Set target** sets or re-sets parts of an [identifier](Naming-schema#identifier "wikilink").
 
 ## Synopsis
 
