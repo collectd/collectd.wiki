@@ -253,6 +253,11 @@ Use the `plugin_register_log()` function to register the callback like this:
 
 **todo**
 
+### Target callbacks
+
+**todo**
+
+
 ## Data types
 
 There are two complex data types that plugins may encounter. The first one, [`value-list-t`](value-list-t "wikilink"), is used when passing values from the plugin to the `plugin_dispatch_values` function from the plugin interface. The second one, [`data-set-t`](data-set-t "wikilink") occurs in the prototype of write-functions and may come up when dynamically loading data-set-definitions. The declarations can be found in [src/plugin.h](https://github.com/collectd/collectd/blob/main/src/plugin.h).
