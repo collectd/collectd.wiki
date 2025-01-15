@@ -37,14 +37,16 @@ There are four data source types which are basically identical to the data sourc
     Please note that if \(\textit{value}_\mathrm{new} < \textit{value}_\mathrm{old}\), the resulting *rate* will be negative. If you set the *minimum* value to zero, such data points will be discarded. Using `DERIVE` data sources and a minimum value of zero is recommended for counters that rarely overflow, i.e. wrap-around after their maximum value has been reached. The rate will be calculated per second. This data source type is available since [version-4.8](version-4.8 "wikilink").
 
   - **`COUNTER`**: These data sources behave exactly like `DERIVE` data sources in the “normal” case. Their behavior differs when \(\textit{value}_\mathrm{new} < \textit{value}_\mathrm{old}\), i.e. when the new value is smaller than the previous value. In this case, `COUNTER` data sources will assume the counter “wrapped around” and take this into account. The formula for wrap-around cases is:
-```
-\(\textit{rate} = \frac{2^\textit{width} - \textit{value}_\mathrm{old} + \textit{value}_\mathrm{new}}{\textit{time}_\mathrm{new} - \textit{time}_\mathrm{old}}\)
-<math>\\textit{width} = \\begin{cases}
-`32 & \operatorname{if} \quad \textit{value}_\mathrm{old} < 2^{32} \\`
-`64 & \operatorname{else}`
-\\end{cases}</math>
-```
-Please note that the rate of a `COUNTER` data source is never negative. If a counter is reset to zero, for example because an application was restarted, the wrap-around calculation may result in a *huge* rate. Thus setting a reasonable *maximum* value is essential when using `COUNTER` data sources. Because of this, `COUNTER` data sources are only recommended for counters that wrap-around often, for example 32 bit octet counters of a busy switch port.
+
+    \(\textit{rate} = \frac{2^\textit{width} - \textit{value}_\mathrm{old} + \textit{value}_\mathrm{new}}{\textit{time}_\mathrm{new} - \textit{time}_\mathrm{old}}\)
+    <math>\\textit{width} = \\begin{cases}
+
+    `32 & \operatorname{if} \quad \textit{value}_\mathrm{old} < 2^{32} \\`
+    `64 & \operatorname{else}`
+
+    \\end{cases}</math>
+
+    Please note that the rate of a `COUNTER` data source is never negative. If a counter is reset to zero, for example because an application was restarted, the wrap-around calculation may result in a *huge* rate. Thus setting a reasonable *maximum* value is essential when using `COUNTER` data sources. Because of this, `COUNTER` data sources are only recommended for counters that wrap-around often, for example 32 bit octet counters of a busy switch port.
 
   - **`ABSOLUTE`**: This is probably the most exotic type: It is intended for counters which are reset upon reading. In effect, the type is very similar to `GAUGE` except that the value is an (unsigned) integer and will be divided by the time since the last reading. This data source type is available since [version-4.8](version-4.8 "wikilink") and has been added mainly for consistency with the *data source types* available in *RRDtool*.
 
