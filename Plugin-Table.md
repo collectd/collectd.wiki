@@ -15,7 +15,7 @@ The **Table plugin** parses table-like structured plain text files. This allows 
 
 ```
  <Plugin "table">
-   &lt;Table "/proc/slabinfo"&gt;
+   <Table "/proc/slabinfo">
      Instance "slabinfo"
      Separator " "
      <Result>
@@ -30,7 +30,7 @@ The **Table plugin** parses table-like structured plain text files. This allows 
        InstancesFrom 0
        ValuesFrom 4
      </Result>
-   &lt;/Table&gt;
+   </Table>
  </Plugin>
 ```
 
