@@ -12,16 +12,12 @@ With strong emphasis on the usage of Jquery and JqueryUI, Collectd-Web manages t
   - Sortable graphs
   - and many features to come\!
 
-Check out the [issues list](http://github.com/httpdss/collectd-web/issues) at Github to see whats going on.
+Check out the [issues list](https://github.com/httpdss/collectd-web/issues) at Github to see whats going on.
 
 ## Requirements
 
   - Web server with CGI execution enabled
 
-## External links
+## Links
 
-  - [Official site](http://collectdweb.appspot.com)
-  - [Google+](https://plus.google.com/b/111037505131782971511/111037505131782971511/posts)
-  - [Twitter](http://twitter.com/collectdweb)
-  - [Facebook](http://www.facebook.com/pages/Collectd-web/132686910095150)
-  - [Collectd-Web Users Group](http://groups.google.com/group/collectd-web-users)
+  - [Collectd-web Github repository](https://github.com/httpdss/collectd-web)
