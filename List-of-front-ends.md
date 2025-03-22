@@ -22,7 +22,7 @@ The following is a **list of front-ends** to the data collected by *collectd*.
 | [Sick Muse](Sick-Muse "wikilink")                       | Web-based   | Python, jQuery, Backbone.js                         | Flot              | unknown   |
 | [RRDscout](RRDscout "wikilink")                         | Web-based   | Python2.6, Flask                                    | RRDtool           | unknown   |
 | [rrd2html.rb](rrd2html.rb "wikilink")                   | CGI script  | Ruby                                                | RRDtool          | no
-
+| [CollectRack](https://github.com/LevitatingBusinessMan/collectrack/)                   | Web-based  | Ruby                                                | RRDtool          | Yes
 ## Legend
 
   - Type
