@@ -25,6 +25,11 @@ Please read [the *Plugin rrdtool* section](http://collectd.org/documentation/man
  </Plugin>
 ```
 
+## File layout
+
+- **collectd 5:** `<DataDir>/<host>/<plugin>[-<plugin_instance>]/<type>[-<type_instance>].rrd` (one or more data sources per RRD file, matching `types.db`).
+- **collectd 6:** `<DataDir>/<metric_family_name>/<resource_values>/<label_values>.rrd` (one data source per RRD file, named after the metric family, with type `COUNTER` or `GAUGE`).
+
 ## See also
 
   - [Inside-the-RRDtool-plugin](Inside-the-RRDtool-plugin "wikilink")
